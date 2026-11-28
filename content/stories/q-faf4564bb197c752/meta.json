@@ -1,0 +1,39 @@
+{
+  "id": "q-faf4564bb197c752",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "education"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-27T12:30:00Z",
+  "updatedAt": "2026-11-28T20:12:44Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/taxa-de-desemprego-fica-em-51-no-trimestre-encerrado-em-outubro",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-27T12:30:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Taxa de desemprego fica em 5,1% no trimestre encerrado em outubro",
+      "description": "A taxa de desocupação, também chamada de taxa de desemprego, ficou em 5,1% no trimestre encerrado em outubro deste ano. O dado, da Pesquisa Nacional por Amostra de Domicílio (Pnad) Contínua, foi divulgado nesta sexta-feira (27) pelo Instituto Brasileiro de Geografia e Estatístic…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-11-28T20:12:44Z"
+    }
+  }
+}
