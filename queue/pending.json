@@ -1,5 +1,145 @@
 [
   {
+    "id": "e8a1673be964b2f7",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Médicos Sem Fronteiras condena ataque que matou 2 funcionários em Gaza",
+    "summary": "A organização humanitária Médicos Sem Fronteiras (MSF) manifestou indignação após um ataque com drone israelense ter matado dois de seus funcionários que trabalhavam como guardas do lado de fora de uma clínica médica em Gaza. \"Nossas instalações estavam claramente identificadas…",
+    "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/medicos-sem-fronteiras-condena-ataque-que-matou-2-funcionarios-em-gaza",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-11-28T19:02:00Z",
+    "collectedAt": "2026-11-28T20:56:02Z"
+  },
+  {
+    "id": "36515df5752c17d5",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Grécia encontra dois migrantes mortos e resgata 41 perto de Creta",
+    "summary": "A guarda costeira grega informou, neste sábado (28), que encontrou os corpos de dois migrantes e resgatou 41 na ilha de Gavdos, no Mar Mediterrâneo, além de ter levado cerca de mil outros migrantes de embarcações ao largo de Creta até a costa, em mais de uma dúzia de operações d…",
+    "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/grecia-encontra-migrantes-mortos-e-resgata-41-perto-de-creta",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-11-28T18:14:00Z",
+    "collectedAt": "2026-11-28T20:56:02Z"
+  },
+  {
+    "id": "0d021b77f2d1fa35",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "“Vocês vão ter muito orgulho dele”, diz Lula sobre Trabuco",
+    "summary": "O presidente Luiz Inácio Lula da Silva comentou, neste sábado (28), o convite feito ao banqueiro Luiz Carlos Trabuco para assumir o ministério da Fazenda no seu próximo mandato, que começa dia 5 de janeiro. O presidente afirmou que confia no trabalho de Trabuco e que não convida…",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/voces-vao-ter-muito-orgulho-dele-diz-lula-sobre-trabuco",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-11-28T18:01:00Z",
+    "collectedAt": "2026-11-28T20:56:02Z"
+  },
+  {
+    "id": "b9fc18d10c221916",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Linha 17-Ouro do Metrô de São Paulo volta a operar após falha",
+    "summary": "O funcionamento da Linha 17-Ouro do Metrô de São Paulo foi normalizado na tarde deste sábado (28) após uma falha ter parado a circulação dos trens durante toda a manhã. De acordo com a Companhia do Metropolitano de São Paulo, o problema ocorreu entre as 6h15 e as 12h15 devido à…",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/linha-17-ouro-do-metro-de-sao-paulo-volta-operar-apos-falha",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-11-28T17:57:00Z",
+    "collectedAt": "2026-11-28T20:56:02Z"
+  },
+  {
+    "id": "9610cf4a1831206c",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Lula pede desculpas por fala sobre saúde de Fernando Henrique Cardoso",
+    "summary": "O presidente Luiz Inácio Lula da Silva pediu desculpas à família do ex-presidente Fernando Henrique Cardoso um dia depois de comentar o estado de saúde dele. FHC tem 95 anos e sofre de Alzheimer em estágio avançado. Notícias relacionadas: Saiba o que é a interdição judicial, med…",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-pede-desculpa-por-fala-sobre-saude-de-fernando-henrique-cardoso",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-11-28T16:19:00Z",
+    "collectedAt": "2026-11-28T20:56:02Z"
+  },
+  {
+    "id": "8909cb4fa9126a17",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Estados fazem Dia D contra dengue, zika e chikungunya",
+    "summary": "Dez estados e o Distrito Federal têm ações programadas neste sábado (28) para o Dia D de combate à dengue, zika e chikungunya, incluindo estratégias de prevenção e controle do mosquito Aedes aegypti. Para reforçar a mobilização, o Ministério da Saúde vai enviar mensagens persona…",
+    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/estados-fazem-dia-d-contra-dengue-zika-e-chikungunya",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-11-28T16:07:00Z",
+    "collectedAt": "2026-11-28T20:56:02Z"
+  },
+  {
+    "id": "20957f72d1944270",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "STF marca para 11 de dezembro análise de súmula sobre pautas-bomba",
+    "summary": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, pautou para o dia 11 de dezembro o início do julgamento sobre a proposta do ministro Gilmar Mendes para barrar a aprovação de pautas-bomba pelo Congresso. Em junho, Mendes propôs que o STF estabeleça uma Súmu…",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/stf-marca-para-11-de-dezembro-analise-de-sumula-sobre-pautas-bomba",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-11-28T15:33:00Z",
+    "collectedAt": "2026-11-28T20:56:02Z"
+  },
+  {
+    "id": "1d67ee66fbda2523",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Decoração de Natal da cidade de São Paulo é alvo de críticas",
+    "summary": "Quem circula por vias movimentadas de São Paulo, como a Avenida Paulista, o Viaduto do Chá e a Avenida 23 de Maio, encontra postes decorados com painéis ilustrados com velas, presentes, guirlandas e papais noéis. Mas as peças que integram a programação do Natal Iluminado 2026, p…",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/iluminacao-de-natal-da-cidade-de-sao-paulo-e-alvo-de-criticas",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-11-28T15:11:00Z",
+    "collectedAt": "2026-11-28T20:56:02Z"
+  },
+  {
+    "id": "bec49ba5f8edc66f",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Conceição Evaristo 80 anos: escrita literária como grito de liberdade",
+    "summary": "“Na minha casa faltava comida, mas não faltava conversa.” A lembrança da infância, contada por Conceição Evaristo, revela a origem de uma das principais vozes da literatura brasileira. Imersa em memórias e relatos de sua família, a menina descobriu na escrita um modo de acessar…",
+    "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/conceicao-evaristo-80-anos-escrita-literaria-como-grito-de-liberdade",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-11-28T14:41:00Z",
+    "collectedAt": "2026-11-28T20:56:02Z"
+  },
+  {
+    "id": "21a8895bba1e9464",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Mega-Sena sorteia prêmio de R$ 82 milhões neste domingo",
+    "summary": "A Mega-Sena sorteia neste domingo (29) prêmio estimado em R$ 82 milhões. As seis dezenas do concurso 3.092 serão sorteadas a partir das 11h (horário de Brasília) no Espaço da Sorte, em São Paulo. As apostas podem ser feitas até as 22h (horário de Brasília) de sábado (28), em qua…",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/mega-sena-sorteia-premio-de-r-82-milhoes-neste-domingo",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-11-28T14:05:00Z",
+    "collectedAt": "2026-11-28T20:56:02Z"
+  },
+  {
     "id": "07475980ce7a25f4",
     "sourceId": "agencia-brasil",
     "outlet": "Agência Brasil",
@@ -151,7 +291,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-27T21:43:00Z",
-    "collectedAt": "2026-11-28T13:00:14Z"
+    "collectedAt": "2026-11-28T20:56:04Z"
   },
   {
     "id": "010a5233e2d41f90",
@@ -249,7 +389,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-27T20:25:00Z",
-    "collectedAt": "2026-11-28T13:00:14Z"
+    "collectedAt": "2026-11-28T20:56:04Z"
   },
   {
     "id": "0f29e12d12a83184",
@@ -277,7 +417,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-27T19:36:00Z",
-    "collectedAt": "2026-11-28T13:00:14Z"
+    "collectedAt": "2026-11-28T20:56:04Z"
   },
   {
     "id": "419dad8c5068e38a",
@@ -333,7 +473,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-27T18:53:00Z",
-    "collectedAt": "2026-11-28T13:00:14Z"
+    "collectedAt": "2026-11-28T20:56:04Z"
   },
   {
     "id": "2e46c1d70dcfc647",
@@ -347,7 +487,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-27T18:51:00Z",
-    "collectedAt": "2026-11-28T13:00:14Z"
+    "collectedAt": "2026-11-28T20:56:04Z"
   },
   {
     "id": "8efb3ff997e04d8f",
@@ -361,7 +501,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-27T18:47:00Z",
-    "collectedAt": "2026-11-28T13:00:14Z"
+    "collectedAt": "2026-11-28T20:56:04Z"
   },
   {
     "id": "3bebdfa8bd1d1b58",
@@ -375,7 +515,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-27T18:44:00Z",
-    "collectedAt": "2026-11-28T13:00:14Z"
+    "collectedAt": "2026-11-28T20:56:04Z"
   },
   {
     "id": "aa8b59a615968b17",
@@ -389,7 +529,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-27T18:40:00Z",
-    "collectedAt": "2026-11-28T13:00:14Z"
+    "collectedAt": "2026-11-28T20:56:04Z"
   },
   {
     "id": "5b7680d8acea416c",
@@ -403,7 +543,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-27T18:39:00Z",
-    "collectedAt": "2026-11-28T13:00:14Z"
+    "collectedAt": "2026-11-28T20:56:04Z"
   },
   {
     "id": "c6477c9742b24395",
@@ -417,7 +557,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-27T18:38:00Z",
-    "collectedAt": "2026-11-28T13:00:14Z"
+    "collectedAt": "2026-11-28T20:56:04Z"
   },
   {
     "id": "232cb1cd93bbcdd1",
@@ -431,7 +571,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-27T15:53:00Z",
-    "collectedAt": "2026-11-28T13:00:14Z"
+    "collectedAt": "2026-11-28T20:56:04Z"
   },
   {
     "id": "6ce33f7d44bbe60f",
@@ -445,7 +585,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-27T15:50:00Z",
-    "collectedAt": "2026-11-28T13:00:14Z"
+    "collectedAt": "2026-11-28T20:56:04Z"
   },
   {
     "id": "859f30c2b0c94828",
@@ -459,7 +599,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-27T14:43:00Z",
-    "collectedAt": "2026-11-28T13:00:14Z"
+    "collectedAt": "2026-11-28T20:56:04Z"
   },
   {
     "id": "7f748ba685966878",
@@ -473,7 +613,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-27T14:19:00Z",
-    "collectedAt": "2026-11-28T13:00:14Z"
+    "collectedAt": "2026-11-28T20:56:04Z"
   },
   {
     "id": "7bcb7ce938006370",
@@ -487,7 +627,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-27T14:15:00Z",
-    "collectedAt": "2026-11-28T13:00:14Z"
+    "collectedAt": "2026-11-28T20:56:04Z"
   },
   {
     "id": "faf4564bb197c752",
@@ -543,7 +683,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-27T12:00:00Z",
-    "collectedAt": "2026-11-28T13:00:14Z"
+    "collectedAt": "2026-11-28T20:56:04Z"
   },
   {
     "id": "8b26d6b7cd6d4bd7",
@@ -655,7 +795,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-27T11:00:00Z",
-    "collectedAt": "2026-11-28T13:00:14Z"
+    "collectedAt": "2026-11-28T20:56:04Z"
   },
   {
     "id": "663e21351d0c46a5",
@@ -795,7 +935,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-26T22:37:00Z",
-    "collectedAt": "2026-11-28T13:00:14Z"
+    "collectedAt": "2026-11-28T20:56:04Z"
   },
   {
     "id": "49e51f63a7ab159e",
@@ -823,7 +963,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-26T22:14:00Z",
-    "collectedAt": "2026-11-28T13:00:14Z"
+    "collectedAt": "2026-11-28T20:56:04Z"
   },
   {
     "id": "df23af778bcee8c8",
@@ -851,7 +991,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-26T22:05:00Z",
-    "collectedAt": "2026-11-28T13:00:14Z"
+    "collectedAt": "2026-11-28T20:56:04Z"
   },
   {
     "id": "5baea50728e685d6",
