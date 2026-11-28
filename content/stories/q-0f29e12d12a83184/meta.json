@@ -1,0 +1,39 @@
+{
+  "id": "q-0f29e12d12a83184",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-27T19:51:00Z",
+  "updatedAt": "2026-11-28T20:12:44Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-quer-espaco-de-lazer-e-atencao-para-idosos",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-27T19:51:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Lula quer espaço de lazer e atenção para idosos",
+      "description": "O presidente Luiz Inácio Lula da Silva disse, nesta sexta-feira (27), ter um projeto de criação de espaços de convivência para idosos , onde possam praticar atividades físicas, se entreter com música ou outras formas de lazer, além de terem acesso a atendimento médico. O preside…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-11-28T20:12:44Z"
+    }
+  }
+}
