@@ -1,0 +1,39 @@
+{
+  "id": "q-419dad8c5068e38a",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-27T19:20:00Z",
+  "updatedAt": "2026-11-28T20:12:44Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/governo-avalia-que-novo-tarifaco-dos-eua-busca-proteger-big-techs",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-27T19:20:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Governo avalia que novo tarifaço dos EUA busca proteger big techs",
+      "description": "O governo brasileiro avalia que a proposta de nova tarifa dos Estados Unidos (EUA) de 10% sobre a importação de aviões prontos e açúcar pretende, entre outros objetivos, desencorajar o Brasil de regular as big techs, além de pressionar por um acordo sobre minerais críticos que a…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-11-28T20:12:44Z"
+    }
+  }
+}
