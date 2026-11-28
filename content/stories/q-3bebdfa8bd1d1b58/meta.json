@@ -1,0 +1,39 @@
+{
+  "id": "q-3bebdfa8bd1d1b58",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "education"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-27T18:44:00Z",
+  "updatedAt": "2026-11-28T20:12:44Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1323754-comissao-aprova-direito-de-associacoes-rurais-contestarem-dispensa-de-compra-para-merenda",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-27T18:44:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Comissão aprova direito de associações rurais contestarem dispensa de compra para merenda",
+      "description": "Proposta segue em análise na Câmara dos Deputados. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-11-28T20:12:44Z"
+    }
+  }
+}
