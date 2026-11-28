@@ -1,0 +1,39 @@
+{
+  "id": "q-2ec92c3c21fabbbf",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "education"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-27T18:55:00Z",
+  "updatedAt": "2026-11-28T20:12:44Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/em-encontro-com-lula-estudantes-destacam-programas-de-acesso-ensino",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-27T18:55:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Em encontro com Lula, estudantes destacam programas de acesso a ensino",
+      "description": "O estudante de direito da Universidade Federal Fluminense (UFF) João Paulo Pimenta Armando destacou nesta sexta-feira (27) a importância dos programas educacionais do governo federal para o acesso ao ensino superior . Durante encontro do presidente Luiz Inácio Lula da Silva com…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-11-28T20:12:44Z"
+    }
+  }
+}
