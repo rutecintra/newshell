@@ -1,0 +1,39 @@
+{
+  "id": "q-dec506acb34138e9",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-27T22:40:00Z",
+  "updatedAt": "2026-11-28T20:12:44Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/distribuidoras-de-energia-oferecem-descontos-para-renegociar-dividas",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-27T22:40:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Distribuidoras de energia oferecem descontos para renegociar dívidas",
+      "description": "As distribuidoras de energia elétrica iniciaram campanhas de renegociação de dívidas, com condições especiais para consumidores que buscam regularizar débitos com os recursos do décimo terceiro salário. A primeira parcela do benefício deve ser paga até a próxima segunda-feira (3…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-11-28T20:12:44Z"
+    }
+  }
+}
