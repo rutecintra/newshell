@@ -1,0 +1,39 @@
+{
+  "id": "q-010a5233e2d41f90",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-27T21:20:00Z",
+  "updatedAt": "2026-11-28T20:12:44Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/ato-marca-um-ano-do-duplo-feminicidio-de-servidoras-no-cefet-rj",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-27T21:20:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Ato marca um ano do duplo feminicídio de servidoras no Cefet-RJ",
+      "description": "Familiares, servidores e entidades sindicais realizaram um ato nesta sexta-feira (27) em memória da pedagoga Allane de Souza Pedrotti Matos e da psicóloga Layse Costa Pinheiro. Há um ano, as duas foram assassinadas a tiros por um colega de trabalho dentro do Centro Federal de Ed…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-11-28T20:12:44Z"
+    }
+  }
+}
