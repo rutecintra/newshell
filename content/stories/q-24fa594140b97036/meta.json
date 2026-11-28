@@ -1,0 +1,39 @@
+{
+  "id": "q-24fa594140b97036",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "education"
+  ],
+  "subtopics": [],
+  "stage": "approved",
+  "publishedAt": "2026-11-27T20:30:00Z",
+  "updatedAt": "2026-11-28T20:12:44Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/enem-2026-resultado-de-pedidos-de-reaplicacao-ja-esta-disponivel",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-27T20:30:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Enem 2026: resultado de pedidos de reaplicação já está disponível",
+      "description": "Os inscritos no Exame Nacional do Ensino Médio (Enem) de 2026 que solicitaram a reaplicação de um ou dos dois dias de provas já podem conferir se o pedido foi aceito ou não. O Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep) publicou o resultado nest…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-11-28T20:12:44Z"
+    }
+  }
+}
