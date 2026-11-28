@@ -1,0 +1,39 @@
+{
+  "id": "q-9fa3b4e1fd675c83",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-27T20:57:00Z",
+  "updatedAt": "2026-11-28T20:12:44Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/brasil-quer-aproximar-mercosul-de-mercados-do-caribe-e-america-central",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-27T20:57:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Brasil quer aproximar Mercosul de mercados do Caribe e América Central",
+      "description": "O governo brasileiro deve aproveitar a cúpula do Mercosul, em Montevideo, no Uruguai, para aproximar o bloco comercial dos mercados do Caribe e da América Central. A 69ª Cúpula do Mercosul, prevista para os dias 3 e 4 de dezembro, marca a transferência da presidência do bloco do…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-11-28T20:12:44Z"
+    }
+  }
+}
