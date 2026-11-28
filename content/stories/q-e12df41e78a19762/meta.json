@@ -1,0 +1,39 @@
+{
+  "id": "q-e12df41e78a19762",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-27T21:01:00Z",
+  "updatedAt": "2026-11-28T20:12:44Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/vendas-do-tesouro-direto-registram-melhor-outubro-da-historia",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-27T21:01:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Vendas do Tesouro Direto registram melhor outubro da história",
+      "description": "Impulsionadas pelo novo título Tesouro Reserva , as vendas de títulos públicos a pessoas físicas pela internet registraram o maior volume da história para meses de outubro , divulgou nesta sexta-feira (27) o Tesouro Nacional. No mês passado, o Tesouro Direto vendeu R$ 10,57 bilh…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-11-28T20:12:44Z"
+    }
+  }
+}
