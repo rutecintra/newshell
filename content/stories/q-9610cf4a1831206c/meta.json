@@ -1,0 +1,39 @@
+{
+  "id": "q-9610cf4a1831206c",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-28T16:19:00Z",
+  "updatedAt": "2026-11-29T20:38:05Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-pede-desculpa-por-fala-sobre-saude-de-fernando-henrique-cardoso",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-28T16:19:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Lula pede desculpas por fala sobre saúde de Fernando Henrique Cardoso",
+      "description": "O presidente Luiz Inácio Lula da Silva pediu desculpas à família do ex-presidente Fernando Henrique Cardoso um dia depois de comentar o estado de saúde dele. FHC tem 95 anos e sofre de Alzheimer em estágio avançado. Notícias relacionadas: Saiba o que é a interdição judicial, med…",
+      "reviewedAt": "2026-11-29T20:38:05Z"
+    }
+  }
+}
