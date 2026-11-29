@@ -1,0 +1,39 @@
+{
+  "id": "q-9d6e9a078278abf1",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "education"
+  ],
+  "subtopics": [],
+  "stage": "in-force",
+  "publishedAt": "2026-11-29T15:53:00Z",
+  "updatedAt": "2026-11-29T20:38:05Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/enade-universitarios-de-18-areas-da-graduacao-fazem-prova-nesta-tarde",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-29T15:53:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Enade: universitários de 18 áreas da graduação fazem prova nesta tarde",
+      "description": "Estudantes universitários concluintes e ingressantes de 18 cursos de bacharelado e superiores de tecnologia fazem, neste domingo (29), o Exame Nacional de Desempenho dos Estudantes (Enade) 2026, aplicado em todos os estados e no Distrito Federal. A avaliação teórica é obrigatóri…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-11-29T20:38:05Z"
+    }
+  }
+}
