@@ -1,0 +1,39 @@
+{
+  "id": "q-8c7a3a3237288ee3",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-29T15:33:00Z",
+  "updatedAt": "2026-11-29T20:38:05Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/mega-sena-acumula-e-proximo-premio-sera-de-r-88-milhoes",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-29T15:33:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Mega-Sena acumula, e próximo prêmio será de R$ 88 milhões",
+      "description": "Nenhum apostador acertou as seis dezenas do Concurso 3.092 da Mega-Sena, sorteado neste domingo (29). O prêmio acumulou e está estimado em R$ 88 milhões para o próximo sorteio. Os números sorteados são: 03 - 29 - 30 - 39 - 44 - 51. 46 apostas acertaram cinco dezenas e irão receb…",
+      "reviewedAt": "2026-11-29T20:38:05Z"
+    }
+  }
+}
