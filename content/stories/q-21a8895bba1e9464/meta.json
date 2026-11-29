@@ -1,0 +1,39 @@
+{
+  "id": "q-21a8895bba1e9464",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-28T14:05:00Z",
+  "updatedAt": "2026-11-29T20:38:05Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/mega-sena-sorteia-premio-de-r-82-milhoes-neste-domingo",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-28T14:05:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Mega-Sena sorteia prêmio de R$ 82 milhões neste domingo",
+      "description": "A Mega-Sena sorteia neste domingo (29) prêmio estimado em R$ 82 milhões. As seis dezenas do concurso 3.092 serão sorteadas a partir das 11h (horário de Brasília) no Espaço da Sorte, em São Paulo. As apostas podem ser feitas até as 22h (horário de Brasília) de sábado (28), em qua…",
+      "reviewedAt": "2026-11-29T20:38:05Z"
+    }
+  }
+}
