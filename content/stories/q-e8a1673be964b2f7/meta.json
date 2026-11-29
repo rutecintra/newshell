@@ -1,0 +1,39 @@
+{
+  "id": "q-e8a1673be964b2f7",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-28T19:02:00Z",
+  "updatedAt": "2026-11-29T20:38:05Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/medicos-sem-fronteiras-condena-ataque-que-matou-2-funcionarios-em-gaza",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-28T19:02:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Médicos Sem Fronteiras condena ataque que matou 2 funcionários em Gaza",
+      "description": "A organização humanitária Médicos Sem Fronteiras (MSF) manifestou indignação após um ataque com drone israelense ter matado dois de seus funcionários que trabalhavam como guardas do lado de fora de uma clínica médica em Gaza. \"Nossas instalações estavam claramente identificadas…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-11-29T20:38:05Z"
+    }
+  }
+}
