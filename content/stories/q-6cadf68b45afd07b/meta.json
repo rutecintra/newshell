@@ -1,0 +1,39 @@
+{
+  "id": "q-6cadf68b45afd07b",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "in-force",
+  "publishedAt": "2026-11-27T21:50:00Z",
+  "updatedAt": "2026-11-29T20:38:05Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/inauguracao-da-arvore-de-natal-da-lagoa-tera-queima-de-fogos-e-drones",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-27T21:50:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Inauguração da Árvore de Natal da Lagoa terá queima de fogos e drones",
+      "description": "Uma operação especial foi montada para a inauguração da tradicional Árvore de Natal da Lagoa, na zona sul do Rio de Janeiro, que este ano está completando 30 anos. Para o lançamento neste sábado (28), a partir das 17h, no Complexo Lagoon, haverá um concerto da Orquestra Petrobra…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-11-29T20:38:05Z"
+    }
+  }
+}
