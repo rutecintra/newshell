@@ -1,0 +1,39 @@
+{
+  "id": "q-ec563b5ff4db2ca2",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "education"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-29T13:48:00Z",
+  "updatedAt": "2026-11-29T20:38:05Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/lula-diz-que-continuara-investir-em-educacao-no-quarto-mandato",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-29T13:48:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Lula diz que continuará a investir em educação no quarto mandato",
+      "description": "O presidente Luiz Inácio Lula da Silva disse, neste domingo (29), que o quarto mandato presidencial será o “mandato de sua vida” com o objetivo de garantir crescimento econômico contínuo do país, sem retrocessos. “Eu estou predestinado a fazer esse país crescer [...]. O Brasil t…",
+      "reviewedAt": "2026-11-29T20:38:05Z"
+    }
+  }
+}
