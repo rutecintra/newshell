@@ -1,0 +1,39 @@
+{
+  "id": "q-d4e187261f981211",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "introduced",
+  "publishedAt": "2026-11-29T16:13:00Z",
+  "updatedAt": "2026-11-29T20:38:05Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/santarem-tem-172-casos-de-intoxicacao-por-fumaca-e-decreta-emergencia",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-29T16:13:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Santarém tem 172 casos de intoxicação por fumaça e decreta emergência",
+      "description": "A prefeitura de Santarém (PA) contabilizou pelo menos 172 atendimentos relacionados à exposição à fumaça até 28 de novembro e decretou situação de emergência em saúde pública por 180 dias devido aos impactos dos incêndios florestais sobre a população. A medida foi adotada em mei…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-11-29T20:38:05Z"
+    }
+  }
+}
