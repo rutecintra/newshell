@@ -1,0 +1,39 @@
+{
+  "id": "q-f8e5c3554e5bda1a",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-29T17:51:00Z",
+  "updatedAt": "2026-11-29T20:38:05Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/selecao-feminina-valoriza-empate-com-japao-no-50o-jogo-de-arthur-elias",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-29T17:51:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Seleção feminina valoriza empate com Japão no 50º jogo de Arthur Elias",
+      "description": "A seleção feminina de futebol empatou em 2 a 2 no primeiro de dois amistosos contra o Japão, na casa das adversárias. Na madrugada deste domingo (29), pelo horário de Brasília, no Edion Peace Wing, em Hiroshima, as brasileiras ficaram à frente duas vezes, graças a gols contra, m…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-11-29T20:38:05Z"
+    }
+  }
+}
