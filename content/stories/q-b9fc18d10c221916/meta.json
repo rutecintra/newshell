@@ -1,0 +1,39 @@
+{
+  "id": "q-b9fc18d10c221916",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "in-force",
+  "publishedAt": "2026-11-28T17:57:00Z",
+  "updatedAt": "2026-11-29T20:38:05Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/linha-17-ouro-do-metro-de-sao-paulo-volta-operar-apos-falha",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-28T17:57:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Linha 17-Ouro do Metrô de São Paulo volta a operar após falha",
+      "description": "O funcionamento da Linha 17-Ouro do Metrô de São Paulo foi normalizado na tarde deste sábado (28) após uma falha ter parado a circulação dos trens durante toda a manhã. De acordo com a Companhia do Metropolitano de São Paulo, o problema ocorreu entre as 6h15 e as 12h15 devido à…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-11-29T20:38:05Z"
+    }
+  }
+}
