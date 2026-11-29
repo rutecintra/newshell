@@ -1,0 +1,39 @@
+{
+  "id": "q-b4309b640f35ead0",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-28T11:07:00Z",
+  "updatedAt": "2026-11-29T20:38:05Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/interdicao-fraudulenta-de-idoso-pode-levar-perda-de-heranca",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-28T11:07:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Interdição fraudulenta de idoso pode levar à perda de herança",
+      "description": "A luta por uma velhice mais digna ganhou mais um capítulo esta semana, com a aprovação de um projeto de Lei (PL) que impede o recebimento de herança por quem tiver promovido, de forma fraudulenta, processo contra pessoa idosa, alegando sua incapacidade civil, a chamada curatela…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-11-29T20:38:05Z"
+    }
+  }
+}
