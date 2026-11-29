@@ -1,0 +1,39 @@
+{
+  "id": "q-6024babf5a14352a",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-29T16:44:00Z",
+  "updatedAt": "2026-11-29T20:38:05Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/morre-oswaldo-lopes-ex-presidente-da-tv-encontro-das-aguas",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-29T16:44:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Morre Oswaldo Lopes, ex-presidente da TV Encontro das Águas",
+      "description": "O jornalista Oswaldo Lopes Filho, ex-presidente da TV Encontro das Águas, morreu neste sábado (28), aos 72 anos, em São Paulo. Oswaldo esteve à frente da rádio e da TV pública do Amazonas de janeiro de 2019 até junho de 2026, período que expandiu o sinal para todos os 62 municíp…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-11-29T20:38:05Z"
+    }
+  }
+}
