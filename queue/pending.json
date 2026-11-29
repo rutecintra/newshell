@@ -1,5 +1,19 @@
 [
   {
+    "id": "a01e6ac748b776a6",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Palmeiras conquista pela quarta vez a Libertadores da América",
+    "summary": "Com um gol do paraguaio Ramón Sosa, aos 6 minutos do segundo tempo, o Palmeiras superou o Estudiantes de La Plata (Argentina) por 1 a 0 e sagrou-se tetracampeão da Libertadores (1999, 2020, 2021 e 2026). A conquista foi comemorada neste sábado (28), no Estádio Centenário, em Mon…",
+    "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/palmeiras-conquista-pela-quarta-vez-libertadores-da-america",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-11-28T23:09:00Z",
+    "collectedAt": "2026-11-29T02:05:58Z"
+  },
+  {
     "id": "e8a1673be964b2f7",
     "sourceId": "agencia-brasil",
     "outlet": "Agência Brasil",
@@ -11,7 +25,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-28T19:02:00Z",
-    "collectedAt": "2026-11-28T20:56:02Z"
+    "collectedAt": "2026-11-29T02:05:58Z"
   },
   {
     "id": "36515df5752c17d5",
@@ -25,7 +39,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-28T18:14:00Z",
-    "collectedAt": "2026-11-28T20:56:02Z"
+    "collectedAt": "2026-11-29T02:05:58Z"
   },
   {
     "id": "0d021b77f2d1fa35",
@@ -39,7 +53,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-28T18:01:00Z",
-    "collectedAt": "2026-11-28T20:56:02Z"
+    "collectedAt": "2026-11-29T02:05:58Z"
   },
   {
     "id": "b9fc18d10c221916",
@@ -53,7 +67,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-28T17:57:00Z",
-    "collectedAt": "2026-11-28T20:56:02Z"
+    "collectedAt": "2026-11-29T02:05:58Z"
   },
   {
     "id": "9610cf4a1831206c",
@@ -67,7 +81,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-28T16:19:00Z",
-    "collectedAt": "2026-11-28T20:56:02Z"
+    "collectedAt": "2026-11-29T02:05:58Z"
   },
   {
     "id": "8909cb4fa9126a17",
@@ -81,7 +95,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-28T16:07:00Z",
-    "collectedAt": "2026-11-28T20:56:02Z"
+    "collectedAt": "2026-11-29T02:05:58Z"
   },
   {
     "id": "20957f72d1944270",
@@ -95,7 +109,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-28T15:33:00Z",
-    "collectedAt": "2026-11-28T20:56:02Z"
+    "collectedAt": "2026-11-29T02:05:58Z"
   },
   {
     "id": "1d67ee66fbda2523",
@@ -109,7 +123,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-28T15:11:00Z",
-    "collectedAt": "2026-11-28T20:56:02Z"
+    "collectedAt": "2026-11-29T02:05:58Z"
   },
   {
     "id": "bec49ba5f8edc66f",
@@ -123,7 +137,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-28T14:41:00Z",
-    "collectedAt": "2026-11-28T20:56:02Z"
+    "collectedAt": "2026-11-29T02:05:58Z"
   },
   {
     "id": "21a8895bba1e9464",
@@ -166,6 +180,34 @@
     ],
     "publishedAt": "2026-11-28T12:02:00Z",
     "collectedAt": "2026-11-28T13:00:13Z"
+  },
+  {
+    "id": "12a88e784882dc22",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)",
+    "summary": "The International Tribunal for the Law of the Sea on Saturday rejected Argentina’s request to halt the Sea Lion oil project north of the Falkland Islands (Malvinas), saying the case could not be separated from the dispute over who owns the islands.",
+    "url": "https://news.un.org/feed/view/en/story/2026/11/1168895",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-11-28T12:00:00Z",
+    "collectedAt": "2026-11-29T02:05:59Z"
+  },
+  {
+    "id": "3dfab0c340c011c7",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
+    "summary": "Last week, endurance swimmer and ocean advocate Lewis Pugh completed a 15-kilometre swim across the Strait of Hormuz over three days to draw attention to the devastating environmental toll of this year’s conflict in the Middle East.",
+    "url": "https://news.un.org/feed/view/en/story/2026/11/1168881",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-11-28T12:00:00Z",
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "b4309b640f35ead0",
@@ -291,7 +333,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-27T21:43:00Z",
-    "collectedAt": "2026-11-28T20:56:04Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "010a5233e2d41f90",
@@ -389,7 +431,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-27T20:25:00Z",
-    "collectedAt": "2026-11-28T20:56:04Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "0f29e12d12a83184",
@@ -417,7 +459,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-27T19:36:00Z",
-    "collectedAt": "2026-11-28T20:56:04Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "419dad8c5068e38a",
@@ -473,7 +515,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-27T18:53:00Z",
-    "collectedAt": "2026-11-28T20:56:04Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "2e46c1d70dcfc647",
@@ -487,7 +529,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-27T18:51:00Z",
-    "collectedAt": "2026-11-28T20:56:04Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "8efb3ff997e04d8f",
@@ -501,7 +543,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-27T18:47:00Z",
-    "collectedAt": "2026-11-28T20:56:04Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "3bebdfa8bd1d1b58",
@@ -515,7 +557,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-27T18:44:00Z",
-    "collectedAt": "2026-11-28T20:56:04Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "aa8b59a615968b17",
@@ -529,7 +571,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-27T18:40:00Z",
-    "collectedAt": "2026-11-28T20:56:04Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "5b7680d8acea416c",
@@ -543,7 +585,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-27T18:39:00Z",
-    "collectedAt": "2026-11-28T20:56:04Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "c6477c9742b24395",
@@ -557,7 +599,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-27T18:38:00Z",
-    "collectedAt": "2026-11-28T20:56:04Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "232cb1cd93bbcdd1",
@@ -571,7 +613,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-27T15:53:00Z",
-    "collectedAt": "2026-11-28T20:56:04Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "6ce33f7d44bbe60f",
@@ -585,7 +627,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-27T15:50:00Z",
-    "collectedAt": "2026-11-28T20:56:04Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "859f30c2b0c94828",
@@ -599,7 +641,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-27T14:43:00Z",
-    "collectedAt": "2026-11-28T20:56:04Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "7f748ba685966878",
@@ -613,7 +655,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-27T14:19:00Z",
-    "collectedAt": "2026-11-28T20:56:04Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "7bcb7ce938006370",
@@ -627,7 +669,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-27T14:15:00Z",
-    "collectedAt": "2026-11-28T20:56:04Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "faf4564bb197c752",
@@ -683,7 +725,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-27T12:00:00Z",
-    "collectedAt": "2026-11-28T20:56:04Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "8b26d6b7cd6d4bd7",
@@ -697,7 +739,7 @@
       "world"
     ],
     "publishedAt": "2026-11-27T12:00:00Z",
-    "collectedAt": "2026-11-28T13:00:15Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "adb3a991a870feab",
@@ -711,7 +753,35 @@
       "world"
     ],
     "publishedAt": "2026-11-27T12:00:00Z",
-    "collectedAt": "2026-11-28T13:00:15Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
+  },
+  {
+    "id": "3e36289d61cab53d",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status",
+    "summary": "Measles deaths have fallen to a historic low, but the virus is regaining a foothold in countries that had beaten it, with Bolivia, Mexico and the United States losing their measles elimination status this month, the World Health Organization (WHO) said on Friday.",
+    "url": "https://news.un.org/feed/view/en/story/2026/11/1168894",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-11-27T12:00:00Z",
+    "collectedAt": "2026-11-29T02:05:59Z"
+  },
+  {
+    "id": "347390c7fab87cf6",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "World News in Brief: UN chief condemns Kuwait drone attacks, hunger hotspots, Kordofan displacement, Albanese denied Costa Rica entry",
+    "summary": "UN Secretary-General António Guterres has condemned a drone attack on Kuwait on Thursday that killed two Italian nationals and injured a Kuwaiti and a Pakistani national.",
+    "url": "https://news.un.org/feed/view/en/story/2026/11/1168893",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-11-27T12:00:00Z",
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "c9585026bfdc37e2",
@@ -795,7 +865,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-27T11:00:00Z",
-    "collectedAt": "2026-11-28T20:56:04Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "663e21351d0c46a5",
@@ -935,7 +1005,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-26T22:37:00Z",
-    "collectedAt": "2026-11-28T20:56:04Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "49e51f63a7ab159e",
@@ -963,7 +1033,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-26T22:14:00Z",
-    "collectedAt": "2026-11-28T20:56:04Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "df23af778bcee8c8",
@@ -991,7 +1061,7 @@
       "brazil"
     ],
     "publishedAt": "2026-11-26T22:05:00Z",
-    "collectedAt": "2026-11-28T20:56:04Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "5baea50728e685d6",
@@ -1215,7 +1285,7 @@
       "world"
     ],
     "publishedAt": "2026-11-26T12:00:00Z",
-    "collectedAt": "2026-11-28T13:00:15Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "2662f04af74a1ed5",
@@ -1229,7 +1299,7 @@
       "world"
     ],
     "publishedAt": "2026-11-26T12:00:00Z",
-    "collectedAt": "2026-11-28T13:00:15Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "5ae09920b1227639",
@@ -1243,7 +1313,7 @@
       "world"
     ],
     "publishedAt": "2026-11-26T12:00:00Z",
-    "collectedAt": "2026-11-28T13:00:15Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "290c06ac4595e73f",
@@ -1299,7 +1369,7 @@
       "world"
     ],
     "publishedAt": "2026-11-25T12:00:00Z",
-    "collectedAt": "2026-11-28T13:00:15Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "c964e4b3db3ecb1a",
@@ -1313,7 +1383,7 @@
       "world"
     ],
     "publishedAt": "2026-11-25T12:00:00Z",
-    "collectedAt": "2026-11-28T13:00:15Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "1082f43610c695b8",
@@ -1327,7 +1397,7 @@
       "world"
     ],
     "publishedAt": "2026-11-25T12:00:00Z",
-    "collectedAt": "2026-11-28T13:00:15Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "8e3c2ec7f7ddac1a",
@@ -1341,7 +1411,7 @@
       "world"
     ],
     "publishedAt": "2026-11-25T12:00:00Z",
-    "collectedAt": "2026-11-28T13:00:15Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "f0e5e9ff176e0945",
@@ -1355,7 +1425,7 @@
       "world"
     ],
     "publishedAt": "2026-11-25T12:00:00Z",
-    "collectedAt": "2026-11-28T13:00:15Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "c47d594f2fe1e10e",
@@ -1369,7 +1439,7 @@
       "world"
     ],
     "publishedAt": "2026-11-25T12:00:00Z",
-    "collectedAt": "2026-11-28T13:00:15Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "3db522a7a8e93809",
@@ -1383,7 +1453,7 @@
       "world"
     ],
     "publishedAt": "2026-11-24T12:00:00Z",
-    "collectedAt": "2026-11-28T13:00:15Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "58b673023dcf1630",
@@ -1397,7 +1467,7 @@
       "world"
     ],
     "publishedAt": "2026-11-24T12:00:00Z",
-    "collectedAt": "2026-11-28T13:00:15Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "14db9f0896734b67",
@@ -1411,7 +1481,7 @@
       "world"
     ],
     "publishedAt": "2026-11-24T12:00:00Z",
-    "collectedAt": "2026-11-28T13:00:15Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "7d8cc547f7c9a021",
@@ -1425,7 +1495,7 @@
       "world"
     ],
     "publishedAt": "2026-11-24T12:00:00Z",
-    "collectedAt": "2026-11-28T13:00:15Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "a44f2907ccd9b397",
@@ -1439,7 +1509,7 @@
       "world"
     ],
     "publishedAt": "2026-11-24T12:00:00Z",
-    "collectedAt": "2026-11-28T13:00:15Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "67a38418993d24fc",
@@ -1453,7 +1523,7 @@
       "world"
     ],
     "publishedAt": "2026-11-24T12:00:00Z",
-    "collectedAt": "2026-11-28T13:00:15Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "f12aebcb27fa9ccc",
@@ -1467,7 +1537,7 @@
       "world"
     ],
     "publishedAt": "2026-11-24T12:00:00Z",
-    "collectedAt": "2026-11-28T13:00:15Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "23ce2785727fbeec",
@@ -1481,7 +1551,7 @@
       "world"
     ],
     "publishedAt": "2026-11-23T12:00:00Z",
-    "collectedAt": "2026-11-28T13:00:15Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "16ee36335eaaf1cb",
@@ -1495,7 +1565,7 @@
       "world"
     ],
     "publishedAt": "2026-11-23T12:00:00Z",
-    "collectedAt": "2026-11-28T13:00:15Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "095442ef4a2257f8",
@@ -1509,7 +1579,7 @@
       "world"
     ],
     "publishedAt": "2026-11-23T12:00:00Z",
-    "collectedAt": "2026-11-28T13:00:15Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "a68db2f1d7afa781",
@@ -1523,7 +1593,7 @@
       "world"
     ],
     "publishedAt": "2026-11-23T12:00:00Z",
-    "collectedAt": "2026-11-28T13:00:15Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "307e98b05da69a02",
@@ -1537,7 +1607,7 @@
       "world"
     ],
     "publishedAt": "2026-11-23T12:00:00Z",
-    "collectedAt": "2026-11-28T13:00:15Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "180a5dc2f3a58b22",
@@ -1551,7 +1621,7 @@
       "world"
     ],
     "publishedAt": "2026-11-22T12:00:00Z",
-    "collectedAt": "2026-11-28T13:00:15Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "2f16e29e794aeda1",
@@ -1565,7 +1635,7 @@
       "world"
     ],
     "publishedAt": "2026-11-22T12:00:00Z",
-    "collectedAt": "2026-11-28T13:00:15Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "d8cb37b6ee449ecf",
@@ -1579,7 +1649,7 @@
       "world"
     ],
     "publishedAt": "2026-11-22T12:00:00Z",
-    "collectedAt": "2026-11-28T13:00:15Z"
+    "collectedAt": "2026-11-29T02:05:59Z"
   },
   {
     "id": "1651c68df9d73951",
