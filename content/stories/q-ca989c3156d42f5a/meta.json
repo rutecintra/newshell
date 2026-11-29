@@ -1,0 +1,41 @@
+{
+  "id": "q-ca989c3156d42f5a",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [
+    "disability"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-29T15:07:00Z",
+  "updatedAt": "2026-11-29T20:38:05Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/rio-de-janeiro-registra-mais-de-20-mil-casos-de-covid-19-em-2026",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-29T15:07:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Rio de Janeiro registra mais de 20 mil casos de covid-19 em 2026",
+      "description": "Do início de 2026 até 27 de novembro, foram registrados 20.196 casos confirmados, 656 internações e 81 óbitos por covid-19 no estado do Rio de Janeiro. Desse total, 2.424 foram registrados na última semana epidemiológica, entre 15 e 21 de novembro. Com aumento de casos no estado…",
+      "reviewedAt": "2026-11-29T20:38:05Z"
+    }
+  }
+}
