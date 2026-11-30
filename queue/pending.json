@@ -1,5 +1,523 @@
 [
   {
+    "id": "fcff5734588e5f4b",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Fachin defende responsabilidade no debate sobre salário de ministros",
+    "summary": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, afirmou que qualquer discussão sobre o salário de ministros da Corte deve ser feito à luz da viabilidade dos cofres públicos do país. “Está sobre a mesa essa discussão e também deve ser considerada diante das…",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/fachin-defende-responsabilidade-no-debate-sobre-salario-de-ministros",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-11-30T22:54:00Z",
+    "collectedAt": "2026-11-30T23:43:16Z"
+  },
+  {
+    "id": "d7f45e64c3ff08e9",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Lucas Pinheiro fatura mais uma etapa da Copa do Mundo de esqui alpino",
+    "summary": "O esquiador brasileiro Lucas Pinheiro Braathen enfileirou a terceira vitória na Copa do Mundo de esqui alpino e mantém a liderança tanto no ranking do slalom gigante quanto no ranking geral da competição. No último domingo (29) ele ganhou pela primeira vez a etapa de Cooper Mont…",
+    "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/lucas-pinheiro-fatura-mais-uma-etapa-da-copa-do-mundo-de-esqui-alpino",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-11-30T22:49:00Z",
+    "collectedAt": "2026-11-30T23:43:16Z"
+  },
+  {
+    "id": "dd65a7b0e5b66bce",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Alckmin vai comandar o ministério da Segurança Pública",
+    "summary": "O vice-presidente da República, Geraldo Alckmin, será o ministro da pasta da Segurança Pública, a ser criada no próximo mandato do presidente Luiz Inácio Lula da Silva, cujo início será em 5 de janeiro. Lula convidou Alckmin na tarde desta segunda-feira (30), em reunião no Palác…",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/alckmin-vai-comandar-o-ministerio-da-seguranca-publica",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-11-30T22:45:00Z",
+    "collectedAt": "2026-11-30T23:43:16Z"
+  },
+  {
+    "id": "2835023c14843cff",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Bolsa avança 1% e registra melhor desempenho mensal desde janeiro",
+    "summary": "O mercado financeiro encerrou a sessão desta segunda-feira (30) com desempenho misto. A bolsa de valores avançou 1% e fechou próxima dos 178 mil pontos, consolidando em novembro seu melhor desempenho mensal desde janeiro. Após cair 4% na sexta-feira (27), o dólar voltou a subir…",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/bolsa-avanca-1-e-registra-melhor-desempenho-mensal-desde-janeiro",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-11-30T22:31:00Z",
+    "collectedAt": "2026-11-30T23:43:16Z"
+  },
+  {
+    "id": "7a8dc081bd23a48b",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Lula entrega títulos de domínio a 17 comunidades quilombolas",
+    "summary": "O presidente Luiz Inácio Lula da Silva entregou, nesta segunda-feira (30), 26 títulos de domínio a 17 territórios quilombolas. O evento ocorreu no Palácio do Planalto e marcou a celebração ao Mês da Consciência Negra. O presidente também promulgou decretos de interesse social de…",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-entrega-titulos-de-dominio-17-comunidades-quilombolas",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-11-30T22:15:00Z",
+    "collectedAt": "2026-11-30T23:43:16Z"
+  },
+  {
+    "id": "e62554438915eed0",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Helicóptero do Samu cai em Rolândia, no Paraná, e deixa três feridos",
+    "summary": "Um helicóptero do Serviço de Atendimento Móvel de Urgência (Samu) de Maringá, no Paraná, perdeu sustentação e caiu no município de Rolândia, no final da manhã desta segunda-feira (30). Segundo o Corpo de Bombeiros Militar do Paraná (CBMPR), os três ocupantes foram resgatados com…",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/helicoptero-do-samu-cai-em-rolandia-no-parana-e-deixa-tres-feridos",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-11-30T21:59:00Z",
+    "collectedAt": "2026-11-30T23:43:16Z"
+  },
+  {
+    "id": "1f2179c5fedefe53",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "OPMbr 2026 premiará professores de Matemática com viagem a Xangai",
+    "summary": "Os 20 medalhistas de ouro da terceira Olimpíada de Professores de Matemática do Ensino Básico do Brasil (OPMbr]) serão anunciados no próximo sábado (5) e premiados em Brasília, em 15 de dezembro. Os autores das melhores experiências pedagógicas desenvolvidas na rede pública de e…",
+    "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/opmbr-2026-premiara-professores-de-matematica-com-viagem-xangai",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-11-30T21:49:00Z",
+    "collectedAt": "2026-11-30T23:43:16Z"
+  },
+  {
+    "id": "977a8f03a79cb5a3",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão avalia ações de proteção durante a COP30 contra exploração sexual infantil",
+    "summary": "",
+    "url": "https://www.camara.leg.br/noticias/1323383-comissao-avalia-acoes-de-protecao-durante-a-cop30-contra-exploracao-sexual-infantil",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-11-30T21:43:00Z",
+    "collectedAt": "2026-11-30T23:43:18Z"
+  },
+  {
+    "id": "a2f8900c175b9442",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova proposta para retirar alimentação escolar do teto fiscal",
+    "summary": "Texto também garante a continuidade dos repasses regulares e automáticos; projeto segue em análise na Câmara",
+    "url": "https://www.camara.leg.br/noticias/1324250-comissao-aprova-proposta-para-retirar-alimentacao-escolar-do-teto-fiscal",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-11-30T21:24:00Z",
+    "collectedAt": "2026-11-30T23:43:18Z"
+  },
+  {
+    "id": "1e3a161d34dbd1ba",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Governo do Rio ativa gabinete de crise para monitorar chuvas fortes",
+    "summary": "O governo do estado do Rio de Janeiro ativou, nesta segunda-feira (30), o gabinete de crise para monitorar a previsão de chuvas fortes em todo o estado e coordenar as ações de resposta. A mobilização é conduzida pela Secretaria de Estado de Defesa Civil (Sedec-RJ) e pelo Corpo d…",
+    "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/governo-do-rio-ativa-gabinete-de-crise-para-monitorar-chuvas-fortes",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-11-30T21:22:00Z",
+    "collectedAt": "2026-11-30T23:43:16Z"
+  },
+  {
+    "id": "2b007c37592dd49c",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova limites de alunos por turma na educação básica pública",
+    "summary": "Proposta segue em análise na Câmara",
+    "url": "https://www.camara.leg.br/noticias/1324278-comissao-aprova-limites-de-alunos-por-turma-na-educacao-basica-publica",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-11-30T21:04:00Z",
+    "collectedAt": "2026-11-30T23:43:18Z"
+  },
+  {
+    "id": "2644f091de2722c7",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova critérios para isentar de Imposto de Renda gratificações de professores",
+    "summary": "Proposta segue em análise na Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/noticias/1324254-comissao-aprova-criterios-para-isentar-de-imposto-de-renda-gratificacoes-de-professores",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-11-30T20:41:00Z",
+    "collectedAt": "2026-11-30T23:43:18Z"
+  },
+  {
+    "id": "a67dc7642c74689a",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Venda de ingressos da Copa do Mundo Feminina começa nesta terça-feira",
+    "summary": "A Fifa abrirá a venda de ingressos para a Copa do Mundo Feminina de futebol no Brasil no ano que vem às 10h (horário de Brasília) desta terça-feira (1º). Serão comercializadas três categorias de pacotes, com entradas de jogos a partir de R$ 30. Esta primeira etapa de vendas ante…",
+    "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/venda-de-ingressos-da-copa-do-mundo-feminina-comeca-nesta-terca-feira",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-11-30T20:22:00Z",
+    "collectedAt": "2026-11-30T23:43:16Z"
+  },
+  {
+    "id": "5fb99b79b0e4bfb6",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão de Finanças debate com Receita Federal regulamentação da reforma tributária",
+    "summary": "Debate vai abordar alíquotas, Imposto Seletivo e desafios operacionais do novo sistema tributário",
+    "url": "https://www.camara.leg.br/noticias/1323369-comissao-de-financas-debate-com-receita-federal-regulamentacao-da-reforma-tributaria",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-11-30T20:13:00Z",
+    "collectedAt": "2026-11-30T23:43:18Z"
+  },
+  {
+    "id": "90a1614b0c13f8de",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Sancionada lei que cria campanha de conscientização sobre os cânceres ginecológicos",
+    "summary": "Objetivo da campanha Setembro em Flor é favorecer o diagnóstico oportuno, reduzir a necessidade de tratamentos mais agressivos, minimizar sequelas e salvar vidas",
+    "url": "https://www.camara.leg.br/noticias/1324040-sancionada-lei-que-cria-campanha-de-conscientizacao-sobre-os-canceres-ginecologicos",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-11-30T19:58:00Z",
+    "collectedAt": "2026-11-30T23:43:18Z"
+  },
+  {
+    "id": "e0309e55378ccc90",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova regra contra venda casada na contratação de crédito rural",
+    "summary": "Condenação por dano social pode variar de 1% a 20% do faturamento das operações ilícitas; proposta segue em análise na Câmara",
+    "url": "https://www.camara.leg.br/noticias/1324050-comissao-aprova-regra-contra-venda-casada-na-contratacao-de-credito-rural",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-11-30T19:48:00Z",
+    "collectedAt": "2026-11-30T23:43:18Z"
+  },
+  {
+    "id": "acaba1f314f1b68e",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Ministério Público abre investigação sobre decoração de Natal em SP",
+    "summary": "O Ministério Público de São Paulo abriu nesta segunda-feira (30) um inquérito civil para investigar contratos da Prefeitura de São Paulo destinados à decoração de Natal deste ano na cidade. O órgão busca determinar irregularidades no planejamento, na escolha dos instrumentos jur…",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/ministerio-publico-abre-investigacao-sobre-decoracao-de-natal-em-sp",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-11-30T19:28:00Z",
+    "collectedAt": "2026-11-30T23:43:16Z"
+  },
+  {
+    "id": "dabd49b2ba4c8ea2",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Lei cria campanha permanente de prevenção de engasgos",
+    "summary": "Restaurantes, bares e lanchonetes terão de afixar cartazes com orientações sobre manobras de desengasgo",
+    "url": "https://www.camara.leg.br/noticias/1324181-lei-cria-campanha-permanente-de-prevencao-de-engasgos",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-11-30T18:23:00Z",
+    "collectedAt": "2026-11-30T23:43:18Z"
+  },
+  {
+    "id": "8e362145f71aaeb1",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Relatório setorial de Trabalho e Previdência do Orçamento de 2027 aponta incertezas sobre despesas e receitas",
+    "summary": "Uma das questões, segundo o relator, são as novas regras para a aposentadoria de agentes de saúde, que aguardam regulamentação",
+    "url": "https://www.camara.leg.br/noticias/1324183-relatorio-setorial-de-trabalho-e-previdencia-do-orcamento-de-2027-aponta-incertezas-sobre-despesas-e-receitas",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-11-30T18:18:00Z",
+    "collectedAt": "2026-11-30T23:43:18Z"
+  },
+  {
+    "id": "f35588a281665d1d",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Nova lei atualiza ECA para garantir educação básica obrigatória",
+    "summary": "A medida adequa as regras do ECA ao que já estabelece a Constituição",
+    "url": "https://www.camara.leg.br/noticias/1323921-nova-lei-atualiza-eca-para-garantir-educacao-basica-obrigatoria",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-11-30T18:04:00Z",
+    "collectedAt": "2026-11-30T23:43:18Z"
+  },
+  {
+    "id": "db5521544d4c935d",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova incentivo a tecnologias de conforto e acessibilidade no transporte público",
+    "summary": "O projeto continua em análise na Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/noticias/1324017-comissao-aprova-incentivo-a-tecnologias-de-conforto-e-acessibilidade-no-transporte-publico",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-11-30T18:00:00Z",
+    "collectedAt": "2026-11-30T23:43:18Z"
+  },
+  {
+    "id": "376cb5835c1277b0",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Seminário sobre atuação da Comissão da Amazônia em defesa dos povos originários e tradicionais será realizado na quarta-feira",
+    "summary": "",
+    "url": "https://www.camara.leg.br/noticias/1323195-seminario-sobre-atuacao-da-comissao-da-amazonia-em-defesa-dos-povos-originarios-e-tradicionais-sera-realizado-na-quarta-feira",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-11-30T17:58:00Z",
+    "collectedAt": "2026-11-30T23:43:18Z"
+  },
+  {
+    "id": "0848be8efdd5fd2a",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Cancelado debate sobre aumento da violência sexual contra crianças e adolescentes",
+    "summary": "",
+    "url": "https://www.camara.leg.br/noticias/1323193-cancelado-debate-sobre-aumento-da-violencia-sexual-contra-criancas-e-adolescentes",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-11-30T17:53:00Z",
+    "collectedAt": "2026-11-30T23:43:18Z"
+  },
+  {
+    "id": "6e93fe70b217a551",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Relatório setorial do Orçamento prevê aumento de 65% nos recursos para o Ministério do Esporte em 2027",
+    "summary": "Comissão deve analisar nesta semana os 16 pareceres setoriais da proposta orçamentária do ano que vem",
+    "url": "https://www.camara.leg.br/noticias/1324115-relatorio-setorial-do-orcamento-preve-aumento-de-65-nos-recursos-para-o-ministerio-do-esporte-em-2027",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-11-30T17:23:00Z",
+    "collectedAt": "2026-11-30T23:43:18Z"
+  },
+  {
+    "id": "2e2c49530dd3558d",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Integração e Meio Ambiente recebem mais R$ 2,5 bilhões em emendas no Orçamento de 2027",
+    "summary": "Orçamento do Ministério da Integração deve crescer 16,4%, enquanto o do Meio Ambiente será 6,5% maior que o de 2026",
+    "url": "https://www.camara.leg.br/noticias/1324090-integracao-e-meio-ambiente-recebem-mais-r-25-bilhoes-em-emendas-no-orcamento-de-2027",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-11-30T17:21:00Z",
+    "collectedAt": "2026-11-30T23:43:18Z"
+  },
+  {
+    "id": "b5e1d3e94a0f5526",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão especial adia votação de parecer sobre redução da maioridade penal para quarta-feira",
+    "summary": "",
+    "url": "https://www.camara.leg.br/noticias/1323243-comissao-especial-adia-votacao-de-parecer-sobre-reducao-da-maioridade-penal-para-quarta-feira",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-11-30T16:45:00Z",
+    "collectedAt": "2026-11-30T23:43:18Z"
+  },
+  {
+    "id": "de3b4eef1835e6c2",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Cancelado debate sobre riscos da portabilidade digital para aposentados e pensionistas",
+    "summary": "",
+    "url": "https://www.camara.leg.br/noticias/1323174-cancelado-debate-sobre-riscos-da-portabilidade-digital-para-aposentados-e-pensionistas",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-11-30T16:32:00Z",
+    "collectedAt": "2026-11-30T23:43:18Z"
+  },
+  {
+    "id": "91eaacee3ff7aa8b",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Câmara cancela atividades legislativas desta segunda e terça-feira",
+    "summary": "Atividade parlamentar foi suspensa em decorrência do falecimento do deputado Eunício Oliveira",
+    "url": "https://www.camara.leg.br/noticias/1324108-camara-cancela-atividades-legislativas-desta-segunda-e-terca-feira",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-11-30T16:25:00Z",
+    "collectedAt": "2026-11-30T23:43:18Z"
+  },
+  {
+    "id": "896a6ed6374facf9",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Relatorias em temas econômicos marcam trajetória parlamentar de Eunício Oliveira",
+    "summary": "Entre as propostas que relatou está a PEC do Teto de Gastos",
+    "url": "https://www.camara.leg.br/noticias/1324083-relatorias-em-temas-economicos-marcam-trajetoria-parlamentar-de-eunicio-oliveira",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-11-30T16:09:00Z",
+    "collectedAt": "2026-11-30T23:43:18Z"
+  },
+  {
+    "id": "95c0f845eb6ddf9d",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Seminário debate novo padrão de combustível para navios",
+    "summary": "",
+    "url": "https://www.camara.leg.br/noticias/1323943-seminario-debate-novo-padrao-de-combustivel-para-navios",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-11-30T16:07:00Z",
+    "collectedAt": "2026-11-30T23:43:18Z"
+  },
+  {
+    "id": "a0f901daebf811d4",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "World News in Brief: Türk condemns Myanmar airstrikes, Ebola deaths top 6,000 in DR Congo, deadly school blast in Afghanistan",
+    "summary": "UN human rights chief Volker Türk on Monday said he is appalled that Myanmar’s military rulers are continuing their campaign of violence, including dozens of deadly airstrikes, despite a ruling by the UN’s top court earlier this month that Myanmar had committed genocide.",
+    "url": "https://news.un.org/feed/view/en/story/2026/11/1168905",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-11-30T12:00:00Z",
+    "collectedAt": "2026-11-30T23:43:18Z"
+  },
+  {
+    "id": "6d3dc5bffe15cd2c",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "Access is key to ending AIDS, UN warns, in call to action",
+    "summary": "45 years since AIDS was first identified, the world has the science and tools to end it by 2030 – but funding cuts, inequality and discriminatory laws are threatening progress, UN leaders are warning, as World AIDS Day is marked on 1 December.",
+    "url": "https://news.un.org/feed/view/en/story/2026/11/1168904",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-11-30T12:00:00Z",
+    "collectedAt": "2026-11-30T23:43:18Z"
+  },
+  {
+    "id": "d17ff6b2d0f0c5d3",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "‘Nuclear weapons do not make us safer’: Ban treaty holds first review amid rising risks",
+    "summary": "The first review conference of the treaty banning nuclear weapons opened at UN Headquarters in New York on Monday, with UN Secretary-General António Guterres warning that nuclear risks are rising and urging all countries that have yet to do so to ratify it.",
+    "url": "https://news.un.org/feed/view/en/story/2026/11/1168903",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-11-30T12:00:00Z",
+    "collectedAt": "2026-11-30T23:43:18Z"
+  },
+  {
+    "id": "b32300c307efc4b0",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "Digital tools fuel a new era of human trafficking, UN report reveals",
+    "summary": "Artificial intelligence and other emerging technology is bringing about a radical transformation in how human traffickers exploit and profit from their victims, the UN Office on Drugs and Crime (UNODC) said in a new report published on Monday.",
+    "url": "https://news.un.org/feed/view/en/story/2026/11/1168900",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-11-30T12:00:00Z",
+    "collectedAt": "2026-11-30T23:43:18Z"
+  },
+  {
+    "id": "0359a00ad00616cf",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
+    "summary": "A year after the Security Council endorsed a US-brokered plan to end the war in Gaza overseen by a US-led Board of Peace, Israel has cleared the first international troops to enter the enclave – but only to disarm Hamas. Strikes continue, aid remains restricted and more than a m…",
+    "url": "https://news.un.org/feed/view/en/story/2026/11/1168899",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-11-30T12:00:00Z",
+    "collectedAt": "2026-11-30T23:43:18Z"
+  },
+  {
+    "id": "770d9f2dc9b2a376",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement",
+    "summary": "The UN World Food Programme (WFP) is ramping up emergency food and nutrition assistance in three governorates in southern Yemen as escalating conflict drives up hunger and displacement, it said on Monday.",
+    "url": "https://news.un.org/feed/view/en/story/2026/11/1168898",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-11-30T12:00:00Z",
+    "collectedAt": "2026-11-30T23:43:18Z"
+  },
+  {
+    "id": "5e12f7285d1f9b91",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
+    "summary": "Thousands of Ukrainians who fled their homes during the full-scale Russian invasion now face having their property confiscated illegally, UN human rights monitors said on Monday.",
+    "url": "https://news.un.org/feed/view/en/story/2026/11/1168897",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-11-30T12:00:00Z",
+    "collectedAt": "2026-11-30T23:43:18Z"
+  },
+  {
     "id": "d758363865997ad2",
     "sourceId": "camara-noticias",
     "outlet": "Câmara dos Deputados",
@@ -305,7 +823,7 @@
       "world"
     ],
     "publishedAt": "2026-11-29T12:00:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
+    "collectedAt": "2026-11-30T23:43:18Z"
   },
   {
     "id": "47c47f1467b865a8",
@@ -319,7 +837,21 @@
       "world"
     ],
     "publishedAt": "2026-11-29T12:00:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
+    "collectedAt": "2026-11-30T23:43:18Z"
+  },
+  {
+    "id": "87315d45074a1aa2",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "Every drop counts: Why the world is gathering in Abu Dhabi to talk about water",
+    "summary": "Water is the first thing a newborn baby needs – and the last thing any of us can live without. It is the liquid which hydrates us, it grows the rice and wheat which feeds the world, keeps clinics clean and factories running.",
+    "url": "https://news.un.org/feed/view/en/story/2026/11/1168890",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-11-29T12:00:00Z",
+    "collectedAt": "2026-11-30T23:43:18Z"
   },
   {
     "id": "a01e6ac748b776a6",
@@ -515,7 +1047,7 @@
       "world"
     ],
     "publishedAt": "2026-11-28T12:00:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
+    "collectedAt": "2026-11-30T23:43:18Z"
   },
   {
     "id": "3dfab0c340c011c7",
@@ -529,7 +1061,7 @@
       "world"
     ],
     "publishedAt": "2026-11-28T12:00:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
+    "collectedAt": "2026-11-30T23:43:18Z"
   },
   {
     "id": "b4309b640f35ead0",
@@ -1061,7 +1593,7 @@
       "world"
     ],
     "publishedAt": "2026-11-27T12:00:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
+    "collectedAt": "2026-11-30T23:43:18Z"
   },
   {
     "id": "adb3a991a870feab",
@@ -1075,7 +1607,7 @@
       "world"
     ],
     "publishedAt": "2026-11-27T12:00:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
+    "collectedAt": "2026-11-30T23:43:18Z"
   },
   {
     "id": "3e36289d61cab53d",
@@ -1089,7 +1621,7 @@
       "world"
     ],
     "publishedAt": "2026-11-27T12:00:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
+    "collectedAt": "2026-11-30T23:43:18Z"
   },
   {
     "id": "347390c7fab87cf6",
@@ -1103,7 +1635,7 @@
       "world"
     ],
     "publishedAt": "2026-11-27T12:00:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
+    "collectedAt": "2026-11-30T23:43:18Z"
   },
   {
     "id": "c9585026bfdc37e2",
@@ -1607,7 +2139,7 @@
       "world"
     ],
     "publishedAt": "2026-11-26T12:00:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
+    "collectedAt": "2026-11-30T23:43:18Z"
   },
   {
     "id": "2662f04af74a1ed5",
@@ -1621,7 +2153,7 @@
       "world"
     ],
     "publishedAt": "2026-11-26T12:00:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
+    "collectedAt": "2026-11-30T23:43:18Z"
   },
   {
     "id": "5ae09920b1227639",
@@ -1635,7 +2167,7 @@
       "world"
     ],
     "publishedAt": "2026-11-26T12:00:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
+    "collectedAt": "2026-11-30T23:43:18Z"
   },
   {
     "id": "290c06ac4595e73f",
@@ -1691,7 +2223,7 @@
       "world"
     ],
     "publishedAt": "2026-11-25T12:00:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
+    "collectedAt": "2026-11-30T23:43:18Z"
   },
   {
     "id": "c964e4b3db3ecb1a",
@@ -1705,7 +2237,7 @@
       "world"
     ],
     "publishedAt": "2026-11-25T12:00:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
+    "collectedAt": "2026-11-30T23:43:18Z"
   },
   {
     "id": "1082f43610c695b8",
@@ -1719,7 +2251,7 @@
       "world"
     ],
     "publishedAt": "2026-11-25T12:00:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
+    "collectedAt": "2026-11-30T23:43:18Z"
   },
   {
     "id": "8e3c2ec7f7ddac1a",
@@ -1733,7 +2265,7 @@
       "world"
     ],
     "publishedAt": "2026-11-25T12:00:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
+    "collectedAt": "2026-11-30T23:43:18Z"
   },
   {
     "id": "f0e5e9ff176e0945",
@@ -1747,7 +2279,7 @@
       "world"
     ],
     "publishedAt": "2026-11-25T12:00:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
+    "collectedAt": "2026-11-30T23:43:18Z"
   },
   {
     "id": "c47d594f2fe1e10e",
@@ -1761,7 +2293,7 @@
       "world"
     ],
     "publishedAt": "2026-11-25T12:00:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
+    "collectedAt": "2026-11-30T23:43:18Z"
   },
   {
     "id": "3db522a7a8e93809",
@@ -1775,7 +2307,7 @@
       "world"
     ],
     "publishedAt": "2026-11-24T12:00:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
+    "collectedAt": "2026-11-30T23:43:18Z"
   },
   {
     "id": "58b673023dcf1630",
@@ -1789,7 +2321,7 @@
       "world"
     ],
     "publishedAt": "2026-11-24T12:00:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
+    "collectedAt": "2026-11-30T23:43:18Z"
   },
   {
     "id": "14db9f0896734b67",
@@ -1803,7 +2335,7 @@
       "world"
     ],
     "publishedAt": "2026-11-24T12:00:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
+    "collectedAt": "2026-11-30T23:43:18Z"
   },
   {
     "id": "7d8cc547f7c9a021",
@@ -1817,7 +2349,7 @@
       "world"
     ],
     "publishedAt": "2026-11-24T12:00:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
+    "collectedAt": "2026-11-30T23:43:18Z"
   },
   {
     "id": "a44f2907ccd9b397",
@@ -1831,7 +2363,7 @@
       "world"
     ],
     "publishedAt": "2026-11-24T12:00:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
+    "collectedAt": "2026-11-30T23:43:18Z"
   },
   {
     "id": "67a38418993d24fc",
