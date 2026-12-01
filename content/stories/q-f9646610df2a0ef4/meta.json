@@ -1,0 +1,39 @@
+{
+  "id": "q-f9646610df2a0ef4",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-29T22:58:00Z",
+  "updatedAt": "2026-12-01T02:22:52Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/direita-espanhola-vence-eleicoes-e-pode-governar-com-extrema-direita",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-29T22:58:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Direita espanhola vence eleições e pode governar com extrema-direita",
+      "description": "Com 94% dos votos apurados, a direita espanhola comemora a vitória nas eleições parlamentares. O Partido Popular, legenda conservadora e de direita liderada por Alberto Núñez Feijóo, alcançou 133 cadeiras no Parlamento, enquanto o Partido Socialista Operário Espanhol (PSOE), do…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-01T02:22:52Z"
+    }
+  }
+}
