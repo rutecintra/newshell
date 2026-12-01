@@ -1,0 +1,39 @@
+{
+  "id": "q-1e3a161d34dbd1ba",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-30T21:22:00Z",
+  "updatedAt": "2026-12-01T02:22:52Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/governo-do-rio-ativa-gabinete-de-crise-para-monitorar-chuvas-fortes",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-30T21:22:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Governo do Rio ativa gabinete de crise para monitorar chuvas fortes",
+      "description": "O governo do estado do Rio de Janeiro ativou, nesta segunda-feira (30), o gabinete de crise para monitorar a previsão de chuvas fortes em todo o estado e coordenar as ações de resposta. A mobilização é conduzida pela Secretaria de Estado de Defesa Civil (Sedec-RJ) e pelo Corpo d…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-01T02:22:52Z"
+    }
+  }
+}
