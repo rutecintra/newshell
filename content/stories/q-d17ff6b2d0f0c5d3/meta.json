@@ -1,0 +1,39 @@
+{
+  "id": "q-d17ff6b2d0f0c5d3",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-30T12:00:00Z",
+  "updatedAt": "2026-12-01T02:22:52Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168903",
+      "language": "en",
+      "kind": "report",
+      "publishedAt": "2026-11-30T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "‘Nuclear weapons do not make us safer’: Ban treaty holds first review amid rising risks",
+      "description": "The first review conference of the treaty banning nuclear weapons opened at UN Headquarters in New York on Monday, with UN Secretary-General António Guterres warning that nuclear risks are rising and urging all countries that have yet to do so to ratify it. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-01T02:22:52Z"
+    }
+  }
+}
