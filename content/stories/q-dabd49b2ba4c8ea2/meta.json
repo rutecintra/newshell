@@ -1,0 +1,42 @@
+{
+  "id": "q-dabd49b2ba4c8ea2",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "education",
+    "social-rights"
+  ],
+  "subtopics": [
+    "disability"
+  ],
+  "stage": "approved",
+  "publishedAt": "2026-11-30T18:23:00Z",
+  "updatedAt": "2026-12-01T02:22:52Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1324181-lei-cria-campanha-permanente-de-prevencao-de-engasgos",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-30T18:23:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Lei cria campanha permanente de prevenção de engasgos",
+      "description": "Restaurantes, bares e lanchonetes terão de afixar cartazes com orientações sobre manobras de desengasgo. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-01T02:22:52Z"
+    }
+  }
+}
