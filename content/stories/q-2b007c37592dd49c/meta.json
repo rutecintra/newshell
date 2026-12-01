@@ -1,0 +1,39 @@
+{
+  "id": "q-2b007c37592dd49c",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "education"
+  ],
+  "subtopics": [],
+  "stage": "approved",
+  "publishedAt": "2026-11-30T21:04:00Z",
+  "updatedAt": "2026-12-01T02:22:52Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1324278-comissao-aprova-limites-de-alunos-por-turma-na-educacao-basica-publica",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-30T21:04:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Comissão aprova limites de alunos por turma na educação básica pública",
+      "description": "Proposta segue em análise na Câmara. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-01T02:22:52Z"
+    }
+  }
+}
