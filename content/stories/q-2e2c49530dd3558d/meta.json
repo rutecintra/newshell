@@ -1,0 +1,39 @@
+{
+  "id": "q-2e2c49530dd3558d",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-30T17:21:00Z",
+  "updatedAt": "2026-12-01T02:22:52Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1324090-integracao-e-meio-ambiente-recebem-mais-r-25-bilhoes-em-emendas-no-orcamento-de-2027",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-30T17:21:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Integração e Meio Ambiente recebem mais R$ 2,5 bilhões em emendas no Orçamento de 2027",
+      "description": "Orçamento do Ministério da Integração deve crescer 16,4%, enquanto o do Meio Ambiente será 6,5% maior que o de 2026. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-01T02:22:52Z"
+    }
+  }
+}
