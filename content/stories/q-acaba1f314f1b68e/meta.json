@@ -1,0 +1,39 @@
+{
+  "id": "q-acaba1f314f1b68e",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-30T19:28:00Z",
+  "updatedAt": "2026-12-01T02:22:52Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/ministerio-publico-abre-investigacao-sobre-decoracao-de-natal-em-sp",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-30T19:28:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Ministério Público abre investigação sobre decoração de Natal em SP",
+      "description": "O Ministério Público de São Paulo abriu nesta segunda-feira (30) um inquérito civil para investigar contratos da Prefeitura de São Paulo destinados à decoração de Natal deste ano na cidade. O órgão busca determinar irregularidades no planejamento, na escolha dos instrumentos jur…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-01T02:22:52Z"
+    }
+  }
+}
