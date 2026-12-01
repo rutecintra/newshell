@@ -1,0 +1,39 @@
+{
+  "id": "q-0cf203d2fb9fe5a0",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "introduced",
+  "publishedAt": "2026-11-29T22:20:00Z",
+  "updatedAt": "2026-12-01T02:22:52Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/matias-barbosa-mg-decreta-situacao-de-emergencia-e-suspende-aulas",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-29T22:20:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Matias Barbosa (MG) decreta situação de emergência e suspende aulas",
+      "description": "A prefeitura de Matias Barbosa MG), na Zona da Mata mineira, decretou, neste domingo (29), situação de emergência nas áreas do município atingidas pelo temporal que atingiram o município com grande intensidade durante a madrugada. A medida foi oficializada por meio de decreto, c…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-01T02:22:52Z"
+    }
+  }
+}
