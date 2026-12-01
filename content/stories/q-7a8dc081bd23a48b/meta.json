@@ -1,0 +1,39 @@
+{
+  "id": "q-7a8dc081bd23a48b",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-30T22:15:00Z",
+  "updatedAt": "2026-12-01T02:22:52Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-entrega-titulos-de-dominio-17-comunidades-quilombolas",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-30T22:15:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Lula entrega títulos de domínio a 17 comunidades quilombolas",
+      "description": "O presidente Luiz Inácio Lula da Silva entregou, nesta segunda-feira (30), 26 títulos de domínio a 17 territórios quilombolas. O evento ocorreu no Palácio do Planalto e marcou a celebração ao Mês da Consciência Negra. O presidente também promulgou decretos de interesse social de…",
+      "reviewedAt": "2026-12-01T02:22:52Z"
+    }
+  }
+}
