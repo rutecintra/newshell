@@ -1,0 +1,39 @@
+{
+  "id": "q-ddb448ec69f704b4",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-27T12:00:00Z",
+  "updatedAt": "2026-12-02T10:59:07Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/sul-do-pais-tem-alerta-de-perigo-de-chuvas-intensas",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-27T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Sul do país tem alerta de perigo de chuvas intensas",
+      "description": "O Instituto Nacional de Meteorologia (Inmet) divulgou alerta de perigo de chuvas intensas para áreas do sul do país. A previsão é de um volume de precipitação entre 30 e 60 milímetros (mm) por hora e entre 50 e 100 mm por dia, com ventos intensos de até 100 km/h. Há, segundo o I…",
+      "reviewedAt": "2026-12-02T10:59:07Z"
+    }
+  }
+}
