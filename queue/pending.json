@@ -1,5 +1,509 @@
 [
   {
+    "id": "1c580524fd1119dc",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Seminário sobre atuação da Comissão da Amazônia em defesa dos povos originários e tradicionais será realizado nesta quarta-feira",
+    "summary": "",
+    "url": "https://www.camara.leg.br/noticias/1323195-seminario-sobre-atuacao-da-comissao-da-amazonia-em-defesa-dos-povos-originarios-e-tradicionais-sera-realizado-nesta-quarta-feira",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-02T11:15:00Z",
+    "collectedAt": "2026-12-02T11:21:24Z"
+  },
+  {
+    "id": "184d585ddab47d06",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "MP denuncia lutador de jiu-jítsu por tentativa de feminicídio",
+    "summary": "O Ministério Público do Estado do Rio de Janeiro, denunciou à Justiça o lutador de jiu-jítsu Lucas Portela Fontana Gomes, de 32 anos, por duas tentativas de feminicídio e pelos crimes de violação de domicílio, ameaça e resistência. Os ataques às mulheres ocorreram na madrugada d…",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mp-denuncia-lutador-de-jiu-jitsu-por-tentativa-de-feminicidio",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-02T10:30:00Z",
+    "collectedAt": "2026-12-02T11:21:23Z"
+  },
+  {
+    "id": "9123733460ee0892",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "STF faz evento para reunir demandas de pessoas com deficiência",
+    "summary": "O Supremo Tribunal Federal (STF) promove um evento, nesta quinta-feira (3), Dia da Pessoa com Deficiência, e também na sexta (4), a fim reunir demandas, experiências e sugestões para acessibilidade, inclusão e efetivação de direitos. A iniciativa é batizada de “STF Escuta”. A pr…",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-faz-evento-para-reunir-demandas-de-pessoas-com-deficiencia",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-02T10:28:00Z",
+    "collectedAt": "2026-12-02T11:21:23Z"
+  },
+  {
+    "id": "a05fab380d200222",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "CBS aparece em mais notas, mas adesão de empresas avança pouco",
+    "summary": "A Contribuição sobre Bens e Serviços (CBS) ganhou espaço nas notas fiscais ao longo de 2026, mas a adesão dos fornecedores ao novo modelo tributário continua avançando em ritmo lento. Levantamento da empresa de tecnologia fiscal V360 mostra que a participação de notas fiscais el…",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cbs-aparece-em-mais-notas-mas-adesao-de-empresas-avanca-pouco",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-02T10:02:00Z",
+    "collectedAt": "2026-12-02T11:21:23Z"
+  },
+  {
+    "id": "600c4e4b917e017a",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Operação da PF investiga organização por fraudes com criptomoedas",
+    "summary": "Uma operação da Polícia Federal (PF), deflagrada nesta terça-feira (1º), cumpriu 65 mandados de busca e apreensão em 19 cidades de quatro estados e no Distrito Federal, para desarticular uma organização criminosa suspeita de atuar na captação irregular de recursos de investidore…",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/operacao-da-pf-investiga-organizacao-por-fraudes-com-criptomoedas",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-02T00:37:00Z",
+    "collectedAt": "2026-12-02T11:21:23Z"
+  },
+  {
+    "id": "9c8fe84692e5cfda",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Mega-Sena acumula para R$ 96 milhões; confira os números sorteados",
+    "summary": "Nenhum apostador acertou as seis dezenas do Concurso 3.093 da Mega-Sena, realizado nesta terça-feira (1º). O prêmio acumulou e está estimado em R$ 96 milhões para o próximo sorteio. Os números sorteados foram: 09 - 11 - 20 - 32- 40 - 49 68 apostas acertaram cinco dezenas e irão…",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-96-milhoes-confira-os-numeros-sorteados",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-02T00:33:00Z",
+    "collectedAt": "2026-12-02T11:21:23Z"
+  },
+  {
+    "id": "d43b2e315a1d217e",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Povos indígenas cobram medidas contra queimadas em Santarém",
+    "summary": "Povos indígenas, comunidades tradicionais, brigadistas e organizações sociais do Tapajós, no Oeste do Pará, entregaram nesta nesta terça-feira (1º), em Alter do Chão (PA), um dossiê para representantes do governo federal sobre as queimadas que atingem a região. Eles cobram medid…",
+    "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/povos-indigenas-cobram-medidas-contra-queimadas-em-santarem",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-01T23:53:00Z",
+    "collectedAt": "2026-12-02T11:21:23Z"
+  },
+  {
+    "id": "6cfcd4ce1e146c62",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Força-tarefa da Interpol vai atuar nos 12 países da América do Sul",
+    "summary": "O diretor-geral da Polícia Federal (PF), Andrei Rodrigues, assinou nesta terça-feira (1º), em Hong Kong, na China, um acordo de cooperação para implementar uma força-tarefa regional de combate ao crime organizado transnacional na América do Sul. O chefe da PF participa da 94ª As…",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/forca-tarefa-da-interpol-vai-atuar-nos-12-paises-da-america-do-sul",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-01T23:34:00Z",
+    "collectedAt": "2026-12-02T11:21:23Z"
+  },
+  {
+    "id": "b32d22938e3c83cf",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Fundo Amazônia anuncia R$ 94 mi para combate a incêndios florestais",
+    "summary": "O Fundo Amazônia anunciou nesta terça-feira (1º) a destinação de mais R$ 93,8 milhões para a prevenção e o combate aos incêndios florestais em 154 unidades de conservação federais da Amazônia Legal. Os recursos foram aprovados pelo Banco Nacional de Desenvolvimento Econômico e S…",
+    "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/fundo-amazonia-anuncia-r-94-mi-para-combate-incendios-florestais",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-01T23:05:00Z",
+    "collectedAt": "2026-12-02T11:21:23Z"
+  },
+  {
+    "id": "ea8cb5f6e58a5551",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Estudo da Firjan estima que El Niño pode reduzir PIB em 1,1%",
+    "summary": "Um estudo da Federação das Indústrias do Estado do Rio de Janeiro (Firjan) prevê que o fenômeno El Niño reduza o Produto Interno Bruto (PIB) brasileiro em até 1,1%, com uma perda de R$ 143 bilhões. Os principais riscos envolvem chuvas intensas e concentradas, temperaturas elevad…",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/estudo-da-firjan-estima-que-el-nino-pode-reduzir-pib-em-11",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-01T22:47:00Z",
+    "collectedAt": "2026-12-02T11:21:23Z"
+  },
+  {
+    "id": "21a947d022e6d1fc",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Chacina em Natal pode estar ligada a guerra entre facções criminosas",
+    "summary": "Uma chacina na madrugada desta terça-feira (1º), no bairro de Felipe Camarão, na zona oeste do Rio Grande do Norte, deixou oito pessoas mortas e duas feridas. As vítimas estavam em uma loja de conveniência, que também funciona como um depósito de bebidas, por volta as 2h30 da ma…",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/chacina-em-natal-pode-estar-ligada-guerra-entre-faccoes-criminosas",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-01T22:41:00Z",
+    "collectedAt": "2026-12-02T11:21:23Z"
+  },
+  {
+    "id": "7189839e64a81d6b",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Lei prevê cursos e campanhas para incentivar parentalidade positiva",
+    "summary": "Foi sancionada também a lei que institui o Dia Nacional da Parentalidade, a ser comemorado todo ano em 1º de junho",
+    "url": "https://www.camara.leg.br/noticias/1324783-lei-preve-cursos-e-campanhas-para-incentivar-parentalidade-positiva",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-01T22:20:00Z",
+    "collectedAt": "2026-12-02T11:21:24Z"
+  },
+  {
+    "id": "52d53c70909a2c36",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova crédito e assistência para agricultura familiar na região do Marajó (PA)",
+    "summary": "Projeto do Senado não foi alterado na Câmara e segue para sanção presidencial",
+    "url": "https://www.camara.leg.br/noticias/1324718-comissao-aprova-credito-e-assistencia-para-agricultura-familiar-na-regiao-do-marajo-pa",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-01T21:42:00Z",
+    "collectedAt": "2026-12-02T11:21:24Z"
+  },
+  {
+    "id": "a44a4b254ad66ec2",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova programa de apoio a trabalhadoras informais afetadas por desastres",
+    "summary": "Beneficiárias poderão receber auxílio mensal de R$ 450 por até seis meses; proposta segue em análise na Câmara",
+    "url": "https://www.camara.leg.br/noticias/1324722-comissao-aprova-programa-de-apoio-a-trabalhadoras-informais-afetadas-por-desastres",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-01T21:37:00Z",
+    "collectedAt": "2026-12-02T11:21:24Z"
+  },
+  {
+    "id": "a230923ceb665433",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Lei homenageia legado dos poloneses no Brasil",
+    "summary": "Brasil tem a segunda maior população de origem polonesa fora da Polônia",
+    "url": "https://www.camara.leg.br/noticias/1324437-lei-homenageia-legado-dos-poloneses-no-brasil",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-01T21:27:00Z",
+    "collectedAt": "2026-12-02T11:21:24Z"
+  },
+  {
+    "id": "ba274d4b19c32b13",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova delimitação de áreas de banho, pesca e esportes em praias",
+    "summary": "Proposta segue em análise na Câmara",
+    "url": "https://www.camara.leg.br/noticias/1324572-comissao-aprova-delimitacao-de-areas-de-banho-pesca-e-esportes-em-praias",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-01T21:23:00Z",
+    "collectedAt": "2026-12-02T11:21:24Z"
+  },
+  {
+    "id": "ab83af223e30e9e8",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova projeto de combate à discriminação contra pessoas idosas",
+    "summary": "A proposta continua em análise na Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/noticias/1324656-comissao-aprova-projeto-de-combate-a-discriminacao-contra-pessoas-idosas",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-01T21:12:00Z",
+    "collectedAt": "2026-12-02T11:21:24Z"
+  },
+  {
+    "id": "f8dc40ca6eb6afbc",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova bolsas para projetos de estudantes superdotados",
+    "summary": "Programa prevê apoio a iniciativas científicas, esportivas, artísticas e educacionais; projeto segue em análise na Câmara",
+    "url": "https://www.camara.leg.br/noticias/1324624-comissao-aprova-bolsas-para-projetos-de-estudantes-superdotados",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-01T20:41:00Z",
+    "collectedAt": "2026-12-02T11:21:24Z"
+  },
+  {
+    "id": "74b27f16f7e78865",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "PEC da Segurança Pública será promulgada nesta quinta-feira",
+    "summary": "Sessão está marcada para as 10 horas, no plenário do Senado; texto reforça combate a facções e amplia participação federal na área",
+    "url": "https://www.camara.leg.br/noticias/1324739-pec-da-seguranca-publica-sera-promulgada-nesta-quinta-feira",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-01T20:35:00Z",
+    "collectedAt": "2026-12-02T11:21:24Z"
+  },
+  {
+    "id": "f7e250a8b5f85459",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Motta elogia escolha de Alckmin para o futuro Ministério da Segurança Pública",
+    "summary": "Presidente da Câmara destacou experiência do vice-presidente e defendeu atuação conjunta entre União e estados no combate a facções",
+    "url": "https://www.camara.leg.br/noticias/1324724-motta-elogia-escolha-de-alckmin-para-o-futuro-ministerio-da-seguranca-publica",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-01T20:13:00Z",
+    "collectedAt": "2026-12-02T11:21:24Z"
+  },
+  {
+    "id": "695458233595b749",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão mista do Desenrola Brasil 3.0 analisa relatório nesta quarta",
+    "summary": "Parlamentares votarão medida provisória que institui um programa emergencial de renegociação de dívidas de pessoas físicas",
+    "url": "https://www.camara.leg.br/noticias/1324552-comissao-mista-do-desenrola-brasil-3-0-analisa-relatorio-nesta-quarta",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-01T20:07:00Z",
+    "collectedAt": "2026-12-02T11:21:24Z"
+  },
+  {
+    "id": "71866ea516b3a096",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova regras para atendimento no SUS a pessoas com transtornos do neurodesenvolvimento",
+    "summary": "Proposta segue em análise na Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/noticias/1324566-comissao-aprova-regras-para-atendimento-no-sus-a-pessoas-com-transtornos-do-neurodesenvolvimento",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-01T19:07:00Z",
+    "collectedAt": "2026-12-02T11:21:24Z"
+  },
+  {
+    "id": "243b4db4a619cd7a",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova correção de bolsas e auxílios de pesquisa pela inflação a cada dois anos",
+    "summary": "O projeto continua em análise na Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/noticias/1324607-comissao-aprova-correcao-de-bolsas-e-auxilios-de-pesquisa-pela-inflacao-a-cada-dois-anos",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-01T19:02:00Z",
+    "collectedAt": "2026-12-02T11:21:24Z"
+  },
+  {
+    "id": "be16a1914d3537ea",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Área de Assistência Social e Família do Orçamento de 2027 precisa de ajustes para o programa Bolsa Família",
+    "summary": "Ainda precisam ser alocados cerca de R$ 22,7 bilhões para o reajuste do Bolsa Família feito este ano",
+    "url": "https://www.camara.leg.br/noticias/1324590-area-de-assistencia-social-e-familia-do-orcamento-de-2027-precisa-de-ajustes-para-o-programa-bolsa-familia",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-01T18:57:00Z",
+    "collectedAt": "2026-12-02T11:21:24Z"
+  },
+  {
+    "id": "8357d098eb29184f",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Lei cria o Dia Nacional da Parentalidade, a ser celebrado em 1º de junho",
+    "summary": "Data valoriza o papel de pais, mães e responsáveis no desenvolvimento de crianças e adolescentes",
+    "url": "https://www.camara.leg.br/noticias/1324622-lei-cria-o-dia-nacional-da-parentalidade-a-ser-celebrado-em-1o-de-junho",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-01T18:54:00Z",
+    "collectedAt": "2026-12-02T11:21:24Z"
+  },
+  {
+    "id": "c505fdcac0609d22",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Medida provisória permite prorrogação de contratos temporários para emergências ambientais",
+    "summary": "O texto já está em vigor, mas precisa ser aprovado por deputados e senadores para virar lei",
+    "url": "https://www.camara.leg.br/noticias/1324466-medida-provisoria-permite-prorrogacao-de-contratos-temporarios-para-emergencias-ambientais",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-01T18:48:00Z",
+    "collectedAt": "2026-12-02T11:21:24Z"
+  },
+  {
+    "id": "e094885f5184d215",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova programa de recuperação ambiental para pequenos produtores da Amazônia",
+    "summary": "Projeto de lei segue em análise na Câmara",
+    "url": "https://www.camara.leg.br/noticias/1324563-comissao-aprova-programa-de-recuperacao-ambiental-para-pequenos-produtores-da-amazonia",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-01T18:38:00Z",
+    "collectedAt": "2026-12-02T11:21:24Z"
+  },
+  {
+    "id": "1d40c36a35580fc9",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova incentivo a tecnologias de conforto no transporte público urbano",
+    "summary": "Projeto original tornava obrigatório o sistema de ar-condicionado nos ônibus, mas relator propôs diretriz que dá autonomia aos municípios",
+    "url": "https://www.camara.leg.br/noticias/1324569-comissao-aprova-incentivo-a-tecnologias-de-conforto-no-transporte-publico-urbano",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-01T18:31:00Z",
+    "collectedAt": "2026-12-02T11:21:24Z"
+  },
+  {
+    "id": "0a70d5721a76840c",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova venda a policiais e bombeiros de armas excedentes das corporações",
+    "summary": "Proposta segue em análise na Câmara",
+    "url": "https://www.camara.leg.br/noticias/1324508-comissao-aprova-venda-a-policiais-e-bombeiros-de-armas-excedentes-das-corporacoes",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-01T18:21:00Z",
+    "collectedAt": "2026-12-02T11:21:24Z"
+  },
+  {
+    "id": "d01e639d15866972",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova criação de sistema nacional para integrar dados das forças policiais",
+    "summary": "O projeto segue em análise na Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/noticias/1324462-comissao-aprova-criacao-de-sistema-nacional-para-integrar-dados-das-forcas-policiais",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-01T17:48:00Z",
+    "collectedAt": "2026-12-02T11:21:24Z"
+  },
+  {
+    "id": "c56673efae605319",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "World’s deepest lake sends telltale climate signals as UN Water Conference nears",
+    "summary": "Thousands of miles from Siberia, visitors to UN Headquarters in New York are being drawn into the world of Lake Baikal – the deepest lake on Earth and home to roughly 20 per cent of the world’s lake freshwater.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168913",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-01T12:00:00Z",
+    "collectedAt": "2026-12-02T11:21:24Z"
+  },
+  {
+    "id": "47b0838a51ad4460",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "World News in Brief: Guterres condemns West Bank church attacks, first Ebola vaccine trial doses given, Yemen water crisis",
+    "summary": "UN Secretary-General António Guterres on Tuesday strongly condemned an arson attack by Israeli settlers on a church in the Palestinian village of Taybeh and a separate attack on another church near the village of Aboud, in the occupied West Bank.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168914",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-01T12:00:00Z",
+    "collectedAt": "2026-12-02T11:21:24Z"
+  },
+  {
+    "id": "f9376cb9da232bc4",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "From millet fields to ‘organic districts’: Local action offers hope as global progress stalls",
+    "summary": "It started as a savings group of 15 women in India. Today, the Bibifathima Swa Sahaya Sangha supports more than 5,000 farmers across 30 villages, promoting millet-based multicropping, solar-powered processing units and seed banks that conserve more than 250 indigenous varieties.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168911",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-01T12:00:00Z",
+    "collectedAt": "2026-12-02T11:21:24Z"
+  },
+  {
+    "id": "f193049e3b9a95a1",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "Search for Syria’s 250,000 missing crucial for peace and stability",
+    "summary": "Around 250,000 people are still missing in Syria and determining what happened to them is critical for the country’s progress.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168908",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-01T12:00:00Z",
+    "collectedAt": "2026-12-02T11:21:24Z"
+  },
+  {
+    "id": "f1550c732cec8fe5",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "Record 1.5 million displaced in Haiti, UN migration agency reports",
+    "summary": "Roughly 1.5 million people are internally displaced across Haiti, the highest number ever recorded by the International Organization for Migration (IOM), while more than 283,000 citizens were forcibly returned from neighbouring countries this year alone.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168907",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-01T12:00:00Z",
+    "collectedAt": "2026-12-02T11:21:24Z"
+  },
+  {
+    "id": "9121d4275cecf6c5",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "Lebanon: UN's Türk urges accountability for Israel ‘crimes against humanity’",
+    "summary": "UN human rights chief Volker Türk issued an urgent call to Israel on Tuesday to allow displaced Lebanese to return to their homes in the country’s shattered south, alleging that their forced displacement and many other grave abuses likely amounted to crimes against humanity.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168906",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-01T12:00:00Z",
+    "collectedAt": "2026-12-02T11:21:24Z"
+  },
+  {
     "id": "91b78e6c3022670e",
     "sourceId": "camara-noticias",
     "outlet": "Câmara dos Deputados",
@@ -599,7 +1103,7 @@
       "world"
     ],
     "publishedAt": "2026-11-30T12:00:00Z",
-    "collectedAt": "2026-12-01T12:18:20Z"
+    "collectedAt": "2026-12-02T11:21:24Z"
   },
   {
     "id": "6d3dc5bffe15cd2c",
@@ -613,7 +1117,7 @@
       "world"
     ],
     "publishedAt": "2026-11-30T12:00:00Z",
-    "collectedAt": "2026-12-01T12:18:20Z"
+    "collectedAt": "2026-12-02T11:21:24Z"
   },
   {
     "id": "d17ff6b2d0f0c5d3",
@@ -627,7 +1131,7 @@
       "world"
     ],
     "publishedAt": "2026-11-30T12:00:00Z",
-    "collectedAt": "2026-12-01T12:18:20Z"
+    "collectedAt": "2026-12-02T11:21:24Z"
   },
   {
     "id": "b32300c307efc4b0",
@@ -641,7 +1145,7 @@
       "world"
     ],
     "publishedAt": "2026-11-30T12:00:00Z",
-    "collectedAt": "2026-12-01T12:18:20Z"
+    "collectedAt": "2026-12-02T11:21:24Z"
   },
   {
     "id": "0359a00ad00616cf",
@@ -655,7 +1159,7 @@
       "world"
     ],
     "publishedAt": "2026-11-30T12:00:00Z",
-    "collectedAt": "2026-12-01T12:18:20Z"
+    "collectedAt": "2026-12-02T11:21:24Z"
   },
   {
     "id": "770d9f2dc9b2a376",
@@ -669,7 +1173,7 @@
       "world"
     ],
     "publishedAt": "2026-11-30T12:00:00Z",
-    "collectedAt": "2026-12-01T12:18:20Z"
+    "collectedAt": "2026-12-02T11:21:24Z"
   },
   {
     "id": "5e12f7285d1f9b91",
@@ -683,7 +1187,7 @@
       "world"
     ],
     "publishedAt": "2026-11-30T12:00:00Z",
-    "collectedAt": "2026-12-01T12:18:20Z"
+    "collectedAt": "2026-12-02T11:21:24Z"
   },
   {
     "id": "d758363865997ad2",
@@ -991,7 +1495,7 @@
       "world"
     ],
     "publishedAt": "2026-11-29T12:00:00Z",
-    "collectedAt": "2026-12-01T12:18:20Z"
+    "collectedAt": "2026-12-02T11:21:24Z"
   },
   {
     "id": "47c47f1467b865a8",
@@ -1005,7 +1509,7 @@
       "world"
     ],
     "publishedAt": "2026-11-29T12:00:00Z",
-    "collectedAt": "2026-12-01T12:18:20Z"
+    "collectedAt": "2026-12-02T11:21:24Z"
   },
   {
     "id": "87315d45074a1aa2",
@@ -1019,7 +1523,7 @@
       "world"
     ],
     "publishedAt": "2026-11-29T12:00:00Z",
-    "collectedAt": "2026-12-01T12:18:20Z"
+    "collectedAt": "2026-12-02T11:21:24Z"
   },
   {
     "id": "a01e6ac748b776a6",
@@ -1215,7 +1719,7 @@
       "world"
     ],
     "publishedAt": "2026-11-28T12:00:00Z",
-    "collectedAt": "2026-12-01T12:18:20Z"
+    "collectedAt": "2026-12-02T11:21:24Z"
   },
   {
     "id": "3dfab0c340c011c7",
@@ -1229,7 +1733,7 @@
       "world"
     ],
     "publishedAt": "2026-11-28T12:00:00Z",
-    "collectedAt": "2026-12-01T12:18:20Z"
+    "collectedAt": "2026-12-02T11:21:24Z"
   },
   {
     "id": "b4309b640f35ead0",
@@ -1761,7 +2265,7 @@
       "world"
     ],
     "publishedAt": "2026-11-27T12:00:00Z",
-    "collectedAt": "2026-12-01T12:18:20Z"
+    "collectedAt": "2026-12-02T11:21:24Z"
   },
   {
     "id": "adb3a991a870feab",
@@ -1775,7 +2279,7 @@
       "world"
     ],
     "publishedAt": "2026-11-27T12:00:00Z",
-    "collectedAt": "2026-12-01T12:18:20Z"
+    "collectedAt": "2026-12-02T11:21:24Z"
   },
   {
     "id": "3e36289d61cab53d",
@@ -1789,7 +2293,7 @@
       "world"
     ],
     "publishedAt": "2026-11-27T12:00:00Z",
-    "collectedAt": "2026-12-01T12:18:20Z"
+    "collectedAt": "2026-12-02T11:21:24Z"
   },
   {
     "id": "347390c7fab87cf6",
@@ -1803,7 +2307,7 @@
       "world"
     ],
     "publishedAt": "2026-11-27T12:00:00Z",
-    "collectedAt": "2026-12-01T12:18:20Z"
+    "collectedAt": "2026-12-02T11:21:24Z"
   },
   {
     "id": "c9585026bfdc37e2",
@@ -2307,7 +2811,7 @@
       "world"
     ],
     "publishedAt": "2026-11-26T12:00:00Z",
-    "collectedAt": "2026-12-01T12:18:20Z"
+    "collectedAt": "2026-12-02T11:21:24Z"
   },
   {
     "id": "2662f04af74a1ed5",
@@ -2321,7 +2825,7 @@
       "world"
     ],
     "publishedAt": "2026-11-26T12:00:00Z",
-    "collectedAt": "2026-12-01T12:18:20Z"
+    "collectedAt": "2026-12-02T11:21:24Z"
   },
   {
     "id": "5ae09920b1227639",
@@ -2335,7 +2839,7 @@
       "world"
     ],
     "publishedAt": "2026-11-26T12:00:00Z",
-    "collectedAt": "2026-12-01T12:18:20Z"
+    "collectedAt": "2026-12-02T11:21:24Z"
   },
   {
     "id": "290c06ac4595e73f",
@@ -2391,7 +2895,7 @@
       "world"
     ],
     "publishedAt": "2026-11-25T12:00:00Z",
-    "collectedAt": "2026-12-01T12:18:20Z"
+    "collectedAt": "2026-12-02T11:21:24Z"
   },
   {
     "id": "c964e4b3db3ecb1a",
@@ -2405,7 +2909,7 @@
       "world"
     ],
     "publishedAt": "2026-11-25T12:00:00Z",
-    "collectedAt": "2026-12-01T12:18:20Z"
+    "collectedAt": "2026-12-02T11:21:24Z"
   },
   {
     "id": "1082f43610c695b8",
@@ -2419,7 +2923,7 @@
       "world"
     ],
     "publishedAt": "2026-11-25T12:00:00Z",
-    "collectedAt": "2026-12-01T12:18:20Z"
+    "collectedAt": "2026-12-02T11:21:24Z"
   },
   {
     "id": "8e3c2ec7f7ddac1a",
@@ -2433,7 +2937,7 @@
       "world"
     ],
     "publishedAt": "2026-11-25T12:00:00Z",
-    "collectedAt": "2026-12-01T12:18:20Z"
+    "collectedAt": "2026-12-02T11:21:24Z"
   },
   {
     "id": "f0e5e9ff176e0945",
@@ -2447,7 +2951,7 @@
       "world"
     ],
     "publishedAt": "2026-11-25T12:00:00Z",
-    "collectedAt": "2026-12-01T12:18:20Z"
+    "collectedAt": "2026-12-02T11:21:24Z"
   },
   {
     "id": "c47d594f2fe1e10e",
