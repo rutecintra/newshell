@@ -1,0 +1,41 @@
+{
+  "id": "q-87315d45074a1aa2",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [
+    "women"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-29T12:00:00Z",
+  "updatedAt": "2026-12-02T10:59:07Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168890",
+      "language": "en",
+      "kind": "report",
+      "publishedAt": "2026-11-29T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Every drop counts: Why the world is gathering in Abu Dhabi to talk about water",
+      "description": "Water is the first thing a newborn baby needs – and the last thing any of us can live without. It is the liquid which hydrates us, it grows the rice and wheat which feeds the world, keeps clinics clean and factories running.",
+      "reviewedAt": "2026-12-02T10:59:07Z"
+    }
+  }
+}
