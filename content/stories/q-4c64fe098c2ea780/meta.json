@@ -1,0 +1,39 @@
+{
+  "id": "q-4c64fe098c2ea780",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-01T11:23:00Z",
+  "updatedAt": "2026-12-02T10:59:07Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-mantem-aviso-de-grande-perigo-para-tempestades-na-regiao-sul",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-01T11:23:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Inmet mantém aviso de grande perigo para tempestades na Região Sul",
+      "description": "O Instituto Nacional de Meteorologia (Inmet) mantém aviso vermelho de grande perigo para tempestade no noroeste do Rio Grande do Sul, centro e oeste de Santa Catarina e as áreas sudoeste, oeste, norte e centro do Paraná. Em toda a Região Sul, há risco de tempestade. Nas regiões…",
+      "reviewedAt": "2026-12-02T10:59:07Z"
+    }
+  }
+}
