@@ -1,0 +1,39 @@
+{
+  "id": "q-434dc07c9d321133",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-29T19:00:00Z",
+  "updatedAt": "2026-12-02T10:59:07Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/ministerio-da-seguranca-e-chance-de-fazer-direito-diz-especialista",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-29T19:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Ministério da Segurança é chance de fazer direito, diz especialista",
+      "description": "A criação do Ministério da Segurança Pública é uma oportunidade de enfrentar o crime organizado no país e os estados devem aderir às novas políticas públicas. A avaliação é da diretora e fundadora do Instituto Fogo Cruzado, Cecília Olliveira. A organização não governamental moni…",
+      "reviewedAt": "2026-12-02T10:59:07Z"
+    }
+  }
+}
