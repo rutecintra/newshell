@@ -1,0 +1,39 @@
+{
+  "id": "q-be6a520c07c22c56",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "education"
+  ],
+  "subtopics": [],
+  "stage": "introduced",
+  "publishedAt": "2026-12-01T11:34:00Z",
+  "updatedAt": "2026-12-02T10:59:07Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-tera-campanha-permanente-para-prevenir-casos-de-engasgo",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-01T11:34:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Brasil terá campanha permanente para prevenir casos de engasgo",
+      "description": "A campanha permanente Recrutando Anjos passará a vigorar em todo o país com a finalidade de prevenir casos de engasgo . Uma das principais medidas da Lei n° 15.556/2026 é divulgar informações sobre primeiros socorros. A nova legislação entra em vigor em 180 dias e determina que…",
+      "reviewedAt": "2026-12-02T10:59:07Z"
+    }
+  }
+}
