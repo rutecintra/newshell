@@ -1,0 +1,40 @@
+{
+  "id": "q-eb3d11f12d69d0c5",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "PA"
+  ],
+  "topics": [
+    "politics",
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-01T00:46:00Z",
+  "updatedAt": "2026-12-02T10:59:07Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/comitiva-de-ministros-vai-ao-para-reforcar-combate-incendios",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-01T00:46:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Comitiva de ministros vai ao Pará reforçar combate a incêndios",
+      "description": "Uma comitiva interministerial estará nesta terça-feira (1º) em Santarém (PA) para fortalecer as ações de combate aos incêndios florestais e prestar apoio às comunidades atingidas no Amazonas, Pará e Amapá. A agenda inclui sobrevoo nas áreas afetadas, reunião com autoridades loca…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-02T10:59:07Z"
+    }
+  }
+}
