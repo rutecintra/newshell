@@ -1,0 +1,42 @@
+{
+  "id": "q-4a7a550aed3d2666",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [
+    "disability",
+    "women"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-01T10:30:00Z",
+  "updatedAt": "2026-12-02T10:59:07Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/hoje-e-dia-datas-fatos-e-feriados-de-dezembro-de-2026",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-01T10:30:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Hoje é Dia: datas, fatos e feriados de dezembro de 2026",
+      "description": "Chegamos ao final do ano. Dezembro é um mês dedicado a reflexões e uma oportunidade para fazer um balanço do que aconteceu em 2026. Iniciamos esta edição do Hoje é Dia falando da mobilização mais importante do mês. O Dezembro Vermelho começa no dia 1º, com o Dia Mundial de Comba…",
+      "reviewedAt": "2026-12-02T10:59:07Z"
+    }
+  }
+}
