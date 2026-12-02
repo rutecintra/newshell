@@ -1,0 +1,39 @@
+{
+  "id": "q-5f96bb403d1d3fe3",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-29T19:57:00Z",
+  "updatedAt": "2026-12-02T10:59:07Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/tempestade-coloca-juiz-de-fora-mg-em-alerta-maximo",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-29T19:57:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Tempestade coloca Juiz de Fora (MG) em alerta máximo",
+      "description": "A cidade de Juiz de Fora, na Zona da Mata mineira, registrou na madrugada deste domingo (29) uma tempestade, que atingiu um acumulado de 17mm de chuva em apenas três horas. Com isso, a cidade entrou em alerta máximo para risco de deslizamentos. Até o início da tarde, a Defesa Ci…",
+      "reviewedAt": "2026-12-02T10:59:07Z"
+    }
+  }
+}
