@@ -1,0 +1,39 @@
+{
+  "id": "q-b3826d1171d970e0",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-29T21:11:00Z",
+  "updatedAt": "2026-12-02T10:59:07Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/emissario-submarino-de-ipanema-e-revitalizado-apos-mais-de-50-anos",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-29T21:11:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Emissário Submarino de Ipanema é revitalizado após mais de 50 anos",
+      "description": "O Emissário Submarino de Ipanema, inaugurado há 51 anos, passa por obras de revitalização da estrutura. A concessionária Águas do Rio utiliza mergulhadores para substituir, pela primeira vez, 720 peças de 140 quilos que protegem a tubulação contra corrosão. A poucos metros dos s…",
+      "reviewedAt": "2026-12-02T10:59:07Z"
+    }
+  }
+}
