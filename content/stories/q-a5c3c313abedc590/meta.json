@@ -1,0 +1,39 @@
+{
+  "id": "q-a5c3c313abedc590",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-01T10:02:00Z",
+  "updatedAt": "2026-12-02T10:59:07Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/mega-sena-sorteia-premio-de-r-88-milhoes-nesta-terca-feira",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-01T10:02:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Mega-Sena sorteia prêmio de R$ 88 milhões nesta terça-feira",
+      "description": "A Mega-Sena sorteia nesta terça-feira (1º) prêmio estimado em R$ 88 milhões. As seis dezenas do concurso 3.093 serão sorteadas a partir das 21h (horário de Brasília) no Espaço da Sorte, em São Paulo. As apostas podem ser feitas até às 20h (horário de Brasília) em casas lotéricas…",
+      "reviewedAt": "2026-12-02T10:59:07Z"
+    }
+  }
+}
