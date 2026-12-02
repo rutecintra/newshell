@@ -1,0 +1,39 @@
+{
+  "id": "q-fbd132482f51d40c",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "introduced",
+  "publishedAt": "2026-12-01T11:02:00Z",
+  "updatedAt": "2026-12-02T10:59:07Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/alerta-de-poluicao-do-ar-comeca-ser-usado-em-aldeias-indigenas",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-01T11:02:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Alerta de poluição do ar começa a ser usado em aldeias indígenas",
+      "description": "A poluição do ar pode provocar irritação nos olhos, garganta, tosse e agravar doenças respiratórias, como asma e bronquite. O problema afeta habitantes das cidades, como Santarém, no oeste do Pará, por causa dos incêndios florestais, assim como indígenas, nas florestas. Para ant…",
+      "reviewedAt": "2026-12-02T10:59:07Z"
+    }
+  }
+}
