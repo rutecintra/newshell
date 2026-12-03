@@ -1,0 +1,39 @@
+{
+  "id": "q-d097df5a3a36a239",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "approved",
+  "publishedAt": "2026-12-03T11:28:00Z",
+  "updatedAt": "2026-12-03T15:07:14Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/cremerj-cancela-registro-de-organizacao-social-por-falta-de-pagamento",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-03T11:28:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Cremerj cancela registro de organização social por falta de pagamento",
+      "description": "O Conselho Regional de Medicina do Estado do Rio de Janeiro (Cremerj) cancelou o registro de Organização Social (OS) Instituto de Desenvolvimento, Ensino e Assistência à Saúde (Ideas) por falta de pagamento a médicos que atuaram em duas unidades de saúde do estado. O cancelament…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-03T15:07:14Z"
+    }
+  }
+}
