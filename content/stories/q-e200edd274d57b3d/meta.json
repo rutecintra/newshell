@@ -1,0 +1,39 @@
+{
+  "id": "q-e200edd274d57b3d",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-03T12:38:00Z",
+  "updatedAt": "2026-12-03T15:07:14Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/novo-aplicativo-da-caixa-permite-consultar-saldos-esquecidos",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-03T12:38:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Novo aplicativo da Caixa permite consultar saldos esquecidos",
+      "description": "O novo aplicativo da Caixa Econômica Federal tem surpreendido usuários ao exibir saldos de contas e benefícios que muitos clientes não lembravam que possuíam. Relatos publicados nas redes sociais mostram pessoas encontrando valores inesperados, em alguns casos de milhares de rea…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-03T15:07:14Z"
+    }
+  }
+}
