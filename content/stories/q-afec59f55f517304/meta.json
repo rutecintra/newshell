@@ -1,0 +1,39 @@
+{
+  "id": "q-afec59f55f517304",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "in-force",
+  "publishedAt": "2026-12-03T11:02:00Z",
+  "updatedAt": "2026-12-03T15:07:14Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/veja-quem-tem-direito-ao-decimo-terceiro-salario",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-03T11:02:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Veja quem tem direito ao décimo terceiro salário",
+      "description": "O décimo terceiro salário, também conhecido como gratificação natalina, é um direito assegurado aos trabalhadores urbanos, rurais e domésticos. Foi instituído em 1962 e corresponde a uma gratificação anual, cujo valor pode ser de um salário integral ou proporcional ao tempo de s…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-03T15:07:14Z"
+    }
+  }
+}
