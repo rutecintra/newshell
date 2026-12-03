@@ -1,0 +1,39 @@
+{
+  "id": "q-f5b9bb89955b1e83",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-03T11:13:00Z",
+  "updatedAt": "2026-12-03T15:07:14Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1324879-comissao-debate-diferimento-de-ibs-e-cbs-em-operacoes-com-produtos-agropecuarios",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-03T11:13:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Comissão debate diferimento de IBS e CBS em operações com produtos agropecuários",
+      "description": "Audiência nesta quinta-feira (3) analisa o PLP 300/26, que permite postergar o recolhimento dos tributos e manter créditos do fornecedor. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-03T15:07:14Z"
+    }
+  }
+}
