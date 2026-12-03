@@ -1,0 +1,39 @@
+{
+  "id": "q-873136e5c0f94bc8",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-02T23:35:00Z",
+  "updatedAt": "2026-12-03T15:07:14Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1325269-impasse-adia-votacao-de-medida-provisoria-do-desenrola-3-0-em-comissao-mista",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-02T23:35:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Impasse adia votação de medida provisória do Desenrola 3.0 em comissão mista",
+      "description": "Além da renegociação de dívidas, de que trata a MP, relator incluiu dispositivo que prevê multas de até R$ 500 milhões por práticas abusivas no mercado de combustíveis. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-03T15:07:14Z"
+    }
+  }
+}
