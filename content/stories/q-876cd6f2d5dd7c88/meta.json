@@ -1,0 +1,39 @@
+{
+  "id": "q-876cd6f2d5dd7c88",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-03T11:11:00Z",
+  "updatedAt": "2026-12-03T15:07:14Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1324880-comissao-debate-desafios-da-responsabilizacao-criminal-por-violencia-sexual-infantojuvenil",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-03T11:11:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Comissão debate desafios da responsabilização criminal por violência sexual infantojuvenil",
+      "description": "O debate reunirá autoridades do sistema de Justiça criminal e especialistas. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-03T15:07:14Z"
+    }
+  }
+}
