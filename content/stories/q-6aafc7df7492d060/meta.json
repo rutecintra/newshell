@@ -1,0 +1,42 @@
+{
+  "id": "q-6aafc7df7492d060",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [
+    "racial-equality",
+    "disability"
+  ],
+  "stage": "approved",
+  "publishedAt": "2026-12-03T00:38:00Z",
+  "updatedAt": "2026-12-03T15:07:14Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1325372-camara-aprova-politica-de-convivencia-sociocultural-arte-e-economia-solidaria-no-sus",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-03T00:38:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Câmara aprova política de convivência sociocultural, arte e economia solidária no SUS",
+      "description": "Projeto de lei será enviado ao Senado. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-03T15:07:14Z"
+    }
+  }
+}
