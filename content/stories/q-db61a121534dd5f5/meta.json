@@ -1,0 +1,39 @@
+{
+  "id": "q-db61a121534dd5f5",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "in-force",
+  "publishedAt": "2026-12-03T12:52:00Z",
+  "updatedAt": "2026-12-03T15:07:14Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-novo-programa-de-incentivo-industria-quimica-sustentavel",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-03T12:52:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Entenda novo programa de incentivo à indústria química sustentável",
+      "description": "O Programa Especial de Sustentabilidade da Indústria Química (Presiq) estabelecerá em todo o país regras para que empresas do setor possam acessar créditos financeiros vinculados a compromissos de sustentabilidade , inovação, manutenção de empregos e investimentos produtivos. De…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-03T15:07:14Z"
+    }
+  }
+}
