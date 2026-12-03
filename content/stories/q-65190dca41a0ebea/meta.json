@@ -1,0 +1,39 @@
+{
+  "id": "q-65190dca41a0ebea",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-03T00:32:00Z",
+  "updatedAt": "2026-12-03T15:07:14Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1325177-comissao-de-constituicao-e-justica-aprova-proposta-que-obriga-presenca-de-farmaceuticos-em-unidades-do-sus",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-03T00:32:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Comissão de Constituição e Justiça aprova proposta que obriga presença de farmacêuticos em unidades do SUS",
+      "description": "Proposta, que veio do Senado e não foi modificada na Câmara, segue para sanção presidencial. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-03T15:07:14Z"
+    }
+  }
+}
