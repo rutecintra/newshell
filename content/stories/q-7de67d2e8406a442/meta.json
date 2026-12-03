@@ -1,0 +1,39 @@
+{
+  "id": "q-7de67d2e8406a442",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-02T22:01:00Z",
+  "updatedAt": "2026-12-03T15:07:14Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1325147-orcamento-de-defesa-para-2027-e-32-maior-que-o-do-projeto-de-2026",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-02T22:01:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Orçamento de Defesa para 2027 é 3,2% maior que o do projeto de 2026",
+      "description": "Projeto de aquisição dos caças Gripen teve um aumento de 113% no Orçamento de 2027. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-03T15:07:14Z"
+    }
+  }
+}
