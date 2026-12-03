@@ -1,0 +1,39 @@
+{
+  "id": "q-42f49843faa20058",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "approved",
+  "publishedAt": "2026-12-03T00:01:00Z",
+  "updatedAt": "2026-12-03T15:07:14Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1325317-camara-aprova-projeto-que-cria-a-politica-nacional-de-bioeconomia",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-03T00:01:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Câmara aprova projeto que cria a Política Nacional de Bioeconomia",
+      "description": "Proposta será enviada ao Senado. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-03T15:07:14Z"
+    }
+  }
+}
