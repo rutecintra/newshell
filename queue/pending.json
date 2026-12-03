@@ -1,5 +1,537 @@
 [
   {
+    "id": "db61a121534dd5f5",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Entenda novo programa de incentivo à indústria química sustentável",
+    "summary": "O Programa Especial de Sustentabilidade da Indústria Química (Presiq) estabelecerá em todo o país regras para que empresas do setor possam acessar créditos financeiros vinculados a compromissos de sustentabilidade , inovação, manutenção de empregos e investimentos produtivos. De…",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-novo-programa-de-incentivo-industria-quimica-sustentavel",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-03T12:52:00Z",
+    "collectedAt": "2026-12-03T13:52:43Z"
+  },
+  {
+    "id": "e200edd274d57b3d",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Novo aplicativo da Caixa permite consultar saldos esquecidos",
+    "summary": "O novo aplicativo da Caixa Econômica Federal tem surpreendido usuários ao exibir saldos de contas e benefícios que muitos clientes não lembravam que possuíam. Relatos publicados nas redes sociais mostram pessoas encontrando valores inesperados, em alguns casos de milhares de rea…",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/novo-aplicativo-da-caixa-permite-consultar-saldos-esquecidos",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-03T12:38:00Z",
+    "collectedAt": "2026-12-03T13:52:43Z"
+  },
+  {
+    "id": "9ebe0b6251f0cb75",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Eleitores que não votaram no 1º turno têm até hoje para se justificar",
+    "summary": "Eleitores que não compareceram às urnas no 1º turno das eleições presidenciais deste ano têm até esta quinta-feira (3) para justificar a ausência junto à Justiça Eleitoral. A data corresponde ao 60º dia após o pleito. O pedido pode ser feito por meio do aplicativo e-Título, pelo…",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/eleitores-que-nao-votaram-no-1o-turno-tem-ate-hoje-para-justificar",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-03T12:16:00Z",
+    "collectedAt": "2026-12-03T13:52:43Z"
+  },
+  {
+    "id": "e953bc5c7a4309ad",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Brasil terá Semana Nacional de Educação Cidadã",
+    "summary": "A Semana Nacional de Educação Cidadã passa a integrar o calendário de eventos do governo federal a partir de 2027. A programação ocorrerá anualmente na segunda semana de agosto. De acordo com a Lei nº 15.562 , publicada nesta quinta-feira (3) no Diário Oficial da União , as açõe…",
+    "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/brasil-tera-semana-nacional-de-educacao-cidada",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-03T12:02:00Z",
+    "collectedAt": "2026-12-03T13:52:43Z"
+  },
+  {
+    "id": "28be265c6973fd89",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "Strongest El Niño on record pushes temperatures into uncharted territory, UN warns",
+    "summary": "The strongest El Niño on record is already taking its toll on communities worldwide and the worst may be yet to come, the UN weather agency warned on Thursday.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168922",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-03T12:00:00Z",
+    "collectedAt": "2026-12-03T13:52:44Z"
+  },
+  {
+    "id": "8669971fda86d91c",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "New plan centres persons with disabilities at heart of aid response",
+    "summary": "Persons with disabilities must be at the heart of humanitarian action, the UN aid coordination office, OCHA, said on Thursday, launching a new initiative that promotes disability inclusion even as funding cuts threaten support to those most in need.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168921",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-03T12:00:00Z",
+    "collectedAt": "2026-12-03T13:52:44Z"
+  },
+  {
+    "id": "d097df5a3a36a239",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Cremerj cancela registro de organização social por falta de pagamento",
+    "summary": "O Conselho Regional de Medicina do Estado do Rio de Janeiro (Cremerj) cancelou o registro de Organização Social (OS) Instituto de Desenvolvimento, Ensino e Assistência à Saúde (Ideas) por falta de pagamento a médicos que atuaram em duas unidades de saúde do estado. O cancelament…",
+    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/cremerj-cancela-registro-de-organizacao-social-por-falta-de-pagamento",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-03T11:28:00Z",
+    "collectedAt": "2026-12-03T13:52:43Z"
+  },
+  {
+    "id": "de2b72c5a80f5c4e",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Frente fria aumenta volume de chuvas no Centro-Oeste e Sudeste do país",
+    "summary": "Grandes acumulados de chuva atingem, nesta quinta-feira (3), a região entre o litoral paulista, sudeste de Minas Gerais e o Rio de Janeiro, podendo alcançar o Espírito Santo durante a noite. As chuvas também alcançam o Centro-Oeste do país com menos intensidade. Segundo o Instit…",
+    "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/frente-fria-aumenta-volume-de-chuvas-no-centro-oeste-e-sudeste-do-pais",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-03T11:19:00Z",
+    "collectedAt": "2026-12-03T13:52:43Z"
+  },
+  {
+    "id": "9b1c0e834e0a25c7",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissões debatem acesso de mulheres a cargos de liderança no sistema de Justiça",
+    "summary": "",
+    "url": "https://www.camara.leg.br/noticias/1324892-comissoes-debatem-acesso-de-mulheres-a-cargos-de-lideranca-no-sistema-de-justica",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-03T11:16:00Z",
+    "collectedAt": "2026-12-03T13:52:44Z"
+  },
+  {
+    "id": "b16d62bf75e9524c",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Orçamento da Saúde para 2027 tem R$ 26,3 bilhões em emendas parlamentares",
+    "summary": "A Comissão Mista de Orçamento irá votar o relatório setorial da Saúde nesta quinta-feira (3) pela manhã; o colegiado já aprovou 15 dos 16 relatórios setoriais",
+    "url": "https://www.camara.leg.br/noticias/1325383-orcamento-da-saude-para-2027-tem-r-263-bilhoes-em-emendas-parlamentares",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-03T11:15:00Z",
+    "collectedAt": "2026-12-03T13:52:44Z"
+  },
+  {
+    "id": "74b27f16f7e78865",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "PEC da Segurança Pública será promulgada nesta quinta-feira",
+    "summary": "Sessão está marcada para as 10 horas, no plenário do Senado; texto reforça combate a facções e amplia participação federal na área",
+    "url": "https://www.camara.leg.br/noticias/1324739-pec-da-seguranca-publica-sera-promulgada-nesta-quinta-feira",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-03T11:14:00Z",
+    "collectedAt": "2026-12-03T13:52:44Z"
+  },
+  {
+    "id": "f5b9bb89955b1e83",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão debate diferimento de IBS e CBS em operações com produtos agropecuários",
+    "summary": "Audiência nesta quinta-feira (3) analisa o PLP 300/26, que permite postergar o recolhimento dos tributos e manter créditos do fornecedor",
+    "url": "https://www.camara.leg.br/noticias/1324879-comissao-debate-diferimento-de-ibs-e-cbs-em-operacoes-com-produtos-agropecuarios",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-03T11:13:00Z",
+    "collectedAt": "2026-12-03T13:52:44Z"
+  },
+  {
+    "id": "876cd6f2d5dd7c88",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão debate desafios da responsabilização criminal por violência sexual infantojuvenil",
+    "summary": "O debate reunirá autoridades do sistema de Justiça criminal e especialistas",
+    "url": "https://www.camara.leg.br/noticias/1324880-comissao-debate-desafios-da-responsabilizacao-criminal-por-violencia-sexual-infantojuvenil",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-03T11:11:00Z",
+    "collectedAt": "2026-12-03T13:52:44Z"
+  },
+  {
+    "id": "afec59f55f517304",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Veja quem tem direito ao décimo terceiro salário",
+    "summary": "O décimo terceiro salário, também conhecido como gratificação natalina, é um direito assegurado aos trabalhadores urbanos, rurais e domésticos. Foi instituído em 1962 e corresponde a uma gratificação anual, cujo valor pode ser de um salário integral ou proporcional ao tempo de s…",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/veja-quem-tem-direito-ao-decimo-terceiro-salario",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-03T11:02:00Z",
+    "collectedAt": "2026-12-03T13:52:43Z"
+  },
+  {
+    "id": "cb4936685b8fbb65",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Brigadistas em Alter do Chão enfrentam fogo, exaustão e adoecimento",
+    "summary": "“Estamos enxugando gelo.” A expressão usada por Daniel Gutierrez Govino, integrante da Brigada de Alter do Chão, resume o desafio enfrentado por quem combate voluntariamente os incêndios florestais em Santarém, no oeste do Pará, há meses. Mesmo com equipes mobilizadas e reforçad…",
+    "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/brigadistas-em-alter-do-chao-enfrentam-fogo-exaustao-e-adoecimento",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-03T11:01:00Z",
+    "collectedAt": "2026-12-03T13:52:43Z"
+  },
+  {
+    "id": "6f7ee3194e3b1cc1",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Jovem internado critica PEC da maioridade e cita abandono em periferia",
+    "summary": "O jovem Gabriel (nome fictício), de 19 anos, que está internado em uma unidade de medida socioeducativa do Distrito Federal (DF), avalia que a proposta de emenda à Constituição (PEC) que reduz a maioridade penal no Brasil não deve conter os adolescentes que cometem atos infracio…",
+    "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/jovem-internado-critica-pec-da-maioridade-e-cita-abandono-em-periferia",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-03T10:48:00Z",
+    "collectedAt": "2026-12-03T13:52:43Z"
+  },
+  {
+    "id": "da6312cce1d27d4b",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Armadilha identifica 30 mil ataques hackers a “falsa” Itaipu em 24h",
+    "summary": "Em um intervalo de 24 horas, hackers tentaram cerca de 30 mil ataques virtuais a um sistema que eles acreditavam ser da Usina Hidrelétrica de Itaipu, a maior do país, em Foz do Iguaçu, cidade paranaense na fronteira com o Paraguai e a Argentina. Rolf Massao explica que as IAs qu…",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/armadilha-identifica-30-mil-ataques-hackers-falsa-itaipu-em-24h",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-03T10:28:00Z",
+    "collectedAt": "2026-12-03T13:52:43Z"
+  },
+  {
+    "id": "5c811c908464b457",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Câmara aprova prioridade maior no Minha Casa, Minha Vida para famílias de crianças com câncer",
+    "summary": "Projeto será enviado ao Senado",
+    "url": "https://www.camara.leg.br/noticias/1325414-camara-aprova-prioridade-maior-no-minha-casa-minha-vida-para-familias-de-criancas-com-cancer",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-03T01:57:00Z",
+    "collectedAt": "2026-12-03T13:52:44Z"
+  },
+  {
+    "id": "2fd6dbc2b001220f",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Câmara aprova regime de urgência para 16 projetos de lei",
+    "summary": "Propostas poderão ser votadas diretamente no Plenário",
+    "url": "https://www.camara.leg.br/noticias/1325275-camara-aprova-regime-de-urgencia-para-16-projetos-de-lei",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-03T01:40:00Z",
+    "collectedAt": "2026-12-03T13:52:44Z"
+  },
+  {
+    "id": "fe798c755c84b5f2",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Câmara aprova possibilidade de extinção do vínculo de filiação em casos de abandono afetivo ou violência doméstica",
+    "summary": "Proposta será enviada ao Senado",
+    "url": "https://www.camara.leg.br/noticias/1325410-camara-aprova-possibilidade-de-extincao-do-vinculo-de-filiacao-em-casos-de-abandono-afetivo-ou-violencia-domestica",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-03T01:32:00Z",
+    "collectedAt": "2026-12-03T13:52:44Z"
+  },
+  {
+    "id": "0767106e09ddacc4",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Câmara aprova projeto que prevê medidas de estímulo à independência financeira de mulheres",
+    "summary": "Proposta será enviada ao Senado",
+    "url": "https://www.camara.leg.br/noticias/1325401-camara-aprova-projeto-que-preve-medidas-de-estimulo-a-independencia-financeira-de-mulheres",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-03T01:00:00Z",
+    "collectedAt": "2026-12-03T13:52:44Z"
+  },
+  {
+    "id": "6aafc7df7492d060",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Câmara aprova política de convivência sociocultural, arte e economia solidária no SUS",
+    "summary": "Projeto de lei será enviado ao Senado",
+    "url": "https://www.camara.leg.br/noticias/1325372-camara-aprova-politica-de-convivencia-sociocultural-arte-e-economia-solidaria-no-sus",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-03T00:38:00Z",
+    "collectedAt": "2026-12-03T13:52:44Z"
+  },
+  {
+    "id": "65190dca41a0ebea",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão de Constituição e Justiça aprova proposta que obriga presença de farmacêuticos em unidades do SUS",
+    "summary": "Proposta, que veio do Senado e não foi modificada na Câmara, segue para sanção presidencial",
+    "url": "https://www.camara.leg.br/noticias/1325177-comissao-de-constituicao-e-justica-aprova-proposta-que-obriga-presenca-de-farmaceuticos-em-unidades-do-sus",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-03T00:32:00Z",
+    "collectedAt": "2026-12-03T13:52:44Z"
+  },
+  {
+    "id": "42f49843faa20058",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Câmara aprova projeto que cria a Política Nacional de Bioeconomia",
+    "summary": "Proposta será enviada ao Senado",
+    "url": "https://www.camara.leg.br/noticias/1325317-camara-aprova-projeto-que-cria-a-politica-nacional-de-bioeconomia",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-03T00:01:00Z",
+    "collectedAt": "2026-12-03T13:52:44Z"
+  },
+  {
+    "id": "873136e5c0f94bc8",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Impasse adia votação de medida provisória do Desenrola 3.0 em comissão mista",
+    "summary": "Além da renegociação de dívidas, de que trata a MP, relator incluiu dispositivo que prevê multas de até R$ 500 milhões por práticas abusivas no mercado de combustíveis",
+    "url": "https://www.camara.leg.br/noticias/1325269-impasse-adia-votacao-de-medida-provisoria-do-desenrola-3-0-em-comissao-mista",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-02T23:35:00Z",
+    "collectedAt": "2026-12-03T13:52:44Z"
+  },
+  {
+    "id": "a3e3a837b3b05e64",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Especialistas apontam irregularidades na veiculação de conteúdos nas redes sociais durante campanha eleitoral deste ano",
+    "summary": "Estudo da UFRJ identificou de financiamento estrangeiro de anúncios político-eleitorais a publicidade eleitoral irregular",
+    "url": "https://www.camara.leg.br/noticias/1325185-especialistas-apontam-irregularidades-na-veiculacao-de-conteudos-nas-redes-sociais-durante-campanha-eleitoral-deste-ano",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-02T23:13:00Z",
+    "collectedAt": "2026-12-03T13:52:44Z"
+  },
+  {
+    "id": "b4e6b49a6fb043f0",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Congresso instala comissão para analisar regras do Imposto Seletivo para 2027",
+    "summary": "Medida provisória define alíquotas para o primeiro ano de cobrança; relator é o deputado Reginaldo Lopes",
+    "url": "https://www.camara.leg.br/noticias/1325213-congresso-instala-comissao-para-analisar-regras-do-imposto-seletivo-para-2027",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-02T23:07:00Z",
+    "collectedAt": "2026-12-03T13:52:44Z"
+  },
+  {
+    "id": "c1509bc1d05de214",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Câmara aprova transporte gratuito para estudantes de baixa renda nos dias de provas do Enem",
+    "summary": "Projeto de lei será enviado ao Senado",
+    "url": "https://www.camara.leg.br/noticias/1325234-camara-aprova-transporte-gratuito-para-estudantes-de-baixa-renda-nos-dias-de-provas-do-enem",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-02T22:21:00Z",
+    "collectedAt": "2026-12-03T13:52:44Z"
+  },
+  {
+    "id": "68df05792ebd2873",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Relatório de Educação e Cultura do Orçamento 2027 mostra redução de despesas não obrigatórias",
+    "summary": "Ainda assim, relatório indica um aumento de recursos para as duas áreas no ano que vem",
+    "url": "https://www.camara.leg.br/noticias/1325245-relatorio-de-educacao-e-cultura-do-orcamento-2027-mostra-reducao-de-despesas-nao-obrigatorias",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-02T22:19:00Z",
+    "collectedAt": "2026-12-03T13:52:44Z"
+  },
+  {
+    "id": "1754d21f80636162",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova projeto que regulamenta coleta e análise de dados por polícias ostensivas",
+    "summary": "Projeto de lei segue para análise do Senado",
+    "url": "https://www.camara.leg.br/noticias/1325163-comissao-aprova-projeto-que-regulamenta-coleta-e-analise-de-dados-por-policias-ostensivas",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-02T22:17:00Z",
+    "collectedAt": "2026-12-03T13:52:44Z"
+  },
+  {
+    "id": "b9e9356160ced0b9",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova projeto que criminaliza o disparo em massa de chamadas telefônicas",
+    "summary": "Pela proposta, também se torna crime o envio de mensagens eletrônicas para oferta de produtos e serviços sem autorização do destinatário",
+    "url": "https://www.camara.leg.br/noticias/1325105-comissao-aprova-projeto-que-criminaliza-o-disparo-em-massa-de-chamadas-telefonicas",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-02T22:12:00Z",
+    "collectedAt": "2026-12-03T13:52:44Z"
+  },
+  {
+    "id": "7de67d2e8406a442",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Orçamento de Defesa para 2027 é 3,2% maior que o do projeto de 2026",
+    "summary": "Projeto de aquisição dos caças Gripen teve um aumento de 113% no Orçamento de 2027",
+    "url": "https://www.camara.leg.br/noticias/1325147-orcamento-de-defesa-para-2027-e-32-maior-que-o-do-projeto-de-2026",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-02T22:01:00Z",
+    "collectedAt": "2026-12-03T13:52:44Z"
+  },
+  {
+    "id": "9e3dd3a9a487a57b",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "Communities in Mexico tackle climate change ‘for our children and grandchildren’",
+    "summary": "In Tabasco, Mexico, local communities are restoring coastal ecosystems to strengthen resilience and reduce the risk of disasters.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168912",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-02T12:00:00Z",
+    "collectedAt": "2026-12-03T13:52:44Z"
+  },
+  {
+    "id": "357d50f73c26350b",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "World News in Brief: More food than ever but hunger persists, Gaza floods, displacement in Mozambique",
+    "summary": "Despite major gains in farm production and global trade over the past 25 years, hundreds of millions of people are still going hungry, the UN Food and Agriculture Organization (FAO) said in its annual report on food and agriculture Wednesday.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168920",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-02T12:00:00Z",
+    "collectedAt": "2026-12-03T13:52:44Z"
+  },
+  {
+    "id": "0805cc0f816ae4c1",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "Horn of Africa: 'Famine is never inevitable,' Guterres warns, calling for swift action",
+    "summary": "The warning signs of famine are “flashing red” in Somalia, South Sudan and Sudan, UN Secretary-General António Guterres said on Wednesday, urging the world to act now rather than “wait until children are dying in their thousands”.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168919",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-02T12:00:00Z",
+    "collectedAt": "2026-12-03T13:52:44Z"
+  },
+  {
+    "id": "7713871f94b3d17d",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
+    "summary": "The relative calm that followed Yemen’s 2022 truce has collapsed. Renewed fighting, economic freefall and shrinking aid budgets are pushing needs ever higher. The Security Council is in session to discuss the faltering peace effort and a humanitarian crisis that aid agencies war…",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168917",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-02T12:00:00Z",
+    "collectedAt": "2026-12-03T13:52:44Z"
+  },
+  {
+    "id": "12b63197311348b1",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "New West Africa sea tragedy believed to leave more than 100 dead",
+    "summary": "More than 100 people are believed to have died in another sea tragedy involving a migrant boat after it set sail from West Africa trying to reach the Canary Islands, along one of the world’s deadliest migration routes.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168916",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-02T12:00:00Z",
+    "collectedAt": "2026-12-03T13:52:44Z"
+  },
+  {
+    "id": "6d458a32bad92bd1",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "Myanmar: UNICEF urges greater protection for children as violence ramps up",
+    "summary": "More than a dozen children have been killed in recent airstrikes in Myanmar, the UN Children’s Fund (UNICEF) reported on Wednesday, calling for greater protection of boys and girls as escalating violence continues across the country.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168915",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-02T12:00:00Z",
+    "collectedAt": "2026-12-03T13:52:44Z"
+  },
+  {
     "id": "1c580524fd1119dc",
     "sourceId": "camara-noticias",
     "outlet": "Câmara dos Deputados",
@@ -252,20 +784,6 @@
     "collectedAt": "2026-12-02T11:21:24Z"
   },
   {
-    "id": "74b27f16f7e78865",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "PEC da Segurança Pública será promulgada nesta quinta-feira",
-    "summary": "Sessão está marcada para as 10 horas, no plenário do Senado; texto reforça combate a facções e amplia participação federal na área",
-    "url": "https://www.camara.leg.br/noticias/1324739-pec-da-seguranca-publica-sera-promulgada-nesta-quinta-feira",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-01T20:35:00Z",
-    "collectedAt": "2026-12-02T11:21:24Z"
-  },
-  {
     "id": "f7e250a8b5f85459",
     "sourceId": "camara-noticias",
     "outlet": "Câmara dos Deputados",
@@ -431,7 +949,7 @@
       "world"
     ],
     "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-02T11:21:24Z"
+    "collectedAt": "2026-12-03T13:52:44Z"
   },
   {
     "id": "47b0838a51ad4460",
@@ -445,7 +963,7 @@
       "world"
     ],
     "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-02T11:21:24Z"
+    "collectedAt": "2026-12-03T13:52:44Z"
   },
   {
     "id": "f9376cb9da232bc4",
@@ -459,7 +977,7 @@
       "world"
     ],
     "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-02T11:21:24Z"
+    "collectedAt": "2026-12-03T13:52:44Z"
   },
   {
     "id": "f193049e3b9a95a1",
@@ -473,7 +991,7 @@
       "world"
     ],
     "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-02T11:21:24Z"
+    "collectedAt": "2026-12-03T13:52:44Z"
   },
   {
     "id": "f1550c732cec8fe5",
@@ -487,7 +1005,7 @@
       "world"
     ],
     "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-02T11:21:24Z"
+    "collectedAt": "2026-12-03T13:52:44Z"
   },
   {
     "id": "9121d4275cecf6c5",
@@ -501,7 +1019,7 @@
       "world"
     ],
     "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-02T11:21:24Z"
+    "collectedAt": "2026-12-03T13:52:44Z"
   },
   {
     "id": "91b78e6c3022670e",
@@ -1103,7 +1621,7 @@
       "world"
     ],
     "publishedAt": "2026-11-30T12:00:00Z",
-    "collectedAt": "2026-12-02T11:21:24Z"
+    "collectedAt": "2026-12-03T13:52:44Z"
   },
   {
     "id": "6d3dc5bffe15cd2c",
@@ -1117,7 +1635,7 @@
       "world"
     ],
     "publishedAt": "2026-11-30T12:00:00Z",
-    "collectedAt": "2026-12-02T11:21:24Z"
+    "collectedAt": "2026-12-03T13:52:44Z"
   },
   {
     "id": "d17ff6b2d0f0c5d3",
@@ -1131,7 +1649,7 @@
       "world"
     ],
     "publishedAt": "2026-11-30T12:00:00Z",
-    "collectedAt": "2026-12-02T11:21:24Z"
+    "collectedAt": "2026-12-03T13:52:44Z"
   },
   {
     "id": "b32300c307efc4b0",
@@ -1145,7 +1663,7 @@
       "world"
     ],
     "publishedAt": "2026-11-30T12:00:00Z",
-    "collectedAt": "2026-12-02T11:21:24Z"
+    "collectedAt": "2026-12-03T13:52:44Z"
   },
   {
     "id": "0359a00ad00616cf",
@@ -1159,7 +1677,7 @@
       "world"
     ],
     "publishedAt": "2026-11-30T12:00:00Z",
-    "collectedAt": "2026-12-02T11:21:24Z"
+    "collectedAt": "2026-12-03T13:52:44Z"
   },
   {
     "id": "770d9f2dc9b2a376",
@@ -1173,7 +1691,7 @@
       "world"
     ],
     "publishedAt": "2026-11-30T12:00:00Z",
-    "collectedAt": "2026-12-02T11:21:24Z"
+    "collectedAt": "2026-12-03T13:52:44Z"
   },
   {
     "id": "5e12f7285d1f9b91",
@@ -1187,7 +1705,7 @@
       "world"
     ],
     "publishedAt": "2026-11-30T12:00:00Z",
-    "collectedAt": "2026-12-02T11:21:24Z"
+    "collectedAt": "2026-12-03T13:52:44Z"
   },
   {
     "id": "d758363865997ad2",
@@ -1495,7 +2013,7 @@
       "world"
     ],
     "publishedAt": "2026-11-29T12:00:00Z",
-    "collectedAt": "2026-12-02T11:21:24Z"
+    "collectedAt": "2026-12-03T13:52:44Z"
   },
   {
     "id": "47c47f1467b865a8",
@@ -1509,7 +2027,7 @@
       "world"
     ],
     "publishedAt": "2026-11-29T12:00:00Z",
-    "collectedAt": "2026-12-02T11:21:24Z"
+    "collectedAt": "2026-12-03T13:52:44Z"
   },
   {
     "id": "87315d45074a1aa2",
@@ -1523,7 +2041,7 @@
       "world"
     ],
     "publishedAt": "2026-11-29T12:00:00Z",
-    "collectedAt": "2026-12-02T11:21:24Z"
+    "collectedAt": "2026-12-03T13:52:44Z"
   },
   {
     "id": "a01e6ac748b776a6",
@@ -1719,7 +2237,7 @@
       "world"
     ],
     "publishedAt": "2026-11-28T12:00:00Z",
-    "collectedAt": "2026-12-02T11:21:24Z"
+    "collectedAt": "2026-12-03T13:52:44Z"
   },
   {
     "id": "3dfab0c340c011c7",
@@ -1733,7 +2251,7 @@
       "world"
     ],
     "publishedAt": "2026-11-28T12:00:00Z",
-    "collectedAt": "2026-12-02T11:21:24Z"
+    "collectedAt": "2026-12-03T13:52:44Z"
   },
   {
     "id": "b4309b640f35ead0",
@@ -2265,7 +2783,7 @@
       "world"
     ],
     "publishedAt": "2026-11-27T12:00:00Z",
-    "collectedAt": "2026-12-02T11:21:24Z"
+    "collectedAt": "2026-12-03T13:52:44Z"
   },
   {
     "id": "adb3a991a870feab",
@@ -2279,7 +2797,7 @@
       "world"
     ],
     "publishedAt": "2026-11-27T12:00:00Z",
-    "collectedAt": "2026-12-02T11:21:24Z"
+    "collectedAt": "2026-12-03T13:52:44Z"
   },
   {
     "id": "3e36289d61cab53d",
@@ -2293,7 +2811,7 @@
       "world"
     ],
     "publishedAt": "2026-11-27T12:00:00Z",
-    "collectedAt": "2026-12-02T11:21:24Z"
+    "collectedAt": "2026-12-03T13:52:44Z"
   },
   {
     "id": "347390c7fab87cf6",
@@ -2307,7 +2825,7 @@
       "world"
     ],
     "publishedAt": "2026-11-27T12:00:00Z",
-    "collectedAt": "2026-12-02T11:21:24Z"
+    "collectedAt": "2026-12-03T13:52:44Z"
   },
   {
     "id": "c9585026bfdc37e2",
