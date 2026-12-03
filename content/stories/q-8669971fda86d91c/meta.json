@@ -1,0 +1,39 @@
+{
+  "id": "q-8669971fda86d91c",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-03T12:00:00Z",
+  "updatedAt": "2026-12-03T15:07:14Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168921",
+      "language": "en",
+      "kind": "report",
+      "publishedAt": "2026-12-03T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "New plan centres persons with disabilities at heart of aid response",
+      "description": "Persons with disabilities must be at the heart of humanitarian action, the UN aid coordination office, OCHA, said on Thursday, launching a new initiative that promotes disability inclusion even as funding cuts threaten support to those most in need. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-03T15:07:14Z"
+    }
+  }
+}
