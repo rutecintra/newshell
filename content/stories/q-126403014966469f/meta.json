@@ -1,0 +1,39 @@
+{
+  "id": "q-126403014966469f",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "education"
+  ],
+  "subtopics": [],
+  "stage": "approved",
+  "publishedAt": "2026-12-04T16:36:00Z",
+  "updatedAt": "2026-12-04T20:56:56Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1326022-lei-flexibiliza-ferias-escolares-durante-a-copa-do-mundo-feminina-de-futebol",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-04T16:36:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Lei flexibiliza férias escolares durante a Copa do Mundo Feminina de Futebol",
+      "description": "Evento será realizado no Brasil de 24 de junho a 25 de julho do ano que vem. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-04T20:56:56Z"
+    }
+  }
+}
