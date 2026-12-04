@@ -1,0 +1,39 @@
+{
+  "id": "q-a72392cfeb922724",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-04T14:55:00Z",
+  "updatedAt": "2026-12-04T20:56:56Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1325840-governo-e-setor-privado-propoem-medidas-para-garantir-abastecimento-de-diesel-no-brasil",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-04T14:55:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Governo e setor privado propõem medidas para garantir abastecimento de diesel no Brasil",
+      "description": "Tema foi discutido em audiência pública na Câmara dos Deputados. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-04T20:56:56Z"
+    }
+  }
+}
