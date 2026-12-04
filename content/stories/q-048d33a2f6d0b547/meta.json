@@ -1,0 +1,39 @@
+{
+  "id": "q-048d33a2f6d0b547",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-04T13:47:00Z",
+  "updatedAt": "2026-12-04T20:56:56Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-pobreza-atinge-menor-valor-da-serie-historica",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-04T13:47:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "IBGE: pobreza atinge menor valor da série histórica",
+      "description": "O percentual de pessoas consideradas pobres no Brasil caiu para 24,8% em 2025, o menor índice da série histórica, iniciada em 2012. No ano passado, havia 52,8 milhões de pobres no Brasil, 3,4 milhões a menos do que em 2024. Os dados fazem parte da pesquisa Síntese de Indicadores…",
+      "reviewedAt": "2026-12-04T20:56:56Z"
+    }
+  }
+}
