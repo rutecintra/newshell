@@ -1,0 +1,39 @@
+{
+  "id": "q-b9db7979bb86b81a",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-04T16:40:00Z",
+  "updatedAt": "2026-12-04T20:56:56Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/comite-gestor-da-internet-no-brasil-regular-redes-sociais-e-urgente",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-04T16:40:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Comitê Gestor da Internet no Brasil: regular redes sociais é \"urgente\"",
+      "description": "O Comitê Gestor da Internet no Brasil (CGI.Br) defende a regulamentação \"geral e robusta\" das plataformas de redes sociais como forma de garantir a proteção dos direitos dos cidadãos e promover ambiente digital seguro e confiável, além de favorecer a liberdade de expressão e o a…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-04T20:56:56Z"
+    }
+  }
+}
