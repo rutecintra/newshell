@@ -1,0 +1,39 @@
+{
+  "id": "q-cef474919b684065",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-04T12:41:00Z",
+  "updatedAt": "2026-12-04T20:56:56Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sp-mp-faz-operacoes-contra-lavagem-de-dinheiro-e-empresas-de-fachada",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-04T12:41:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "SP: MP faz operações contra lavagem de dinheiro e empresas de fachada",
+      "description": "O Ministério Público de São Paulo, por meio do Grupo de Atuação Especial de Combate ao Crime organizado (Gaeco), faz nesta sexta-feira (4) as operações Fiat Lux e Registro Fechado. O objetivo é o combate a organizações criminosas que praticam esquemas de lavagem de dinheiro. As…",
+      "reviewedAt": "2026-12-04T20:56:56Z"
+    }
+  }
+}
