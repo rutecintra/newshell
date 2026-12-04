@@ -1,0 +1,39 @@
+{
+  "id": "q-ced9338eefe11fd1",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-04T16:11:00Z",
+  "updatedAt": "2026-12-04T20:56:56Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1325959-comissao-aprova-porte-de-arma-para-fiscais-agropecuarios-e-estende-medida-a-outras-carreiras",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-04T16:11:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Comissão aprova porte de arma para fiscais agropecuários e estende medida a outras carreiras",
+      "description": "O projeto segue em análise na Câmara dos Deputados. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-04T20:56:56Z"
+    }
+  }
+}
