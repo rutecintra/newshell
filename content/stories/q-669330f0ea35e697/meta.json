@@ -1,0 +1,39 @@
+{
+  "id": "q-669330f0ea35e697",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "approved",
+  "publishedAt": "2026-12-04T16:25:00Z",
+  "updatedAt": "2026-12-04T20:56:56Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1325805-comissao-aprova-regulamentacao-da-profissao-de-biotecnologista",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-04T16:25:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Comissão aprova regulamentação da profissão de biotecnologista",
+      "description": "A proposta poderá seguir para a análise do Senado, a menos que seja apresentado recurso para votação pelo Plenário da Câmara. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-04T20:56:56Z"
+    }
+  }
+}
