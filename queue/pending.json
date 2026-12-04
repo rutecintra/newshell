@@ -1,5 +1,327 @@
 [
   {
+    "id": "b9db7979bb86b81a",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Comitê Gestor da Internet no Brasil: regular redes sociais é \"urgente\"",
+    "summary": "O Comitê Gestor da Internet no Brasil (CGI.Br) defende a regulamentação \"geral e robusta\" das plataformas de redes sociais como forma de garantir a proteção dos direitos dos cidadãos e promover ambiente digital seguro e confiável, além de favorecer a liberdade de expressão e o a…",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/comite-gestor-da-internet-no-brasil-regular-redes-sociais-e-urgente",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-04T16:40:00Z",
+    "collectedAt": "2026-12-04T17:27:27Z"
+  },
+  {
+    "id": "126403014966469f",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Lei flexibiliza férias escolares durante a Copa do Mundo Feminina de Futebol",
+    "summary": "Evento será realizado no Brasil de 24 de junho a 25 de julho do ano que vem",
+    "url": "https://www.camara.leg.br/noticias/1326022-lei-flexibiliza-ferias-escolares-durante-a-copa-do-mundo-feminina-de-futebol",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-04T16:36:00Z",
+    "collectedAt": "2026-12-04T17:27:28Z"
+  },
+  {
+    "id": "56339f436c98f253",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova reserva de vagas para pessoas com deficiência em instituições federais de ensino",
+    "summary": "O projeto continua sendo analisado na Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/noticias/1325691-comissao-aprova-reserva-de-vagas-para-pessoas-com-deficiencia-em-instituicoes-federais-de-ensino",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-04T16:26:00Z",
+    "collectedAt": "2026-12-04T17:27:28Z"
+  },
+  {
+    "id": "7ac06e7b8e08f392",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova uso de inteligência artificial na agricultura familiar para aumentar produtividade",
+    "summary": "Projeto de lei segue em análise na Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/noticias/1325977-comissao-aprova-uso-de-inteligencia-artificial-na-agricultura-familiar-para-aumentar-produtividade",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-04T16:25:00Z",
+    "collectedAt": "2026-12-04T17:27:28Z"
+  },
+  {
+    "id": "669330f0ea35e697",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova regulamentação da profissão de biotecnologista",
+    "summary": "A proposta poderá seguir para a análise do Senado, a menos que seja apresentado recurso para votação pelo Plenário da Câmara",
+    "url": "https://www.camara.leg.br/noticias/1325805-comissao-aprova-regulamentacao-da-profissao-de-biotecnologista",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-04T16:25:00Z",
+    "collectedAt": "2026-12-04T17:27:28Z"
+  },
+  {
+    "id": "a8bf503c1a7a1b3a",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Câmara aprova inclusão da primeira infância como prioridade na Constituição",
+    "summary": "Texto ainda será analisado pelo Senado",
+    "url": "https://www.camara.leg.br/noticias/1326129-camara-aprova-inclusao-da-primeira-infancia-como-prioridade-na-constituicao",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-04T16:14:00Z",
+    "collectedAt": "2026-12-04T17:27:28Z"
+  },
+  {
+    "id": "ced9338eefe11fd1",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova porte de arma para fiscais agropecuários e estende medida a outras carreiras",
+    "summary": "O projeto segue em análise na Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/noticias/1325959-comissao-aprova-porte-de-arma-para-fiscais-agropecuarios-e-estende-medida-a-outras-carreiras",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-04T16:11:00Z",
+    "collectedAt": "2026-12-04T17:27:28Z"
+  },
+  {
+    "id": "a72392cfeb922724",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Governo e setor privado propõem medidas para garantir abastecimento de diesel no Brasil",
+    "summary": "Tema foi discutido em audiência pública na Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/noticias/1325840-governo-e-setor-privado-propoem-medidas-para-garantir-abastecimento-de-diesel-no-brasil",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-04T14:55:00Z",
+    "collectedAt": "2026-12-04T17:27:28Z"
+  },
+  {
+    "id": "57bb678f82f59e87",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Câmara inicia sessão de votações desta sexta-feira; acompanhe",
+    "summary": "",
+    "url": "https://www.camara.leg.br/noticias/1326046-camara-inicia-sessao-de-votacoes-desta-sexta-feira-acompanhe",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-04T14:38:00Z",
+    "collectedAt": "2026-12-04T17:27:28Z"
+  },
+  {
+    "id": "07ad3e0ce77256d4",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Entidades veem risco à democracia em julgamento da Lei da Dosimetria",
+    "summary": "O Pacto Pela Democracia - coalizão que reúne dezenas de organizações da sociedade civil – vê risco ao processo democrático do Brasil em função do julgamento da Lei da Dosimetria pelo Supremo Tribunal Federal (STF). A coalizão de entidades pediu que a Corte mantenha a responsabil…",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/entidades-veem-risco-democracia-em-julgamento-da-lei-da-dosimetria",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-04T14:20:00Z",
+    "collectedAt": "2026-12-04T17:27:27Z"
+  },
+  {
+    "id": "048d33a2f6d0b547",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "IBGE: pobreza atinge menor valor da série histórica",
+    "summary": "O percentual de pessoas consideradas pobres no Brasil caiu para 24,8% em 2025, o menor índice da série histórica, iniciada em 2012. No ano passado, havia 52,8 milhões de pobres no Brasil, 3,4 milhões a menos do que em 2024. Os dados fazem parte da pesquisa Síntese de Indicadores…",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-pobreza-atinge-menor-valor-da-serie-historica",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-04T13:47:00Z",
+    "collectedAt": "2026-12-04T17:27:27Z"
+  },
+  {
+    "id": "6e0ab59a4fac33b3",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Estudo mostra avanços da influência do crime organizado na Amazônia",
+    "summary": "O crime organizado vem ampliando sua influência sobre territórios, economias locais e relações sociais na Amazônia Legal. A avaliação consta da quinta edição do Cartografias da Violência na Amazônia 2026, divulgada pelo Fórum Brasileiro de Segurança Pública (FBSP). O documento o…",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/estudo-mostra-avancos-da-influencia-do-crime-organizado-na-amazonia",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-04T13:11:00Z",
+    "collectedAt": "2026-12-04T17:27:27Z"
+  },
+  {
+    "id": "796cb118909e917c",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Nível de ocupação de idosos cresce e é o mais alto da série histórica",
+    "summary": "Em 2025, o nível de ocupação das pessoas idosas aumentou para 24,8%, o mais alto da série histórica, iniciada em 2012. A taxa de desocupação dos idosos tem recuado desde 2021, quando atingiu o pico de 5,5%, chegando, em 2025, a 2,4%. O menor percentual foi observado em 2013, 1,7…",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nivel-de-ocupacao-de-idosos-cresce-e-o-mais-alto-da-serie-historica",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-04T13:05:00Z",
+    "collectedAt": "2026-12-04T17:27:27Z"
+  },
+  {
+    "id": "16c7a8ab7ddff422",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Em dez anos, população do país se tornou mais feminina, urbana e idosa",
+    "summary": "Nos últimos dez anos, de 2015 a 2025, a sociedade brasileira e tornou mais feminina, mais urbana, mais identificada com a raça preta e mais envelhecida. As constatações estão na Síntese de Indicadores Sociais 2026 , divulgada nesta sexta-feira (4) pelo Instituto Brasileiro de Ge…",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/em-dez-anos-brasil-se-tornou-mais-feminino-urbano-e-envelhecido",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-04T13:01:00Z",
+    "collectedAt": "2026-12-04T17:27:27Z"
+  },
+  {
+    "id": "cef474919b684065",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "SP: MP faz operações contra lavagem de dinheiro e empresas de fachada",
+    "summary": "O Ministério Público de São Paulo, por meio do Grupo de Atuação Especial de Combate ao Crime organizado (Gaeco), faz nesta sexta-feira (4) as operações Fiat Lux e Registro Fechado. O objetivo é o combate a organizações criminosas que praticam esquemas de lavagem de dinheiro. As…",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sp-mp-faz-operacoes-contra-lavagem-de-dinheiro-e-empresas-de-fachada",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-04T12:41:00Z",
+    "collectedAt": "2026-12-04T17:27:27Z"
+  },
+  {
+    "id": "6672a76f17a72020",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Em meio a queimadas, Saúde entrega fábrica de oxigênio em Manaus",
+    "summary": "O Ministério da Saúde entregou nesta quinta-feira (3), em Manaus, a fábrica de oxigênio medicinal Gases da Amazônia, que amplia em 80% a oferta do insumo em relação à demanda média atual do estado. Dados do ministério indicam que, atualmente, o Amazonas consome cerca de 20 mil m…",
+    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/em-meio-queimadas-saude-entrega-fabrica-de-oxigenio-em-manaus",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-04T12:16:00Z",
+    "collectedAt": "2026-12-04T17:27:27Z"
+  },
+  {
+    "id": "1083577382880c1f",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
+    "summary": "Cases of acute watery diarrhoea and suspected cholera have surged by more than 60 per cent in three weeks in Somalia, the World Health Organization (WHO) warned on Friday.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168932",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-04T12:00:00Z",
+    "collectedAt": "2026-12-04T17:27:28Z"
+  },
+  {
+    "id": "81617337ca6c3a22",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "Libyan rights defender and four other ‘extraordinary individuals’ receive Nansen Refugee Award",
+    "summary": "A Libyan human rights defender who has spent more than a decade advocating for refugees and asylum seekers and a doctor providing lifesaving care on the Thailand-Myanmar border are among the winners of the 2026 UN refugee agency Nansen Refugee Award, announced on Friday in Genev…",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168931",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-04T12:00:00Z",
+    "collectedAt": "2026-12-04T17:27:28Z"
+  },
+  {
+    "id": "ca515f39fa0205db",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
+    "summary": "In a camp for displaced Palestinians just west of war-ravaged Gaza City, Nour Khalifa holds her baby, born just a day earlier, surrounded by rainwater that has flooded her tent where she and her children are staying.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168930",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-04T12:00:00Z",
+    "collectedAt": "2026-12-04T17:27:28Z"
+  },
+  {
+    "id": "715e1e73167e6a51",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Câmara pode votar proposta que inclui primeira infância como prioridade na Constituição",
+    "summary": "",
+    "url": "https://www.camara.leg.br/noticias/1325933-camara-pode-votar-proposta-que-inclui-primeira-infancia-como-prioridade-na-constituicao",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-04T11:55:00Z",
+    "collectedAt": "2026-12-04T17:27:28Z"
+  },
+  {
+    "id": "30f768a3fbb9ce2d",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Frente fria favorece chuvas intensas no Centro-Oeste e Sudeste do país",
+    "summary": "Uma frente fria permanece atuando, nesta sexta-feira (4), sobre o Centro-Oeste e Sudeste do país, favorecendo grandes acumulados de chuva especialmente no litoral paulista, sudeste de Minas Gerais e no Rio de Janeiro, informa o Instituto Nacional de Meteorologia (Inmet). Nas Reg…",
+    "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/frente-fria-favorece-chuvas-intensas-no-centro-oeste-e-sudeste-do-pais",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-04T11:53:00Z",
+    "collectedAt": "2026-12-04T17:27:27Z"
+  },
+  {
+    "id": "b781043689707a2e",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "TV Brasil transmite Ferroviária x São Paulo pela Copinha F Petrobras",
+    "summary": "A TV Brasil transmite ao vivo, nesta sexta-feira (4), o duelo entre Ferroviária e São Paulo, válido pelas quartas de final da Copa São Paulo de Futebol Júnior Feminino, a Copinha F Petrobras. A disputa será no Estádio Dr. Oswaldo Teixeira Duarte (Canindé), em São Paulo, e a exib…",
+    "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/tv-brasil-transmite-ferroviaria-x-sao-paulo-pela-copinha-f-petrobras",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-04T11:23:00Z",
+    "collectedAt": "2026-12-04T17:27:27Z"
+  },
+  {
+    "id": "debf0a96cb4d452e",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão debate atendimento educacional a crianças e adolescentes com altas habilidades; participe",
+    "summary": "O debate busca discutir medidas para garantir a identificação e o acompanhamento desses estudantes na rede de ensino",
+    "url": "https://www.camara.leg.br/noticias/1325697-comissao-debate-atendimento-educacional-a-criancas-e-adolescentes-com-altas-habilidades-participe",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-04T11:07:00Z",
+    "collectedAt": "2026-12-04T17:27:28Z"
+  },
+  {
     "id": "e56969ba4deff6cc",
     "sourceId": "agencia-brasil",
     "outlet": "Agência Brasil",
@@ -84,6 +406,20 @@
     "collectedAt": "2026-12-04T08:38:46Z"
   },
   {
+    "id": "cddd6670a477df19",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Motta comemora aprovação do projeto de lei dos mercados digitais",
+    "summary": "Presidente afirma que regras claras são necessárias diante das mudanças no setor",
+    "url": "https://www.camara.leg.br/noticias/1325930-motta-comemora-aprovacao-do-projeto-de-lei-dos-mercados-digitais",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-03T23:15:00Z",
+    "collectedAt": "2026-12-04T17:27:28Z"
+  },
+  {
     "id": "7cabf6e6975ea574",
     "sourceId": "agencia-brasil",
     "outlet": "Agência Brasil",
@@ -138,6 +474,132 @@
     ],
     "publishedAt": "2026-12-03T22:35:00Z",
     "collectedAt": "2026-12-04T08:38:46Z"
+  },
+  {
+    "id": "92c973fe676a52d9",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Projeto que regula big techs divide deputados em temas como concorrência e censura",
+    "summary": "Proposta elaborada pelo governo foi aprovada pela Câmara com alterações e seguirá para votação no Senado",
+    "url": "https://www.camara.leg.br/noticias/1325880-projeto-que-regula-big-techs-divide-deputados-em-temas-como-concorrencia-e-censura",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-03T21:49:00Z",
+    "collectedAt": "2026-12-04T17:27:28Z"
+  },
+  {
+    "id": "d4c5909a4241c8e0",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Câmara aprova projeto que torna feriado escolar o Dia do Professor comemorado em 15 de outubro",
+    "summary": "Proposta será enviada para votação no Senado",
+    "url": "https://www.camara.leg.br/noticias/1325853-camara-aprova-projeto-que-torna-feriado-escolar-o-dia-do-professor-comemorado-em-15-de-outubro",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-03T21:27:00Z",
+    "collectedAt": "2026-12-04T17:27:28Z"
+  },
+  {
+    "id": "b488b752cb189ed5",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Câmara aprova prêmio para jogadoras da seleção feminina de futebol participante da Copa de 1995",
+    "summary": "Cada jogadora receberá R$ 500 mil; projeto de lei segue para sanção presidencial",
+    "url": "https://www.camara.leg.br/noticias/1325801-camara-aprova-premio-para-jogadoras-da-selecao-feminina-de-futebol-participante-da-copa-de-1995",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-03T21:19:00Z",
+    "collectedAt": "2026-12-04T17:27:28Z"
+  },
+  {
+    "id": "be6dcc1045a5afd3",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Câmara aprova projeto que regulamenta concorrência de mercados digitais",
+    "summary": "Texto seguirá para o Senado",
+    "url": "https://www.camara.leg.br/noticias/1325823-camara-aprova-projeto-que-regulamenta-concorrencia-de-mercados-digitais",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-03T20:44:00Z",
+    "collectedAt": "2026-12-04T17:27:28Z"
+  },
+  {
+    "id": "d3d19e80ad9c0fb3",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Câmara aprova projeto que permite a circulação de tratores em acostamento de rodovias",
+    "summary": "Proposta será enviada ao Senado",
+    "url": "https://www.camara.leg.br/noticias/1325734-camara-aprova-projeto-que-permite-a-circulacao-de-tratores-em-acostamento-de-rodovias",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-03T20:37:00Z",
+    "collectedAt": "2026-12-04T17:27:28Z"
+  },
+  {
+    "id": "cf9ab5f1366489e0",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova projeto que permite comprovar trabalho rural anterior ao documento mais antigo",
+    "summary": "O projeto continua em análise na Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/noticias/1325750-comissao-aprova-projeto-que-permite-comprovar-trabalho-rural-anterior-ao-documento-mais-antigo",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-03T20:30:00Z",
+    "collectedAt": "2026-12-04T17:27:28Z"
+  },
+  {
+    "id": "73e47f6f8d5b03a2",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Aprovado texto-base do projeto que regulamenta concorrência de mercados digitais; acompanhe",
+    "summary": "",
+    "url": "https://www.camara.leg.br/noticias/1325785-aprovado-texto-base-do-projeto-que-regulamenta-concorrencia-de-mercados-digitais-acompanhe",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-03T20:15:00Z",
+    "collectedAt": "2026-12-04T17:27:28Z"
+  },
+  {
+    "id": "fc06b1b0e7fa6bd8",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova carteira nacional docente para outros trabalhadores da educação",
+    "summary": "A proposta segue em análise na Câmara",
+    "url": "https://www.camara.leg.br/noticias/1325694-comissao-aprova-carteira-nacional-docente-para-outros-trabalhadores-da-educacao",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-03T20:13:00Z",
+    "collectedAt": "2026-12-04T17:27:28Z"
+  },
+  {
+    "id": "b2a5d3ebcbd78f0f",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Parlamentares brasileiros participam de cúpula do Mercosul em Montevidéu",
+    "summary": "Presidentes do Brasil, da Argentina, do Paraguai e do Uruguai também vão participar do encontro",
+    "url": "https://www.camara.leg.br/noticias/1325723-parlamentares-brasileiros-participam-de-cupula-do-mercosul-em-montevideu",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-03T20:11:00Z",
+    "collectedAt": "2026-12-04T17:27:28Z"
   },
   {
     "id": "db61a121534dd5f5",
@@ -207,7 +669,7 @@
       "world"
     ],
     "publishedAt": "2026-12-03T12:00:00Z",
-    "collectedAt": "2026-12-04T08:38:48Z"
+    "collectedAt": "2026-12-04T17:27:28Z"
   },
   {
     "id": "8669971fda86d91c",
@@ -221,7 +683,7 @@
       "world"
     ],
     "publishedAt": "2026-12-03T12:00:00Z",
-    "collectedAt": "2026-12-04T08:38:48Z"
+    "collectedAt": "2026-12-04T17:27:28Z"
   },
   {
     "id": "c407694386756bfe",
@@ -235,7 +697,7 @@
       "world"
     ],
     "publishedAt": "2026-12-03T12:00:00Z",
-    "collectedAt": "2026-12-04T08:38:48Z"
+    "collectedAt": "2026-12-04T17:27:28Z"
   },
   {
     "id": "da009c8d7696511a",
@@ -249,7 +711,7 @@
       "world"
     ],
     "publishedAt": "2026-12-03T12:00:00Z",
-    "collectedAt": "2026-12-04T08:38:48Z"
+    "collectedAt": "2026-12-04T17:27:28Z"
   },
   {
     "id": "6d2f0e37165d46e2",
@@ -263,7 +725,7 @@
       "world"
     ],
     "publishedAt": "2026-12-03T12:00:00Z",
-    "collectedAt": "2026-12-04T08:38:48Z"
+    "collectedAt": "2026-12-04T17:27:28Z"
   },
   {
     "id": "2f6539e997ca758d",
@@ -277,7 +739,7 @@
       "world"
     ],
     "publishedAt": "2026-12-03T12:00:00Z",
-    "collectedAt": "2026-12-04T08:38:48Z"
+    "collectedAt": "2026-12-04T17:27:28Z"
   },
   {
     "id": "d097df5a3a36a239",
@@ -655,7 +1117,7 @@
       "world"
     ],
     "publishedAt": "2026-12-02T12:00:00Z",
-    "collectedAt": "2026-12-04T08:38:48Z"
+    "collectedAt": "2026-12-04T17:27:28Z"
   },
   {
     "id": "357d50f73c26350b",
@@ -669,7 +1131,7 @@
       "world"
     ],
     "publishedAt": "2026-12-02T12:00:00Z",
-    "collectedAt": "2026-12-04T08:38:48Z"
+    "collectedAt": "2026-12-04T17:27:28Z"
   },
   {
     "id": "0805cc0f816ae4c1",
@@ -683,7 +1145,7 @@
       "world"
     ],
     "publishedAt": "2026-12-02T12:00:00Z",
-    "collectedAt": "2026-12-04T08:38:48Z"
+    "collectedAt": "2026-12-04T17:27:28Z"
   },
   {
     "id": "7713871f94b3d17d",
@@ -697,7 +1159,7 @@
       "world"
     ],
     "publishedAt": "2026-12-02T12:00:00Z",
-    "collectedAt": "2026-12-04T08:38:48Z"
+    "collectedAt": "2026-12-04T17:27:28Z"
   },
   {
     "id": "12b63197311348b1",
@@ -711,7 +1173,7 @@
       "world"
     ],
     "publishedAt": "2026-12-02T12:00:00Z",
-    "collectedAt": "2026-12-04T08:38:48Z"
+    "collectedAt": "2026-12-04T17:27:28Z"
   },
   {
     "id": "6d458a32bad92bd1",
@@ -725,7 +1187,7 @@
       "world"
     ],
     "publishedAt": "2026-12-02T12:00:00Z",
-    "collectedAt": "2026-12-04T08:38:48Z"
+    "collectedAt": "2026-12-04T17:27:28Z"
   },
   {
     "id": "1c580524fd1119dc",
@@ -1145,7 +1607,7 @@
       "world"
     ],
     "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-04T08:38:48Z"
+    "collectedAt": "2026-12-04T17:27:28Z"
   },
   {
     "id": "47b0838a51ad4460",
@@ -1159,7 +1621,7 @@
       "world"
     ],
     "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-04T08:38:48Z"
+    "collectedAt": "2026-12-04T17:27:28Z"
   },
   {
     "id": "f9376cb9da232bc4",
@@ -1173,7 +1635,7 @@
       "world"
     ],
     "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-04T08:38:48Z"
+    "collectedAt": "2026-12-04T17:27:28Z"
   },
   {
     "id": "f193049e3b9a95a1",
@@ -1187,7 +1649,7 @@
       "world"
     ],
     "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-04T08:38:48Z"
+    "collectedAt": "2026-12-04T17:27:28Z"
   },
   {
     "id": "f1550c732cec8fe5",
@@ -1201,7 +1663,7 @@
       "world"
     ],
     "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-04T08:38:48Z"
+    "collectedAt": "2026-12-04T17:27:28Z"
   },
   {
     "id": "9121d4275cecf6c5",
@@ -1215,7 +1677,7 @@
       "world"
     ],
     "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-04T08:38:48Z"
+    "collectedAt": "2026-12-04T17:27:28Z"
   },
   {
     "id": "91b78e6c3022670e",
@@ -1817,7 +2279,7 @@
       "world"
     ],
     "publishedAt": "2026-11-30T12:00:00Z",
-    "collectedAt": "2026-12-04T08:38:48Z"
+    "collectedAt": "2026-12-04T17:27:28Z"
   },
   {
     "id": "6d3dc5bffe15cd2c",
@@ -1831,7 +2293,7 @@
       "world"
     ],
     "publishedAt": "2026-11-30T12:00:00Z",
-    "collectedAt": "2026-12-04T08:38:48Z"
+    "collectedAt": "2026-12-04T17:27:28Z"
   },
   {
     "id": "d17ff6b2d0f0c5d3",
@@ -1845,7 +2307,7 @@
       "world"
     ],
     "publishedAt": "2026-11-30T12:00:00Z",
-    "collectedAt": "2026-12-04T08:38:48Z"
+    "collectedAt": "2026-12-04T17:27:28Z"
   },
   {
     "id": "b32300c307efc4b0",
@@ -1859,7 +2321,7 @@
       "world"
     ],
     "publishedAt": "2026-11-30T12:00:00Z",
-    "collectedAt": "2026-12-04T08:38:48Z"
+    "collectedAt": "2026-12-04T17:27:28Z"
   },
   {
     "id": "0359a00ad00616cf",
@@ -1873,7 +2335,7 @@
       "world"
     ],
     "publishedAt": "2026-11-30T12:00:00Z",
-    "collectedAt": "2026-12-04T08:38:48Z"
+    "collectedAt": "2026-12-04T17:27:28Z"
   },
   {
     "id": "770d9f2dc9b2a376",
@@ -1887,7 +2349,7 @@
       "world"
     ],
     "publishedAt": "2026-11-30T12:00:00Z",
-    "collectedAt": "2026-12-04T08:38:48Z"
+    "collectedAt": "2026-12-04T17:27:28Z"
   },
   {
     "id": "5e12f7285d1f9b91",
@@ -1901,7 +2363,7 @@
       "world"
     ],
     "publishedAt": "2026-11-30T12:00:00Z",
-    "collectedAt": "2026-12-04T08:38:48Z"
+    "collectedAt": "2026-12-04T17:27:28Z"
   },
   {
     "id": "d758363865997ad2",
@@ -2209,7 +2671,7 @@
       "world"
     ],
     "publishedAt": "2026-11-29T12:00:00Z",
-    "collectedAt": "2026-12-04T08:38:48Z"
+    "collectedAt": "2026-12-04T17:27:28Z"
   },
   {
     "id": "47c47f1467b865a8",
@@ -2237,7 +2699,7 @@
       "world"
     ],
     "publishedAt": "2026-11-29T12:00:00Z",
-    "collectedAt": "2026-12-04T08:38:48Z"
+    "collectedAt": "2026-12-04T17:27:28Z"
   },
   {
     "id": "a01e6ac748b776a6",
