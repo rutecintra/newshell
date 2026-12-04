@@ -1,0 +1,39 @@
+{
+  "id": "q-f08facc4a22938be",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-03T22:35:00Z",
+  "updatedAt": "2026-12-04T20:56:56Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/brasil-conhece-adversarios-no-mundial-de-volei-masculino-de-2027",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-03T22:35:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Brasil conhece adversários no Mundial de vôlei masculino de 2027",
+      "description": "A seleção brasileira masculina de vôlei conheceu os adversários que enfrentará na fase de grupos da Copa do Mundo de 2027, na Polônia. A Amarelinha enfrentará Cuba, Sérvia e Tunísia, pela chave E, após sorteio realizado nesta quinta-feira (3) no país anfitrião. O Mundial reunirá…",
+      "reviewedAt": "2026-12-04T20:56:56Z"
+    }
+  }
+}
