@@ -1,5 +1,145 @@
 [
   {
+    "id": "e56969ba4deff6cc",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Mega-Sena acumula para R$ 130 milhões; confira os números sorteados",
+    "summary": "Nenhum apostador acertou as seis dezenas do Concurso 3.094 da Mega-Sena, realizado nesta quinta-feira (3). O prêmio acumulou e está estimado em R$ 130 milhões para o próximo sorteio. Os números sorteados foram: 01 - 09 - 17 - 22 - 28 - 53 98 apostas acertaram cinco dezenas e irã…",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-130-milhoes-confira-os-numeros-sorteados",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-04T00:42:00Z",
+    "collectedAt": "2026-12-04T08:38:46Z"
+  },
+  {
+    "id": "67e8dd5ec76b1695",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Professor André Aires, espancado no Rio, deixa a CTI após 18 dias",
+    "summary": "O professor, ator e escritor André Luís Oliveira, conhecido como André Aires, deixou nesta quinta-feira (3), o Centro de Tratamento Intensivo (CTI) do Hospital Miguel Couto, na Gávea, zona sul do Rio e já está na enfermaria. Ele ficou internado em estado grave por 18 dias no CTI…",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/professor-andre-aires-espancado-no-rio-deixa-cti-apos-18-dias",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-04T00:25:00Z",
+    "collectedAt": "2026-12-04T08:38:46Z"
+  },
+  {
+    "id": "4998d85ebf403eed",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "PR: Cimi denuncia violência policial contra indígenas em reintegração",
+    "summary": "O Conselho Indigenista Missionário (Cimi) denunciou nesta quinta-feira (3) que o cumprimento de uma ordem de reintegração de posse contra indígenas do povo Avá Guarani, no interior do Paraná, foi realizada de forma violenta, com relatos de feridos e uso de armas de fogo. A opera…",
+    "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/pr-cimi-denuncia-violencia-policial-contra-indigenas-em-reintegracao",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-04T00:07:00Z",
+    "collectedAt": "2026-12-04T08:38:46Z"
+  },
+  {
+    "id": "2aadc541a435f2b4",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Governo cita desafios, mas vê conquistas para pessoas com deficiência",
+    "summary": "Ex-caminhoneiro e ex-cobrador de ônibus, Benedito Pazinatti, de 58 anos, morador de Campinas (SP), ficou cego depois de ter um descolamento de retina na queda de um toboágua numa piscina em 2010. Desde então, resolveu se tornar ativista da causa das pessoas com deficiência. Part…",
+    "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-cita-desafios-mas-ve-conquistas-para-pessoas-com-deficiencia",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-03T23:59:00Z",
+    "collectedAt": "2026-12-04T08:38:46Z"
+  },
+  {
+    "id": "9ff00bf93f0d4af9",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Encontro da Rede Nacional de Comunicação Pública pauta futuro do setor",
+    "summary": "A Empresa Brasil de Comunicação (EBC) promove, de 9 a 12 de dezembro, em Brasília (DF), o II Encontro da Rede Nacional de Comunicação Pública (RNCP) deste ano. Com o tema “Rumos da Comunicação Pública nos 20 anos da EBC”, a programação vai reunir representantes das emissoras par…",
+    "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/encontro-da-rede-nacional-de-comunicacao-publica-pauta-futuro-do-setor",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-03T23:23:00Z",
+    "collectedAt": "2026-12-04T08:38:46Z"
+  },
+  {
+    "id": "20b09d342ed3d003",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Incêndio de grandes proporções destrói supermercado em Belo Horizonte",
+    "summary": "Um incêndio de grandes proporções tomou conta de um supermercado em Belo Horizonte na tarde desta quinta-feira (3). Segundo o Corpo de Bombeiros, o fogo começou por volta das 13h07 em uma academia que funcionava no mesmo prédio, localizado no bairro Santa Efigênia, e se espalhou…",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-de-grandes-proporcoes-destroi-supermercado-em-belo-horizonte",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-03T23:21:00Z",
+    "collectedAt": "2026-12-04T08:38:46Z"
+  },
+  {
+    "id": "7cabf6e6975ea574",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Dólar dispara 1,77% e fecha a R$ 5,68 em dia de tensão fiscal",
+    "summary": "O mercado financeiro brasileiro teve um dia de forte pressão nesta quinta-feira (3), com disparada do dólar, queda da bolsa e recuo dos preços internacionais do petróleo. A moeda norte-americana avançou quase 2% e fechou próxima de R$ 5,69. Notícias relacionadas: Governo anuncia…",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-dispara-177-e-fecha-r-568-em-dia-de-tensao-fiscal",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-03T22:56:00Z",
+    "collectedAt": "2026-12-04T08:38:46Z"
+  },
+  {
+    "id": "f6937740dd419e2a",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Governo anuncia auxílio ao setor aéreo com crédito de R$ 3 bilhões",
+    "summary": "O governo federal anunciou nesta quinta-feira (3) medidas econômicas de ajuda ao setor aéreo. O objetivo é reduzir o impacto do preço do querosene de aviação no custo dos voos e, consequentemente, contribuir para a redução no preço das passagens. São três medidas de auxílio ao s…",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-anuncia-auxilio-ao-setor-aereo-com-credito-de-r-3-bilhoes",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-03T22:46:00Z",
+    "collectedAt": "2026-12-04T08:38:46Z"
+  },
+  {
+    "id": "b916aa839ac2f706",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Políticas ampliam participação feminina e transformam instituições",
+    "summary": "A reserva de crédito rural para mulheres, a ampliação de programas de apoio à produção familiar e a criação de redes de suporte à maternidade são exemplos de iniciativas que mostram como políticas públicas com perspectiva de gênero podem reduzir desigualdades. As experiências fo…",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/politicas-ampliam-participacao-feminina-e-transformam-instituicoes",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-03T22:40:00Z",
+    "collectedAt": "2026-12-04T08:38:46Z"
+  },
+  {
+    "id": "f08facc4a22938be",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Brasil conhece adversários no Mundial de vôlei masculino de 2027",
+    "summary": "A seleção brasileira masculina de vôlei conheceu os adversários que enfrentará na fase de grupos da Copa do Mundo de 2027, na Polônia. A Amarelinha enfrentará Cuba, Sérvia e Tunísia, pela chave E, após sorteio realizado nesta quinta-feira (3) no país anfitrião. O Mundial reunirá…",
+    "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/brasil-conhece-adversarios-no-mundial-de-volei-masculino-de-2027",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-03T22:35:00Z",
+    "collectedAt": "2026-12-04T08:38:46Z"
+  },
+  {
     "id": "db61a121534dd5f5",
     "sourceId": "agencia-brasil",
     "outlet": "Agência Brasil",
@@ -67,7 +207,7 @@
       "world"
     ],
     "publishedAt": "2026-12-03T12:00:00Z",
-    "collectedAt": "2026-12-03T13:52:44Z"
+    "collectedAt": "2026-12-04T08:38:48Z"
   },
   {
     "id": "8669971fda86d91c",
@@ -81,7 +221,63 @@
       "world"
     ],
     "publishedAt": "2026-12-03T12:00:00Z",
-    "collectedAt": "2026-12-03T13:52:44Z"
+    "collectedAt": "2026-12-04T08:38:48Z"
+  },
+  {
+    "id": "c407694386756bfe",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "UN Water Conference: UAE Ambassador says Abu Dhabi will be judged on ‘what we do once we leave’",
+    "summary": "Countries heading to next week’s UN Water Conference in Abu Dhabi must arrive ready to make commitments and leave ready to act on them, according to the top diplomat at the UN of co-host the United Arab Emirates.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168929",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-03T12:00:00Z",
+    "collectedAt": "2026-12-04T08:38:48Z"
+  },
+  {
+    "id": "da009c8d7696511a",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
+    "summary": "A five-year-old boy reportedly drowned in floodwater in Gaza as winter storms worsen living conditions in Gaza, while Palestinian civilians continue to be targeted in the West Bank, with reports of a grandfather being shot dead in front of his family by Israeli soldiers on Satur…",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168928",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-03T12:00:00Z",
+    "collectedAt": "2026-12-04T08:38:48Z"
+  },
+  {
+    "id": "6d2f0e37165d46e2",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "Security Council LIVE: Protecting seafarers caught in the crossfire",
+    "summary": "From the Strait of Hormuz to the Red Sea and the Black Sea, attacks on commercial ships have killed and injured seafarers while disruptions to shipping have left thousands stranded in conflict-affected waters and shaken the trade that carries the world’s food and energy. At a hi…",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168924",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-03T12:00:00Z",
+    "collectedAt": "2026-12-04T08:38:48Z"
+  },
+  {
+    "id": "2f6539e997ca758d",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "UN condemns drone strike on humanitarian guesthouse in Sudan",
+    "summary": "The top United Nations official in Sudan urged warring parties to protect aid workers after a drone hit a humanitarian guesthouse in Nyala on Wednesday night.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168923",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-03T12:00:00Z",
+    "collectedAt": "2026-12-04T08:38:48Z"
   },
   {
     "id": "d097df5a3a36a239",
@@ -459,7 +655,7 @@
       "world"
     ],
     "publishedAt": "2026-12-02T12:00:00Z",
-    "collectedAt": "2026-12-03T13:52:44Z"
+    "collectedAt": "2026-12-04T08:38:48Z"
   },
   {
     "id": "357d50f73c26350b",
@@ -473,7 +669,7 @@
       "world"
     ],
     "publishedAt": "2026-12-02T12:00:00Z",
-    "collectedAt": "2026-12-03T13:52:44Z"
+    "collectedAt": "2026-12-04T08:38:48Z"
   },
   {
     "id": "0805cc0f816ae4c1",
@@ -487,7 +683,7 @@
       "world"
     ],
     "publishedAt": "2026-12-02T12:00:00Z",
-    "collectedAt": "2026-12-03T13:52:44Z"
+    "collectedAt": "2026-12-04T08:38:48Z"
   },
   {
     "id": "7713871f94b3d17d",
@@ -501,7 +697,7 @@
       "world"
     ],
     "publishedAt": "2026-12-02T12:00:00Z",
-    "collectedAt": "2026-12-03T13:52:44Z"
+    "collectedAt": "2026-12-04T08:38:48Z"
   },
   {
     "id": "12b63197311348b1",
@@ -515,7 +711,7 @@
       "world"
     ],
     "publishedAt": "2026-12-02T12:00:00Z",
-    "collectedAt": "2026-12-03T13:52:44Z"
+    "collectedAt": "2026-12-04T08:38:48Z"
   },
   {
     "id": "6d458a32bad92bd1",
@@ -529,7 +725,7 @@
       "world"
     ],
     "publishedAt": "2026-12-02T12:00:00Z",
-    "collectedAt": "2026-12-03T13:52:44Z"
+    "collectedAt": "2026-12-04T08:38:48Z"
   },
   {
     "id": "1c580524fd1119dc",
@@ -949,7 +1145,7 @@
       "world"
     ],
     "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-03T13:52:44Z"
+    "collectedAt": "2026-12-04T08:38:48Z"
   },
   {
     "id": "47b0838a51ad4460",
@@ -963,7 +1159,7 @@
       "world"
     ],
     "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-03T13:52:44Z"
+    "collectedAt": "2026-12-04T08:38:48Z"
   },
   {
     "id": "f9376cb9da232bc4",
@@ -977,7 +1173,7 @@
       "world"
     ],
     "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-03T13:52:44Z"
+    "collectedAt": "2026-12-04T08:38:48Z"
   },
   {
     "id": "f193049e3b9a95a1",
@@ -991,7 +1187,7 @@
       "world"
     ],
     "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-03T13:52:44Z"
+    "collectedAt": "2026-12-04T08:38:48Z"
   },
   {
     "id": "f1550c732cec8fe5",
@@ -1005,7 +1201,7 @@
       "world"
     ],
     "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-03T13:52:44Z"
+    "collectedAt": "2026-12-04T08:38:48Z"
   },
   {
     "id": "9121d4275cecf6c5",
@@ -1019,7 +1215,7 @@
       "world"
     ],
     "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-03T13:52:44Z"
+    "collectedAt": "2026-12-04T08:38:48Z"
   },
   {
     "id": "91b78e6c3022670e",
@@ -1621,7 +1817,7 @@
       "world"
     ],
     "publishedAt": "2026-11-30T12:00:00Z",
-    "collectedAt": "2026-12-03T13:52:44Z"
+    "collectedAt": "2026-12-04T08:38:48Z"
   },
   {
     "id": "6d3dc5bffe15cd2c",
@@ -1635,7 +1831,7 @@
       "world"
     ],
     "publishedAt": "2026-11-30T12:00:00Z",
-    "collectedAt": "2026-12-03T13:52:44Z"
+    "collectedAt": "2026-12-04T08:38:48Z"
   },
   {
     "id": "d17ff6b2d0f0c5d3",
@@ -1649,7 +1845,7 @@
       "world"
     ],
     "publishedAt": "2026-11-30T12:00:00Z",
-    "collectedAt": "2026-12-03T13:52:44Z"
+    "collectedAt": "2026-12-04T08:38:48Z"
   },
   {
     "id": "b32300c307efc4b0",
@@ -1663,7 +1859,7 @@
       "world"
     ],
     "publishedAt": "2026-11-30T12:00:00Z",
-    "collectedAt": "2026-12-03T13:52:44Z"
+    "collectedAt": "2026-12-04T08:38:48Z"
   },
   {
     "id": "0359a00ad00616cf",
@@ -1677,7 +1873,7 @@
       "world"
     ],
     "publishedAt": "2026-11-30T12:00:00Z",
-    "collectedAt": "2026-12-03T13:52:44Z"
+    "collectedAt": "2026-12-04T08:38:48Z"
   },
   {
     "id": "770d9f2dc9b2a376",
@@ -1691,7 +1887,7 @@
       "world"
     ],
     "publishedAt": "2026-11-30T12:00:00Z",
-    "collectedAt": "2026-12-03T13:52:44Z"
+    "collectedAt": "2026-12-04T08:38:48Z"
   },
   {
     "id": "5e12f7285d1f9b91",
@@ -1705,7 +1901,7 @@
       "world"
     ],
     "publishedAt": "2026-11-30T12:00:00Z",
-    "collectedAt": "2026-12-03T13:52:44Z"
+    "collectedAt": "2026-12-04T08:38:48Z"
   },
   {
     "id": "d758363865997ad2",
@@ -2013,7 +2209,7 @@
       "world"
     ],
     "publishedAt": "2026-11-29T12:00:00Z",
-    "collectedAt": "2026-12-03T13:52:44Z"
+    "collectedAt": "2026-12-04T08:38:48Z"
   },
   {
     "id": "47c47f1467b865a8",
@@ -2027,7 +2223,7 @@
       "world"
     ],
     "publishedAt": "2026-11-29T12:00:00Z",
-    "collectedAt": "2026-12-03T13:52:44Z"
+    "collectedAt": "2026-12-04T08:38:48Z"
   },
   {
     "id": "87315d45074a1aa2",
@@ -2041,7 +2237,7 @@
       "world"
     ],
     "publishedAt": "2026-11-29T12:00:00Z",
-    "collectedAt": "2026-12-03T13:52:44Z"
+    "collectedAt": "2026-12-04T08:38:48Z"
   },
   {
     "id": "a01e6ac748b776a6",
@@ -2237,7 +2433,7 @@
       "world"
     ],
     "publishedAt": "2026-11-28T12:00:00Z",
-    "collectedAt": "2026-12-03T13:52:44Z"
+    "collectedAt": "2026-12-04T08:38:48Z"
   },
   {
     "id": "3dfab0c340c011c7",
@@ -2251,7 +2447,7 @@
       "world"
     ],
     "publishedAt": "2026-11-28T12:00:00Z",
-    "collectedAt": "2026-12-03T13:52:44Z"
+    "collectedAt": "2026-12-04T08:38:48Z"
   },
   {
     "id": "b4309b640f35ead0",
