@@ -1,0 +1,39 @@
+{
+  "id": "q-16c7a8ab7ddff422",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-04T13:01:00Z",
+  "updatedAt": "2026-12-04T20:56:56Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/em-dez-anos-brasil-se-tornou-mais-feminino-urbano-e-envelhecido",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-04T13:01:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Em dez anos, população do país se tornou mais feminina, urbana e idosa",
+      "description": "Nos últimos dez anos, de 2015 a 2025, a sociedade brasileira e tornou mais feminina, mais urbana, mais identificada com a raça preta e mais envelhecida. As constatações estão na Síntese de Indicadores Sociais 2026 , divulgada nesta sexta-feira (4) pelo Instituto Brasileiro de Ge…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-04T20:56:56Z"
+    }
+  }
+}
