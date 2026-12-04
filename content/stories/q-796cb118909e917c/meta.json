@@ -1,0 +1,39 @@
+{
+  "id": "q-796cb118909e917c",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-04T13:05:00Z",
+  "updatedAt": "2026-12-04T20:56:56Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nivel-de-ocupacao-de-idosos-cresce-e-o-mais-alto-da-serie-historica",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-04T13:05:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Nível de ocupação de idosos cresce e é o mais alto da série histórica",
+      "description": "Em 2025, o nível de ocupação das pessoas idosas aumentou para 24,8%, o mais alto da série histórica, iniciada em 2012. A taxa de desocupação dos idosos tem recuado desde 2021, quando atingiu o pico de 5,5%, chegando, em 2025, a 2,4%. O menor percentual foi observado em 2013, 1,7…",
+      "reviewedAt": "2026-12-04T20:56:56Z"
+    }
+  }
+}
