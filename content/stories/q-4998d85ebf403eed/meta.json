@@ -1,0 +1,39 @@
+{
+  "id": "q-4998d85ebf403eed",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-04T00:07:00Z",
+  "updatedAt": "2026-12-04T20:56:56Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/pr-cimi-denuncia-violencia-policial-contra-indigenas-em-reintegracao",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-04T00:07:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "PR: Cimi denuncia violência policial contra indígenas em reintegração",
+      "description": "O Conselho Indigenista Missionário (Cimi) denunciou nesta quinta-feira (3) que o cumprimento de uma ordem de reintegração de posse contra indígenas do povo Avá Guarani, no interior do Paraná, foi realizada de forma violenta, com relatos de feridos e uso de armas de fogo. A opera…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-04T20:56:56Z"
+    }
+  }
+}
