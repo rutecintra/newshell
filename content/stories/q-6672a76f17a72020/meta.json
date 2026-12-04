@@ -1,0 +1,39 @@
+{
+  "id": "q-6672a76f17a72020",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-04T12:16:00Z",
+  "updatedAt": "2026-12-04T20:56:56Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/em-meio-queimadas-saude-entrega-fabrica-de-oxigenio-em-manaus",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-04T12:16:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Em meio a queimadas, Saúde entrega fábrica de oxigênio em Manaus",
+      "description": "O Ministério da Saúde entregou nesta quinta-feira (3), em Manaus, a fábrica de oxigênio medicinal Gases da Amazônia, que amplia em 80% a oferta do insumo em relação à demanda média atual do estado. Dados do ministério indicam que, atualmente, o Amazonas consome cerca de 20 mil m…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-04T20:56:56Z"
+    }
+  }
+}
