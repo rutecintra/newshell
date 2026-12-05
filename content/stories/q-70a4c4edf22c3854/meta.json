@@ -1,0 +1,40 @@
+{
+  "id": "q-70a4c4edf22c3854",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics",
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "approved",
+  "publishedAt": "2026-12-05T13:55:00Z",
+  "updatedAt": "2026-12-05T20:38:11Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/familias-de-16-vitimas-da-ditadura-recebem-certidao-corrigida-no-df",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-05T13:55:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Famílias de 16 vítimas da ditadura recebem certidão corrigida no DF",
+      "description": "Após viajar 24 horas de Cáceres (MT) para Brasília (DF), Ricardo Vanini, de 62 anos, estava emocionado nesta sexta (4) ao receber uma certidão de óbito indicando que a tia, a militante Jane Vanini, foi vítima da violência de ditaduras. Ela foi assassinada aos 29 anos, em 1974. J…",
+      "reviewedAt": "2026-12-05T20:38:11Z"
+    }
+  }
+}
