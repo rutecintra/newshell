@@ -1,0 +1,39 @@
+{
+  "id": "q-9eaedb7938621bfa",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-04T22:27:00Z",
+  "updatedAt": "2026-12-05T20:38:11Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-04T22:27:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Rio de Janeiro registra segunda morte por mpox",
+      "description": "A Secretaria Estadual de Saúde do Rio de Janeiro (SES-RJ) confirmou nesta sexta-feira (4) um segundo óbito pelo vírus mpox no estado. É também a segunda morte registrada pela doença no país em 2026. Segundo a secretaria, a segunda vítima era um homem, na faixa etária de 20 a 39…",
+      "reviewedAt": "2026-12-05T20:38:11Z"
+    }
+  }
+}
