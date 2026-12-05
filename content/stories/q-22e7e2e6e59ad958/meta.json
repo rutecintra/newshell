@@ -1,0 +1,39 @@
+{
+  "id": "q-22e7e2e6e59ad958",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-04T23:58:00Z",
+  "updatedAt": "2026-12-05T20:38:11Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vigilante-e-morto-por-pm-apos-ser-rendido-por-homem-armado",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-04T23:58:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Vigilante é morto por PM após ser rendido por homem armado em SP",
+      "description": "Um vigilante de uma empresa na capital paulista foi morto por um policial militar (PM) na última quarta-feira (4), após o trabalhador ter sido rendido por um homem armado. O vigilante pode ter sido confundido com o assaltante pelo PM. Segundo o boletim de ocorrência, a Polícia M…",
+      "reviewedAt": "2026-12-05T20:38:11Z"
+    }
+  }
+}
