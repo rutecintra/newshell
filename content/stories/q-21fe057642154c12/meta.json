@@ -1,0 +1,39 @@
+{
+  "id": "q-21fe057642154c12",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "education"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-05T12:34:00Z",
+  "updatedAt": "2026-12-05T20:38:11Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/parque-nacional-da-tijuca-planta-especies-nativas-no-dia-do-voluntario",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-05T12:34:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Parque Nacional da Tijuca planta espécies nativas no Dia do Voluntário",
+      "description": "O Parque Nacional da Tijuca celebra neste sábado (5), o Dia Internacional do Voluntário com uma marca inédita: mais de 7 mil mudas plantadas de 60 espécies nativas da Mata Atlântica, em 2026, por meio do programa de voluntariado do Instituto, o mais antigo dentre as Unidades de…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-05T20:38:11Z"
+    }
+  }
+}
