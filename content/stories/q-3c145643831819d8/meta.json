@@ -1,0 +1,39 @@
+{
+  "id": "q-3c145643831819d8",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "approved",
+  "publishedAt": "2026-12-05T15:17:00Z",
+  "updatedAt": "2026-12-05T20:38:11Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/seguindo-relator-nunes-marques-vota-favor-da-lei-da-dosimetria",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-05T15:17:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Seguindo relator, Nunes Marques vota a favor da Lei da Dosimetria",
+      "description": "O ministro do Supremo Tribunal Federal (STF) Kassio Nunes Marques votou, neste sábado (5), votou a favor da Lei da Dosimetria. Seguindo o relator, ministro Alexandre de Moraes, Nunes Marques considerou a improcedência das quatro ações diretas de inconstitucionalidade (ADIs 7966,…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-05T20:38:11Z"
+    }
+  }
+}
