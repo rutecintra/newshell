@@ -1,0 +1,39 @@
+{
+  "id": "q-0f2098fea56f57cc",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-05T12:57:00Z",
+  "updatedAt": "2026-12-05T20:38:11Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/berco-da-futura-transoceanica-ilheus-ja-sente-impactos-do-projeto",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-05T12:57:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Berço da futura Transoceânica, Ilhéus já sente impactos do projeto",
+      "description": "Terra do cacau e do chocolate, o município de Ilhéus (BA) deve se tornar também ponto de referência para as rotas de exportação e importação no Brasil. É lá que terá início a Transoceânica, ferrovia que irá atravessar o Brasil até chegar ao porto peruano de Chancay – unindo o At…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-05T20:38:11Z"
+    }
+  }
+}
