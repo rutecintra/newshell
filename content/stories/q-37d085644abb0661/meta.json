@@ -1,0 +1,39 @@
+{
+  "id": "q-37d085644abb0661",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-04T18:45:00Z",
+  "updatedAt": "2026-12-05T20:38:11Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1325861-participantes-de-debate-na-camara-cobram-indicacao-de-mulher-negra-para-o-supremo",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-04T18:45:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Participantes de debate na Câmara cobram indicação de mulher negra para o Supremo",
+      "description": "Segundo dados apresentados na reunião, mulheres ocupam 28% dos cargos eletivos da magistratura e 12% dos postos de chefia. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-05T20:38:11Z"
+    }
+  }
+}
