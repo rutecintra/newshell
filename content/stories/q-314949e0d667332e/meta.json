@@ -1,0 +1,39 @@
+{
+  "id": "q-314949e0d667332e",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-05T15:15:00Z",
+  "updatedAt": "2026-12-05T20:38:11Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/mpsp-estabelece-recomendacoes-ambientais-para-data-centers-ate-janeiro",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-05T15:15:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "MPSP estabelece recomendações ambientais para data centers até janeiro",
+      "description": "O Ministério Público do Estado de São Paulo (MPSP) deve definir, até janeiro, um conjunto de recomendações ambientais para orientar a implantação de data centers no estado. O documento também indicará quais órgãos públicos precisarão assumir uma atuação mais direta na fiscalizaç…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-05T20:38:11Z"
+    }
+  }
+}
