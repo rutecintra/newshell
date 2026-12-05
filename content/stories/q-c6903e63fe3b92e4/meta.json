@@ -1,0 +1,39 @@
+{
+  "id": "q-c6903e63fe3b92e4",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-05T13:24:00Z",
+  "updatedAt": "2026-12-05T20:38:11Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-transmite-ao-vivo-31a-edicao-do-trem-do-samba-neste-sabado",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-05T13:24:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "TV Brasil transmite ao vivo 31ª edição do Trem do Samba neste sábado",
+      "description": "Para celebrar o Dia Nacional do Samba, comemorado em 2 de dezembro, a TV Brasil acompanha ao vivo neste sábado (5), a partir das 18h, as principais atrações do Trem do Samba. O tradicional evento da agenda cultural carioca chega à 31ª edição. Apresentada por Bia Aparecida, a pro…",
+      "reviewedAt": "2026-12-05T20:38:11Z"
+    }
+  }
+}
