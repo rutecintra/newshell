@@ -1,0 +1,40 @@
+{
+  "id": "q-8cc6ac676699f13b",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR",
+    "UY"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-04T21:26:00Z",
+  "updatedAt": "2026-12-05T20:38:11Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-recebe-premio-no-uruguai-e-fala-em-derrotar-extrema-direita",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-04T21:26:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Lula recebe prêmio no Uruguai e fala em derrotar a extrema-direita",
+      "description": "O presidente Luiz Inácio Lula da Silva recebeu, nesta sexta-feira (4), o Prêmio José Pepe Mujica durante sua passagem pelo Uruguai. Lula participou da 69ª Cúpula do Mercosul e, depois, foi à Esplanada do Palácio Municipal, em Montevidéu. Em sua fala ao público presente, Lula fal…",
+      "reviewedAt": "2026-12-05T20:38:11Z"
+    }
+  }
+}
