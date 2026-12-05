@@ -1,0 +1,39 @@
+{
+  "id": "q-02389a74dd9326f5",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "approved",
+  "publishedAt": "2026-12-04T19:06:00Z",
+  "updatedAt": "2026-12-05T20:38:11Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1326120-lei-cria-dia-nacional-da-musica-instrumental-hermeto-pascoal",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-04T19:06:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Lei cria Dia Nacional da Música Instrumental Hermeto Pascoal",
+      "description": "A data será celebrada em 22 de junho, dia do nascimento do compositor e multi-instrumentista alagoano. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-05T20:38:11Z"
+    }
+  }
+}
