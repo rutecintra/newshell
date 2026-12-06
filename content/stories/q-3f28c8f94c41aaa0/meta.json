@@ -1,0 +1,39 @@
+{
+  "id": "q-3f28c8f94c41aaa0",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "in-force",
+  "publishedAt": "2026-12-06T12:41:00Z",
+  "updatedAt": "2026-12-06T20:39:25Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/no-peru-porto-de-chancay-conecta-regiao-com-mercado-asiatico",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-06T12:41:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "No Peru, Porto de Chancay conecta a região com mercado asiático",
+      "description": "O porto de Chancay, no Peru, é um terminal de alta capacidade a cerca de 70 quilômetros ao norte da capital Lima. Começou a ser construído em 2018 por uma empresa chinesa, que detém 60% das ações, e outra peruana, com 40%. As operações comerciais tiveram início em 2025. Saída pa…",
+      "reviewedAt": "2026-12-06T20:39:25Z"
+    }
+  }
+}
