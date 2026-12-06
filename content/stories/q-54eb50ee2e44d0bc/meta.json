@@ -1,0 +1,39 @@
+{
+  "id": "q-54eb50ee2e44d0bc",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "introduced",
+  "publishedAt": "2026-12-05T21:05:00Z",
+  "updatedAt": "2026-12-06T20:39:25Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/santarem-registra-434-casos-de-intoxicacao-por-fumaca-em-2026",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-05T21:05:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Santarém registra 434 casos de intoxicação por fumaça em 2026",
+      "description": "A prefeitura de Santarém (PA) informou neste sábado (5) que a rede municipal de saúde atendeu 42 casos de intoxicação por fumaça (exógena), nas últimas 24 horas, sendo que a maior parte (28), são pessoas de 20 a 59 anos. Em 2026, os casos já somam 434 casos notificados pela secr…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-06T20:39:25Z"
+    }
+  }
+}
