@@ -1,0 +1,39 @@
+{
+  "id": "q-de2b72c5a80f5c4e",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-03T11:19:00Z",
+  "updatedAt": "2026-12-06T20:39:25Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/frente-fria-aumenta-volume-de-chuvas-no-centro-oeste-e-sudeste-do-pais",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-03T11:19:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Frente fria aumenta volume de chuvas no Centro-Oeste e Sudeste do país",
+      "description": "Grandes acumulados de chuva atingem, nesta quinta-feira (3), a região entre o litoral paulista, sudeste de Minas Gerais e o Rio de Janeiro, podendo alcançar o Espírito Santo durante a noite. As chuvas também alcançam o Centro-Oeste do país com menos intensidade. Segundo o Instit…",
+      "reviewedAt": "2026-12-06T20:39:25Z"
+    }
+  }
+}
