@@ -1,5 +1,61 @@
 [
   {
+    "id": "3f28c8f94c41aaa0",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "No Peru, Porto de Chancay conecta a região com mercado asiático",
+    "summary": "O porto de Chancay, no Peru, é um terminal de alta capacidade a cerca de 70 quilômetros ao norte da capital Lima. Começou a ser construído em 2018 por uma empresa chinesa, que detém 60% das ações, e outra peruana, com 40%. As operações comerciais tiveram início em 2025. Saída pa…",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/no-peru-porto-de-chancay-conecta-regiao-com-mercado-asiatico",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-06T12:41:00Z",
+    "collectedAt": "2026-12-06T13:32:02Z"
+  },
+  {
+    "id": "b3fb01b7ed92d362",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Produtores de Rondônia defendem ferrovia para aumentar exportações",
+    "summary": "O estado de Rondônia se destaca pela produção rural, em especial a pecuária. Com aproximadamente 18 milhões de cabeças de gado, é o maior rebanho da região Norte e o quinto maior exportador de carne do país. A possibilidade de a futura ferrovia Transoceânica passar por Rondônia…",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/produtores-de-ro-apostam-que-ferrovia-vai-impulsionar-exportacoes",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-06T12:26:00Z",
+    "collectedAt": "2026-12-06T13:32:02Z"
+  },
+  {
+    "id": "4b044c92cc82e243",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Conheça os caminhos para a política climática, depois da COP31",
+    "summary": "A falta de um acordo climático final na 31ª Conferência das Nações Unidas sobre Mudança do Clima (COP31), terminada em novembro, na Turquia, abalou o multilateralismo já enfraquecido por guerras e ações unilaterais , segundo especialistas ouvidos pela Agência Brasil . Com isso,…",
+    "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/conheca-os-caminhos-para-politica-climatica-depois-da-cop31",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-06T11:56:00Z",
+    "collectedAt": "2026-12-06T13:32:02Z"
+  },
+  {
+    "id": "823601828181d435",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Jair Bolsonaro recebe alta após 16 dias internado em Brasília",
+    "summary": "O ex-presidente Jair Bolsonaro recebeu alta neste sábado (5) do Hospital DF Star, em Brasília, onde estava internado por conta de uma obstrução intestinal e uma pneumonia. De acordo com nota divulgada pelo hospital, ele deverá seguir acompanhamento domiciliar com uma equipe médi…",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/jair-bolsonaro-recebe-alta-apos-16-dias-internado-em-brasilia",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-05T23:54:00Z",
+    "collectedAt": "2026-12-06T13:32:02Z"
+  },
+  {
     "id": "cfd3ae099d12b718",
     "sourceId": "agencia-brasil",
     "outlet": "Agência Brasil",
@@ -11,7 +67,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-05T23:33:00Z",
-    "collectedAt": "2026-12-06T04:01:57Z"
+    "collectedAt": "2026-12-06T13:32:02Z"
   },
   {
     "id": "cf50595c00f485a6",
@@ -25,7 +81,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-05T22:05:00Z",
-    "collectedAt": "2026-12-06T04:01:57Z"
+    "collectedAt": "2026-12-06T13:32:02Z"
   },
   {
     "id": "62f7fc6e788338b8",
@@ -39,7 +95,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-05T21:47:00Z",
-    "collectedAt": "2026-12-06T04:01:57Z"
+    "collectedAt": "2026-12-06T13:32:02Z"
   },
   {
     "id": "e990636ad5f1b93f",
@@ -53,7 +109,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-05T21:19:00Z",
-    "collectedAt": "2026-12-06T04:01:57Z"
+    "collectedAt": "2026-12-06T13:32:02Z"
   },
   {
     "id": "54eb50ee2e44d0bc",
@@ -67,7 +123,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-05T21:05:00Z",
-    "collectedAt": "2026-12-06T04:01:57Z"
+    "collectedAt": "2026-12-06T13:32:02Z"
   },
   {
     "id": "c0343ae31cad2179",
@@ -81,7 +137,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-05T20:00:00Z",
-    "collectedAt": "2026-12-06T04:01:57Z"
+    "collectedAt": "2026-12-06T13:32:02Z"
   },
   {
     "id": "19c747da623fa38a",
@@ -294,6 +350,48 @@
     "collectedAt": "2026-12-05T17:14:35Z"
   },
   {
+    "id": "d7de5ed037a4a39a",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "Indonesia: HIV treatment coverage jumps by nearly 50%",
+    "summary": "Indonesia has increased HIV treatment coverage from 45 per cent at the end of 2023 to 66 per cent in October 2026, according to Ministry of Health data, meaning tens of thousands more people are now accessing lifesaving antiretroviral therapy.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168940",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-05T12:00:00Z",
+    "collectedAt": "2026-12-06T13:32:03Z"
+  },
+  {
+    "id": "41f6a8d9879f7338",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "World News in Brief: Violence returns to DR Congo, Russian attacks in Ukraine, Soil Day chocolate alert",
+    "summary": "Escalating violence returned to eastern Democratic Republic of Congo (DRC) a year after a wave of fighting caused citizens to flee to Burundi, the UN Children’s Fund (UNICEF) warned, calling for a renewed surge in international support.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168938",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-05T12:00:00Z",
+    "collectedAt": "2026-12-06T13:32:03Z"
+  },
+  {
+    "id": "301789a827d8b334",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "‘Paralysed’ Security Council stalls UN chief election",
+    "summary": "Deep divisions among the world’s powerful nations are the main reason behind the Security Council’s current failure to elect a new Secretary-General, UN chief António Guterres said on Saturday in Qatar ahead of ending his term on 31 December.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168937",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-05T12:00:00Z",
+    "collectedAt": "2026-12-06T13:32:03Z"
+  },
+  {
     "id": "e0265774ba4bdebb",
     "sourceId": "agencia-brasil",
     "outlet": "Agência Brasil",
@@ -445,7 +543,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T21:46:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "cff7c4541fa5518b",
@@ -459,7 +557,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T21:38:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "8cc6ac676699f13b",
@@ -487,7 +585,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T21:22:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "d3ae93c5462ac612",
@@ -529,7 +627,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T20:33:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "ba28685d670ddf77",
@@ -557,7 +655,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T20:21:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "a5dbec02e9b310df",
@@ -571,7 +669,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T19:38:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "4091fd8e2fac3437",
@@ -585,7 +683,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T19:32:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "02389a74dd9326f5",
@@ -599,7 +697,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T19:06:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "37d085644abb0661",
@@ -613,7 +711,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T18:45:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "1d14092925728fdd",
@@ -627,7 +725,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T18:24:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "b9db7979bb86b81a",
@@ -655,7 +753,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T16:36:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "56339f436c98f253",
@@ -669,7 +767,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T16:26:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "7ac06e7b8e08f392",
@@ -683,7 +781,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T16:25:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "669330f0ea35e697",
@@ -697,7 +795,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T16:25:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "a8bf503c1a7a1b3a",
@@ -711,7 +809,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T16:14:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "ced9338eefe11fd1",
@@ -725,7 +823,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T16:11:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "a72392cfeb922724",
@@ -739,7 +837,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T14:55:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "57bb678f82f59e87",
@@ -753,7 +851,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T14:38:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "07ad3e0ce77256d4",
@@ -865,7 +963,7 @@
       "world"
     ],
     "publishedAt": "2026-12-04T12:00:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "81617337ca6c3a22",
@@ -879,7 +977,7 @@
       "world"
     ],
     "publishedAt": "2026-12-04T12:00:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "ca515f39fa0205db",
@@ -893,7 +991,7 @@
       "world"
     ],
     "publishedAt": "2026-12-04T12:00:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "d5b46fb6c7b531a7",
@@ -907,7 +1005,7 @@
       "world"
     ],
     "publishedAt": "2026-12-04T12:00:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "7c3c5ede1684bc66",
@@ -921,7 +1019,7 @@
       "world"
     ],
     "publishedAt": "2026-12-04T12:00:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "715e1e73167e6a51",
@@ -935,7 +1033,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T11:55:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "30f768a3fbb9ce2d",
@@ -977,7 +1075,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T11:07:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "e56969ba4deff6cc",
@@ -1327,7 +1425,7 @@
       "world"
     ],
     "publishedAt": "2026-12-03T12:00:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "8669971fda86d91c",
@@ -1341,7 +1439,7 @@
       "world"
     ],
     "publishedAt": "2026-12-03T12:00:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "c407694386756bfe",
@@ -1355,7 +1453,7 @@
       "world"
     ],
     "publishedAt": "2026-12-03T12:00:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "da009c8d7696511a",
@@ -1369,7 +1467,7 @@
       "world"
     ],
     "publishedAt": "2026-12-03T12:00:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "6d2f0e37165d46e2",
@@ -1383,7 +1481,7 @@
       "world"
     ],
     "publishedAt": "2026-12-03T12:00:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "2f6539e997ca758d",
@@ -1397,7 +1495,7 @@
       "world"
     ],
     "publishedAt": "2026-12-03T12:00:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "d097df5a3a36a239",
@@ -1775,7 +1873,7 @@
       "world"
     ],
     "publishedAt": "2026-12-02T12:00:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "357d50f73c26350b",
@@ -1789,7 +1887,7 @@
       "world"
     ],
     "publishedAt": "2026-12-02T12:00:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "0805cc0f816ae4c1",
@@ -1803,7 +1901,7 @@
       "world"
     ],
     "publishedAt": "2026-12-02T12:00:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "7713871f94b3d17d",
@@ -1817,7 +1915,7 @@
       "world"
     ],
     "publishedAt": "2026-12-02T12:00:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "12b63197311348b1",
@@ -1831,7 +1929,7 @@
       "world"
     ],
     "publishedAt": "2026-12-02T12:00:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "6d458a32bad92bd1",
@@ -1845,7 +1943,7 @@
       "world"
     ],
     "publishedAt": "2026-12-02T12:00:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "1c580524fd1119dc",
@@ -2265,7 +2363,7 @@
       "world"
     ],
     "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "47b0838a51ad4460",
@@ -2279,7 +2377,7 @@
       "world"
     ],
     "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "f9376cb9da232bc4",
@@ -2293,7 +2391,7 @@
       "world"
     ],
     "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "f193049e3b9a95a1",
@@ -2307,7 +2405,7 @@
       "world"
     ],
     "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "f1550c732cec8fe5",
@@ -2321,7 +2419,7 @@
       "world"
     ],
     "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "9121d4275cecf6c5",
@@ -2335,7 +2433,7 @@
       "world"
     ],
     "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "91b78e6c3022670e",
@@ -2937,7 +3035,7 @@
       "world"
     ],
     "publishedAt": "2026-11-30T12:00:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "6d3dc5bffe15cd2c",
@@ -2951,7 +3049,7 @@
       "world"
     ],
     "publishedAt": "2026-11-30T12:00:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "d17ff6b2d0f0c5d3",
@@ -2965,7 +3063,7 @@
       "world"
     ],
     "publishedAt": "2026-11-30T12:00:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "b32300c307efc4b0",
@@ -2979,7 +3077,7 @@
       "world"
     ],
     "publishedAt": "2026-11-30T12:00:00Z",
-    "collectedAt": "2026-12-06T04:01:59Z"
+    "collectedAt": "2026-12-06T13:32:03Z"
   },
   {
     "id": "0359a00ad00616cf",
