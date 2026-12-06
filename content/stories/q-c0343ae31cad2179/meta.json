@@ -1,0 +1,42 @@
+{
+  "id": "q-c0343ae31cad2179",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [
+    "women",
+    "racial-equality"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-05T20:00:00Z",
+  "updatedAt": "2026-12-06T20:39:25Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/arte-de-mundano-reivindica-regularizacao-da-profissao-de-brigadista",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-05T20:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Arte de Mundano reivindica regularização da profissão de brigadista",
+      "description": "O novo mural do artista e ativista Mundano, inaugurado na sede do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama), em Brasília, retrata a imagem de três brigadistas pintados com pigmentos das cinzas dos incêndios na Amazônia, para reivindicar a r…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-06T20:39:25Z"
+    }
+  }
+}
