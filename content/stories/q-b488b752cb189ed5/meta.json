@@ -1,0 +1,41 @@
+{
+  "id": "q-b488b752cb189ed5",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [
+    "women"
+  ],
+  "stage": "approved",
+  "publishedAt": "2026-12-03T21:19:00Z",
+  "updatedAt": "2026-12-06T20:39:25Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1325801-camara-aprova-premio-para-jogadoras-da-selecao-feminina-de-futebol-participante-da-copa-de-1995",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-03T21:19:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Câmara aprova prêmio para jogadoras da seleção feminina de futebol participante da Copa de 1995",
+      "description": "Cada jogadora receberá R$ 500 mil; projeto de lei segue para sanção presidencial. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-06T20:39:25Z"
+    }
+  }
+}
