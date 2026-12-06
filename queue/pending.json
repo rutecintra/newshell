@@ -1,5 +1,33 @@
 [
   {
+    "id": "cfd3ae099d12b718",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Com Robert Scheidt, Brasil vai às quartas do Mundial de Vela no RJ",
+    "summary": "Liderada pelo bicampeão olímpico Robert Scheidt, a seleção brasileira avançou às quartas de final da Copa do Mundo de Vela (SSL Gold Cup, em inglês),disputada na Baía de Guanabara, no Rio de Janeiro. Na regata deste sábado (5), o time canarinho chegou em terceiro lugar, resultad…",
+    "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/com-robert-scheidt-brasil-vai-quartas-do-mundial-de-vela-no-rj",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-05T23:33:00Z",
+    "collectedAt": "2026-12-06T04:01:57Z"
+  },
+  {
+    "id": "cf50595c00f485a6",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Lula retira lesão no braço e passa por cirurgia nas pálpebras em SP",
+    "summary": "O presidente Luiz Inácio Lula da Silva passou por dois procedimentos médicos neste sábado (5), em São Paulo: a retirada de uma lesão basocelular no braço direito e uma blefaroplastia bilateral inferior (cirurgia plástica nas pálpebras inferiores). De acordo com boletim médico di…",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-retira-lesao-no-braco-e-passa-por-cirurgia-nas-palpebras-em-sp",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-05T22:05:00Z",
+    "collectedAt": "2026-12-06T04:01:57Z"
+  },
+  {
     "id": "62f7fc6e788338b8",
     "sourceId": "agencia-brasil",
     "outlet": "Agência Brasil",
@@ -11,7 +39,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-05T21:47:00Z",
-    "collectedAt": "2026-12-05T23:16:30Z"
+    "collectedAt": "2026-12-06T04:01:57Z"
   },
   {
     "id": "e990636ad5f1b93f",
@@ -25,7 +53,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-05T21:19:00Z",
-    "collectedAt": "2026-12-05T23:16:30Z"
+    "collectedAt": "2026-12-06T04:01:57Z"
   },
   {
     "id": "54eb50ee2e44d0bc",
@@ -39,7 +67,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-05T21:05:00Z",
-    "collectedAt": "2026-12-05T23:16:30Z"
+    "collectedAt": "2026-12-06T04:01:57Z"
   },
   {
     "id": "c0343ae31cad2179",
@@ -53,7 +81,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-05T20:00:00Z",
-    "collectedAt": "2026-12-05T23:16:30Z"
+    "collectedAt": "2026-12-06T04:01:57Z"
   },
   {
     "id": "19c747da623fa38a",
@@ -67,7 +95,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-05T19:55:00Z",
-    "collectedAt": "2026-12-05T23:16:30Z"
+    "collectedAt": "2026-12-06T04:01:57Z"
   },
   {
     "id": "d9566af916804690",
@@ -81,7 +109,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-05T18:27:00Z",
-    "collectedAt": "2026-12-05T23:16:30Z"
+    "collectedAt": "2026-12-06T04:01:57Z"
   },
   {
     "id": "6c97e6469a9a5a11",
@@ -95,7 +123,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-05T18:10:00Z",
-    "collectedAt": "2026-12-05T23:16:30Z"
+    "collectedAt": "2026-12-06T04:01:57Z"
   },
   {
     "id": "7acaed65d9f4a3c8",
@@ -109,7 +137,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-05T17:34:00Z",
-    "collectedAt": "2026-12-05T23:16:30Z"
+    "collectedAt": "2026-12-06T04:01:57Z"
   },
   {
     "id": "85e8455e8c0ec7f2",
@@ -417,7 +445,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T21:46:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "cff7c4541fa5518b",
@@ -431,7 +459,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T21:38:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "8cc6ac676699f13b",
@@ -459,7 +487,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T21:22:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "d3ae93c5462ac612",
@@ -501,7 +529,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T20:33:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "ba28685d670ddf77",
@@ -529,7 +557,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T20:21:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "a5dbec02e9b310df",
@@ -543,7 +571,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T19:38:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "4091fd8e2fac3437",
@@ -557,7 +585,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T19:32:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "02389a74dd9326f5",
@@ -571,7 +599,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T19:06:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "37d085644abb0661",
@@ -585,7 +613,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T18:45:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "1d14092925728fdd",
@@ -599,7 +627,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T18:24:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "b9db7979bb86b81a",
@@ -627,7 +655,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T16:36:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "56339f436c98f253",
@@ -641,7 +669,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T16:26:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "7ac06e7b8e08f392",
@@ -655,7 +683,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T16:25:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "669330f0ea35e697",
@@ -669,7 +697,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T16:25:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "a8bf503c1a7a1b3a",
@@ -683,7 +711,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T16:14:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "ced9338eefe11fd1",
@@ -697,7 +725,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T16:11:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "a72392cfeb922724",
@@ -711,7 +739,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T14:55:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "57bb678f82f59e87",
@@ -725,7 +753,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T14:38:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "07ad3e0ce77256d4",
@@ -837,7 +865,7 @@
       "world"
     ],
     "publishedAt": "2026-12-04T12:00:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "81617337ca6c3a22",
@@ -851,7 +879,7 @@
       "world"
     ],
     "publishedAt": "2026-12-04T12:00:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "ca515f39fa0205db",
@@ -865,7 +893,7 @@
       "world"
     ],
     "publishedAt": "2026-12-04T12:00:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "d5b46fb6c7b531a7",
@@ -879,7 +907,7 @@
       "world"
     ],
     "publishedAt": "2026-12-04T12:00:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "7c3c5ede1684bc66",
@@ -893,7 +921,7 @@
       "world"
     ],
     "publishedAt": "2026-12-04T12:00:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "715e1e73167e6a51",
@@ -907,7 +935,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T11:55:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "30f768a3fbb9ce2d",
@@ -949,7 +977,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T11:07:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "e56969ba4deff6cc",
@@ -1299,7 +1327,7 @@
       "world"
     ],
     "publishedAt": "2026-12-03T12:00:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "8669971fda86d91c",
@@ -1313,7 +1341,7 @@
       "world"
     ],
     "publishedAt": "2026-12-03T12:00:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "c407694386756bfe",
@@ -1327,7 +1355,7 @@
       "world"
     ],
     "publishedAt": "2026-12-03T12:00:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "da009c8d7696511a",
@@ -1341,7 +1369,7 @@
       "world"
     ],
     "publishedAt": "2026-12-03T12:00:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "6d2f0e37165d46e2",
@@ -1355,7 +1383,7 @@
       "world"
     ],
     "publishedAt": "2026-12-03T12:00:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "2f6539e997ca758d",
@@ -1369,7 +1397,7 @@
       "world"
     ],
     "publishedAt": "2026-12-03T12:00:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "d097df5a3a36a239",
@@ -1747,7 +1775,7 @@
       "world"
     ],
     "publishedAt": "2026-12-02T12:00:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "357d50f73c26350b",
@@ -1761,7 +1789,7 @@
       "world"
     ],
     "publishedAt": "2026-12-02T12:00:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "0805cc0f816ae4c1",
@@ -1775,7 +1803,7 @@
       "world"
     ],
     "publishedAt": "2026-12-02T12:00:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "7713871f94b3d17d",
@@ -1789,7 +1817,7 @@
       "world"
     ],
     "publishedAt": "2026-12-02T12:00:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "12b63197311348b1",
@@ -1803,7 +1831,7 @@
       "world"
     ],
     "publishedAt": "2026-12-02T12:00:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "6d458a32bad92bd1",
@@ -1817,7 +1845,7 @@
       "world"
     ],
     "publishedAt": "2026-12-02T12:00:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "1c580524fd1119dc",
@@ -2237,7 +2265,7 @@
       "world"
     ],
     "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "47b0838a51ad4460",
@@ -2251,7 +2279,7 @@
       "world"
     ],
     "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "f9376cb9da232bc4",
@@ -2265,7 +2293,7 @@
       "world"
     ],
     "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "f193049e3b9a95a1",
@@ -2279,7 +2307,7 @@
       "world"
     ],
     "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "f1550c732cec8fe5",
@@ -2293,7 +2321,7 @@
       "world"
     ],
     "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "9121d4275cecf6c5",
@@ -2307,7 +2335,7 @@
       "world"
     ],
     "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "91b78e6c3022670e",
@@ -2909,7 +2937,7 @@
       "world"
     ],
     "publishedAt": "2026-11-30T12:00:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "6d3dc5bffe15cd2c",
@@ -2923,7 +2951,7 @@
       "world"
     ],
     "publishedAt": "2026-11-30T12:00:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "d17ff6b2d0f0c5d3",
@@ -2937,7 +2965,7 @@
       "world"
     ],
     "publishedAt": "2026-11-30T12:00:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "b32300c307efc4b0",
@@ -2951,7 +2979,7 @@
       "world"
     ],
     "publishedAt": "2026-11-30T12:00:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "0359a00ad00616cf",
@@ -2965,7 +2993,7 @@
       "world"
     ],
     "publishedAt": "2026-11-30T12:00:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "770d9f2dc9b2a376",
@@ -2979,7 +3007,7 @@
       "world"
     ],
     "publishedAt": "2026-11-30T12:00:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "5e12f7285d1f9b91",
@@ -2993,7 +3021,7 @@
       "world"
     ],
     "publishedAt": "2026-11-30T12:00:00Z",
-    "collectedAt": "2026-12-05T23:16:31Z"
+    "collectedAt": "2026-12-06T04:01:59Z"
   },
   {
     "id": "d758363865997ad2",
