@@ -1,0 +1,39 @@
+{
+  "id": "q-cfd3ae099d12b718",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-05T23:33:00Z",
+  "updatedAt": "2026-12-06T20:39:25Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/com-robert-scheidt-brasil-vai-quartas-do-mundial-de-vela-no-rj",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-05T23:33:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Com Robert Scheidt, Brasil vai às quartas do Mundial de Vela no RJ",
+      "description": "Liderada pelo bicampeão olímpico Robert Scheidt, a seleção brasileira avançou às quartas de final da Copa do Mundo de Vela (SSL Gold Cup, em inglês),disputada na Baía de Guanabara, no Rio de Janeiro. Na regata deste sábado (5), o time canarinho chegou em terceiro lugar, resultad…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-06T20:39:25Z"
+    }
+  }
+}
