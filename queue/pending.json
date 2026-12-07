@@ -1,5 +1,187 @@
 [
   {
+    "id": "aa8f0a4212024a65",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova inclusão de pessoas com deficiência na gestão de desastres",
+    "summary": "Projeto de lei segue em análise na Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/noticias/1326195-comissao-aprova-inclusao-de-pessoas-com-deficiencia-na-gestao-de-desastres",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-07T13:21:00Z",
+    "collectedAt": "2026-12-07T13:30:17Z"
+  },
+  {
+    "id": "b37c78e8bf725b94",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão debate financiamento do Programa Nacional de Infraestrutura Escolar",
+    "summary": "",
+    "url": "https://www.camara.leg.br/noticias/1326396-comissao-debate-financiamento-do-programa-nacional-de-infraestrutura-escolar",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-07T13:19:00Z",
+    "collectedAt": "2026-12-07T13:30:17Z"
+  },
+  {
+    "id": "c505bc64b2afb083",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova projeto que determina a proteção de Agentes Comunitários de Saúde e de Combate a Endemias",
+    "summary": "Texto segue em análise na Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/noticias/1325900-comissao-aprova-projeto-que-determina-a-protecao-de-agentes-comunitarios-de-saude-e-de-combate-a-endemias",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-07T12:57:00Z",
+    "collectedAt": "2026-12-07T13:30:17Z"
+  },
+  {
+    "id": "b5c64654443696d6",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova atualização de normas sobre atendimento educacional especializado",
+    "summary": "A proposta poderá seguir para a análise do Senado, a menos que seja apresentado recurso para votação pelo Plenário da Câmara",
+    "url": "https://www.camara.leg.br/noticias/1326291-comissao-aprova-atualizacao-de-normas-sobre-atendimento-educacional-especializado",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-07T12:43:00Z",
+    "collectedAt": "2026-12-07T13:30:17Z"
+  },
+  {
+    "id": "5a0048902b448e19",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Anvisa aprova duas novas canetas emagrecedoras",
+    "summary": "A Agência Nacional de Vigilância Sanitária (Anvisa) aprovou o registro de dois novos medicamentos agonistas do receptor de GLP-1, popularmente conhecidos como canetas emagrecedoras. Ambos têm como princípio ativo a semaglutida. As resoluções foram publicadas nesta segunda-feira…",
+    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-aprova-duas-novas-canetas-emagrecedoras",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-07T12:38:00Z",
+    "collectedAt": "2026-12-07T13:30:14Z"
+  },
+  {
+    "id": "467c8b64eb9683ad",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova suspensão de registro profissional de condenado por violência contra mulher",
+    "summary": "Texto segue em análise na Câmara",
+    "url": "https://www.camara.leg.br/noticias/1326178-comissao-aprova-suspensao-de-registro-profissional-de-condenado-por-violencia-contra-mulher",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-07T12:00:00Z",
+    "collectedAt": "2026-12-07T13:30:17Z"
+  },
+  {
+    "id": "8c24fdf2ca990f1f",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "Humanitarians seek $37 billion for aid operations in 2027",
+    "summary": "The United Nations and partners launched a $37 billion appeal on Monday to deliver humanitarian assistance to 148 million people across 41 countries next year as conflicts, disasters and disease outbreaks continue to drive up needs.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168943",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-07T12:00:00Z",
+    "collectedAt": "2026-12-07T13:30:17Z"
+  },
+  {
+    "id": "bdaff57b9c02d0b4",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Conselho de Comunicação Social debate regras para grandes plataformas digitais; participe",
+    "summary": "Projeto já foi aprovado pela Câmara e agora será analisado pelo Senado",
+    "url": "https://www.camara.leg.br/noticias/1325953-conselho-de-comunicacao-social-debate-regras-para-grandes-plataformas-digitais-participe",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-07T11:30:00Z",
+    "collectedAt": "2026-12-07T13:30:17Z"
+  },
+  {
+    "id": "cff7c4541fa5518b",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão debate impactos duradouros da pandemia sobre as mulheres",
+    "summary": "",
+    "url": "https://www.camara.leg.br/noticias/1325975-comissao-debate-impactos-duradouros-da-pandemia-sobre-as-mulheres",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-07T11:26:00Z",
+    "collectedAt": "2026-12-07T13:30:17Z"
+  },
+  {
+    "id": "4ae90c7058efd6b2",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Indústria precisará qualificar 20,3 milhões de trabalhadores até 2030",
+    "summary": "A indústria brasileira e os setores ligados à sua cadeia produtiva precisarão qualificar 20,3 milhões de trabalhadores de 2027 a 2030. Desse total, 17,3 milhões já estão empregados e precisarão atualizar ou aprimorar suas competências. Outros 3 milhões deverão passar por formaçã…",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/industria-precisara-qualificar-203-milhoes-de-trabalhadores-ate-2030",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-07T11:09:00Z",
+    "collectedAt": "2026-12-07T13:30:14Z"
+  },
+  {
+    "id": "83704eda58721b10",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Exposição no Rio revela cotidiano de quem mantém a Amazônia em pé",
+    "summary": "Fotografias, vídeos, trilha sonora e até a reconstrução da fachada de uma casa de palafita transportam visitantes para o interior da Amazônia . Essa é a experiência da exposição Afluentes: caminhos e histórias do Fundo Amazônia. A mostra, instalada na sede do Banco Nacional de D…",
+    "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/exposicao-no-rio-revela-cotidiano-de-quem-mantem-amazonia-em-pe",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-07T10:50:00Z",
+    "collectedAt": "2026-12-07T13:30:14Z"
+  },
+  {
+    "id": "f6d503fc772fc73b",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Ditadura: Caminhos da Reportagem mostra esforços para manter arquivos",
+    "summary": "O programa Caminhos da Reportagem , da TV Brasil, vai mostrar nesta segunda-feira (7) os esforços de vítimas da ditadura e parentes de mortos e desaparecidos políticos para preservar documentos da Polícia Civil do Rio de Janeiro que podem esclarecer crimes praticados pelo regime…",
+    "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ditadura-caminhos-da-reportagem-mostra-esforcos-para-manter-arquivos",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-07T10:30:00Z",
+    "collectedAt": "2026-12-07T13:30:14Z"
+  },
+  {
+    "id": "cae97ddbcdc53688",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Fifa apresenta a mascote da Copa do Mundo Feminina de 2027 no Brasil",
+    "summary": "A Fifa apresentou ao público neste domingo (6) a mascote oficial da Copa do Mundo Feminina de 2027 no Brasil, a primeira da América do Sul. O nome dela é Zanara, uma arara colorida nativa da Mata Atlântica. A personagem foi apresentada pela Rainha Marta, na CCXP, a tradicional c…",
+    "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/fifa-apresenta-mascote-da-copa-do-mundo-feminina-de-2027-no-brasil",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-07T00:22:00Z",
+    "collectedAt": "2026-12-07T13:30:14Z"
+  },
+  {
     "id": "f541371f2d2e447b",
     "sourceId": "agencia-brasil",
     "outlet": "Agência Brasil",
@@ -11,7 +193,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-06T22:40:00Z",
-    "collectedAt": "2026-12-07T02:54:47Z"
+    "collectedAt": "2026-12-07T13:30:14Z"
   },
   {
     "id": "ada8f528bb255e52",
@@ -25,7 +207,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-06T21:02:00Z",
-    "collectedAt": "2026-12-07T02:54:47Z"
+    "collectedAt": "2026-12-07T13:30:14Z"
   },
   {
     "id": "3c35553fb075bf95",
@@ -39,7 +221,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-06T21:00:00Z",
-    "collectedAt": "2026-12-07T02:54:47Z"
+    "collectedAt": "2026-12-07T13:30:14Z"
   },
   {
     "id": "8cda4992ae3a842f",
@@ -53,7 +235,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-06T20:42:00Z",
-    "collectedAt": "2026-12-07T02:54:47Z"
+    "collectedAt": "2026-12-07T13:30:14Z"
   },
   {
     "id": "dbe6c5be7ab50578",
@@ -67,7 +249,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-06T20:04:00Z",
-    "collectedAt": "2026-12-07T02:54:47Z"
+    "collectedAt": "2026-12-07T13:30:14Z"
   },
   {
     "id": "9252ad481dcfea78",
@@ -221,7 +403,35 @@
       "world"
     ],
     "publishedAt": "2026-12-06T12:00:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
+    "collectedAt": "2026-12-07T13:30:17Z"
+  },
+  {
+    "id": "cec12e0e8049c5d1",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "Malawi: From surviving child marriage to running a business",
+    "summary": "In a small village in the Ntchisi district, about 90 minutes from Malawi’s capital of Lilongwe, 22-year-old Anesi gives a tour of her flourishing livestock business, something she thought was impossible five years ago.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168939",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-06T12:00:00Z",
+    "collectedAt": "2026-12-07T13:30:17Z"
+  },
+  {
+    "id": "04f994ef07f07aa3",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "When harmony crosses borders",
+    "summary": "In a dimly lit recording studio in Delhi, India, Grammy winner Ricky Kej, Saudi star Aseel Omran and refugee youth from Afghanistan and Myanmar came together to celebrate hope, solidarity, shared humanity and a song.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168942",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-06T12:00:00Z",
+    "collectedAt": "2026-12-07T13:30:17Z"
   },
   {
     "id": "4b044c92cc82e243",
@@ -549,7 +759,7 @@
     "id": "d7de5ed037a4a39a",
     "sourceId": "un-news",
     "outlet": "UN News",
-    "title": "Indonesia: HIV treatment coverage jumps by nearly 50%",
+    "title": "Indonesia: HIV treatment coverage jumps by nearly 50 per cent",
     "summary": "Indonesia has increased HIV treatment coverage from 45 per cent at the end of 2023 to 66 per cent in October 2026, according to Ministry of Health data, meaning tens of thousands more people are now accessing lifesaving antiretroviral therapy.",
     "url": "https://news.un.org/feed/view/en/story/2026/12/1168940",
     "language": "en",
@@ -557,7 +767,7 @@
       "world"
     ],
     "publishedAt": "2026-12-05T12:00:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
+    "collectedAt": "2026-12-07T13:30:17Z"
   },
   {
     "id": "41f6a8d9879f7338",
@@ -571,7 +781,7 @@
       "world"
     ],
     "publishedAt": "2026-12-05T12:00:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
+    "collectedAt": "2026-12-07T13:30:17Z"
   },
   {
     "id": "301789a827d8b334",
@@ -585,7 +795,7 @@
       "world"
     ],
     "publishedAt": "2026-12-05T12:00:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
+    "collectedAt": "2026-12-07T13:30:17Z"
   },
   {
     "id": "e0265774ba4bdebb",
@@ -739,21 +949,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T21:46:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
-  },
-  {
-    "id": "cff7c4541fa5518b",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão debate impactos duradouros da pandemia sobre as mulheres",
-    "summary": "",
-    "url": "https://www.camara.leg.br/noticias/1325975-comissao-debate-impactos-duradouros-da-pandemia-sobre-as-mulheres",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-04T21:38:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
+    "collectedAt": "2026-12-07T13:30:17Z"
   },
   {
     "id": "8cc6ac676699f13b",
@@ -781,7 +977,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T21:22:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
+    "collectedAt": "2026-12-07T13:30:17Z"
   },
   {
     "id": "d3ae93c5462ac612",
@@ -823,7 +1019,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T20:33:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
+    "collectedAt": "2026-12-07T13:30:17Z"
   },
   {
     "id": "ba28685d670ddf77",
@@ -840,20 +1036,6 @@
     "collectedAt": "2026-12-05T00:13:23Z"
   },
   {
-    "id": "bdaff57b9c02d0b4",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Conselho de Comunicação Social debate regras para grandes plataformas digitais; participe",
-    "summary": "Projeto já foi aprovado pela Câmara e agora será analisado pelo Senado",
-    "url": "https://www.camara.leg.br/noticias/1325953-conselho-de-comunicacao-social-debate-regras-para-grandes-plataformas-digitais-participe",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-04T20:21:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
-  },
-  {
     "id": "a5dbec02e9b310df",
     "sourceId": "camara-noticias",
     "outlet": "Câmara dos Deputados",
@@ -865,7 +1047,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T19:38:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
+    "collectedAt": "2026-12-07T13:30:17Z"
   },
   {
     "id": "4091fd8e2fac3437",
@@ -879,7 +1061,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T19:32:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
+    "collectedAt": "2026-12-07T13:30:17Z"
   },
   {
     "id": "02389a74dd9326f5",
@@ -893,7 +1075,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T19:06:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
+    "collectedAt": "2026-12-07T13:30:17Z"
   },
   {
     "id": "37d085644abb0661",
@@ -907,7 +1089,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T18:45:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
+    "collectedAt": "2026-12-07T13:30:17Z"
   },
   {
     "id": "1d14092925728fdd",
@@ -921,7 +1103,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T18:24:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
+    "collectedAt": "2026-12-07T13:30:17Z"
   },
   {
     "id": "b9db7979bb86b81a",
@@ -949,7 +1131,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T16:36:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
+    "collectedAt": "2026-12-07T13:30:17Z"
   },
   {
     "id": "56339f436c98f253",
@@ -963,7 +1145,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T16:26:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
+    "collectedAt": "2026-12-07T13:30:17Z"
   },
   {
     "id": "7ac06e7b8e08f392",
@@ -977,7 +1159,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T16:25:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
+    "collectedAt": "2026-12-07T13:30:17Z"
   },
   {
     "id": "669330f0ea35e697",
@@ -991,7 +1173,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T16:25:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
+    "collectedAt": "2026-12-07T13:30:17Z"
   },
   {
     "id": "a8bf503c1a7a1b3a",
@@ -1005,7 +1187,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-04T16:14:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
+    "collectedAt": "2026-12-07T13:30:17Z"
   },
   {
     "id": "ced9338eefe11fd1",
@@ -1159,7 +1341,7 @@
       "world"
     ],
     "publishedAt": "2026-12-04T12:00:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
+    "collectedAt": "2026-12-07T13:30:17Z"
   },
   {
     "id": "81617337ca6c3a22",
@@ -1173,7 +1355,7 @@
       "world"
     ],
     "publishedAt": "2026-12-04T12:00:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
+    "collectedAt": "2026-12-07T13:30:17Z"
   },
   {
     "id": "ca515f39fa0205db",
@@ -1187,7 +1369,7 @@
       "world"
     ],
     "publishedAt": "2026-12-04T12:00:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
+    "collectedAt": "2026-12-07T13:30:17Z"
   },
   {
     "id": "d5b46fb6c7b531a7",
@@ -1201,7 +1383,7 @@
       "world"
     ],
     "publishedAt": "2026-12-04T12:00:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
+    "collectedAt": "2026-12-07T13:30:17Z"
   },
   {
     "id": "7c3c5ede1684bc66",
@@ -1215,7 +1397,7 @@
       "world"
     ],
     "publishedAt": "2026-12-04T12:00:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
+    "collectedAt": "2026-12-07T13:30:17Z"
   },
   {
     "id": "715e1e73167e6a51",
@@ -1621,7 +1803,7 @@
       "world"
     ],
     "publishedAt": "2026-12-03T12:00:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
+    "collectedAt": "2026-12-07T13:30:17Z"
   },
   {
     "id": "8669971fda86d91c",
@@ -1635,7 +1817,7 @@
       "world"
     ],
     "publishedAt": "2026-12-03T12:00:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
+    "collectedAt": "2026-12-07T13:30:17Z"
   },
   {
     "id": "c407694386756bfe",
@@ -1649,7 +1831,7 @@
       "world"
     ],
     "publishedAt": "2026-12-03T12:00:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
+    "collectedAt": "2026-12-07T13:30:17Z"
   },
   {
     "id": "da009c8d7696511a",
@@ -1663,7 +1845,7 @@
       "world"
     ],
     "publishedAt": "2026-12-03T12:00:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
+    "collectedAt": "2026-12-07T13:30:17Z"
   },
   {
     "id": "6d2f0e37165d46e2",
@@ -1677,7 +1859,7 @@
       "world"
     ],
     "publishedAt": "2026-12-03T12:00:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
+    "collectedAt": "2026-12-07T13:30:17Z"
   },
   {
     "id": "2f6539e997ca758d",
@@ -1691,7 +1873,7 @@
       "world"
     ],
     "publishedAt": "2026-12-03T12:00:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
+    "collectedAt": "2026-12-07T13:30:17Z"
   },
   {
     "id": "d097df5a3a36a239",
@@ -2069,7 +2251,7 @@
       "world"
     ],
     "publishedAt": "2026-12-02T12:00:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
+    "collectedAt": "2026-12-07T13:30:17Z"
   },
   {
     "id": "357d50f73c26350b",
@@ -2083,7 +2265,7 @@
       "world"
     ],
     "publishedAt": "2026-12-02T12:00:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
+    "collectedAt": "2026-12-07T13:30:17Z"
   },
   {
     "id": "0805cc0f816ae4c1",
@@ -2097,7 +2279,7 @@
       "world"
     ],
     "publishedAt": "2026-12-02T12:00:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
+    "collectedAt": "2026-12-07T13:30:17Z"
   },
   {
     "id": "7713871f94b3d17d",
@@ -2111,7 +2293,7 @@
       "world"
     ],
     "publishedAt": "2026-12-02T12:00:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
+    "collectedAt": "2026-12-07T13:30:17Z"
   },
   {
     "id": "12b63197311348b1",
@@ -2125,7 +2307,7 @@
       "world"
     ],
     "publishedAt": "2026-12-02T12:00:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
+    "collectedAt": "2026-12-07T13:30:17Z"
   },
   {
     "id": "6d458a32bad92bd1",
@@ -2139,7 +2321,7 @@
       "world"
     ],
     "publishedAt": "2026-12-02T12:00:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
+    "collectedAt": "2026-12-07T13:30:17Z"
   },
   {
     "id": "1c580524fd1119dc",
@@ -2559,7 +2741,7 @@
       "world"
     ],
     "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
+    "collectedAt": "2026-12-07T13:30:17Z"
   },
   {
     "id": "47b0838a51ad4460",
@@ -2573,7 +2755,7 @@
       "world"
     ],
     "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
+    "collectedAt": "2026-12-07T13:30:17Z"
   },
   {
     "id": "f9376cb9da232bc4",
@@ -2587,7 +2769,7 @@
       "world"
     ],
     "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
+    "collectedAt": "2026-12-07T13:30:17Z"
   },
   {
     "id": "f193049e3b9a95a1",
@@ -2601,7 +2783,7 @@
       "world"
     ],
     "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
+    "collectedAt": "2026-12-07T13:30:17Z"
   },
   {
     "id": "f1550c732cec8fe5",
@@ -2615,7 +2797,7 @@
       "world"
     ],
     "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
+    "collectedAt": "2026-12-07T13:30:17Z"
   },
   {
     "id": "9121d4275cecf6c5",
@@ -2629,7 +2811,7 @@
       "world"
     ],
     "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-07T02:54:48Z"
+    "collectedAt": "2026-12-07T13:30:17Z"
   },
   {
     "id": "91b78e6c3022670e",
