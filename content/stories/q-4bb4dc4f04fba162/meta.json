@@ -1,0 +1,42 @@
+{
+  "id": "q-4bb4dc4f04fba162",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [
+    "lgbtqia",
+    "racial-equality"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-08T12:28:00Z",
+  "updatedAt": "2026-12-08T23:38:42Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/sao-paulo-sedia-edicao-de-10-anos-do-festival-revita-prates",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-08T12:28:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "São Paulo sedia edição de 10 anos do Festival Revita Prates",
+      "description": "Pioneiro, o Festival Revita Prates , que coloca a arte, a cultura e a sensação de pertencimento a serviço da proteção à saúde mental, chega este ano à décima edição. As atividades são gratuitas e ocorrem na próxima sexta-feira (11), no Complexo Prates, em São Paulo. A primeira a…",
+      "reviewedAt": "2026-12-08T23:38:42Z"
+    }
+  }
+}
