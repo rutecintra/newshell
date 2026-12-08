@@ -1,0 +1,39 @@
+{
+  "id": "q-bba60c818e995845",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-08T10:39:00Z",
+  "updatedAt": "2026-12-08T23:38:42Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/rio-suspeito-de-matar-professor-e-lutador-de-jiu-jitsu-se-apresenta",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-08T10:39:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Rio: suspeito da morte de professor e lutador de jiu-jítsu se entrega",
+      "description": "O suspeito da morte do lutador de jiu-jítsu e professor de Educação Física Diego Henrique Fontes de Souza Silva apresentou-se à Polícia Civil de Niterói nessa segunda-feira (7). Diego foi morto no último sábado (5), no bairro Engenho do Mato, em Niterói, região metropolitana do…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-08T23:38:42Z"
+    }
+  }
+}
