@@ -1,0 +1,39 @@
+{
+  "id": "q-766378b0bc498543",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-08T00:23:00Z",
+  "updatedAt": "2026-12-08T23:38:42Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/casaroes-onde-viveram-portinari-e-barao-de-maua-desabam-no-rio",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-08T00:23:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Casarões onde viveram Portinari e Barão de Mauá desabam no Rio",
+      "description": "Dois casarões históricos desabaram no Rio de Janeiro. O mais recente ocorreu na madrugada deste domingo (6). O casarão onde morou o pintor Cândido Portinari desabou parcialmente na rua Cosme Velho, na zona sul da cidade. O primeiro desabamento foi da casa onde morou o Barão de M…",
+      "reviewedAt": "2026-12-08T23:38:42Z"
+    }
+  }
+}
