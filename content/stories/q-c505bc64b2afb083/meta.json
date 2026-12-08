@@ -1,0 +1,39 @@
+{
+  "id": "q-c505bc64b2afb083",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-07T12:57:00Z",
+  "updatedAt": "2026-12-08T02:12:38Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1325900-comissao-aprova-projeto-que-determina-a-protecao-de-agentes-comunitarios-de-saude-e-de-combate-a-endemias",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-07T12:57:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Comissão aprova projeto que determina a proteção de Agentes Comunitários de Saúde e de Combate a Endemias",
+      "description": "Texto segue em análise na Câmara dos Deputados. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-08T02:12:38Z"
+    }
+  }
+}
