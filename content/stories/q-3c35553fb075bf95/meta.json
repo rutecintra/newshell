@@ -1,0 +1,39 @@
+{
+  "id": "q-3c35553fb075bf95",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "education"
+  ],
+  "subtopics": [],
+  "stage": "introduced",
+  "publishedAt": "2026-12-06T21:00:00Z",
+  "updatedAt": "2026-12-08T02:12:38Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/faixa-infantil-tv-brasil-animada-tera-conteudos-ineditos",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-06T21:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Faixa infantil TV Brasil Animada terá conteúdos inéditos",
+      "description": "A TV Brasil estreia produções nesta segunda-feira (7) na faixa infantil TV Brasil Animada , a partir das 7h. A emissora pública apresenta as obras de animação inéditas O Tubarão Martelo e os Habitantes do Fundo do Mar e Educadinho . No ar de segunda a sábado, a TV Brasil Animada…",
+      "reviewedAt": "2026-12-08T02:12:38Z"
+    }
+  }
+}
