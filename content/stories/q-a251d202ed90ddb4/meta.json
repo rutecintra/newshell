@@ -1,0 +1,40 @@
+{
+  "id": "q-a251d202ed90ddb4",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "education",
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-08T11:25:00Z",
+  "updatedAt": "2026-12-08T23:38:42Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1326550-comissao-debate-criacao-de-programa-de-financiamento-estudantil-na-area-de-saude-mental",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-08T11:25:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Comissão debate criação de programa de financiamento estudantil na área de saúde mental",
+      "description": "Projeto prevê que estudantes de seis cursos possam quitar a dívida com trabalho na rede pública. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-08T23:38:42Z"
+    }
+  }
+}
