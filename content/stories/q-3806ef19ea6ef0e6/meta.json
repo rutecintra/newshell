@@ -1,0 +1,39 @@
+{
+  "id": "q-3806ef19ea6ef0e6",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "approved",
+  "publishedAt": "2026-12-06T17:50:00Z",
+  "updatedAt": "2026-12-08T02:12:38Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-forma-maioria-favor-da-lei-da-dosimetria",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-06T17:50:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "STF forma maioria a favor da Lei da Dosimetria",
+      "description": "O Supremo Tribunal Federal (STF) formou maioria, neste domingo (6), a favor da Lei da Dosimetria . A norma deve beneficiar os condenados pela trama golpista ligada aos atos de 8 de janeiro de 2023 , incluindo o ex-presidente Jair Bolsonaro . A maioria foi formada após o voto do…",
+      "reviewedAt": "2026-12-08T02:12:38Z"
+    }
+  }
+}
