@@ -1,0 +1,42 @@
+{
+  "id": "q-b30d693bf87e28fb",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics",
+    "social-rights"
+  ],
+  "subtopics": [
+    "women"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-08T13:21:00Z",
+  "updatedAt": "2026-12-08T23:38:42Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1326609-comissao-aprova-exigencia-de-mecanismos-de-protecao-para-mulheres-em-aplicativos-de-transporte",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-08T13:21:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Comissão aprova exigência de mecanismos de proteção para mulheres em aplicativos de transporte",
+      "description": "Projeto de lei segue em análise na Câmara dos Deputados. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-08T23:38:42Z"
+    }
+  }
+}
