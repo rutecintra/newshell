@@ -1,5 +1,425 @@
 [
   {
+    "id": "766378b0bc498543",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Casarões onde viveram Portinari e Barão de Mauá desabam no Rio",
+    "summary": "Dois casarões históricos desabaram no Rio de Janeiro. O mais recente ocorreu na madrugada deste domingo (6). O casarão onde morou o pintor Cândido Portinari desabou parcialmente na rua Cosme Velho, na zona sul da cidade. O primeiro desabamento foi da casa onde morou o Barão de M…",
+    "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/casaroes-onde-viveram-portinari-e-barao-de-maua-desabam-no-rio",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T00:23:00Z",
+    "collectedAt": "2026-12-08T03:12:13Z"
+  },
+  {
+    "id": "6ebbf8991a79d05c",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Pix bate recorde e supera 330 milhões de transações em um dia",
+    "summary": "Sistema de transferências instantâneas do Banco Central (BC), o Pix bateu novo recorde na última sexta-feira (4). Pela primeira vez, a modalidade superou a marca de 330 milhões de transações em 24 horas. Somente no último dia 4, foram feitas 330,5 milhões de transferências via P…",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-330-milhoes-de-transacoes-em-um-dia",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-07T23:52:00Z",
+    "collectedAt": "2026-12-08T03:12:13Z"
+  },
+  {
+    "id": "3da56ef505e6b50b",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Big techs concentram poder e ameaçam democracia, diz relatório",
+    "summary": "A concentração de poder das grandes empresas de tecnologia, as chamadas big techs, é uma ameaça à democracia, à autonomia digital dos Estados e à autodeterminação digital dos indivíduos. Esse fenômeno se manifesta na dependência de serviços utilizados por indivíduos, empresas e…",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/big-techs-concentram-poder-e-ameacam-democracia-diz-relatorio",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-07T22:49:00Z",
+    "collectedAt": "2026-12-08T03:12:13Z"
+  },
+  {
+    "id": "e1609f83bddf440f",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Projeto cria rede nacional de atenção materno-infantil no interior e na Amazônia",
+    "summary": "Texto está em análise na Câmara",
+    "url": "https://www.camara.leg.br/noticias/1310200-projeto-cria-rede-nacional-de-atencao-materno-infantil-no-interior-e-na-amazonia",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-07T22:49:00Z",
+    "collectedAt": "2026-12-08T03:12:14Z"
+  },
+  {
+    "id": "8f70f4c6eac3bb90",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Rio: Embratur repassará R$ 12 milhões para escolas do Grupo Especial",
+    "summary": "A Liga Independente das Escolas de Samba do Rio de Janeiro (Liesa) e o Instituto Brasileiro de Turismo (Embratur) assinaram, nesta segunda-feira (7), na Cidade do Samba, zona portuária da capital fluminense, um novo termo de cooperação para apoiar os desfiles do Rio Carnaval 202…",
+    "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/rio-embratur-repassara-r-12-milhoes-para-escolas-do-grupo-especial",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-07T22:46:00Z",
+    "collectedAt": "2026-12-08T03:12:13Z"
+  },
+  {
+    "id": "92316757aa2dc8b3",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Dólar tem leve queda e cai 0,24% com reação a pacote fiscal",
+    "summary": "O dólar fechou em leve queda nesta segunda-feira (7), cotado a R$ 5,6941, após reduzir boa parte das perdas registradas ao longo do dia. O movimento ocorreu em meio à reação dos investidores ao pacote fiscal apresentado pelo governo. A bolsa encerrou em baixa de 0,83%, aos 168,8…",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-apenas-024-com-reacao-pacote-fiscal",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-07T22:34:00Z",
+    "collectedAt": "2026-12-08T03:12:13Z"
+  },
+  {
+    "id": "832b3208b8d1306c",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Pacote fiscal prevê fundo para investimentos com economia de recursos",
+    "summary": "O governo federal pretende destinar metade dos recursos economizados com o corte de despesas a um fundo de investimento voltado a projetos estruturantes. A outra metade será usada para melhorar o resultado primário e contribuir para a estabilização da dívida pública. A proposta…",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-fundo-para-investimentos-com-economia-de-recursos",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-07T22:30:00Z",
+    "collectedAt": "2026-12-08T03:12:13Z"
+  },
+  {
+    "id": "6cf6431f1aaabd62",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Força Nacional do SUS reforça atendimento a atingidos por incêndios",
+    "summary": "A Força Nacional do SUS (FN-SUS), em parceria com a Secretaria de Saúde Indígena (Sesai), vai reforçar a assistência às populações indígenas afetadas pela estiagem e pelas queimadas no oeste do Pará . A mobilização será feita em duas etapas: a primeira começou nesta segunda-feir…",
+    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/forca-nacional-do-sus-reforca-atendimento-atingidos-por-incendios",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-07T22:12:00Z",
+    "collectedAt": "2026-12-08T03:12:13Z"
+  },
+  {
+    "id": "b68ed1b0bb49d887",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova regras para pesca artesanal em unidades de conservação",
+    "summary": "Projeto ainda será analisado por outras duas comissões da Câmara",
+    "url": "https://www.camara.leg.br/noticias/1326573-comissao-aprova-regras-para-pesca-artesanal-em-unidades-de-conservacao",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-07T22:12:00Z",
+    "collectedAt": "2026-12-08T03:12:14Z"
+  },
+  {
+    "id": "a70b78f36ca6a4a3",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão debate desafios para implementação da reforma tributária do consumo",
+    "summary": "",
+    "url": "https://www.camara.leg.br/noticias/1326406-comissao-debate-desafios-para-implementacao-da-reforma-tributaria-do-consumo",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-07T22:01:00Z",
+    "collectedAt": "2026-12-08T03:12:14Z"
+  },
+  {
+    "id": "f5b24ae9977fd8a6",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Negros são maioria no serviço público, mas ainda ganham menos",
+    "summary": "As pessoas pretas e pardas formam a maioria da sociedade brasileira (55,5%), mas apresentam menores índices de escolaridade, salários e acesso ao emprego formal. Mesmo no serviço público, a lógica de discriminação persiste: os negros ocupam a maioria dos cargos (53%), mas ainda…",
+    "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/negros-sao-maioria-no-servico-publico-mas-ainda-ganham-menos",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-07T21:58:00Z",
+    "collectedAt": "2026-12-08T03:12:13Z"
+  },
+  {
+    "id": "e55fa14e48a0e023",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Debatedores pedem mudanças em projeto que regula mercados digitais",
+    "summary": "Representante do Cade defende projeto por permitir ao órgão atuar de forma preventiva na atuação das grandes empresas do setor",
+    "url": "https://www.camara.leg.br/noticias/1326600-debatedores-pedem-mudancas-em-projeto-que-regula-mercados-digitais",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-07T21:46:00Z",
+    "collectedAt": "2026-12-08T03:12:14Z"
+  },
+  {
+    "id": "e494792a8c9c6fac",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Fim das bets tem apoio de 67% dos brasileiros, aponta pesquisa",
+    "summary": "Há mais de dois meses, as casas de apostas online , as bets, foram proibidas no Brasil com a publicação de uma medida provisória (MP) assinada pelo presidente Luiz Inácio Lula da Silva. A medida tem o apoio de 67% dos brasileiros. Entre as mulheres, esse número sobe para 72%. Os…",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fim-das-bets-tem-apoio-de-67-dos-brasileiros-aponta-pesquisa",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-07T21:33:00Z",
+    "collectedAt": "2026-12-08T03:12:13Z"
+  },
+  {
+    "id": "d422a5028d3fbc28",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Queimadas no Marajó: moradores denunciam omissão do poder público",
+    "summary": "Moradores do Arquipélago do Marajó, no Pará, enfrentam uma situação de emergência por causa das queimadas há mais de dois meses. Portel, um dos 17 municípios que compõem a região, teve o maior número de focos de fogo identificados no último mês em todo o país: 2.336, segundo dad…",
+    "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/queimadas-no-marajo-moradores-denunciam-omissao-do-poder-publico",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-07T21:27:00Z",
+    "collectedAt": "2026-12-08T03:12:13Z"
+  },
+  {
+    "id": "5451bb0a0f7ddbfa",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão debate regulamentação da enfermagem na atenção domiciliar",
+    "summary": "",
+    "url": "https://www.camara.leg.br/noticias/1326545-comissao-debate-regulamentacao-da-enfermagem-na-atencao-domiciliar",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-07T21:13:00Z",
+    "collectedAt": "2026-12-08T03:12:14Z"
+  },
+  {
+    "id": "cf31b10f469dba7b",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão pode votar medida provisória do Desenrola Brasil 3.0",
+    "summary": "Divergência sobre multas de até R$ 500 milhões por práticas abusivas no mercado de combustíveis adiou a votação para esta terça-feira",
+    "url": "https://www.camara.leg.br/noticias/1326535-comissao-pode-votar-medida-provisoria-do-desenrola-brasil-3-0",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-07T20:57:00Z",
+    "collectedAt": "2026-12-08T03:12:14Z"
+  },
+  {
+    "id": "0f4d8b1577ef8b24",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Medida provisória recria Ministério da Segurança Pública",
+    "summary": "Nova pasta assume o comando da Polícia Federal, da Polícia Rodoviária Federal e da Polícia Penal Federal e vai coordenar o Sistema Único de Segurança Pública",
+    "url": "https://www.camara.leg.br/noticias/1326663-medida-provisoria-recria-ministerio-da-seguranca-publica",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-07T20:19:00Z",
+    "collectedAt": "2026-12-08T03:12:14Z"
+  },
+  {
+    "id": "e5c45703fcfb7755",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Audiência debate condições de trabalho dos motoristas de transporte rodoviário de cargas",
+    "summary": "",
+    "url": "https://www.camara.leg.br/noticias/1326531-audiencia-debate-condicoes-de-trabalho-dos-motoristas-de-transporte-rodoviario-de-cargas",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-07T20:08:00Z",
+    "collectedAt": "2026-12-08T03:12:14Z"
+  },
+  {
+    "id": "18878e83aad3788f",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão debate impactos de fiscalização na fronteira entre Roraima e Venezuela",
+    "summary": "Moradores e comerciantes relatam dificuldades na travessia e no abastecimento do comércio, além de dúvidas sobre a documentação exigida",
+    "url": "https://www.camara.leg.br/noticias/1326456-comissao-debate-impactos-de-fiscalizacao-na-fronteira-entre-roraima-e-venezuela",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-07T19:55:00Z",
+    "collectedAt": "2026-12-08T03:12:14Z"
+  },
+  {
+    "id": "d73e09cea209feb5",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão debate impactos da inteligência artificial no trabalho",
+    "summary": "",
+    "url": "https://www.camara.leg.br/noticias/1326542-comissao-debate-impactos-da-inteligencia-artificial-no-trabalho",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-07T19:33:00Z",
+    "collectedAt": "2026-12-08T03:12:14Z"
+  },
+  {
+    "id": "a251d202ed90ddb4",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão debate criação de programa de financiamento estudantil na área de saúde mental",
+    "summary": "Projeto prevê que estudantes de seis cursos possam quitar a dívida com trabalho na rede pública",
+    "url": "https://www.camara.leg.br/noticias/1326550-comissao-debate-criacao-de-programa-de-financiamento-estudantil-na-area-de-saude-mental",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-07T19:23:00Z",
+    "collectedAt": "2026-12-08T03:12:14Z"
+  },
+  {
+    "id": "1740f67921aac047",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão debate providências diante de ameaças à importação de carne brasileira",
+    "summary": "Audiência da Comissão de Agricultura, nesta terça-feira (8), ouve diretor do Ministério das Relações Exteriores sobre barreiras comerciais",
+    "url": "https://www.camara.leg.br/noticias/1326449-comissao-debate-providencias-diante-de-ameacas-a-importacao-de-carne-brasileira",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-07T19:00:00Z",
+    "collectedAt": "2026-12-08T03:12:14Z"
+  },
+  {
+    "id": "f9ab439bdf0adc7d",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão ouve ministro da Justiça sobre mudanças na PF e investigação do Banco Master",
+    "summary": "",
+    "url": "https://www.camara.leg.br/noticias/1326683-comissao-ouve-ministro-da-justica-sobre-mudancas-na-pf-e-investigacao-do-banco-master",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-07T18:47:00Z",
+    "collectedAt": "2026-12-08T03:12:14Z"
+  },
+  {
+    "id": "438f85346e9a9619",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão debate projeto que prevê saídas para animais silvestres em canais artificiais",
+    "summary": "Segundo o deputado que pediu a audiência, canais de irrigação e reservatórios artificiais podem dificultar o deslocamento da fauna e causar mortes",
+    "url": "https://www.camara.leg.br/noticias/1326434-comissao-debate-projeto-que-preve-saidas-para-animais-silvestres-em-canais-artificiais",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-07T18:21:00Z",
+    "collectedAt": "2026-12-08T03:12:14Z"
+  },
+  {
+    "id": "b9150af84c4e105c",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova prioridade para mulheres do CadÚnico em caso de empate na seleção para o ensino superior",
+    "summary": "O projeto de lei segue em análise na Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/noticias/1326184-comissao-aprova-prioridade-para-mulheres-do-cadunico-em-caso-de-empate-na-selecao-para-o-ensino-superior",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-07T18:08:00Z",
+    "collectedAt": "2026-12-08T03:12:14Z"
+  },
+  {
+    "id": "886c22096fc661f8",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão debate regulação da inteligência artificial no Brasil",
+    "summary": "Audiência aborda a proteção dos direitos fundamentais e riscos como discriminação algorítmica e vigilância abusiva",
+    "url": "https://www.camara.leg.br/noticias/1326530-comissao-debate-regulacao-da-inteligencia-artificial-no-brasil",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-07T17:54:00Z",
+    "collectedAt": "2026-12-08T03:12:14Z"
+  },
+  {
+    "id": "c05d8770ebe90615",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão debate papel do terceiro setor na promoção de direitos e na execução de políticas públicas",
+    "summary": "Deputada que pediu a audiência aponta atrasos nos repasses e excesso de burocracia nas parcerias com a administração pública",
+    "url": "https://www.camara.leg.br/noticias/1326419-comissao-debate-papel-do-terceiro-setor-na-promocao-de-direitos-e-na-execucao-de-politicas-publicas",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-07T17:52:00Z",
+    "collectedAt": "2026-12-08T03:12:14Z"
+  },
+  {
+    "id": "b124de252b37a9b6",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova incentivo a feiras livres para agricultores familiares e pequenos produtores rurais",
+    "summary": "O projeto de lei segue em análise na Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/noticias/1326485-comissao-aprova-incentivo-a-feiras-livres-para-agricultores-familiares-e-pequenos-produtores-rurais",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-07T17:41:00Z",
+    "collectedAt": "2026-12-08T03:12:14Z"
+  },
+  {
+    "id": "17afe1f71965bbc6",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão debate impactos da pirataria nos mercados de insumos agrícolas e pneus",
+    "summary": "Segundo o deputado que pediu a audiência, defensivos ilegais ameaçam safras, e o contrabando de pneus prejudica fabricantes instaladas no país",
+    "url": "https://www.camara.leg.br/noticias/1326393-comissao-debate-impactos-da-pirataria-nos-mercados-de-insumos-agricolas-e-pneus",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-07T17:33:00Z",
+    "collectedAt": "2026-12-08T03:12:14Z"
+  },
+  {
+    "id": "a59739b9ba3beb00",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão debate reajuste médio de 24% nos preços de insumos usados no tratamento do câncer",
+    "summary": "Audiência pública nesta terça-feira (8) discute possíveis efeitos do aumento no acesso a exames e tratamentos de medicina nuclear",
+    "url": "https://www.camara.leg.br/noticias/1326388-comissao-debate-reajuste-medio-de-24-nos-precos-de-insumos-usados-no-tratamento-do-cancer",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-07T17:19:00Z",
+    "collectedAt": "2026-12-08T03:12:14Z"
+  },
+  {
     "id": "aa8f0a4212024a65",
     "sourceId": "camara-noticias",
     "outlet": "Câmara dos Deputados",
@@ -95,7 +515,105 @@
       "world"
     ],
     "publishedAt": "2026-12-07T12:00:00Z",
-    "collectedAt": "2026-12-07T13:30:17Z"
+    "collectedAt": "2026-12-08T03:12:15Z"
+  },
+  {
+    "id": "03fad4120928e5d1",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
+    "summary": "Heavy rains that began last week continued to batter Gaza over the weekend, causing flooding, further displacement and rising humanitarian needs, the UN Office for the Coordination of Humanitarian Affairs (OCHA) said on Monday.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168951",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-07T12:00:00Z",
+    "collectedAt": "2026-12-08T03:12:15Z"
+  },
+  {
+    "id": "38cd039e41afffb9",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "Security Council LIVE: Updates on Iran’s nuclear programme",
+    "summary": "The Security Council heard a briefing on Iran on Monday with the latest updates on monitoring and verifying Tehran’s nuclear programme.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168949",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-07T12:00:00Z",
+    "collectedAt": "2026-12-08T03:12:15Z"
+  },
+  {
+    "id": "b8e503dc8689f826",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
+    "summary": "The UN General Assembly on Monday adopted a resolution reaffirming its support for the UN agency for Palestine refugees (UNRWA), demanding that Israel lift restrictions on its operations and urging Member States to address its critical funding crisis.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168950",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-07T12:00:00Z",
+    "collectedAt": "2026-12-08T03:12:15Z"
+  },
+  {
+    "id": "dfc041165ac026e0",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "Live: Myanmar crisis in the spotlight",
+    "summary": "The historic ruling by the International Court of Justice (ICJ) in the Rohingya genocide case is now a test of the Security Council’s ability to act collectively, the UN Special Envoy on Myanmar told members of the Security Council on Monday.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168947",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-07T12:00:00Z",
+    "collectedAt": "2026-12-08T03:12:15Z"
+  },
+  {
+    "id": "76297b7ba8b52337",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "Lebanon: Two years after conflict, return is not recovery for displaced families",
+    "summary": "Despite the massive destruction of war all around them, schoolchildren in the southern Lebanon village of Zawtar al-Gharbiyeh are eager to catch up on all the lessons they have missed, because of the Hezbollah-Israel conflict.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168946",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-07T12:00:00Z",
+    "collectedAt": "2026-12-08T03:12:15Z"
+  },
+  {
+    "id": "17a47b5d971815f2",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
+    "summary": "Warring parties in the eastern Democratic Republic of the Congo (DRC) must take immediate action to protect civilians amid renewed fighting in North and South Kivu, investigators mandated by the UN Human Rights Council said on Monday.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168945",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-07T12:00:00Z",
+    "collectedAt": "2026-12-08T03:12:15Z"
+  },
+  {
+    "id": "9422e54a99f16711",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "Guterres: International humanitarian law under serious attack worldwide",
+    "summary": "The spike in civilian killings, destroyed hospitals and schools, the use of hunger as a weapon and blocking humanitarian aid are signs of a serious attack on international humanitarian law, UN Secretary-General António Guterres said on Monday.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168944",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-07T12:00:00Z",
+    "collectedAt": "2026-12-08T03:12:15Z"
   },
   {
     "id": "bdaff57b9c02d0b4",
@@ -403,7 +921,7 @@
       "world"
     ],
     "publishedAt": "2026-12-06T12:00:00Z",
-    "collectedAt": "2026-12-07T13:30:17Z"
+    "collectedAt": "2026-12-08T03:12:15Z"
   },
   {
     "id": "cec12e0e8049c5d1",
@@ -417,7 +935,7 @@
       "world"
     ],
     "publishedAt": "2026-12-06T12:00:00Z",
-    "collectedAt": "2026-12-07T13:30:17Z"
+    "collectedAt": "2026-12-08T03:12:15Z"
   },
   {
     "id": "04f994ef07f07aa3",
@@ -431,7 +949,7 @@
       "world"
     ],
     "publishedAt": "2026-12-06T12:00:00Z",
-    "collectedAt": "2026-12-07T13:30:17Z"
+    "collectedAt": "2026-12-08T03:12:15Z"
   },
   {
     "id": "4b044c92cc82e243",
@@ -767,7 +1285,7 @@
       "world"
     ],
     "publishedAt": "2026-12-05T12:00:00Z",
-    "collectedAt": "2026-12-07T13:30:17Z"
+    "collectedAt": "2026-12-08T03:12:15Z"
   },
   {
     "id": "41f6a8d9879f7338",
@@ -781,21 +1299,21 @@
       "world"
     ],
     "publishedAt": "2026-12-05T12:00:00Z",
-    "collectedAt": "2026-12-07T13:30:17Z"
+    "collectedAt": "2026-12-08T03:12:15Z"
   },
   {
     "id": "301789a827d8b334",
     "sourceId": "un-news",
     "outlet": "UN News",
-    "title": "‘Paralysed’ Security Council stalls UN chief election",
-    "summary": "Deep divisions among the world’s powerful nations are the main reason behind the Security Council’s current failure to elect a new Secretary-General, UN chief António Guterres said on Saturday in Qatar ahead of ending his term on 31 December.",
+    "title": "‘Paralysed’ Security Council stalls UN chief selection",
+    "summary": "Deep divisions among the world’s powerful nations are the main reason behind the Security Council’s current failure to select a new Secretary-General, UN chief António Guterres said on Saturday in Qatar ahead of ending his term on 31 December.",
     "url": "https://news.un.org/feed/view/en/story/2026/12/1168937",
     "language": "en",
     "coverage": [
       "world"
     ],
     "publishedAt": "2026-12-05T12:00:00Z",
-    "collectedAt": "2026-12-07T13:30:17Z"
+    "collectedAt": "2026-12-08T03:12:15Z"
   },
   {
     "id": "e0265774ba4bdebb",
@@ -1341,7 +1859,7 @@
       "world"
     ],
     "publishedAt": "2026-12-04T12:00:00Z",
-    "collectedAt": "2026-12-07T13:30:17Z"
+    "collectedAt": "2026-12-08T03:12:15Z"
   },
   {
     "id": "81617337ca6c3a22",
@@ -1355,7 +1873,7 @@
       "world"
     ],
     "publishedAt": "2026-12-04T12:00:00Z",
-    "collectedAt": "2026-12-07T13:30:17Z"
+    "collectedAt": "2026-12-08T03:12:15Z"
   },
   {
     "id": "ca515f39fa0205db",
@@ -1369,7 +1887,7 @@
       "world"
     ],
     "publishedAt": "2026-12-04T12:00:00Z",
-    "collectedAt": "2026-12-07T13:30:17Z"
+    "collectedAt": "2026-12-08T03:12:15Z"
   },
   {
     "id": "d5b46fb6c7b531a7",
@@ -1383,7 +1901,7 @@
       "world"
     ],
     "publishedAt": "2026-12-04T12:00:00Z",
-    "collectedAt": "2026-12-07T13:30:17Z"
+    "collectedAt": "2026-12-08T03:12:15Z"
   },
   {
     "id": "7c3c5ede1684bc66",
@@ -1397,7 +1915,7 @@
       "world"
     ],
     "publishedAt": "2026-12-04T12:00:00Z",
-    "collectedAt": "2026-12-07T13:30:17Z"
+    "collectedAt": "2026-12-08T03:12:15Z"
   },
   {
     "id": "715e1e73167e6a51",
@@ -1803,7 +2321,7 @@
       "world"
     ],
     "publishedAt": "2026-12-03T12:00:00Z",
-    "collectedAt": "2026-12-07T13:30:17Z"
+    "collectedAt": "2026-12-08T03:12:15Z"
   },
   {
     "id": "8669971fda86d91c",
@@ -1817,7 +2335,7 @@
       "world"
     ],
     "publishedAt": "2026-12-03T12:00:00Z",
-    "collectedAt": "2026-12-07T13:30:17Z"
+    "collectedAt": "2026-12-08T03:12:15Z"
   },
   {
     "id": "c407694386756bfe",
@@ -1831,7 +2349,7 @@
       "world"
     ],
     "publishedAt": "2026-12-03T12:00:00Z",
-    "collectedAt": "2026-12-07T13:30:17Z"
+    "collectedAt": "2026-12-08T03:12:15Z"
   },
   {
     "id": "da009c8d7696511a",
@@ -1845,7 +2363,7 @@
       "world"
     ],
     "publishedAt": "2026-12-03T12:00:00Z",
-    "collectedAt": "2026-12-07T13:30:17Z"
+    "collectedAt": "2026-12-08T03:12:15Z"
   },
   {
     "id": "6d2f0e37165d46e2",
@@ -1859,7 +2377,7 @@
       "world"
     ],
     "publishedAt": "2026-12-03T12:00:00Z",
-    "collectedAt": "2026-12-07T13:30:17Z"
+    "collectedAt": "2026-12-08T03:12:15Z"
   },
   {
     "id": "2f6539e997ca758d",
@@ -1873,7 +2391,7 @@
       "world"
     ],
     "publishedAt": "2026-12-03T12:00:00Z",
-    "collectedAt": "2026-12-07T13:30:17Z"
+    "collectedAt": "2026-12-08T03:12:15Z"
   },
   {
     "id": "d097df5a3a36a239",
@@ -2251,7 +2769,7 @@
       "world"
     ],
     "publishedAt": "2026-12-02T12:00:00Z",
-    "collectedAt": "2026-12-07T13:30:17Z"
+    "collectedAt": "2026-12-08T03:12:15Z"
   },
   {
     "id": "357d50f73c26350b",
@@ -2265,7 +2783,7 @@
       "world"
     ],
     "publishedAt": "2026-12-02T12:00:00Z",
-    "collectedAt": "2026-12-07T13:30:17Z"
+    "collectedAt": "2026-12-08T03:12:15Z"
   },
   {
     "id": "0805cc0f816ae4c1",
@@ -2279,7 +2797,7 @@
       "world"
     ],
     "publishedAt": "2026-12-02T12:00:00Z",
-    "collectedAt": "2026-12-07T13:30:17Z"
+    "collectedAt": "2026-12-08T03:12:15Z"
   },
   {
     "id": "7713871f94b3d17d",
@@ -2293,7 +2811,7 @@
       "world"
     ],
     "publishedAt": "2026-12-02T12:00:00Z",
-    "collectedAt": "2026-12-07T13:30:17Z"
+    "collectedAt": "2026-12-08T03:12:15Z"
   },
   {
     "id": "12b63197311348b1",
@@ -2307,7 +2825,7 @@
       "world"
     ],
     "publishedAt": "2026-12-02T12:00:00Z",
-    "collectedAt": "2026-12-07T13:30:17Z"
+    "collectedAt": "2026-12-08T03:12:15Z"
   },
   {
     "id": "6d458a32bad92bd1",
@@ -5080,495 +5598,5 @@
     ],
     "publishedAt": "2026-11-26T14:49:00Z",
     "collectedAt": "2026-11-27T13:09:58Z"
-  },
-  {
-    "id": "b585d9356037fed9",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Deputados iniciam sessão de votações desta quinta-feira; acompanhe",
-    "summary": "",
-    "url": "https://www.camara.leg.br/noticias/1323085-deputados-iniciam-sessao-de-votacoes-desta-quinta-feira-acompanhe",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-26T14:41:00Z",
-    "collectedAt": "2026-11-27T13:09:58Z"
-  },
-  {
-    "id": "9be516e7fc14c128",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Câmara pode votar seis propostas nesta quinta-feira",
-    "summary": "Sessão do Plenário está marcada para as 10 horas",
-    "url": "https://www.camara.leg.br/noticias/1323169-camara-pode-votar-seis-propostas-nesta-quinta-feira",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-26T12:26:00Z",
-    "collectedAt": "2026-11-27T13:09:58Z"
-  },
-  {
-    "id": "1e316631af887d97",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "‘Come right now’: How a crisis centre in Samarkand helps women escape violence",
-    "summary": "Irina* paced the apartment. Her husband had come home drunk again, and she knew the beatings would follow.",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168878",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-11-26T12:00:00Z",
-    "collectedAt": "2026-12-02T11:21:24Z"
-  },
-  {
-    "id": "2662f04af74a1ed5",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "Maritime trade stagnates amid geopolitical uncertainty",
-    "summary": "Seaborne trade that underpins the global economy continues to slow, while disruption from conflict and climate-related factors is hitting least-developed economies and small island nations hardest, UN economists said on Thursday.",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168884",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-11-26T12:00:00Z",
-    "collectedAt": "2026-12-02T11:21:24Z"
-  },
-  {
-    "id": "5ae09920b1227639",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "DR Congo: Peacekepers step up civilian protection amid fighting in Ituri",
-    "summary": "United Nations peacekeepers in the Democratic Republic of the Congo (DRC) have stepped up efforts to protect civilians in Ebola-hit Ituri province following renewed armed clashes in Djugu territory.",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168883",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-11-26T12:00:00Z",
-    "collectedAt": "2026-12-02T11:21:24Z"
-  },
-  {
-    "id": "290c06ac4595e73f",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Seminário debate papel da educação ambiental no enfrentamento de emergências climáticas; participe",
-    "summary": "O evento será interativo; envie suas perguntas",
-    "url": "https://www.camara.leg.br/noticias/1322747-seminario-debate-papel-da-educacao-ambiental-no-enfrentamento-de-emergencias-climaticas-participe",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-26T11:08:00Z",
-    "collectedAt": "2026-11-27T13:09:58Z"
-  },
-  {
-    "id": "bd42b14d07f3adec",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão debate política nacional de proteção às mães atípicas e cuidadores familiares; participe",
-    "summary": "",
-    "url": "https://www.camara.leg.br/noticias/1322723-comissao-debate-politica-nacional-de-protecao-as-maes-atipicas-e-cuidadores-familiares-participe",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-26T11:00:00Z",
-    "collectedAt": "2026-11-27T13:09:58Z"
-  },
-  {
-    "id": "0f896b7c4e8b61c6",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão debate qualidade dos serviços de energia elétrica prestados pela Energisa em Mato Grosso do Sul",
-    "summary": "",
-    "url": "https://www.camara.leg.br/noticias/1322713-comissao-debate-qualidade-dos-servicos-de-energia-eletrica-prestados-pela-energisa-em-mato-grosso-do-sul",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-26T10:50:00Z",
-    "collectedAt": "2026-11-27T04:24:41Z"
-  },
-  {
-    "id": "33c06c51f461db7f",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "Türk warns of widening risk of atrocity crimes against Palestinians",
-    "summary": "UN human rights chief Volker Türk on Wednesday warned of a widening risk of further atrocity crimes by Israel against Palestinians, saying violence in the occupied West Bank in recent months has heightened existential fears.",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168879",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-11-25T12:00:00Z",
-    "collectedAt": "2026-12-02T11:21:24Z"
-  },
-  {
-    "id": "c964e4b3db3ecb1a",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "Governments and experts gather in Nairobi to tackle the global housing crisis",
-    "summary": "A home is a place where people can feel safe. Yet billions worldwide do not have a proper place to live. As the global housing crisis deepens, government representatives and housing experts are gathering at the United Nations in Nairobi from 26-27 November to discuss how to addr…",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168873",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-11-25T12:00:00Z",
-    "collectedAt": "2026-12-02T11:21:24Z"
-  },
-  {
-    "id": "1082f43610c695b8",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "Gaza’s widows raise their families alone: ‘We do our duties twice over, but where are our rights?’",
-    "summary": "For women in Gaza who lost their husbands in the war, providing for a family no longer means just putting food on the table. Now it also means finding shelter, hauling water and keeping children in school – all from a tent.",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168875",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-11-25T12:00:00Z",
-    "collectedAt": "2026-12-02T11:21:24Z"
-  },
-  {
-    "id": "8e3c2ec7f7ddac1a",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "Gisèle Pelicot’s son: ‘Not being violent is the bare minimum’",
-    "summary": "Two years after the Mazan rape trial, David Pelicot has decided to put his name to the fight against sexual violence – and to confront what he calls the silence of men.",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168876",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-11-25T12:00:00Z",
-    "collectedAt": "2026-12-02T11:21:24Z"
-  },
-  {
-    "id": "f0e5e9ff176e0945",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "Somalia: Famine risk decreases in Baidoa – but millions still going hungry",
-    "summary": "Millions of people in Somalia still face severe food shortages and malnutrition despite the reduced risk of famine in Baidoa, global food security experts warned on Wednesday.",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168874",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-11-25T12:00:00Z",
-    "collectedAt": "2026-12-02T11:21:24Z"
-  },
-  {
-    "id": "c47d594f2fe1e10e",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "Yemen war: Emergency aid chief calls for access to war-hit communities",
-    "summary": "The UN’s top aid official, Tom Fletcher, arrived in Yemen on Wednesday warning that the war there is preventing families from accessing the food and medicine they need to survive, particularly those in Taiz City.",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168872",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-11-25T12:00:00Z",
-    "collectedAt": "2026-12-01T12:18:20Z"
-  },
-  {
-    "id": "3db522a7a8e93809",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "World News in Brief: Vaccine crisis in Yemen, aid for Ukraine, another UNRWA staffer killed",
-    "summary": "More than 364,000 people have been displaced in Yemen since the beginning of August as fighting and insecurity continue, the UN Office for the Coordination of Humanitarian Affairs (OCHA) said on Tuesday.",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168871",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-11-24T12:00:00Z",
-    "collectedAt": "2026-12-01T12:18:20Z"
-  },
-  {
-    "id": "58b673023dcf1630",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "Decades of gains against AIDS could unravel as HIV funding dries up",
-    "summary": "Decades of progress against AIDS, one of the greatest public health achievements in history, could go into reverse as international HIV funding is cut and campaigns against human rights and gender equality gain ground, the UN agency devoted to ending the pandemic warned Tuesday…",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168869",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-11-24T12:00:00Z",
-    "collectedAt": "2026-12-01T12:18:20Z"
-  },
-  {
-    "id": "14db9f0896734b67",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "‘Far too much failure’: UN deputy chief’s final call to end violence against women",
-    "summary": "UN Deputy Secretary-General Amina Mohammed warned on Tuesday that another woman or girl would be killed by a partner or family member before she finished speaking, as she called for justice for survivors and consequences for perpetrators.",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168868",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-11-24T12:00:00Z",
-    "collectedAt": "2026-12-01T12:18:20Z"
-  },
-  {
-    "id": "7d8cc547f7c9a021",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "Security Council LIVE: Can conflict resolution keep pace as AI and drones reshape war?",
-    "summary": "When the UN was founded in 1945, computers, the internet and satellites were the stuff of science fiction. Today, artificial intelligence (AI) is already assisting in targeting, drones are reshaping warfare and disinformation is spreading in unprecedented ways, fuelling record l…",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168866",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-11-24T12:00:00Z",
-    "collectedAt": "2026-12-01T12:18:20Z"
-  },
-  {
-    "id": "a44f2907ccd9b397",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "DR Congo: Concern for trapped Ebola workers as violence against women and girls deepens",
-    "summary": "Staff from the World Health Organization (WHO) and Ebola responders remain trapped in a hospital in Ituri province, Democratic Republic of the Congo (DRC), as heavy fighting continues in the vicinity, the UN agency said in an update on Tuesday.",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168865",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-11-24T12:00:00Z",
-    "collectedAt": "2026-12-01T12:18:20Z"
-  },
-  {
-    "id": "67a38418993d24fc",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "Colombia: Guterres urges renewed commitment to landmark peace deal",
-    "summary": "UN Secretary-General António Guterres has commended Colombia for progress achieved in the decade since a landmark accord known as the Final Peace Agreement ended more than 50 years of insurgency but stressed the need to fully implement its provisions.",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168864",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-11-24T12:00:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
-  },
-  {
-    "id": "f12aebcb27fa9ccc",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "Five women killed every hour by partners or family members",
-    "summary": "Some 47,000 women and girls were killed by intimate partners or family members in 2025 – five every hour – according to new UN figures published on Tuesday.",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168863",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-11-24T12:00:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
-  },
-  {
-    "id": "23ce2785727fbeec",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "Gaza war has undone 77 years of human development, UN warns",
-    "summary": "The UN deputy chief urged renewed international support for a two-State solution to the Israel-Palestine conflict on Monday, warning that Palestinians continue to face violence, displacement and dire living conditions despite the October 2025 ceasefire in Gaza.",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168862",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-11-23T12:00:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
-  },
-  {
-    "id": "16ee36335eaaf1cb",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "UN chief urges talks on global AI safety framework, warns of historic shift in power",
-    "summary": "UN Secretary-General António Guterres on Monday called on Member States to begin discussions on a multilateral framework for managing the risks of artificial intelligence (AI), warning that the technology is driving “the biggest transfer of power in the history of humankind”.",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168861",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-11-23T12:00:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
-  },
-  {
-    "id": "095442ef4a2257f8",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "Security Council LIVE: Winter attacks on Ukraine's power grid and Black Sea shipping threaten lives and global food supplies",
-    "summary": "As winter sets in, the Security Council held a high stakes meeting Monday to discuss how Russian attacks on Ukraine's energy grid are leaving civilians without heat, power and water. It will also look at how strikes on Black Sea shipping threaten grain supplies to import-depende…",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168859",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-11-23T12:00:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
-  },
-  {
-    "id": "a68db2f1d7afa781",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "Heavy fighting in Ituri traps DR Congo Ebola responders: WHO",
-    "summary": "Heavy fighting near a hospital in Ituri province in the Democratic Republic of the Congo (DRC) has disrupted the vital work of Ebola responders and forced emergency teams to take cover for more than 24 hours.",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168858",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-11-23T12:00:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
-  },
-  {
-    "id": "307e98b05da69a02",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "Libya: UN mission urges probe into Benghazi port attacks",
-    "summary": "The UN Support Mission in Libya (UNSMIL) has called for an independent investigation into attacks carried out at Benghazi port and off the coast of the eastern city on Sunday.",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168857",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-11-23T12:00:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
-  },
-  {
-    "id": "180a5dc2f3a58b22",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "Guterres laments COP31 outcome, urges climate justice from Barbados",
-    "summary": "Secretary-General António Guterres on Sunday expressed deep disappointment over the collapse of COP31 climate negotiations, using a visit to Barbados to call for stronger action on fossil fuels, climate finance and support for vulnerable nations.",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168856",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-11-22T12:00:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
-  },
-  {
-    "id": "2f16e29e794aeda1",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "‘I had a better life in Iran’: Afghan women forced home struggle to rebuild",
-    "summary": "For five years, Zahra cared for an elderly woman in Iran and earned enough to get by. Now back in Herat, western Afghanistan, the 28-year-old trained midwife is unemployed. She lives with her parents and siblings, apart from her six-year-old son, who lives with her ex-husband.",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168852",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-11-22T12:00:00Z",
-    "collectedAt": "2026-11-29T10:26:19Z"
-  },
-  {
-    "id": "d8cb37b6ee449ecf",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "COP31 ends without climate pact as UN chief warns there is ‘no ambiguity in the science’",
-    "summary": "COP31 ended on Sunday without a climate pact after negotiators failed to overcome divisions over fossil fuels, bringing two weeks of talks and two days of overtime to a close that UN Secretary-General António Guterres described as a “deeply disappointing” setback.",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168855",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-11-22T12:00:00Z",
-    "collectedAt": "2026-11-29T10:26:19Z"
-  },
-  {
-    "id": "1651c68df9d73951",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "‘We escaped with only our lives’: Fighting to give birth in war-torn Yemen",
-    "summary": "When fighting suddenly escalated around Taiz, in southwestern Yemen two months ago, midwife Anisa Fadhl had no time to pack a bag before she fled, leaving behind her home and her clinic. Both were later looted and destroyed.",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168851",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-11-21T12:00:00Z",
-    "collectedAt": "2026-11-28T13:00:15Z"
-  },
-  {
-    "id": "0dccb4dc48ad0533",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "Homes abandoned, harvests failing: Haiti’s farmers rebuild amid violence, hunger and El Niño",
-    "summary": "Years of insecurity, violence perpetrated by murderous armed gangs and economic instability, combined with displacement, poor agricultural performance and climate shocks, have left millions of Haitians struggling to meet their food needs.",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168834",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-11-21T12:00:00Z",
-    "collectedAt": "2026-11-28T13:00:15Z"
-  },
-  {
-    "id": "c8ebbd1cbde74c03",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "Bridgetown AI summit to tackle safety as risks outpace capacity to respond",
-    "summary": "UN Secretary-General António Guterres is heading to Barbados to co-host a special summit on artificial intelligence (AI) safety on Monday, aimed at closing the gap between accelerating risks and many countries’ capacity to deal with the pace of development.",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168854",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-11-20T12:00:00Z",
-    "collectedAt": "2026-11-28T13:00:15Z"
-  },
-  {
-    "id": "1e3300495dbd72fb",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "‘You will not be alone’: General Assembly President tells Rohingya refugees after genocide ruling",
-    "summary": "A day after the UN’s highest court found that Myanmar had committed genocide against the Rohingya, the President of the General Assembly visited the refugee camps in Cox’s Bazar, Bangladesh, urging the world to turn the landmark judgement into action.",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168853",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-11-20T12:00:00Z",
-    "collectedAt": "2026-11-28T13:00:15Z"
-  },
-  {
-    "id": "1e33a84d56832480",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "West Bank: Record settler attacks mar olive harvest as UN urges Israel to protect farmers",
-    "summary": "Israeli settlers have carried out more than 400 attacks causing casualties or property damage during this year’s olive harvest in the occupied West Bank – more than in any previous season, UN agencies and humanitarian NGOs said on Friday.",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168849",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-11-20T12:00:00Z",
-    "collectedAt": "2026-11-27T13:09:58Z"
-  },
-  {
-    "id": "689337f466be3e7c",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "Shattered playgrounds and freezing classrooms: Inside Ukraine’s deadliest year for children",
-    "summary": "Amid the ruins of a twice-bombed Kyiv kindergarten as a day-long power cut continued, the UN Children’s Fund (UNICEF) on Friday highlighted the dangers to youngsters enduring another brutal winter in Ukraine, as child casualty numbers rise to record levels.",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168847",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-11-20T12:00:00Z",
-    "collectedAt": "2026-11-27T04:24:42Z"
   }
 ]
