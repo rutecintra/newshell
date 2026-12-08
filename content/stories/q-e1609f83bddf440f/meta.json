@@ -1,0 +1,39 @@
+{
+  "id": "q-e1609f83bddf440f",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-07T22:49:00Z",
+  "updatedAt": "2026-12-08T23:38:42Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1310200-projeto-cria-rede-nacional-de-atencao-materno-infantil-no-interior-e-na-amazonia",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-07T22:49:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Projeto cria rede nacional de atenção materno-infantil no interior e na Amazônia",
+      "description": "Texto está em análise na Câmara. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-08T23:38:42Z"
+    }
+  }
+}
