@@ -1,0 +1,39 @@
+{
+  "id": "q-5a0048902b448e19",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "approved",
+  "publishedAt": "2026-12-07T12:38:00Z",
+  "updatedAt": "2026-12-08T02:12:38Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-aprova-duas-novas-canetas-emagrecedoras",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-07T12:38:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Anvisa aprova duas novas canetas emagrecedoras",
+      "description": "A Agência Nacional de Vigilância Sanitária (Anvisa) aprovou o registro de dois novos medicamentos agonistas do receptor de GLP-1, popularmente conhecidos como canetas emagrecedoras. Ambos têm como princípio ativo a semaglutida. As resoluções foram publicadas nesta segunda-feira…",
+      "reviewedAt": "2026-12-08T02:12:38Z"
+    }
+  }
+}
