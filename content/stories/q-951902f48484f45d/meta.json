@@ -1,0 +1,39 @@
+{
+  "id": "q-951902f48484f45d",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-08T13:41:00Z",
+  "updatedAt": "2026-12-08T23:38:42Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/comercio-varia-01-em-outubro-e-soma-tres-meses-de-estabilidade",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-08T13:41:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Comércio varia 0,1% em outubro e soma três meses de estabilidade",
+      "description": "As vendas no comércio brasileiro variaram 0,1% na passagem de setembro para outubro e configuram o que especialistas chamam de período de estabilidade. São três meses com crescimento perto de zero que, somados, alcançam 0,4% de alta no patamar. Já no acumulado de 12 meses, o des…",
+      "reviewedAt": "2026-12-08T23:38:42Z"
+    }
+  }
+}
