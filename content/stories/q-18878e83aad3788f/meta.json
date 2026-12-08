@@ -1,0 +1,40 @@
+{
+  "id": "q-18878e83aad3788f",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR",
+    "VE"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-08T11:03:00Z",
+  "updatedAt": "2026-12-08T23:38:42Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1326456-comissao-debate-impactos-de-fiscalizacao-na-fronteira-entre-roraima-e-venezuela",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-08T11:03:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Comissão debate impactos de fiscalização na fronteira entre Roraima e Venezuela",
+      "description": "Moradores e comerciantes relatam dificuldades na travessia e no abastecimento do comércio, além de dúvidas sobre a documentação exigida. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-08T23:38:42Z"
+    }
+  }
+}
