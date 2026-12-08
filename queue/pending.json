@@ -1,5 +1,397 @@
 [
   {
+    "id": "8dba3211ab798e50",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão de Orçamento debate obras públicas com indícios de irregularidades graves",
+    "summary": "",
+    "url": "https://www.camara.leg.br/noticias/1326906-comissao-de-orcamento-debate-obras-publicas-com-indicios-de-irregularidades-graves",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T13:51:00Z",
+    "collectedAt": "2026-12-08T14:28:49Z"
+  },
+  {
+    "id": "45c1d8a666651ec8",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova política para monitorar e recuperar áreas contaminadas após eventos climáticos extremos",
+    "summary": "O projeto continua em análise na Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/noticias/1326538-comissao-aprova-politica-para-monitorar-e-recuperar-areas-contaminadas-apos-eventos-climaticos-extremos",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T13:50:00Z",
+    "collectedAt": "2026-12-08T14:28:49Z"
+  },
+  {
+    "id": "951902f48484f45d",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Comércio varia 0,1% em outubro e soma três meses de estabilidade",
+    "summary": "As vendas no comércio brasileiro variaram 0,1% na passagem de setembro para outubro e configuram o que especialistas chamam de período de estabilidade. São três meses com crescimento perto de zero que, somados, alcançam 0,4% de alta no patamar. Já no acumulado de 12 meses, o des…",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/comercio-varia-01-em-outubro-e-soma-tres-meses-de-estabilidade",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T13:41:00Z",
+    "collectedAt": "2026-12-08T14:28:48Z"
+  },
+  {
+    "id": "ce785accf98ae176",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Tesouro anuncia primeira oferta de títulos da dívida no mercado chinês",
+    "summary": "O Tesouro Nacional anunciou nesta terça-feira (8) a primeira oferta de títulos da dívida pública brasileira no mercado chinês. A operação, conhecida como Panda Bonds, consiste na emissão de títulos por instituições estrangeiras no mercado doméstico da China na moeda oficial do p…",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tesouro-anuncia-primeira-oferta-de-titulos-da-divida-no-mercado-chines",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T13:30:00Z",
+    "collectedAt": "2026-12-08T14:28:48Z"
+  },
+  {
+    "id": "b30d693bf87e28fb",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova exigência de mecanismos de proteção para mulheres em aplicativos de transporte",
+    "summary": "Projeto de lei segue em análise na Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/noticias/1326609-comissao-aprova-exigencia-de-mecanismos-de-protecao-para-mulheres-em-aplicativos-de-transporte",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T13:21:00Z",
+    "collectedAt": "2026-12-08T14:28:49Z"
+  },
+  {
+    "id": "213342a9bb1ce300",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova projeto que explicita em lei exigência de sinalização para aplicação de multa por excesso de velocidade",
+    "summary": "Câmara segue analisando a proposta",
+    "url": "https://www.camara.leg.br/noticias/1326515-comissao-aprova-projeto-que-explicita-em-lei-exigencia-de-sinalizacao-para-aplicacao-de-multa-por-excesso-de-velocidade",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T13:19:00Z",
+    "collectedAt": "2026-12-08T14:28:49Z"
+  },
+  {
+    "id": "66a5bcf2e86d4963",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Lei institui 24 de julho como Dia Nacional do Autocuidado",
+    "summary": "",
+    "url": "https://www.camara.leg.br/noticias/1326557-lei-institui-24-de-julho-como-dia-nacional-do-autocuidado",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T13:15:00Z",
+    "collectedAt": "2026-12-08T14:28:49Z"
+  },
+  {
+    "id": "5096438299873c5d",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova regras de estacionamento para veículos de socorro animal e humanitário",
+    "summary": "Projeto de lei segue em análise na Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/noticias/1326492-comissao-aprova-regras-de-estacionamento-para-veiculos-de-socorro-animal-e-humanitario",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T12:44:00Z",
+    "collectedAt": "2026-12-08T14:28:49Z"
+  },
+  {
+    "id": "4ac4b827a096b8b8",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova assento adicional sem custo para pessoas com obesidade mórbida em aeronaves",
+    "summary": "Texto segue em análise na Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/noticias/1326470-comissao-aprova-assento-adicional-sem-custo-para-pessoas-com-obesidade-morbida-em-aeronaves",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T12:37:00Z",
+    "collectedAt": "2026-12-08T14:28:49Z"
+  },
+  {
+    "id": "17e64ef763b6302b",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Brasil emprega mais jovens inexperientes que países da América Latina",
+    "summary": "O começo de carreira no Brasil é mais aberto aos jovens do que em outros países da América Latina (AL). No país, 27% das empresas ouvidas na pesquisa Jovens Talentos e Empresas – edição 2026, oferecem oportunidades a jovens sem experiência. Já na América Latina, a média é de 17,…",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-emprega-mais-jovens-inexperientes-que-paises-da-america-latina",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T12:36:00Z",
+    "collectedAt": "2026-12-08T14:28:48Z"
+  },
+  {
+    "id": "4bb4dc4f04fba162",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "São Paulo sedia edição de 10 anos do Festival Revita Prates",
+    "summary": "Pioneiro, o Festival Revita Prates , que coloca a arte, a cultura e a sensação de pertencimento a serviço da proteção à saúde mental, chega este ano à décima edição. As atividades são gratuitas e ocorrem na próxima sexta-feira (11), no Complexo Prates, em São Paulo. A primeira a…",
+    "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/sao-paulo-sedia-edicao-de-10-anos-do-festival-revita-prates",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T12:28:00Z",
+    "collectedAt": "2026-12-08T14:28:48Z"
+  },
+  {
+    "id": "dc3e23a357b56303",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Comissão pode votar parecer que reduz maioridade penal nesta terça",
+    "summary": "A comissão especial da Câmara dos Deputados que analisa a proposta de emenda à Constituição (PEC) 32/15 – que reduz a maioridade penal para 16 anos, se reúne na manhã desta terça-feira (8) para discutir e votar o parecer do relator, deputado Mendonça Filho (PL-PE). Apresentado n…",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/comissao-pode-votar-parecer-que-reduz-maioridade-penal-nesta-terca",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T12:28:00Z",
+    "collectedAt": "2026-12-08T14:28:48Z"
+  },
+  {
+    "id": "47cc97802ea8f1d9",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova projeto que criminaliza organização de rachas em vias públicas",
+    "summary": "Texto segue em análise na Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/noticias/1326489-comissao-aprova-projeto-que-criminaliza-organizacao-de-rachas-em-vias-publicas",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T12:14:00Z",
+    "collectedAt": "2026-12-08T14:28:49Z"
+  },
+  {
+    "id": "a6caf4731cf6a49f",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Governo amplia renegociação de dívida rural; entenda",
+    "summary": "Produtores rurais e cooperativas agropecuárias que enfrentaram perdas de safra ou redução de renda poderão contratar novas linhas de crédito para renegociar dívidas . De acordo com a Lei nº 15.577/2026 , as taxas de juros variam entre 5% e 12% ao ano. O objetivo é reduzir os imp…",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-amplia-renegociacao-de-divida-rural-entenda",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T12:11:00Z",
+    "collectedAt": "2026-12-08T14:28:48Z"
+  },
+  {
+    "id": "5d9777817cdc737d",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova regras para identificação de clientes de telefonia",
+    "summary": "Proposta segue em análise na Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/noticias/1325688-comissao-aprova-regras-para-identificacao-de-clientes-de-telefonia",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T12:06:00Z",
+    "collectedAt": "2026-12-08T14:28:49Z"
+  },
+  {
+    "id": "5451bb0a0f7ddbfa",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão debate regulamentação da enfermagem na atenção domiciliar",
+    "summary": "",
+    "url": "https://www.camara.leg.br/noticias/1326545-comissao-debate-regulamentacao-da-enfermagem-na-atencao-domiciliar",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T11:30:00Z",
+    "collectedAt": "2026-12-08T14:28:49Z"
+  },
+  {
+    "id": "a251d202ed90ddb4",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão debate criação de programa de financiamento estudantil na área de saúde mental",
+    "summary": "Projeto prevê que estudantes de seis cursos possam quitar a dívida com trabalho na rede pública",
+    "url": "https://www.camara.leg.br/noticias/1326550-comissao-debate-criacao-de-programa-de-financiamento-estudantil-na-area-de-saude-mental",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T11:25:00Z",
+    "collectedAt": "2026-12-08T14:28:49Z"
+  },
+  {
+    "id": "d73e09cea209feb5",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão debate impactos da inteligência artificial no trabalho",
+    "summary": "",
+    "url": "https://www.camara.leg.br/noticias/1326542-comissao-debate-impactos-da-inteligencia-artificial-no-trabalho",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T11:22:00Z",
+    "collectedAt": "2026-12-08T14:28:49Z"
+  },
+  {
+    "id": "886c22096fc661f8",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão debate regulação da inteligência artificial no Brasil",
+    "summary": "Audiência aborda a proteção dos direitos fundamentais e riscos como discriminação algorítmica e vigilância abusiva",
+    "url": "https://www.camara.leg.br/noticias/1326530-comissao-debate-regulacao-da-inteligencia-artificial-no-brasil",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T11:20:00Z",
+    "collectedAt": "2026-12-08T14:28:49Z"
+  },
+  {
+    "id": "1740f67921aac047",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão debate providências diante de ameaças à importação de carne brasileira",
+    "summary": "Audiência da Comissão de Agricultura, nesta terça-feira (8), ouve diretor do Ministério das Relações Exteriores sobre barreiras comerciais",
+    "url": "https://www.camara.leg.br/noticias/1326449-comissao-debate-providencias-diante-de-ameacas-a-importacao-de-carne-brasileira",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T11:16:00Z",
+    "collectedAt": "2026-12-08T14:28:49Z"
+  },
+  {
+    "id": "e5c45703fcfb7755",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Audiência debate condições de trabalho dos motoristas de transporte rodoviário de cargas",
+    "summary": "",
+    "url": "https://www.camara.leg.br/noticias/1326531-audiencia-debate-condicoes-de-trabalho-dos-motoristas-de-transporte-rodoviario-de-cargas",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T11:08:00Z",
+    "collectedAt": "2026-12-08T14:28:49Z"
+  },
+  {
+    "id": "c05dd6c7cd65b0b5",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova regras para preservar provas digitais em casos de violência doméstica",
+    "summary": "Texto segue em análise na Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/noticias/1326187-comissao-aprova-regras-para-preservar-provas-digitais-em-casos-de-violencia-domestica",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T11:04:00Z",
+    "collectedAt": "2026-12-08T14:28:49Z"
+  },
+  {
+    "id": "18878e83aad3788f",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão debate impactos de fiscalização na fronteira entre Roraima e Venezuela",
+    "summary": "Moradores e comerciantes relatam dificuldades na travessia e no abastecimento do comércio, além de dúvidas sobre a documentação exigida",
+    "url": "https://www.camara.leg.br/noticias/1326456-comissao-debate-impactos-de-fiscalizacao-na-fronteira-entre-roraima-e-venezuela",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T11:03:00Z",
+    "collectedAt": "2026-12-08T14:28:49Z"
+  },
+  {
+    "id": "17afe1f71965bbc6",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão debate impactos da pirataria nos mercados de insumos agrícolas e pneus",
+    "summary": "Segundo o deputado que pediu a audiência, defensivos ilegais ameaçam safras, e o contrabando de pneus prejudica fabricantes instaladas no país",
+    "url": "https://www.camara.leg.br/noticias/1326393-comissao-debate-impactos-da-pirataria-nos-mercados-de-insumos-agricolas-e-pneus",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T10:59:00Z",
+    "collectedAt": "2026-12-08T14:28:49Z"
+  },
+  {
+    "id": "cf31b10f469dba7b",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão pode votar medida provisória do Desenrola Brasil 3.0",
+    "summary": "Divergência sobre multas de até R$ 500 milhões por práticas abusivas no mercado de combustíveis adiou a votação para esta terça-feira",
+    "url": "https://www.camara.leg.br/noticias/1326535-comissao-pode-votar-medida-provisoria-do-desenrola-brasil-3-0",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T10:54:00Z",
+    "collectedAt": "2026-12-08T14:28:49Z"
+  },
+  {
+    "id": "f9ab439bdf0adc7d",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão ouve ministro da Justiça sobre mudanças na PF e investigação do Banco Master",
+    "summary": "",
+    "url": "https://www.camara.leg.br/noticias/1326683-comissao-ouve-ministro-da-justica-sobre-mudancas-na-pf-e-investigacao-do-banco-master",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T10:48:00Z",
+    "collectedAt": "2026-12-08T14:28:49Z"
+  },
+  {
+    "id": "bba60c818e995845",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Rio: suspeito da morte de professor e lutador de jiu-jítsu se entrega",
+    "summary": "O suspeito da morte do lutador de jiu-jítsu e professor de Educação Física Diego Henrique Fontes de Souza Silva apresentou-se à Polícia Civil de Niterói nessa segunda-feira (7). Diego foi morto no último sábado (5), no bairro Engenho do Mato, em Niterói, região metropolitana do…",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/rio-suspeito-de-matar-professor-e-lutador-de-jiu-jitsu-se-apresenta",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T10:39:00Z",
+    "collectedAt": "2026-12-08T14:28:48Z"
+  },
+  {
+    "id": "1a565769dfcc636f",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Filme reflete sobre violência estatal no Brasil",
+    "summary": "Luta e memória são temas que atravessam a história de três mulheres em diferentes épocas e circunstâncias. Elas são as personagens do filme Sobre Memória e Esquecimento , de Ricardo Martensen, que estreia na quinta-feira (10) nos cinemas comerciais do país. O longa-metragem acom…",
+    "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/filme-reflete-sobre-violencia-estatal-no-brasil",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T10:14:00Z",
+    "collectedAt": "2026-12-08T14:28:48Z"
+  },
+  {
     "id": "766378b0bc498543",
     "sourceId": "agencia-brasil",
     "outlet": "Agência Brasil",
@@ -11,7 +403,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-08T00:23:00Z",
-    "collectedAt": "2026-12-08T03:12:13Z"
+    "collectedAt": "2026-12-08T14:28:48Z"
   },
   {
     "id": "6ebbf8991a79d05c",
@@ -25,7 +417,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-07T23:52:00Z",
-    "collectedAt": "2026-12-08T03:12:13Z"
+    "collectedAt": "2026-12-08T14:28:48Z"
   },
   {
     "id": "3da56ef505e6b50b",
@@ -196,34 +588,6 @@
     "collectedAt": "2026-12-08T03:12:13Z"
   },
   {
-    "id": "5451bb0a0f7ddbfa",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão debate regulamentação da enfermagem na atenção domiciliar",
-    "summary": "",
-    "url": "https://www.camara.leg.br/noticias/1326545-comissao-debate-regulamentacao-da-enfermagem-na-atencao-domiciliar",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-07T21:13:00Z",
-    "collectedAt": "2026-12-08T03:12:14Z"
-  },
-  {
-    "id": "cf31b10f469dba7b",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão pode votar medida provisória do Desenrola Brasil 3.0",
-    "summary": "Divergência sobre multas de até R$ 500 milhões por práticas abusivas no mercado de combustíveis adiou a votação para esta terça-feira",
-    "url": "https://www.camara.leg.br/noticias/1326535-comissao-pode-votar-medida-provisoria-do-desenrola-brasil-3-0",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-07T20:57:00Z",
-    "collectedAt": "2026-12-08T03:12:14Z"
-  },
-  {
     "id": "0f4d8b1577ef8b24",
     "sourceId": "camara-noticias",
     "outlet": "Câmara dos Deputados",
@@ -235,90 +599,6 @@
       "brazil"
     ],
     "publishedAt": "2026-12-07T20:19:00Z",
-    "collectedAt": "2026-12-08T03:12:14Z"
-  },
-  {
-    "id": "e5c45703fcfb7755",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Audiência debate condições de trabalho dos motoristas de transporte rodoviário de cargas",
-    "summary": "",
-    "url": "https://www.camara.leg.br/noticias/1326531-audiencia-debate-condicoes-de-trabalho-dos-motoristas-de-transporte-rodoviario-de-cargas",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-07T20:08:00Z",
-    "collectedAt": "2026-12-08T03:12:14Z"
-  },
-  {
-    "id": "18878e83aad3788f",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão debate impactos de fiscalização na fronteira entre Roraima e Venezuela",
-    "summary": "Moradores e comerciantes relatam dificuldades na travessia e no abastecimento do comércio, além de dúvidas sobre a documentação exigida",
-    "url": "https://www.camara.leg.br/noticias/1326456-comissao-debate-impactos-de-fiscalizacao-na-fronteira-entre-roraima-e-venezuela",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-07T19:55:00Z",
-    "collectedAt": "2026-12-08T03:12:14Z"
-  },
-  {
-    "id": "d73e09cea209feb5",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão debate impactos da inteligência artificial no trabalho",
-    "summary": "",
-    "url": "https://www.camara.leg.br/noticias/1326542-comissao-debate-impactos-da-inteligencia-artificial-no-trabalho",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-07T19:33:00Z",
-    "collectedAt": "2026-12-08T03:12:14Z"
-  },
-  {
-    "id": "a251d202ed90ddb4",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão debate criação de programa de financiamento estudantil na área de saúde mental",
-    "summary": "Projeto prevê que estudantes de seis cursos possam quitar a dívida com trabalho na rede pública",
-    "url": "https://www.camara.leg.br/noticias/1326550-comissao-debate-criacao-de-programa-de-financiamento-estudantil-na-area-de-saude-mental",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-07T19:23:00Z",
-    "collectedAt": "2026-12-08T03:12:14Z"
-  },
-  {
-    "id": "1740f67921aac047",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão debate providências diante de ameaças à importação de carne brasileira",
-    "summary": "Audiência da Comissão de Agricultura, nesta terça-feira (8), ouve diretor do Ministério das Relações Exteriores sobre barreiras comerciais",
-    "url": "https://www.camara.leg.br/noticias/1326449-comissao-debate-providencias-diante-de-ameacas-a-importacao-de-carne-brasileira",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-07T19:00:00Z",
-    "collectedAt": "2026-12-08T03:12:14Z"
-  },
-  {
-    "id": "f9ab439bdf0adc7d",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão ouve ministro da Justiça sobre mudanças na PF e investigação do Banco Master",
-    "summary": "",
-    "url": "https://www.camara.leg.br/noticias/1326683-comissao-ouve-ministro-da-justica-sobre-mudancas-na-pf-e-investigacao-do-banco-master",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-07T18:47:00Z",
     "collectedAt": "2026-12-08T03:12:14Z"
   },
   {
@@ -350,20 +630,6 @@
     "collectedAt": "2026-12-08T03:12:14Z"
   },
   {
-    "id": "886c22096fc661f8",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão debate regulação da inteligência artificial no Brasil",
-    "summary": "Audiência aborda a proteção dos direitos fundamentais e riscos como discriminação algorítmica e vigilância abusiva",
-    "url": "https://www.camara.leg.br/noticias/1326530-comissao-debate-regulacao-da-inteligencia-artificial-no-brasil",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-07T17:54:00Z",
-    "collectedAt": "2026-12-08T03:12:14Z"
-  },
-  {
     "id": "c05d8770ebe90615",
     "sourceId": "camara-noticias",
     "outlet": "Câmara dos Deputados",
@@ -389,20 +655,6 @@
       "brazil"
     ],
     "publishedAt": "2026-12-07T17:41:00Z",
-    "collectedAt": "2026-12-08T03:12:14Z"
-  },
-  {
-    "id": "17afe1f71965bbc6",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão debate impactos da pirataria nos mercados de insumos agrícolas e pneus",
-    "summary": "Segundo o deputado que pediu a audiência, defensivos ilegais ameaçam safras, e o contrabando de pneus prejudica fabricantes instaladas no país",
-    "url": "https://www.camara.leg.br/noticias/1326393-comissao-debate-impactos-da-pirataria-nos-mercados-de-insumos-agricolas-e-pneus",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-07T17:33:00Z",
     "collectedAt": "2026-12-08T03:12:14Z"
   },
   {
@@ -5346,257 +5598,5 @@
     ],
     "publishedAt": "2026-11-26T22:38:00Z",
     "collectedAt": "2026-11-27T03:50:44Z"
-  },
-  {
-    "id": "b14a8c2c65d0bc1e",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Educadores ambientais pedem reforço de orçamento e políticas públicas",
-    "summary": "Ministério do Meio Ambiente garantiu parceria do governo com os movimentos sociais na busca de soluções",
-    "url": "https://www.camara.leg.br/noticias/1323540-educadores-ambientais-pedem-reforco-de-orcamento-e-politicas-publicas",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-26T22:37:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
-  },
-  {
-    "id": "49e51f63a7ab159e",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Raio atinge plataforma da Petrobras a 200 quilômetros da costa do Rio",
-    "summary": "Um raio atingiu o navio-plataforma P-77 da Petrobras, gerando um princípio de incêndio, rapidamente controlado pelas equipes de segurança da plataforma. Segundo a empresa, não houve vítimas nem danos aos equipamentos. \"A companhia reforça que a segurança das pessoas, das instala…",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/raio-atinge-plataforma-da-petrobras-200-quilometros-da-costa-do-rio",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-26T22:17:00Z",
-    "collectedAt": "2026-11-27T03:50:44Z"
-  },
-  {
-    "id": "971986a415981553",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão aprova projeto que obriga concessionárias de energia a orientar sobre riscos em eventos climáticos",
-    "summary": "Proposta segue em análise na Câmara dos Deputados",
-    "url": "https://www.camara.leg.br/noticias/1323271-comissao-aprova-projeto-que-obriga-concessionarias-de-energia-a-orientar-sobre-riscos-em-eventos-climaticos",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-26T22:14:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
-  },
-  {
-    "id": "df23af778bcee8c8",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Iphan aprova tombamento do antigo prédio do DOI-Codi no Rio",
-    "summary": "O Instituto do Patrimônio Histórico e Artístico Nacional (Iphan) aprovou nesta quinta-feira (26) o tombamento do prédio onde funcionou, na ditadura militar, o Destacamento de Operações de Informações - Centro de Operações de Defesa Interna (DOI-Codi), no Rio de Janeiro. O local…",
-    "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/iphan-aprova-tombamento-do-antigo-predio-do-doi-codi-no-rio",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-26T22:05:00Z",
-    "collectedAt": "2026-11-27T03:50:44Z"
-  },
-  {
-    "id": "3cf842ae07bda057",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão aprova prazo de 24 horas para medidas protetivas após tentativa de feminicídio",
-    "summary": "Projeto de lei segue em análise na Câmara",
-    "url": "https://www.camara.leg.br/noticias/1323417-comissao-aprova-prazo-de-24-horas-para-medidas-protetivas-apos-tentativa-de-feminicidio",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-26T22:05:00Z",
-    "collectedAt": "2026-11-30T01:22:27Z"
-  },
-  {
-    "id": "5baea50728e685d6",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão aprova divulgação de benefícios e pagamentos de empresas a profissionais de saúde",
-    "summary": "Medida busca permitir que pacientes conheçam relações financeiras que possam influenciar indicações de tratamentos, produtos ou serviços",
-    "url": "https://www.camara.leg.br/noticias/1323448-comissao-aprova-divulgacao-de-beneficios-e-pagamentos-de-empresas-a-profissionais-de-saude",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-26T21:46:00Z",
-    "collectedAt": "2026-11-27T13:09:58Z"
-  },
-  {
-    "id": "a3b895f9a1b214f8",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Pix terá novas regras de segurança e melhorias em 2027",
-    "summary": "O Pix terá novas funcionalidades e mecanismos de segurança em 2027. O Banco Central (BC) prepara mudanças que incluem o aprimoramento do Pix Automático, medidas para combater mensagens ofensivas enviadas junto às transferências e ferramentas para identificar fraudes e facilitar…",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/pix-tera-novas-regras-de-seguranca-e-melhorias-em-2027",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-26T21:36:00Z",
-    "collectedAt": "2026-11-27T03:50:44Z"
-  },
-  {
-    "id": "3cb1c55c166ad851",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "LDO de 2027 recebe 1.504 emendas de parlamentares",
-    "summary": "Enquanto algumas buscam alterar a meta fiscal com o objetivo de evitar cortes, outras defendem rigidez maior das contas para fazer com que a dívida pública se estabilize",
-    "url": "https://www.camara.leg.br/noticias/1323481-ldo-de-2027-recebe-1-504-emendas-de-parlamentares",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-26T21:03:00Z",
-    "collectedAt": "2026-11-27T13:09:58Z"
-  },
-  {
-    "id": "646f727b597a7cd8",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão aprova projeto que destina à PF e ao Exército recursos arrecadados com taxas e multas",
-    "summary": "Projeto ainda será analisado pela Comissão de Constituição e Justiça da Câmara",
-    "url": "https://www.camara.leg.br/noticias/1323397-comissao-aprova-projeto-que-destina-a-pf-e-ao-exercito-recursos-arrecadados-com-taxas-e-multas",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-26T20:03:00Z",
-    "collectedAt": "2026-11-27T13:09:58Z"
-  },
-  {
-    "id": "8672d8126a60429a",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão mista aprova relatório preliminar do Orçamento de 2027",
-    "summary": "Foram apresentadas 8.212 emendas às despesas do Orçamento de 2027, num total de R$ 286,3 bilhões",
-    "url": "https://www.camara.leg.br/noticias/1323430-comissao-mista-aprova-relatorio-preliminar-do-orcamento-de-2027",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-26T19:44:00Z",
-    "collectedAt": "2026-11-27T13:09:58Z"
-  },
-  {
-    "id": "bfa3a8174c64bddb",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão aprova projeto que cria programa de aprendizagem profissional voltado a jovens indígenas",
-    "summary": "Proposta segue em análise na Câmara dos Deputados",
-    "url": "https://www.camara.leg.br/noticias/1323293-comissao-aprova-projeto-que-cria-programa-de-aprendizagem-profissional-voltado-a-jovens-indigenas",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-26T19:29:00Z",
-    "collectedAt": "2026-11-27T13:09:58Z"
-  },
-  {
-    "id": "00bd1efa51f253d1",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão aprova estímulo a conteúdos sobre acessibilidade na comunicação pública",
-    "summary": "Proposta segue em análise na Câmara dos Deputados",
-    "url": "https://www.camara.leg.br/noticias/1323334-comissao-aprova-estimulo-a-conteudos-sobre-acessibilidade-na-comunicacao-publica",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-26T19:19:00Z",
-    "collectedAt": "2026-11-27T13:09:58Z"
-  },
-  {
-    "id": "f9a1c244b5613d21",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão aprova punição para divulgação de deepfakes em campanha eleitoral",
-    "summary": "Proposta segue em análise na Câmara dos Deputados",
-    "url": "https://www.camara.leg.br/noticias/1323330-comissao-aprova-punicao-para-divulgacao-de-deepfakes-em-campanha-eleitoral",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-26T19:17:00Z",
-    "collectedAt": "2026-11-27T13:09:58Z"
-  },
-  {
-    "id": "b0014920a4907221",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão aprova carga horária mínima para Filosofia e Sociologia no ensino médio",
-    "summary": "Lei já define disciplinas como obrigatórias, mas não estipula carga horária nem a oferta em todos os três anos do ensino médio; proposta segue em análise na Câmara",
-    "url": "https://www.camara.leg.br/noticias/1323336-comissao-aprova-carga-horaria-minima-para-filosofia-e-sociologia-no-ensino-medio",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-26T19:09:00Z",
-    "collectedAt": "2026-11-27T13:09:58Z"
-  },
-  {
-    "id": "145b45c0a0ba1337",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão aprova projeto que prevê gratuidade no transporte para responsáveis levarem crianças à escola pública",
-    "summary": "Proposta segue em análise na Câmara dos Deputados",
-    "url": "https://www.camara.leg.br/noticias/1323237-comissao-aprova-projeto-que-preve-gratuidade-no-transporte-para-responsaveis-levarem-criancas-a-escola-publica",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-26T18:21:00Z",
-    "collectedAt": "2026-11-27T13:09:58Z"
-  },
-  {
-    "id": "db1435cd6ef3b561",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Deputados aprovam acordo de cooperação jurídica na área penal entre Brasil e Guiana",
-    "summary": "Texto segue para análise do Senado",
-    "url": "https://www.camara.leg.br/noticias/1323264-deputados-aprovam-acordo-de-cooperacao-juridica-na-area-penal-entre-brasil-e-guiana",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-26T15:00:00Z",
-    "collectedAt": "2026-11-27T13:09:58Z"
-  },
-  {
-    "id": "1f676a1fc4e9cbf3",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Cancelada votação do parecer sobre mudanças no Código de Trânsito",
-    "summary": "Relator apresentou mudanças no parecer sobre o projeto principal e as 270 propostas que tramitam em conjunto",
-    "url": "https://www.camara.leg.br/noticias/1323183-cancelada-votacao-do-parecer-sobre-mudancas-no-codigo-de-transito",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-26T14:53:00Z",
-    "collectedAt": "2026-11-27T13:09:58Z"
-  },
-  {
-    "id": "e4c3e5d2894167fe",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Câmara aprova acordo de cooperação jurídica entre Brasil e Guiana em processos civis",
-    "summary": "Texto segue para análise do Senado",
-    "url": "https://www.camara.leg.br/noticias/1323254-camara-aprova-acordo-de-cooperacao-juridica-entre-brasil-e-guiana-em-processos-civis",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-26T14:49:00Z",
-    "collectedAt": "2026-11-27T13:09:58Z"
   }
 ]
