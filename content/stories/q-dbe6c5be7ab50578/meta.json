@@ -1,0 +1,40 @@
+{
+  "id": "q-dbe6c5be7ab50578",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "IL",
+    "PS"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-06T20:04:00Z",
+  "updatedAt": "2026-12-08T02:12:38Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/exercito-israelense-mata-lider-da-ala-armada-do-hamas-em-gaza",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-06T20:04:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Exército israelense mata líder da ala armada do Hamas em Gaza",
+      "description": "As forças armadas de Israel informaram neste domingo (6) que mataram o líder da ala armada do Hamas em um ataque na madrugada em Gaza . Segundo moradores locais e profissionais de saúde, o ataque causou a morte de seis pessoas, incluindo duas crianças. O líder do Hamas Nafez Sbe…",
+      "reviewedAt": "2026-12-08T02:12:38Z"
+    }
+  }
+}
