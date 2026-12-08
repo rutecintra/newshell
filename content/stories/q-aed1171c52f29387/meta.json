@@ -1,0 +1,39 @@
+{
+  "id": "q-aed1171c52f29387",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-06T15:19:00Z",
+  "updatedAt": "2026-12-08T02:12:38Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aposta-do-ceara-leva-premio-da-mega-sena-veja-dezenas-sorteadas",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-06T15:19:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Aposta do Ceará leva prêmio da Mega-Sena; veja dezenas sorteadas",
+      "description": "Uma aposta simples feita na Casa Lotérica Estrela da Manhã, na cidade de Brejo Santo (CE) , acertou as seis dezenas do Concurso 3.095 da Mega-Sena sorteadas neste domingo (6). O ganhador receberá o prêmio de R$ 128.180.747,88. Notícias relacionadas: Mega-Sena acumula para R$ 130…",
+      "reviewedAt": "2026-12-08T02:12:38Z"
+    }
+  }
+}
