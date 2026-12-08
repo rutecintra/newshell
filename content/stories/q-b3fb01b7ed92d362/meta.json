@@ -1,0 +1,39 @@
+{
+  "id": "q-b3fb01b7ed92d362",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-06T12:26:00Z",
+  "updatedAt": "2026-12-08T02:12:38Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/produtores-de-ro-apostam-que-ferrovia-vai-impulsionar-exportacoes",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-06T12:26:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Produtores de Rondônia defendem ferrovia para aumentar exportações",
+      "description": "O estado de Rondônia se destaca pela produção rural, em especial a pecuária. Com aproximadamente 18 milhões de cabeças de gado, é o maior rebanho da região Norte e o quinto maior exportador de carne do país. A possibilidade de a futura ferrovia Transoceânica passar por Rondônia…",
+      "reviewedAt": "2026-12-08T02:12:38Z"
+    }
+  }
+}
