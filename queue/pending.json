@@ -1,5 +1,425 @@
 [
   {
+    "id": "bc75341116d72fad",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Câmara aprova projeto de lei que cria a Política Nacional de Arborização Urbana; acompanhe",
+    "summary": "Proposta será enviada ao Senado",
+    "url": "https://www.camara.leg.br/noticias/1327499-camara-aprova-projeto-de-lei-que-cria-a-politica-nacional-de-arborizacao-urbana-acompanhe",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-09T00:57:00Z",
+    "collectedAt": "2026-12-09T00:59:40Z"
+  },
+  {
+    "id": "9545eb348079dded",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Aprovação de projeto sobre rede de dados vai ampliar qualidade do atendimento no SUS, diz Motta",
+    "summary": "Proposta passou pelo Plenário da Câmara e seguirá para o Senado",
+    "url": "https://www.camara.leg.br/noticias/1327488-aprovacao-de-projeto-sobre-rede-de-dados-vai-ampliar-qualidade-do-atendimento-no-sus-diz-motta",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-09T00:38:00Z",
+    "collectedAt": "2026-12-09T00:59:40Z"
+  },
+  {
+    "id": "abdafe1aeedc1327",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Câmara aprova assistência integral pelo SUS às vítimas de queimaduras",
+    "summary": "Projeto seguirá para sanção presidencial",
+    "url": "https://www.camara.leg.br/noticias/1327478-camara-aprova-assistencia-integral-pelo-sus-as-vitimas-de-queimaduras",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-09T00:09:00Z",
+    "collectedAt": "2026-12-09T00:59:40Z"
+  },
+  {
+    "id": "0eff7968e1311a9b",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Entenda o que muda com a PEC que reduz a maioridade penal",
+    "summary": "Aprovada por ampla maioria em uma comissão especial da Câmara dos Deputados, nesta terça-feira (8), a Proposta de Emenda Constitucional (PEC) que reduz a maioridade penal no país para 16 anos está pronta para ser votada em plenário, o que pode ocorre ainda essa semana. Após quas…",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/entenda-o-que-muda-com-pec-que-reduz-maioridade-penal",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T23:57:00Z",
+    "collectedAt": "2026-12-09T00:59:39Z"
+  },
+  {
+    "id": "d2f28a93cb45ad68",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Governo conclui Portal Único para simplificar comércio exterior",
+    "summary": "Após 12 anos de implementação, o governo federal realizou nesta terça-feira (8), em Brasília, a entrega oficial do Portal Único de Comércio Exterior, plataforma digital criada para simplificar os procedimentos de importação e exportação no Brasil. A ferramenta integra sistemas e…",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-conclui-portal-unico-para-simplificar-comercio-exterior",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T23:56:00Z",
+    "collectedAt": "2026-12-09T00:59:39Z"
+  },
+  {
+    "id": "d2bd96aebcd2dc37",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Receita Federal apreende R$ 40 milhões em perfumes falsificados no Rio",
+    "summary": "A Receita Federal apreendeu nesta terça-feira (8), no Porto do Rio de Janeiro, uma carga de aproximadamente 285 mil perfumes falsificados da marca árabe Lattafa. A mercadoria estava acondicionada em três contêineres provenientes da China, com peso estimado em 81 toneladas. De ac…",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-federal-apreende-r-40-milhoes-em-perfumes-falsificados-no-rio",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T23:43:00Z",
+    "collectedAt": "2026-12-09T00:59:39Z"
+  },
+  {
+    "id": "02fa70beb08785fd",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Câmara aprova projeto que regulamenta em lei a Rede Nacional de Dados em Saúde",
+    "summary": "Atualmente, a Política Nacional de Informação e Saúde Digital é implementada por meio de portaria dos ministérios da Saúde e da Gestão",
+    "url": "https://www.camara.leg.br/noticias/1327450-camara-aprova-projeto-que-regulamenta-em-lei-a-rede-nacional-de-dados-em-saude",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T23:39:00Z",
+    "collectedAt": "2026-12-09T00:59:40Z"
+  },
+  {
+    "id": "f927a95d58c0ef4c",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Maioria das mulheres já sofreu assédio ou violência no trabalho",
+    "summary": "Mais da metade das brasileiras (55%) afirma já ter sofrido discriminação, constrangimento, violência ou assédio no trabalho pelo fato de ser mulher, e em metade dos casos (50%) o agressor não sofreu punição. Os dados são da pesquisa Violência e assédio contra as mulheres no trab…",
+    "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/maioria-das-mulheres-ja-sofreu-assedio-ou-violencia-no-trabalho",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T23:37:00Z",
+    "collectedAt": "2026-12-09T00:59:39Z"
+  },
+  {
+    "id": "f31a4b04419a0393",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Agência Brasil ganha o primeiro lugar no Prêmio CAU/DF de Jornalismo",
+    "summary": "A reportagem Arquitetura de Brasília é racista e excludente, defendem pesquisadores , do jornalista Luiz Cláudio Ferreira conquistou o primeiro lugar na categoria Texto do Prêmio CAU/DF de Jornalismo. Publicada no dia 20 de novembro, Dia da Consciência Negra, a reportagem da Agê…",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/agencia-brasil-ganha-o-primeiro-lugar-no-premio-caudf-de-jornalismo",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T23:29:00Z",
+    "collectedAt": "2026-12-09T00:59:39Z"
+  },
+  {
+    "id": "9807dce02b34bbd1",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Dólar sobe a R$ 5,72 com reação ao pacote fiscal",
+    "summary": "O dólar fechou em alta nesta terça-feira (8), cotado a R$ 5,7245 , após superar R$ 5,80 durante o pregão. No mercado de ações, o Ibovespa recuou cerca de 0,7%, aos 167,7 mil pontos , no menor patamar desde 25 de novembro. O petróleo encerrou em alta, com os preços sustentados pe…",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-r-572-com-reacao-pacote-fiscal",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T23:29:00Z",
+    "collectedAt": "2026-12-09T00:59:39Z"
+  },
+  {
+    "id": "82092a0c65a64084",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Palmeiras estreia nesta sexta na Copa Intercontinenal contra o Toluca",
+    "summary": "Três dias após faturar o pentacampeonato da Copa do Brasil, o Palmeiras inicia a busca pelo título inédito na Copa Intercontinental da Fifa. A estreia será contra o Toluca, do México, às 14h (horário de Brasília) desta quarta-feira (9), no Estádio Jassim Bin Hamad, em Doha (Cata…",
+    "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeiras-estreia-nesta-sexta-na-copa-intercontinental-contra-o-toluca",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T23:20:00Z",
+    "collectedAt": "2026-12-09T00:59:39Z"
+  },
+  {
+    "id": "fca5616b827ac254",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Deputados aprovam urgência para projeto do segundo pacote fiscal do governo",
+    "summary": "Proposta deve ser votada em Plenário nesta quarta-feira (9)",
+    "url": "https://www.camara.leg.br/noticias/1327439-deputados-aprovam-urgencia-para-projeto-do-segundo-pacote-fiscal-do-governo",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T22:55:00Z",
+    "collectedAt": "2026-12-09T00:59:40Z"
+  },
+  {
+    "id": "ceb4a4eaf72f7aea",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Contraventor Vinícius Drumond é executado em shopping no Rio",
+    "summary": "O contraventor Vinícius Pereira Drumond, de 38 anos, foi assassinado a tiros no final da manhã desta terça-feira (8) no estacionamento do subsolo do Shopping Vogue Square, na Barra da Tijuca, bairro da Zona Sudoeste do Rio de Janeiro. Vinícius era filho de Luiz Pacheco Drumond,…",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/contraventor-vinicius-drumond-e-executado-em-shopping-no-rio",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T22:36:00Z",
+    "collectedAt": "2026-12-09T00:59:39Z"
+  },
+  {
+    "id": "4107109574dc47d9",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova projeto que prevê protocolos contra a violência à mulher nos transportes",
+    "summary": "Proposta continua em análise na Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/noticias/1326996-comissao-aprova-projeto-que-preve-protocolos-contra-a-violencia-a-mulher-nos-transportes",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T22:35:00Z",
+    "collectedAt": "2026-12-09T00:59:40Z"
+  },
+  {
+    "id": "7c410a4d0a78e46c",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "INSS divulga calendário de pagamentos para 2027",
+    "summary": "Os cerca de 35 milhões de beneficiários do Instituto Nacional do Seguro Social (INSS) já podem conferir a data de pagamento das aposentadorias, dos auxílios e das pensões em 2027. A autarquia divulgou, nesta terça-feira (8), o calendário de depósitos para todo o próximo ano. Os…",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inss-divulga-calendario-de-pagamentos-para-2027",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T22:30:00Z",
+    "collectedAt": "2026-12-09T00:59:39Z"
+  },
+  {
+    "id": "8c99a0b8962e18ab",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Ministério da Defesa aumenta efetivo de combate a incêndios no Pará",
+    "summary": "O Ministério da Defesa e das Forças Armadas anunciou nesta terça-feira (8) um reforço de 120 militares da Marinha, do Exército e da Força Aérea Brasileira (FAB) para apoiar o combate aos incêndios no estado do Pará. Segundo balanço do governo, as Forças Armadas já lançaram 996 m…",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ministerio-da-defesa-aumenta-efetivo-de-combate-incendios-no-para",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T22:22:00Z",
+    "collectedAt": "2026-12-09T00:59:39Z"
+  },
+  {
+    "id": "1cad9c1d9a4a23d3",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Deputados analisam pedidos de urgência para projetos de lei; acompanhe",
+    "summary": "",
+    "url": "https://www.camara.leg.br/noticias/1322540-deputados-analisam-pedidos-de-urgencia-para-projetos-de-lei-acompanhe",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T22:08:00Z",
+    "collectedAt": "2026-12-09T00:59:40Z"
+  },
+  {
+    "id": "54a4f7b5c2c65391",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Nova lei prevê monitoramento em tempo real dos estoques de medicamentos do SUS",
+    "summary": "Presidente da República vetou o dispositivo que determinava a divulgação, pela internet, de informações sobre os estoques de medicamentos",
+    "url": "https://www.camara.leg.br/noticias/1326631-nova-lei-preve-monitoramento-em-tempo-real-dos-estoques-de-medicamentos-do-sus",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T22:06:00Z",
+    "collectedAt": "2026-12-09T00:59:40Z"
+  },
+  {
+    "id": "13a01ae087a10a95",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Empresários defendem mais um ano de testes para nova Contribuição sobre Bens e Serviços",
+    "summary": "Segundo representante da Receita Federal, cerca de 80% das empresas já destacam a contribuição nos documentos fiscais",
+    "url": "https://www.camara.leg.br/noticias/1327346-empresarios-defendem-mais-um-ano-de-testes-para-nova-contribuicao-sobre-bens-e-servicos",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T21:33:00Z",
+    "collectedAt": "2026-12-09T00:59:40Z"
+  },
+  {
+    "id": "ee7ea0b96658ef05",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão especial aprova redução da maioridade penal para 16 anos para todos os crimes",
+    "summary": "Proposta, que prevê cumprimento de pena em locais separados dos adultos, segue para dois turnos de votação no Plenário da Câmara",
+    "url": "https://www.camara.leg.br/noticias/1327405-comissao-especial-aprova-reducao-da-maioridade-penal-para-16-anos-para-todos-os-crimes",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T21:30:00Z",
+    "collectedAt": "2026-12-09T00:59:40Z"
+  },
+  {
+    "id": "e9a755517be0a2c3",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Nova lei prevê mais R$ 13,5 bilhões para o Plano Brasil Soberano financiar exportadores",
+    "summary": "Crédito beneficia empresas afetadas pelas tarifas impostas pelos Estados Unidos e pelos conflitos no Oriente Médio",
+    "url": "https://www.camara.leg.br/noticias/1327305-nova-lei-preve-mais-r-135-bilhoes-para-o-plano-brasil-soberano-financiar-exportadores",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T21:13:00Z",
+    "collectedAt": "2026-12-09T00:59:40Z"
+  },
+  {
+    "id": "9482c9d1f1a7a8ad",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Lei que atualiza regras do Fust é sancionada com vetos",
+    "summary": "Fundo de Universalização dos Serviços de Telecomunicações deverá estabelecer indicadores de qualidade, desempenho e disponibilidade da conexão à internet",
+    "url": "https://www.camara.leg.br/noticias/1326604-lei-que-atualiza-regras-do-fust-e-sancionada-com-vetos",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T21:00:00Z",
+    "collectedAt": "2026-12-09T00:59:40Z"
+  },
+  {
+    "id": "11d8d417e4e10fe4",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Ministro da Justiça diz na Câmara que sua Pasta supervisiona a Polícia Federal, mas não dirige as investigações",
+    "summary": "Ele falou à Comissão de Segurança Pública sobre a não recondução de delegados do caso Banco Master; deputados da oposição pedem a demissão de Andrei Rodrigues",
+    "url": "https://www.camara.leg.br/noticias/1327314-ministro-da-justica-diz-na-camara-que-sua-pasta-supervisiona-a-policia-federal-mas-nao-dirige-as-investigacoes",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T21:00:00Z",
+    "collectedAt": "2026-12-09T00:59:40Z"
+  },
+  {
+    "id": "85e937b5ba64fc3a",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Relator afirma que novo ajuste fiscal vai incluir corte de R$ 11 bi em emendas de bancada",
+    "summary": "Mauro Benevides Filho afirma que PEC reduz limite de gastos dos Poderes, preserva benefícios sociais e prevê portal de transparência",
+    "url": "https://www.camara.leg.br/noticias/1327328-relator-afirma-que-novo-ajuste-fiscal-vai-incluir-corte-de-r-11-bi-em-emendas-de-bancada",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T20:38:00Z",
+    "collectedAt": "2026-12-09T00:59:40Z"
+  },
+  {
+    "id": "9ef978c1f894ef0e",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Líder do governo nega imposto sobre o agro e descarta recuo em taxação de bancos e big techs",
+    "summary": "Paulo Pimenta afirma que medidas miram altas rendas, prevê votação ainda nesta semana e anuncia projeto para regulamentar supersalários",
+    "url": "https://www.camara.leg.br/noticias/1327307-lider-do-governo-nega-imposto-sobre-o-agro-e-descarta-recuo-em-taxacao-de-bancos-e-big-techs",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T20:18:00Z",
+    "collectedAt": "2026-12-09T00:59:40Z"
+  },
+  {
+    "id": "7e1c716b3cc1147f",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova ingresso sem vestibular em cursos de menor procura nas universidades federais",
+    "summary": "Projeto continua em análise na Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/noticias/1326682-comissao-aprova-ingresso-sem-vestibular-em-cursos-de-menor-procura-nas-universidades-federais",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T19:23:00Z",
+    "collectedAt": "2026-12-09T00:59:40Z"
+  },
+  {
+    "id": "60cedaa92e1466ba",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Nova lei estabelece regras de segurança para implantes cirúrgicos",
+    "summary": "Nova lei proíbe o uso de materiais tóxicos, alergênicos ou sem comprovação de biocompatibilidade",
+    "url": "https://www.camara.leg.br/noticias/1326584-nova-lei-estabelece-regras-de-seguranca-para-implantes-cirurgicos",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T19:21:00Z",
+    "collectedAt": "2026-12-09T00:59:40Z"
+  },
+  {
+    "id": "9341fb6be82d7970",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Motta diz que novo pacote fiscal terá prioridade na Câmara e pode ser votado nesta quarta-feira",
+    "summary": "Presidente da Câmara anunciou relatores do projeto e da PEC do ajuste e disse que o Congresso está disposto a discutir cortes nas emendas",
+    "url": "https://www.camara.leg.br/noticias/1327276-motta-diz-que-novo-pacote-fiscal-tera-prioridade-na-camara-e-pode-ser-votado-nesta-quarta-feira",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T19:05:00Z",
+    "collectedAt": "2026-12-09T00:59:40Z"
+  },
+  {
+    "id": "6b524fd5949d5323",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Terceiro setor pede apoio na Câmara para participar da elaboração de políticas públicas",
+    "summary": "Em audiência, representantes de organizações da sociedade civil criticaram a cobrança de tributos",
+    "url": "https://www.camara.leg.br/noticias/1327123-terceiro-setor-pede-apoio-na-camara-para-participar-da-elaboracao-de-politicas-publicas",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T18:36:00Z",
+    "collectedAt": "2026-12-09T00:59:40Z"
+  },
+  {
+    "id": "a80a61e9c7a788f7",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão debate impactos das enchentes no Rio Grande do Sul e balanço dos trabalhos",
+    "summary": "",
+    "url": "https://www.camara.leg.br/noticias/1326999-comissao-debate-impactos-das-enchentes-no-rio-grande-do-sul-e-balanco-dos-trabalhos",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-08T18:23:00Z",
+    "collectedAt": "2026-12-09T00:59:40Z"
+  },
+  {
     "id": "8dba3211ab798e50",
     "sourceId": "camara-noticias",
     "outlet": "Câmara dos Deputados",
@@ -208,6 +628,132 @@
     ],
     "publishedAt": "2026-12-08T12:06:00Z",
     "collectedAt": "2026-12-08T14:28:49Z"
+  },
+  {
+    "id": "db4d7d2a318af440",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
+    "summary": "Somalia is back in the top10 humanitarian appeals for 2027 as civilians face the “absolutely catastrophic consequences of funding cuts to the response,” Gemma Connel of the UN's Office for the Coordination of Humanitarian Affairs (OCHA) told journalists in New York on Tuesday, b…",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168963",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-08T12:00:00Z",
+    "collectedAt": "2026-12-09T00:59:40Z"
+  },
+  {
+    "id": "5fd97838b94bcad6",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "Gender-based violence surges across crises worldwide as UN agency launches critical aid appeal",
+    "summary": "In Sudan, where years of civil war have displaced millions, women and girls face particularly harrowing threats: many are raped or abused while fleeing, only to find themselves in overcrowded displacement camps where violence and exploitation remain widespread.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168962",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-08T12:00:00Z",
+    "collectedAt": "2026-12-09T00:59:40Z"
+  },
+  {
+    "id": "00964767b1e882f6",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "Nearly 4 million Syrians return home two years after political transition",
+    "summary": "Nearly 4 million Syrian refugees and internally displaced people have returned home in the two years since the political transition in the country, the UN refugee agency (UNHCR) said on Tuesday, calling for sustained international support as humanitarian funding falls short.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168961",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-08T12:00:00Z",
+    "collectedAt": "2026-12-09T00:59:40Z"
+  },
+  {
+    "id": "55b2edf9c5adc1cd",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "Ebola patients treated under gunfire as violence threatens DR Congo response",
+    "summary": "Health workers in the Democratic Republic of the Congo (DRC) are treating Ebola patients and burying the dead under gunfire as violence threatens efforts to contain the country’s worst ever Ebola outbreak.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168959",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-08T12:00:00Z",
+    "collectedAt": "2026-12-09T00:59:40Z"
+  },
+  {
+    "id": "35d3b92583a36632",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "Security Council LIVE: Tackling drug trafficking in Africa",
+    "summary": "Across Africa, drug markets and routes are diversifying as trafficking wreaks havoc on communities and peace. The Security Council on Tuesday heard briefings on the latest updates, debating the current challenges and how best to fight the growing scourge.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168958",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-08T12:00:00Z",
+    "collectedAt": "2026-12-09T00:59:40Z"
+  },
+  {
+    "id": "d310a191a4189d7d",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
+    "summary": "Children in Ukraine are facing their deadliest winter yet since Russia’s full-scale invasion in 2022, with intensifying drone attacks, strikes on energy infrastructure and long power cuts impacting millions, the UN Children’s Fund, UNICEF, warned on Tuesday.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168957",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-08T12:00:00Z",
+    "collectedAt": "2026-12-09T00:59:40Z"
+  },
+  {
+    "id": "cbfeb20c7f034acc",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "World News in Brief: First UN youth townhall, Security Council adopts tool to protect healthcare in wars, condemns terrorist attacks in Pakistan",
+    "summary": "The first ever United Nations Youth Townhall kicked off on Tuesday in Heidelberg, Germany, with more than 1,300 youth and leaders from the UN, academia and the private sector from over 180 countries gathering to take action on the world’s most pressing issues.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168955",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-08T12:00:00Z",
+    "collectedAt": "2026-12-09T00:59:40Z"
+  },
+  {
+    "id": "e3925ebaf6463c4a",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "Aiming Higher initiative increases education opportunities for young refugees",
+    "summary": "A new UN-backed initiative aims to remove barriers blocking refugees from attending university or pursuing vocational training.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168954",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-08T12:00:00Z",
+    "collectedAt": "2026-12-09T00:59:40Z"
+  },
+  {
+    "id": "d55ec1909230416c",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "‘Water is life’: From Guterres to Youssou N’Dour, Abu Dhabi conference opens with a call to act",
+    "summary": "Water is the foundation of life, and every human being should have access to it as “a force for development, justice and peace”, the Secretary-General told the opening of the UN Water Conference co-hosted by the United Arab Emirates and Senegal in Abu Dhabi on Tuesday.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168952",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-08T12:00:00Z",
+    "collectedAt": "2026-12-09T00:59:40Z"
   },
   {
     "id": "5451bb0a0f7ddbfa",
@@ -767,7 +1313,7 @@
       "world"
     ],
     "publishedAt": "2026-12-07T12:00:00Z",
-    "collectedAt": "2026-12-08T03:12:15Z"
+    "collectedAt": "2026-12-09T00:59:40Z"
   },
   {
     "id": "03fad4120928e5d1",
@@ -781,7 +1327,7 @@
       "world"
     ],
     "publishedAt": "2026-12-07T12:00:00Z",
-    "collectedAt": "2026-12-08T03:12:15Z"
+    "collectedAt": "2026-12-09T00:59:40Z"
   },
   {
     "id": "38cd039e41afffb9",
@@ -795,7 +1341,7 @@
       "world"
     ],
     "publishedAt": "2026-12-07T12:00:00Z",
-    "collectedAt": "2026-12-08T03:12:15Z"
+    "collectedAt": "2026-12-09T00:59:40Z"
   },
   {
     "id": "b8e503dc8689f826",
@@ -809,7 +1355,7 @@
       "world"
     ],
     "publishedAt": "2026-12-07T12:00:00Z",
-    "collectedAt": "2026-12-08T03:12:15Z"
+    "collectedAt": "2026-12-09T00:59:40Z"
   },
   {
     "id": "dfc041165ac026e0",
@@ -823,7 +1369,7 @@
       "world"
     ],
     "publishedAt": "2026-12-07T12:00:00Z",
-    "collectedAt": "2026-12-08T03:12:15Z"
+    "collectedAt": "2026-12-09T00:59:40Z"
   },
   {
     "id": "76297b7ba8b52337",
@@ -837,7 +1383,7 @@
       "world"
     ],
     "publishedAt": "2026-12-07T12:00:00Z",
-    "collectedAt": "2026-12-08T03:12:15Z"
+    "collectedAt": "2026-12-09T00:59:40Z"
   },
   {
     "id": "17a47b5d971815f2",
@@ -851,7 +1397,7 @@
       "world"
     ],
     "publishedAt": "2026-12-07T12:00:00Z",
-    "collectedAt": "2026-12-08T03:12:15Z"
+    "collectedAt": "2026-12-09T00:59:40Z"
   },
   {
     "id": "9422e54a99f16711",
@@ -865,7 +1411,7 @@
       "world"
     ],
     "publishedAt": "2026-12-07T12:00:00Z",
-    "collectedAt": "2026-12-08T03:12:15Z"
+    "collectedAt": "2026-12-09T00:59:40Z"
   },
   {
     "id": "bdaff57b9c02d0b4",
@@ -1173,7 +1719,7 @@
       "world"
     ],
     "publishedAt": "2026-12-06T12:00:00Z",
-    "collectedAt": "2026-12-08T03:12:15Z"
+    "collectedAt": "2026-12-09T00:59:40Z"
   },
   {
     "id": "cec12e0e8049c5d1",
@@ -1187,7 +1733,7 @@
       "world"
     ],
     "publishedAt": "2026-12-06T12:00:00Z",
-    "collectedAt": "2026-12-08T03:12:15Z"
+    "collectedAt": "2026-12-09T00:59:40Z"
   },
   {
     "id": "04f994ef07f07aa3",
@@ -1201,7 +1747,7 @@
       "world"
     ],
     "publishedAt": "2026-12-06T12:00:00Z",
-    "collectedAt": "2026-12-08T03:12:15Z"
+    "collectedAt": "2026-12-09T00:59:40Z"
   },
   {
     "id": "4b044c92cc82e243",
@@ -1537,7 +2083,7 @@
       "world"
     ],
     "publishedAt": "2026-12-05T12:00:00Z",
-    "collectedAt": "2026-12-08T03:12:15Z"
+    "collectedAt": "2026-12-09T00:59:40Z"
   },
   {
     "id": "41f6a8d9879f7338",
@@ -1551,7 +2097,7 @@
       "world"
     ],
     "publishedAt": "2026-12-05T12:00:00Z",
-    "collectedAt": "2026-12-08T03:12:15Z"
+    "collectedAt": "2026-12-09T00:59:40Z"
   },
   {
     "id": "301789a827d8b334",
@@ -1565,7 +2111,7 @@
       "world"
     ],
     "publishedAt": "2026-12-05T12:00:00Z",
-    "collectedAt": "2026-12-08T03:12:15Z"
+    "collectedAt": "2026-12-09T00:59:40Z"
   },
   {
     "id": "e0265774ba4bdebb",
@@ -2111,7 +2657,7 @@
       "world"
     ],
     "publishedAt": "2026-12-04T12:00:00Z",
-    "collectedAt": "2026-12-08T03:12:15Z"
+    "collectedAt": "2026-12-09T00:59:40Z"
   },
   {
     "id": "81617337ca6c3a22",
@@ -2125,7 +2671,7 @@
       "world"
     ],
     "publishedAt": "2026-12-04T12:00:00Z",
-    "collectedAt": "2026-12-08T03:12:15Z"
+    "collectedAt": "2026-12-09T00:59:40Z"
   },
   {
     "id": "ca515f39fa0205db",
@@ -2139,7 +2685,7 @@
       "world"
     ],
     "publishedAt": "2026-12-04T12:00:00Z",
-    "collectedAt": "2026-12-08T03:12:15Z"
+    "collectedAt": "2026-12-09T00:59:40Z"
   },
   {
     "id": "d5b46fb6c7b531a7",
@@ -2153,7 +2699,7 @@
       "world"
     ],
     "publishedAt": "2026-12-04T12:00:00Z",
-    "collectedAt": "2026-12-08T03:12:15Z"
+    "collectedAt": "2026-12-09T00:59:40Z"
   },
   {
     "id": "7c3c5ede1684bc66",
@@ -2167,7 +2713,7 @@
       "world"
     ],
     "publishedAt": "2026-12-04T12:00:00Z",
-    "collectedAt": "2026-12-08T03:12:15Z"
+    "collectedAt": "2026-12-09T00:59:40Z"
   },
   {
     "id": "715e1e73167e6a51",
@@ -2601,7 +3147,7 @@
       "world"
     ],
     "publishedAt": "2026-12-03T12:00:00Z",
-    "collectedAt": "2026-12-08T03:12:15Z"
+    "collectedAt": "2026-12-09T00:59:40Z"
   },
   {
     "id": "da009c8d7696511a",
@@ -2615,7 +3161,7 @@
       "world"
     ],
     "publishedAt": "2026-12-03T12:00:00Z",
-    "collectedAt": "2026-12-08T03:12:15Z"
+    "collectedAt": "2026-12-09T00:59:40Z"
   },
   {
     "id": "6d2f0e37165d46e2",
@@ -5052,551 +5598,5 @@
     ],
     "publishedAt": "2026-11-27T19:51:00Z",
     "collectedAt": "2026-11-27T21:58:40Z"
-  },
-  {
-    "id": "089e969c0d97bdaf",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Seminário debaterá atuação da Comissão da Amazônia em defesa dos povos originários e tradicionais",
-    "summary": "Evento vai apresentar balanço de atividades da comissão neste ano",
-    "url": "https://www.camara.leg.br/noticias/1323195-seminario-debatera-atuacao-da-comissao-da-amazonia-em-defesa-dos-povos-originarios-e-tradicionais",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T19:36:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
-  },
-  {
-    "id": "419dad8c5068e38a",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Governo avalia que novo tarifaço dos EUA busca proteger big techs",
-    "summary": "O governo brasileiro avalia que a proposta de nova tarifa dos Estados Unidos (EUA) de 10% sobre a importação de aviões prontos e açúcar pretende, entre outros objetivos, desencorajar o Brasil de regular as big techs, além de pressionar por um acordo sobre minerais críticos que a…",
-    "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/governo-avalia-que-novo-tarifaco-dos-eua-busca-proteger-big-techs",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T19:20:00Z",
-    "collectedAt": "2026-11-27T21:58:40Z"
-  },
-  {
-    "id": "9cd97cc7263ce5b4",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Aumento de casos de covid-19 pode estar relacionado a nova variante",
-    "summary": "Os casos de Síndrome Respiratória Aguda Grave (SRAG) por covid-19 continuam aumentando no país, com índice baixo de incidência. Segundo informações do Boletim Infogripe, da Fundação Oswaldo Cruz (Fiocruz), o aumento de casos pode estar relacionado à circulação de uma nova varian…",
-    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/aumento-de-casos-de-covid-19-pode-estar-relacionado-nova-variante",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T19:12:00Z",
-    "collectedAt": "2026-11-27T21:58:40Z"
-  },
-  {
-    "id": "2ec92c3c21fabbbf",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Em encontro com Lula, estudantes destacam programas de acesso a ensino",
-    "summary": "O estudante de direito da Universidade Federal Fluminense (UFF) João Paulo Pimenta Armando destacou nesta sexta-feira (27) a importância dos programas educacionais do governo federal para o acesso ao ensino superior . Durante encontro do presidente Luiz Inácio Lula da Silva com…",
-    "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/em-encontro-com-lula-estudantes-destacam-programas-de-acesso-ensino",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T18:55:00Z",
-    "collectedAt": "2026-11-27T21:58:40Z"
-  },
-  {
-    "id": "14221a345f3c57a8",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão debate mortandade de peixes em rios no sul do Pará",
-    "summary": "Audiência pública nesta terça-feira (1º) discutirá causas da contaminação e impactos sobre comunidades da região",
-    "url": "https://www.camara.leg.br/noticias/1323205-comissao-debate-mortandade-de-peixes-em-rios-no-sul-do-para",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T18:53:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
-  },
-  {
-    "id": "2e46c1d70dcfc647",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão aprova gratuidade de 20 minutos em áreas de embarque de aeroportos",
-    "summary": "Proposta segue em análise na Câmara",
-    "url": "https://www.camara.leg.br/noticias/1323758-comissao-aprova-gratuidade-de-20-minutos-em-areas-de-embarque-de-aeroportos",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T18:51:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
-  },
-  {
-    "id": "8efb3ff997e04d8f",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão aprova criação de corredores exclusivos para motos e regras para circulação entre faixas",
-    "summary": "O projeto segue em análise na Câmara dos Deputados",
-    "url": "https://www.camara.leg.br/noticias/1323756-comissao-aprova-criacao-de-corredores-exclusivos-para-motos-e-regras-para-circulacao-entre-faixas",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T18:47:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
-  },
-  {
-    "id": "3bebdfa8bd1d1b58",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão aprova direito de associações rurais contestarem dispensa de compra para merenda",
-    "summary": "Proposta segue em análise na Câmara dos Deputados",
-    "url": "https://www.camara.leg.br/noticias/1323754-comissao-aprova-direito-de-associacoes-rurais-contestarem-dispensa-de-compra-para-merenda",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T18:44:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
-  },
-  {
-    "id": "aa8b59a615968b17",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão aprova gratuidade de até 30 minutos para veículos em área de embarque e desembarque dos aeroportos",
-    "summary": "Proposta segue em análise na Câmara dos Deputados",
-    "url": "https://www.camara.leg.br/noticias/1323760-comissao-aprova-gratuidade-de-ate-30-minutos-para-veiculos-em-area-de-embarque-e-desembarque-dos-aeroportos",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T18:40:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
-  },
-  {
-    "id": "5b7680d8acea416c",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão debate riscos de aposentados e pensionistas em face da portabilidade digital",
-    "summary": "",
-    "url": "https://www.camara.leg.br/noticias/1323174-comissao-debate-riscos-de-aposentados-e-pensionistas-em-face-da-portabilidade-digital",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T18:39:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
-  },
-  {
-    "id": "c6477c9742b24395",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão especial pode votar parecer sobre maioridade penal na terça-feira",
-    "summary": "",
-    "url": "https://www.camara.leg.br/noticias/1323243-comissao-especial-pode-votar-parecer-sobre-maioridade-penal-na-terca-feira",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T18:38:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
-  },
-  {
-    "id": "232cb1cd93bbcdd1",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão debate financiamento do Programa Nacional de Infraestrutura Escolar",
-    "summary": "",
-    "url": "https://www.camara.leg.br/noticias/1323188-comissao-debate-financiamento-do-programa-nacional-de-infraestrutura-escolar",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T15:53:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
-  },
-  {
-    "id": "6ce33f7d44bbe60f",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão debate perseguição a ativistas pró-Palestina; participe",
-    "summary": "O evento será interativo; envie suas perguntas",
-    "url": "https://www.camara.leg.br/noticias/1323179-comissao-debate-perseguicao-a-ativistas-pro-palestina-participe",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T15:50:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
-  },
-  {
-    "id": "859f30c2b0c94828",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão debate aumento da violência sexual contra crianças e adolescentes",
-    "summary": "",
-    "url": "https://www.camara.leg.br/noticias/1323193-comissao-debate-aumento-da-violencia-sexual-contra-criancas-e-adolescentes",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T14:43:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
-  },
-  {
-    "id": "7f748ba685966878",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão aprova diretriz para estimular telefonia móvel na área rural",
-    "summary": "O projeto continua em análise na Câmara dos Deputados",
-    "url": "https://www.camara.leg.br/noticias/1323328-comissao-aprova-diretriz-para-estimular-telefonia-movel-na-area-rural",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T14:19:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
-  },
-  {
-    "id": "7bcb7ce938006370",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão aprova exigência de comando manual de acelerador em veículos adaptados de locadoras",
-    "summary": "Proposta segue em análise na Câmara dos Deputados",
-    "url": "https://www.camara.leg.br/noticias/1323513-comissao-aprova-exigencia-de-comando-manual-de-acelerador-em-veiculos-adaptados-de-locadoras",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T14:15:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
-  },
-  {
-    "id": "faf4564bb197c752",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Taxa de desemprego fica em 5,1% no trimestre encerrado em outubro",
-    "summary": "A taxa de desocupação, também chamada de taxa de desemprego, ficou em 5,1% no trimestre encerrado em outubro deste ano. O dado, da Pesquisa Nacional por Amostra de Domicílio (Pnad) Contínua, foi divulgado nesta sexta-feira (27) pelo Instituto Brasileiro de Geografia e Estatístic…",
-    "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/taxa-de-desemprego-fica-em-51-no-trimestre-encerrado-em-outubro",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T12:30:00Z",
-    "collectedAt": "2026-11-27T13:09:56Z"
-  },
-  {
-    "id": "16f51c9b5dc763aa",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Rádio Nacional transmite Fluminense e Cruzeiro pelo Brasileirão",
-    "summary": "As emoções do duelo entre Fluminense e Cruzeiro, válido pela 37ª rodada do Campeonato Brasileiro Série A 2026, ganham transmissão na Rádio Nacional, emissora pública da Empresa Brasil de Comunicação, nesta sexta-feira (27), a partir das 20h. A bola rola em pleno Maracanã, no Rio…",
-    "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/radio-nacional-transmite-fluminense-e-cruzeiro-pelo-brasileirao",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T12:02:00Z",
-    "collectedAt": "2026-11-27T13:09:56Z"
-  },
-  {
-    "id": "ddb448ec69f704b4",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Sul do país tem alerta de perigo de chuvas intensas",
-    "summary": "O Instituto Nacional de Meteorologia (Inmet) divulgou alerta de perigo de chuvas intensas para áreas do sul do país. A previsão é de um volume de precipitação entre 30 e 60 milímetros (mm) por hora e entre 50 e 100 mm por dia, com ventos intensos de até 100 km/h. Há, segundo o I…",
-    "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/sul-do-pais-tem-alerta-de-perigo-de-chuvas-intensas",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T12:00:00Z",
-    "collectedAt": "2026-11-27T13:09:56Z"
-  },
-  {
-    "id": "2cfb2012ba1f2990",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Projeto estabelece normas de segurança para trabalhadores da saúde e da educação",
-    "summary": "Texto em análise na Câmara prevê prevenção à violência e ao assédio, canais de denúncia e proteção contra retaliações funcionais em unidades públicas e privadas",
-    "url": "https://www.camara.leg.br/noticias/1312313-projeto-estabelece-normas-de-seguranca-para-trabalhadores-da-saude-e-da-educacao",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T12:00:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
-  },
-  {
-    "id": "8b26d6b7cd6d4bd7",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "Putting survivors at the centre of gender-based violence services",
-    "summary": "Reaching out for help can be an enormous step for survivors of gender-based violence (GBV), and what happens after walking through the doors of a support service can shape the path towards recovery and safety",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168885",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-11-27T12:00:00Z",
-    "collectedAt": "2026-12-03T13:52:44Z"
-  },
-  {
-    "id": "adb3a991a870feab",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "16 Days of Activism: UNHCR warns over deep funding cuts to vital protection work",
-    "summary": "Serious funding cuts are severely weakening protection for refugee and stateless women and girls and others at risk of gender-based violence (GBV), like Mariam, who survived a decade of captivity and rape at the hands of Boko Haram militia.",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168888",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-11-27T12:00:00Z",
-    "collectedAt": "2026-12-03T13:52:44Z"
-  },
-  {
-    "id": "3e36289d61cab53d",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status",
-    "summary": "Measles deaths have fallen to a historic low, but the virus is regaining a foothold in countries that had beaten it, with Bolivia, Mexico and the United States losing their measles elimination status this month, the World Health Organization (WHO) said on Friday.",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168894",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-11-27T12:00:00Z",
-    "collectedAt": "2026-12-03T13:52:44Z"
-  },
-  {
-    "id": "347390c7fab87cf6",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "World News in Brief: UN chief condemns Kuwait drone attacks, hunger hotspots, Kordofan displacement, Albanese denied Costa Rica entry",
-    "summary": "UN Secretary-General António Guterres has condemned a drone attack on Kuwait on Thursday that killed two Italian nationals and injured a Kuwaiti and a Pakistani national.",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168893",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-11-27T12:00:00Z",
-    "collectedAt": "2026-12-03T13:52:44Z"
-  },
-  {
-    "id": "c9585026bfdc37e2",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Receita Federal no Rio apreende encomendas com drogas nos Correios",
-    "summary": "A Receita Federal apreendeu, no Centro de Distribuição dos Correios no Rio de Janeiro, nessa quinta-feira (26), 25 encomendas com substâncias entorpecentes, avaliadas em R$ 800 mil. A ação contou com o apoio do cão de faro Abby, especializado na detecção de drogas. Durante a açã…",
-    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/receita-federal-no-rio-apreende-encomendas-com-drogas-nos-correios",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T11:48:00Z",
-    "collectedAt": "2026-11-27T13:09:56Z"
-  },
-  {
-    "id": "5f4b95b0aa6fb96b",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Meninas do Tarumã superam incertezas por oportunidade na Copinha F",
-    "summary": "A goleira Duda estava um misto de nervosismo, cansaço e emoção. Risos tímidos intercalados a agradecimentos e pausas para conter as lágrimas diante dos microfones, entre eles o da TV Brasil . A primeira entrevista da vida, segundo ela própria, terminou com festa e um grande abra…",
-    "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/meninas-do-taruma-superam-incertezas-por-oportunidade-na-copinha-f",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T11:32:00Z",
-    "collectedAt": "2026-11-27T13:09:56Z"
-  },
-  {
-    "id": "a3602068be121379",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Licenciaturas crescem e somam 1,7 milhão de matrículas em 2025",
-    "summary": "O Censo da Educação Superior revelou que os cursos de formação de professores apresentaram crescimento no número de matrículas e ingressos ao longo dos últimos dez anos. De 2015 a 2025, as matrículas registradas nas licenciaturas passaram de 1,47 milhão para 1,77 milhão, sendo q…",
-    "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/licenciaturas-crescem-e-somam-17-milhao-de-matriculas-em-2025",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T11:22:00Z",
-    "collectedAt": "2026-11-27T13:09:56Z"
-  },
-  {
-    "id": "7009cee773c7b24a",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Super El Niño é o primeiro de uma série, alerta climatologista",
-    "summary": "O Super El Niño, versão mais intensa do fenômeno climático que atinge o planeta e deve se estender pelo verão, é apenas o primeiro de uma série que atingirá os países nos próximos anos. A afirmação é do climatologista e meteorologista Paulo Nobre, pesquisador sênior do Instituto…",
-    "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/super-el-nino-e-o-primeiro-de-uma-serie-alerta-climatologista",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T11:15:00Z",
-    "collectedAt": "2026-11-27T13:09:56Z"
-  },
-  {
-    "id": "68f9d946113ad999",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Equador: Noboa tenta se consolidar em eleição com oposição reduzida",
-    "summary": "No próximo domingo (29), 13,8 milhões de eleitores do Equador vão às urnas para eleger 23 governadores de províncias, 222 prefeitos, centenas de legisladores locais e os sete membros do Conselho de Participação Cidadã e Controle Social . O órgão é responsável por nomear cargos c…",
-    "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/equador-noboa-tenta-se-consolidar-em-eleicao-com-oposicao-reduzida",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T11:00:00Z",
-    "collectedAt": "2026-11-27T13:09:56Z"
-  },
-  {
-    "id": "32fcf78efcce88a2",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Motta elogia escolha de Luiz Carlos Trabuco para o Ministério da Fazenda",
-    "summary": "Presidente da Câmara desejou êxito a Trabuco e afirmou estar à disposição para construir uma agenda econômica",
-    "url": "https://www.camara.leg.br/noticias/1323682-motta-elogia-escolha-de-luiz-carlos-trabuco-para-o-ministerio-da-fazenda",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T11:00:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
-  },
-  {
-    "id": "663e21351d0c46a5",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "CMN amplia em R$ 1 bilhão limite de crédito a estados e municípios",
-    "summary": "Os estados, os municípios e o Distrito Federal terão R$ 1 bilhão a mais para pegarem emprestados no sistema financeiro até o fim do ano. Em reunião extraordinária, o Conselho Monetário Nacional (CMN) aprovou, na noite de quinta-feira (26), a ampliação do limite global para opera…",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/cmn-amplia-em-r-1-bilhao-limite-de-credito-estados-e-municipios",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T10:48:00Z",
-    "collectedAt": "2026-11-27T13:09:56Z"
-  },
-  {
-    "id": "e5781bbf49b2217a",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Expectativa de vida no Brasil sobe para 76,9 anos, diz IBGE",
-    "summary": "A expectativa de vida do brasileiro ao nascer, em 2025, era de 76,9 anos, de acordo com dados divulgados pelo Instituto Brasileiro de Geografia e Estatística (IBGE). Em 2024, a estimativa era de 76,6 anos . Os dados completos serão divulgados na manhã desta sexta-feira (27) pelo…",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/expectativa-de-vida-no-brasil-sobe-para-769-anos-diz-ibge",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T10:37:00Z",
-    "collectedAt": "2026-11-27T13:09:56Z"
-  },
-  {
-    "id": "fcd9c795a8a97938",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Governo e produtores repudiam crítica de Macron à carne brasileira",
-    "summary": "O governo brasileiro e associações de exportadores de carne criticaram declarações do presidente francês, Emmanuel Macron, que disse que a carne brasileira é \"dopada\" e celebrou restrições à importação de produtos de origem animal do Brasil e do Mercosul pela União Europeia. Ao…",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/governo-e-produtores-repudiam-critica-de-macron-carne-brasileira",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T00:13:00Z",
-    "collectedAt": "2026-11-27T03:50:44Z"
-  },
-  {
-    "id": "9e07bc4a31bf1d56",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Amazonas, Pará e Roraima passam por apagão de energia nesta quinta",
-    "summary": "Amazonas, Pará e Roraima passaram por um apagão de energia elétrica na tarde desta quinta-feira (26), resultado do desligamento de cerca de 2.323 MW em linhas de transmissão na Região Norte. O Operador Nacional do Sistema Elétrico (ONS) disse que o restabelecimento de energia oc…",
-    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/amazonas-para-e-roraima-passam-por-apagao-de-energia-nesta-quinta",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-26T23:58:00Z",
-    "collectedAt": "2026-11-27T03:50:44Z"
-  },
-  {
-    "id": "17b07b6eafce8f48",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Angra dos Reis registra maior volume de chuva no estado nesta quinta",
-    "summary": "O município de Angra dos Reis, na Costa Verde, registrou o maior volume de chuva na madrugada desta quinta-feira (26), segundo dados do Centro Nacional de Monitoramento e Alertas de Desastres Naturais (Cemaden-RJ). Na Vila Histórica, o acumulado de água ultrapassou os 180 mm. Ta…",
-    "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/angra-dos-reis-registra-maior-volume-de-chuva-no-estado-nesta-quinta",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-26T23:56:00Z",
-    "collectedAt": "2026-11-27T03:50:44Z"
-  },
-  {
-    "id": "b03191e43d4dd6f0",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Trabuco aceita convite de Lula para comandar a Fazenda, diz Planalto",
-    "summary": "O Palácio do Planalto confirmou, em nota, que o banqueiro Luiz Carlos Trabuco Cappi, de 75 anos, aceitou o convite do presidente Luiz Inácio Lula da Silva para comandar o Ministério da Fazenda no próximo mandato. A confirmação ocorreu durante uma reunião nesta quinta-feira (26)…",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/trabuco-aceita-convite-de-lula-para-comandar-fazenda-diz-planalto",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-26T23:14:00Z",
-    "collectedAt": "2026-11-27T03:50:44Z"
-  },
-  {
-    "id": "a7d5e65bfe45f5b3",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Bolsa sobe 6% e tem maior alta desde o 1º turno; dólar cai a R$ 5,74",
-    "summary": "O mercado financeiro brasileiro teve um dia de forte valorização nesta quinta-feira (26). O Ibovespa disparou cerca de 6%, registrando a maior alta diária desde o primeiro turno das eleições de 2026. O dólar recuou para abaixo de R$ 5,80 pela primeira vez em quase duas semanas.…",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/bolsa-sobe-6-e-tem-maior-alta-desde-o-1o-turno-dolar-cai-r-574",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-26T22:54:00Z",
-    "collectedAt": "2026-11-27T03:50:44Z"
-  },
-  {
-    "id": "f478a13f62a65e4a",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Inca lança atlas sobre características do câncer em brasileiros",
-    "summary": "Tomar chimarrão bem quente é um hábito de muita gente que vive no Sul do Brasil. Pesquisas sobre saúde, no entanto, têm demonstrado que tomar a bebida acima de 65°C com frequência pode causar câncer de esôfago. O desenvolvimento dos vários tipos de cânceres resulta de uma intera…",
-    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/inca-lanca-atlas-sobre-caracteristicas-do-cancer-em-brasileiros",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-26T22:44:00Z",
-    "collectedAt": "2026-11-27T03:50:44Z"
-  },
-  {
-    "id": "6cda09051223e582",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Casal trans denuncia agressão por dois homens em supermercado no DF",
-    "summary": "Uma ida de rotina ao supermercado se transformou em uma noite de terror e violência para Diadorim Silva, professor negro e trans da rede pública do Distrito Federal, e sua esposa, Victoria Komar, que é cantora, atriz e artista visual travesti. Casal foi agredido em mercado no Ga…",
-    "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/casal-trans-denuncia-agressao-por-dois-homens-em-supermercado-no-df",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-26T22:38:00Z",
-    "collectedAt": "2026-11-27T03:50:44Z"
   }
 ]
