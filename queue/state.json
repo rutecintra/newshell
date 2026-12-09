@@ -1,22 +1,22 @@
 {
   "feeds": {
     "agencia-brasil": {
-      "etag": "\"1796777343-1\"",
-      "lastModified": "Wed, 09 Dec 2026 00:49:03 GMT",
+      "etag": "\"1796819909-1\"",
+      "lastModified": "Wed, 09 Dec 2026 12:38:29 GMT",
       "lastError": null,
-      "lastSuccessAt": "2026-12-09T00:59:39Z"
+      "lastSuccessAt": "2026-12-09T12:48:25Z"
     },
     "camara-noticias": {
       "etag": null,
       "lastModified": null,
       "lastError": null,
-      "lastSuccessAt": "2026-12-09T00:59:40Z"
+      "lastSuccessAt": "2026-12-09T12:48:27Z"
     },
     "un-news": {
       "etag": null,
       "lastModified": null,
       "lastError": null,
-      "lastSuccessAt": "2026-12-09T00:59:40Z"
+      "lastSuccessAt": "2026-12-09T12:48:27Z"
     }
   }
 }

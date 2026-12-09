@@ -1,5 +1,299 @@
 [
   {
+    "id": "df28afa2f0b8be92",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão externa debate cumprimento das regras do ECA Digital pelas plataformas",
+    "summary": "A lei que estabelece regras para a proteção de crianças e adolescentes no ambiente digital entrou em vigor em março",
+    "url": "https://www.camara.leg.br/noticias/1327049-comissao-externa-debate-cumprimento-das-regras-do-eca-digital-pelas-plataformas",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-09T12:27:00Z",
+    "collectedAt": "2026-12-09T12:48:27Z"
+  },
+  {
+    "id": "292444e3233a1e80",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão debate enquadramento automático de consumidores na Tarifa Hora Certa",
+    "summary": "",
+    "url": "https://www.camara.leg.br/noticias/1326913-comissao-debate-enquadramento-automatico-de-consumidores-na-tarifa-hora-certa",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-09T11:52:00Z",
+    "collectedAt": "2026-12-09T12:48:27Z"
+  },
+  {
+    "id": "8edab0a01fb0d065",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão debate implementação da rede de hospitais inteligentes do SUS",
+    "summary": "",
+    "url": "https://www.camara.leg.br/noticias/1323416-comissao-debate-implementacao-da-rede-de-hospitais-inteligentes-do-sus",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-09T11:50:00Z",
+    "collectedAt": "2026-12-09T12:48:27Z"
+  },
+  {
+    "id": "10abff96ce54b572",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão debate implementação do Pacto Nacional de Prevenção aos Feminicídios",
+    "summary": "",
+    "url": "https://www.camara.leg.br/noticias/1326973-comissao-debate-implementacao-do-pacto-nacional-de-prevencao-aos-feminicidios",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-09T11:50:00Z",
+    "collectedAt": "2026-12-09T12:48:27Z"
+  },
+  {
+    "id": "8c85db6af0e8ea37",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão debate desafios estruturais que compõem o Custo Brasil",
+    "summary": "",
+    "url": "https://www.camara.leg.br/noticias/1326940-comissao-debate-desafios-estruturais-que-compoem-o-custo-brasil",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-09T11:47:00Z",
+    "collectedAt": "2026-12-09T12:48:27Z"
+  },
+  {
+    "id": "0249f1869ea9de2f",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão debate Plano Nacional de Políticas Culturais para os Povos Indígenas",
+    "summary": "",
+    "url": "https://www.camara.leg.br/noticias/1326978-comissao-debate-plano-nacional-de-politicas-culturais-para-os-povos-indigenas",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-09T11:45:00Z",
+    "collectedAt": "2026-12-09T12:48:27Z"
+  },
+  {
+    "id": "cf31b10f469dba7b",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão pode votar medida provisória do Desenrola Brasil 3.0",
+    "summary": "",
+    "url": "https://www.camara.leg.br/noticias/1326535-comissao-pode-votar-medida-provisoria-do-desenrola-brasil-3-0",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-09T11:42:00Z",
+    "collectedAt": "2026-12-09T12:48:27Z"
+  },
+  {
+    "id": "a80a61e9c7a788f7",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão debate impactos das enchentes no Rio Grande do Sul e balanço dos trabalhos",
+    "summary": "",
+    "url": "https://www.camara.leg.br/noticias/1326999-comissao-debate-impactos-das-enchentes-no-rio-grande-do-sul-e-balanco-dos-trabalhos",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-09T11:40:00Z",
+    "collectedAt": "2026-12-09T12:48:27Z"
+  },
+  {
+    "id": "fd44d2311cd58c93",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão mista debate uso de tecnologias no combate à violência contra a mulher; participe",
+    "summary": "Audiência será interativa; envie suas perguntas",
+    "url": "https://www.camara.leg.br/noticias/1327159-comissao-mista-debate-uso-de-tecnologias-no-combate-a-violencia-contra-a-mulher-participe",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-09T11:38:00Z",
+    "collectedAt": "2026-12-09T12:48:27Z"
+  },
+  {
+    "id": "10d7009324172a78",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão especial pode votar nesta quarta-feira parecer sobre mudanças no Código de Trânsito",
+    "summary": "",
+    "url": "https://www.camara.leg.br/noticias/1326953-comissao-especial-pode-votar-nesta-quarta-feira-parecer-sobre-mudancas-no-codigo-de-transito",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-09T11:35:00Z",
+    "collectedAt": "2026-12-09T12:48:27Z"
+  },
+  {
+    "id": "a077f559b0709293",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão debate avanço do domínio de facções criminosas em Pernambuco",
+    "summary": "",
+    "url": "https://www.camara.leg.br/noticias/1326986-comissao-debate-avanco-do-dominio-de-faccoes-criminosas-em-pernambuco",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-09T11:34:00Z",
+    "collectedAt": "2026-12-09T12:48:27Z"
+  },
+  {
+    "id": "8dba3211ab798e50",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão de Orçamento debate obras públicas com indícios de irregularidades graves",
+    "summary": "",
+    "url": "https://www.camara.leg.br/noticias/1326906-comissao-de-orcamento-debate-obras-publicas-com-indicios-de-irregularidades-graves",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-09T11:32:00Z",
+    "collectedAt": "2026-12-09T12:48:27Z"
+  },
+  {
+    "id": "5ef3137cc917da13",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão debate ações de proteção adotadas durante a COP30 contra exploração sexual infantil",
+    "summary": "",
+    "url": "https://www.camara.leg.br/noticias/1326985-comissao-debate-acoes-de-protecao-adotadas-durante-a-cop30-contra-exploracao-sexual-infantil",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-09T11:30:00Z",
+    "collectedAt": "2026-12-09T12:48:27Z"
+  },
+  {
+    "id": "501438fe2930a79f",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Palácio da Alvorada recebe população com programação musical gratuita",
+    "summary": "A partir do dia 12 de dezembro, o Palácio do Alvorada abrirá as portas para a população com uma programação musical gratuita a céu aberto. O projeto Natal Alvorada acontece até o dia 5 de janeiro e prevê apresentações de artistas da região, corais e pequenas orquestras. Notícias…",
+    "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/palacio-do-alvorada-recebe-populacao-com-programacao-musical-gratuita",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-09T11:06:00Z",
+    "collectedAt": "2026-12-09T12:48:25Z"
+  },
+  {
+    "id": "b24fa70ab34e919e",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Copom deve manter Selic em 13,75% na última reunião do ano",
+    "summary": "Em meio à alta do dólar e às incertezas econômicas, o Comitê de Política Monetária (Copom) do Banco Central (BC) faz nesta quarta-feira (9) a última reunião do ano. Mesmo com a alta recente do dólar, analistas de mercado acreditam na sexta redução seguida de juros. Atualmente em…",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-deve-manter-selic-em-1375-na-ultima-reuniao-do-ano",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-09T10:48:00Z",
+    "collectedAt": "2026-12-09T12:48:25Z"
+  },
+  {
+    "id": "084cd72bb05c7977",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Editais do concurso do Theatro Municipal do Rio devem sair em janeiro",
+    "summary": "Os editais do concurso com 110 vagas para a contratação de futuros integrantes do Corpo de Baile, da orquestra, do coro e de técnicos de palco e administrativos do Theatro Municipal do Rio de Janeiro devem ser divulgados em janeiro de 2027. A expectativa é da presidente da Funda…",
+    "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/editais-do-concurso-do-theatro-municipal-do-rio-devem-sair-em-janeiro",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-09T10:32:00Z",
+    "collectedAt": "2026-12-09T12:48:25Z"
+  },
+  {
+    "id": "ed537c2959cb4197",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Mais de 500 celulares são recuperados em operação no Rio",
+    "summary": "Agentes da Delegacia de Roubos e Furtos (DRF), com o apoio da Delegacia de Repressão a Entorpecentes (DRE), apreenderam, nessa terça-feira (8), mais de 500 aparelhos celulares numa operação contra investigados por receptação e desbloqueio de celulares roubados e furtados. Os age…",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mais-de-500-celulares-sao-recuperados-em-operacao-no-rio",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-09T10:02:00Z",
+    "collectedAt": "2026-12-09T12:48:25Z"
+  },
+  {
+    "id": "a1e4ba5f2df3edaf",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Câmara aprova direito do consumidor ao cancelamento imediato de contratos com renovação automática",
+    "summary": "Projeto de lei segue para o Senado",
+    "url": "https://www.camara.leg.br/noticias/1327524-camara-aprova-direito-do-consumidor-ao-cancelamento-imediato-de-contratos-com-renovacao-automatica",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-09T01:34:00Z",
+    "collectedAt": "2026-12-09T12:48:27Z"
+  },
+  {
+    "id": "3a3f9d0749554bef",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Câmara aprova regime de urgência para quatro propostas",
+    "summary": "Os projetos com urgência podem ser votados diretamente no Plenário",
+    "url": "https://www.camara.leg.br/noticias/1327522-camara-aprova-regime-de-urgencia-para-quatro-propostas",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-09T01:28:00Z",
+    "collectedAt": "2026-12-09T12:48:27Z"
+  },
+  {
+    "id": "7ae8a739e8602ec6",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Câmara aprova política de adaptação climática e desenvolvimento sustentável para o Semiárido",
+    "summary": "Projeto será enviado ao Senado",
+    "url": "https://www.camara.leg.br/noticias/1327513-camara-aprova-politica-de-adaptacao-climatica-e-desenvolvimento-sustentavel-para-o-semiarido",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-09T01:21:00Z",
+    "collectedAt": "2026-12-09T12:48:27Z"
+  },
+  {
+    "id": "3bc19f616f0abbb6",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Pacote fiscal: Câmara aprova urgência para PL que taxa big techs",
+    "summary": "O plenário da Câmara dos Deputados aprovou, nesta terça-feira (8), o regime de urgência do projeto de lei (PL) 6155/2026, que traz medidas de parte do novo pacote fiscal do governo federal , apresentado um dia antes. Foram 318 votos favoráveis e 153 contrários. O pedido de urgên…",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pacote-fiscal-camara-aprova-urgencia-para-pl-que-taxa-big-techs",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-09T01:09:00Z",
+    "collectedAt": "2026-12-09T12:48:25Z"
+  },
+  {
     "id": "bc75341116d72fad",
     "sourceId": "camara-noticias",
     "outlet": "Câmara dos Deputados",
@@ -14,6 +308,20 @@
     "collectedAt": "2026-12-09T00:59:40Z"
   },
   {
+    "id": "9a5239c486fb03f1",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Câmara aprova projeto de lei que cria a Política Nacional de Arborização Urbana",
+    "summary": "Proposta será enviada ao Senado",
+    "url": "https://www.camara.leg.br/noticias/1327499-camara-aprova-projeto-de-lei-que-cria-a-politica-nacional-de-arborizacao-urbana",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-09T00:57:00Z",
+    "collectedAt": "2026-12-09T12:48:27Z"
+  },
+  {
     "id": "9545eb348079dded",
     "sourceId": "camara-noticias",
     "outlet": "Câmara dos Deputados",
@@ -25,7 +333,21 @@
       "brazil"
     ],
     "publishedAt": "2026-12-09T00:38:00Z",
-    "collectedAt": "2026-12-09T00:59:40Z"
+    "collectedAt": "2026-12-09T12:48:27Z"
+  },
+  {
+    "id": "e1b03051e40df805",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Mega-Sena acumula para R$ 7 milhões; confira os números sorteados",
+    "summary": "Nenhum apostador acertou as seis dezenas do Concurso 3.096 da Mega-Sena, realizado nesta terça-feira (8). O prêmio acumulou e está estimado em R$ 7 milhões para o próximo sorteio. Os números sorteados foram: 28 - 30 - 36 - 44 - 53 - 59 15 apostas acertaram cinco dezenas e irão r…",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-7-milhoes-confira-os-numeros-sorteados",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-09T00:32:00Z",
+    "collectedAt": "2026-12-09T12:48:25Z"
   },
   {
     "id": "abdafe1aeedc1327",
@@ -39,7 +361,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-09T00:09:00Z",
-    "collectedAt": "2026-12-09T00:59:40Z"
+    "collectedAt": "2026-12-09T12:48:27Z"
   },
   {
     "id": "0eff7968e1311a9b",
@@ -53,7 +375,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-08T23:57:00Z",
-    "collectedAt": "2026-12-09T00:59:39Z"
+    "collectedAt": "2026-12-09T12:48:25Z"
   },
   {
     "id": "d2f28a93cb45ad68",
@@ -67,7 +389,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-08T23:56:00Z",
-    "collectedAt": "2026-12-09T00:59:39Z"
+    "collectedAt": "2026-12-09T12:48:25Z"
   },
   {
     "id": "d2bd96aebcd2dc37",
@@ -81,7 +403,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-08T23:43:00Z",
-    "collectedAt": "2026-12-09T00:59:39Z"
+    "collectedAt": "2026-12-09T12:48:25Z"
   },
   {
     "id": "02fa70beb08785fd",
@@ -95,7 +417,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-08T23:39:00Z",
-    "collectedAt": "2026-12-09T00:59:40Z"
+    "collectedAt": "2026-12-09T12:48:27Z"
   },
   {
     "id": "f927a95d58c0ef4c",
@@ -109,7 +431,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-08T23:37:00Z",
-    "collectedAt": "2026-12-09T00:59:39Z"
+    "collectedAt": "2026-12-09T12:48:25Z"
   },
   {
     "id": "f31a4b04419a0393",
@@ -406,34 +728,6 @@
     "collectedAt": "2026-12-09T00:59:40Z"
   },
   {
-    "id": "a80a61e9c7a788f7",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão debate impactos das enchentes no Rio Grande do Sul e balanço dos trabalhos",
-    "summary": "",
-    "url": "https://www.camara.leg.br/noticias/1326999-comissao-debate-impactos-das-enchentes-no-rio-grande-do-sul-e-balanco-dos-trabalhos",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-08T18:23:00Z",
-    "collectedAt": "2026-12-09T00:59:40Z"
-  },
-  {
-    "id": "8dba3211ab798e50",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão de Orçamento debate obras públicas com indícios de irregularidades graves",
-    "summary": "",
-    "url": "https://www.camara.leg.br/noticias/1326906-comissao-de-orcamento-debate-obras-publicas-com-indicios-de-irregularidades-graves",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-08T13:51:00Z",
-    "collectedAt": "2026-12-08T14:28:49Z"
-  },
-  {
     "id": "45c1d8a666651ec8",
     "sourceId": "camara-noticias",
     "outlet": "Câmara dos Deputados",
@@ -641,7 +935,7 @@
       "world"
     ],
     "publishedAt": "2026-12-08T12:00:00Z",
-    "collectedAt": "2026-12-09T00:59:40Z"
+    "collectedAt": "2026-12-09T12:48:27Z"
   },
   {
     "id": "5fd97838b94bcad6",
@@ -655,7 +949,7 @@
       "world"
     ],
     "publishedAt": "2026-12-08T12:00:00Z",
-    "collectedAt": "2026-12-09T00:59:40Z"
+    "collectedAt": "2026-12-09T12:48:27Z"
   },
   {
     "id": "00964767b1e882f6",
@@ -669,7 +963,7 @@
       "world"
     ],
     "publishedAt": "2026-12-08T12:00:00Z",
-    "collectedAt": "2026-12-09T00:59:40Z"
+    "collectedAt": "2026-12-09T12:48:27Z"
   },
   {
     "id": "55b2edf9c5adc1cd",
@@ -683,7 +977,7 @@
       "world"
     ],
     "publishedAt": "2026-12-08T12:00:00Z",
-    "collectedAt": "2026-12-09T00:59:40Z"
+    "collectedAt": "2026-12-09T12:48:27Z"
   },
   {
     "id": "35d3b92583a36632",
@@ -697,7 +991,7 @@
       "world"
     ],
     "publishedAt": "2026-12-08T12:00:00Z",
-    "collectedAt": "2026-12-09T00:59:40Z"
+    "collectedAt": "2026-12-09T12:48:27Z"
   },
   {
     "id": "d310a191a4189d7d",
@@ -711,7 +1005,7 @@
       "world"
     ],
     "publishedAt": "2026-12-08T12:00:00Z",
-    "collectedAt": "2026-12-09T00:59:40Z"
+    "collectedAt": "2026-12-09T12:48:27Z"
   },
   {
     "id": "cbfeb20c7f034acc",
@@ -725,7 +1019,7 @@
       "world"
     ],
     "publishedAt": "2026-12-08T12:00:00Z",
-    "collectedAt": "2026-12-09T00:59:40Z"
+    "collectedAt": "2026-12-09T12:48:27Z"
   },
   {
     "id": "e3925ebaf6463c4a",
@@ -739,7 +1033,7 @@
       "world"
     ],
     "publishedAt": "2026-12-08T12:00:00Z",
-    "collectedAt": "2026-12-09T00:59:40Z"
+    "collectedAt": "2026-12-09T12:48:27Z"
   },
   {
     "id": "d55ec1909230416c",
@@ -753,7 +1047,7 @@
       "world"
     ],
     "publishedAt": "2026-12-08T12:00:00Z",
-    "collectedAt": "2026-12-09T00:59:40Z"
+    "collectedAt": "2026-12-09T12:48:27Z"
   },
   {
     "id": "5451bb0a0f7ddbfa",
@@ -879,20 +1173,6 @@
       "brazil"
     ],
     "publishedAt": "2026-12-08T10:59:00Z",
-    "collectedAt": "2026-12-08T14:28:49Z"
-  },
-  {
-    "id": "cf31b10f469dba7b",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão pode votar medida provisória do Desenrola Brasil 3.0",
-    "summary": "Divergência sobre multas de até R$ 500 milhões por práticas abusivas no mercado de combustíveis adiou a votação para esta terça-feira",
-    "url": "https://www.camara.leg.br/noticias/1326535-comissao-pode-votar-medida-provisoria-do-desenrola-brasil-3-0",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-08T10:54:00Z",
     "collectedAt": "2026-12-08T14:28:49Z"
   },
   {
@@ -1313,7 +1593,7 @@
       "world"
     ],
     "publishedAt": "2026-12-07T12:00:00Z",
-    "collectedAt": "2026-12-09T00:59:40Z"
+    "collectedAt": "2026-12-09T12:48:27Z"
   },
   {
     "id": "03fad4120928e5d1",
@@ -1327,7 +1607,7 @@
       "world"
     ],
     "publishedAt": "2026-12-07T12:00:00Z",
-    "collectedAt": "2026-12-09T00:59:40Z"
+    "collectedAt": "2026-12-09T12:48:27Z"
   },
   {
     "id": "38cd039e41afffb9",
@@ -1341,7 +1621,7 @@
       "world"
     ],
     "publishedAt": "2026-12-07T12:00:00Z",
-    "collectedAt": "2026-12-09T00:59:40Z"
+    "collectedAt": "2026-12-09T12:48:27Z"
   },
   {
     "id": "b8e503dc8689f826",
@@ -1355,7 +1635,7 @@
       "world"
     ],
     "publishedAt": "2026-12-07T12:00:00Z",
-    "collectedAt": "2026-12-09T00:59:40Z"
+    "collectedAt": "2026-12-09T12:48:27Z"
   },
   {
     "id": "dfc041165ac026e0",
@@ -1369,7 +1649,7 @@
       "world"
     ],
     "publishedAt": "2026-12-07T12:00:00Z",
-    "collectedAt": "2026-12-09T00:59:40Z"
+    "collectedAt": "2026-12-09T12:48:27Z"
   },
   {
     "id": "76297b7ba8b52337",
@@ -1383,7 +1663,7 @@
       "world"
     ],
     "publishedAt": "2026-12-07T12:00:00Z",
-    "collectedAt": "2026-12-09T00:59:40Z"
+    "collectedAt": "2026-12-09T12:48:27Z"
   },
   {
     "id": "17a47b5d971815f2",
@@ -1397,7 +1677,7 @@
       "world"
     ],
     "publishedAt": "2026-12-07T12:00:00Z",
-    "collectedAt": "2026-12-09T00:59:40Z"
+    "collectedAt": "2026-12-09T12:48:27Z"
   },
   {
     "id": "9422e54a99f16711",
@@ -1411,7 +1691,7 @@
       "world"
     ],
     "publishedAt": "2026-12-07T12:00:00Z",
-    "collectedAt": "2026-12-09T00:59:40Z"
+    "collectedAt": "2026-12-09T12:48:27Z"
   },
   {
     "id": "bdaff57b9c02d0b4",
@@ -1719,7 +1999,7 @@
       "world"
     ],
     "publishedAt": "2026-12-06T12:00:00Z",
-    "collectedAt": "2026-12-09T00:59:40Z"
+    "collectedAt": "2026-12-09T12:48:27Z"
   },
   {
     "id": "cec12e0e8049c5d1",
@@ -1733,7 +2013,7 @@
       "world"
     ],
     "publishedAt": "2026-12-06T12:00:00Z",
-    "collectedAt": "2026-12-09T00:59:40Z"
+    "collectedAt": "2026-12-09T12:48:27Z"
   },
   {
     "id": "04f994ef07f07aa3",
@@ -1747,7 +2027,7 @@
       "world"
     ],
     "publishedAt": "2026-12-06T12:00:00Z",
-    "collectedAt": "2026-12-09T00:59:40Z"
+    "collectedAt": "2026-12-09T12:48:27Z"
   },
   {
     "id": "4b044c92cc82e243",
@@ -2083,7 +2363,7 @@
       "world"
     ],
     "publishedAt": "2026-12-05T12:00:00Z",
-    "collectedAt": "2026-12-09T00:59:40Z"
+    "collectedAt": "2026-12-09T12:48:27Z"
   },
   {
     "id": "41f6a8d9879f7338",
@@ -2097,7 +2377,7 @@
       "world"
     ],
     "publishedAt": "2026-12-05T12:00:00Z",
-    "collectedAt": "2026-12-09T00:59:40Z"
+    "collectedAt": "2026-12-09T12:48:27Z"
   },
   {
     "id": "301789a827d8b334",
@@ -2111,7 +2391,7 @@
       "world"
     ],
     "publishedAt": "2026-12-05T12:00:00Z",
-    "collectedAt": "2026-12-09T00:59:40Z"
+    "collectedAt": "2026-12-09T12:48:27Z"
   },
   {
     "id": "e0265774ba4bdebb",
@@ -2657,7 +2937,7 @@
       "world"
     ],
     "publishedAt": "2026-12-04T12:00:00Z",
-    "collectedAt": "2026-12-09T00:59:40Z"
+    "collectedAt": "2026-12-09T12:48:27Z"
   },
   {
     "id": "81617337ca6c3a22",
@@ -2671,7 +2951,7 @@
       "world"
     ],
     "publishedAt": "2026-12-04T12:00:00Z",
-    "collectedAt": "2026-12-09T00:59:40Z"
+    "collectedAt": "2026-12-09T12:48:27Z"
   },
   {
     "id": "ca515f39fa0205db",
@@ -2685,7 +2965,7 @@
       "world"
     ],
     "publishedAt": "2026-12-04T12:00:00Z",
-    "collectedAt": "2026-12-09T00:59:40Z"
+    "collectedAt": "2026-12-09T12:48:27Z"
   },
   {
     "id": "d5b46fb6c7b531a7",
@@ -2699,7 +2979,7 @@
       "world"
     ],
     "publishedAt": "2026-12-04T12:00:00Z",
-    "collectedAt": "2026-12-09T00:59:40Z"
+    "collectedAt": "2026-12-09T12:48:27Z"
   },
   {
     "id": "7c3c5ede1684bc66",
@@ -2713,7 +2993,7 @@
       "world"
     ],
     "publishedAt": "2026-12-04T12:00:00Z",
-    "collectedAt": "2026-12-09T00:59:40Z"
+    "collectedAt": "2026-12-09T12:48:27Z"
   },
   {
     "id": "715e1e73167e6a51",
@@ -3147,7 +3427,7 @@
       "world"
     ],
     "publishedAt": "2026-12-03T12:00:00Z",
-    "collectedAt": "2026-12-09T00:59:40Z"
+    "collectedAt": "2026-12-09T12:48:27Z"
   },
   {
     "id": "da009c8d7696511a",
@@ -3161,7 +3441,7 @@
       "world"
     ],
     "publishedAt": "2026-12-03T12:00:00Z",
-    "collectedAt": "2026-12-09T00:59:40Z"
+    "collectedAt": "2026-12-09T12:48:27Z"
   },
   {
     "id": "6d2f0e37165d46e2",
@@ -5318,285 +5598,5 @@
     ],
     "publishedAt": "2026-11-28T12:08:00Z",
     "collectedAt": "2026-11-28T13:00:13Z"
-  },
-  {
-    "id": "eb1f6a389ea9ca1b",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Lideranças comunitárias discutem saberes tradicionais",
-    "summary": "Termina neste sábado (28) a oitava edição do Festival Pautas Sociais, iniciativa do Serviço Social do Comércio (Sesc) que está sendo realizada em Aracaju (SE). Com o tema “Desenvolvimento Comunitário: Saberes, Quereres e Fazeres”, o encontro reúne representantes comunitários de…",
-    "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/liderancas-comunitarias-discutem-saberes-tradicionais",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-28T12:02:00Z",
-    "collectedAt": "2026-11-28T13:00:13Z"
-  },
-  {
-    "id": "12a88e784882dc22",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)",
-    "summary": "The International Tribunal for the Law of the Sea on Saturday rejected Argentina’s request to halt the Sea Lion oil project north of the Falkland Islands (Malvinas), saying the case could not be separated from the dispute over who owns the islands.",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168895",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-11-28T12:00:00Z",
-    "collectedAt": "2026-12-04T08:38:48Z"
-  },
-  {
-    "id": "3dfab0c340c011c7",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
-    "summary": "Last week, endurance swimmer and ocean advocate Lewis Pugh completed a 15-kilometre swim across the Strait of Hormuz over three days to draw attention to the devastating environmental toll of this year’s conflict in the Middle East.",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168881",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-11-28T12:00:00Z",
-    "collectedAt": "2026-12-04T08:38:48Z"
-  },
-  {
-    "id": "b4309b640f35ead0",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Interdição fraudulenta de idoso pode levar à perda de herança",
-    "summary": "A luta por uma velhice mais digna ganhou mais um capítulo esta semana, com a aprovação de um projeto de Lei (PL) que impede o recebimento de herança por quem tiver promovido, de forma fraudulenta, processo contra pessoa idosa, alegando sua incapacidade civil, a chamada curatela…",
-    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/interdicao-fraudulenta-de-idoso-pode-levar-perda-de-heranca",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-28T11:07:00Z",
-    "collectedAt": "2026-11-28T13:00:13Z"
-  },
-  {
-    "id": "ec48534c8ded4f3d",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Rádio Nacional transmite Palmeiras e Estudiantes de La Plata",
-    "summary": "O duelo entre Palmeiras e Estudiantes de La Plata, que se enfrentam neste sábado (28), às 17h, pela grande final da Copa Libertadores 2026, ganha transmissão ao vivo pela Rádio Nacional. A partida será disputada no Estádio Centenário, em Montevidéu, no Uruguai, e vale o tetracam…",
-    "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/radio-nacional-transmite-palmeiras-e-estudiantes-de-la-plata",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-28T10:28:00Z",
-    "collectedAt": "2026-11-28T13:00:13Z"
-  },
-  {
-    "id": "4ded8a6c40239383",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Luiz Carlos da Vila recebe homenagem no Cena Musical, da TV Brasil",
-    "summary": "O Cena Musical da TV Brasil exibe neste sábado (28), às 23h, uma edição especial com os cantores e compositores Augusto Martins e Cláudio Jorge. A dupla apresenta o show Coisas Guardadas Pra Te Dar , espetáculo dedicado a celebrar a obra e a memória de Luiz Carlos da Vila. A edi…",
-    "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/luiz-carlos-da-vila-recebe-homenagem-no-cena-musical-da-tv-brasil",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-28T10:02:00Z",
-    "collectedAt": "2026-11-28T13:00:13Z"
-  },
-  {
-    "id": "a5f4ff2929b5ad4e",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "PM do Rio ocupa comunidades de Jacarepaguá por tempo indeterminado",
-    "summary": "A Polícia Militar do Rio de Janeiro está ocupando, a partir desta sexta-feira (27), por tempo indeterminado, as comunidades dos Teixeiras e do Jordão, em Jacarepaguá, zona sudoeste do Rio. Na manhã de hoje, policiais encontraram uma cabeça humana em estado de decomposição dentro…",
-    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/pm-do-rio-ocupa-comunidades-de-jacarepagua-por-tempo-indeterminado",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T23:27:00Z",
-    "collectedAt": "2026-11-28T13:00:13Z"
-  },
-  {
-    "id": "01b7508bfffaeaa3",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Dólar cai quase 4% e fecha em R$ 5,51, após anúncio de Trabuco",
-    "summary": "O dólar caiu quase 4% nesta sexta-feira (27) e fechou em R$ 5,51, após a confirmação de Luiz Carlos Trabuco no comando do Ministério da Fazenda no próximo governo de Luiz Inácio Lula da Silva. Na quinta sessão consecutiva de queda, a moeda americana acumulou recuo de pouco mais…",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/dolar-cai-quase-4-e-fecha-em-r-551-apos-anuncio-de-trabuco",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T22:47:00Z",
-    "collectedAt": "2026-11-28T13:00:13Z"
-  },
-  {
-    "id": "dec506acb34138e9",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Distribuidoras de energia oferecem descontos para renegociar dívidas",
-    "summary": "As distribuidoras de energia elétrica iniciaram campanhas de renegociação de dívidas, com condições especiais para consumidores que buscam regularizar débitos com os recursos do décimo terceiro salário. A primeira parcela do benefício deve ser paga até a próxima segunda-feira (3…",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/distribuidoras-de-energia-oferecem-descontos-para-renegociar-dividas",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T22:40:00Z",
-    "collectedAt": "2026-11-28T13:00:13Z"
-  },
-  {
-    "id": "b77fd7a65b389f48",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Com bandeira tarifária verde, energia não terá custo extra em dezembro",
-    "summary": "O mês de dezembro continuará sem cobrança de taxa extra nas contas de energia elétrica dos brasileiros. A Agência Nacional de Energia Elétrica (Aneel) manteve a bandeira tarifária verde pelo terceiro mês seguido . Segundo a Aneel, a manutenção da bandeira verde reflete as condiç…",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-dezembro",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T22:29:00Z",
-    "collectedAt": "2026-11-28T13:00:13Z"
-  },
-  {
-    "id": "6cadf68b45afd07b",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Inauguração da Árvore de Natal da Lagoa terá queima de fogos e drones",
-    "summary": "Uma operação especial foi montada para a inauguração da tradicional Árvore de Natal da Lagoa, na zona sul do Rio de Janeiro, que este ano está completando 30 anos. Para o lançamento neste sábado (28), a partir das 17h, no Complexo Lagoon, haverá um concerto da Orquestra Petrobra…",
-    "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/inauguracao-da-arvore-de-natal-da-lagoa-tera-queima-de-fogos-e-drones",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T21:50:00Z",
-    "collectedAt": "2026-11-28T13:00:13Z"
-  },
-  {
-    "id": "4c0dfca28ef791dc",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Vencedores do concurso Eu e a Lei são premiados na Câmara",
-    "summary": "Concurso tem o objetivo de educar as crianças para o debate político e a democracia",
-    "url": "https://www.camara.leg.br/noticias/1323889-vencedores-do-concurso-eu-e-a-lei-sao-premiados-na-camara",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T21:43:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
-  },
-  {
-    "id": "010a5233e2d41f90",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Ato marca um ano do duplo feminicídio de servidoras no Cefet-RJ",
-    "summary": "Familiares, servidores e entidades sindicais realizaram um ato nesta sexta-feira (27) em memória da pedagoga Allane de Souza Pedrotti Matos e da psicóloga Layse Costa Pinheiro. Há um ano, as duas foram assassinadas a tiros por um colega de trabalho dentro do Centro Federal de Ed…",
-    "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/ato-marca-um-ano-do-duplo-feminicidio-de-servidoras-no-cefet-rj",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T21:20:00Z",
-    "collectedAt": "2026-11-28T03:54:55Z"
-  },
-  {
-    "id": "e12df41e78a19762",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Vendas do Tesouro Direto registram melhor outubro da história",
-    "summary": "Impulsionadas pelo novo título Tesouro Reserva , as vendas de títulos públicos a pessoas físicas pela internet registraram o maior volume da história para meses de outubro , divulgou nesta sexta-feira (27) o Tesouro Nacional. No mês passado, o Tesouro Direto vendeu R$ 10,57 bilh…",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/vendas-do-tesouro-direto-registram-melhor-outubro-da-historia",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T21:01:00Z",
-    "collectedAt": "2026-11-28T03:54:55Z"
-  },
-  {
-    "id": "9fa3b4e1fd675c83",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Brasil quer aproximar Mercosul de mercados do Caribe e América Central",
-    "summary": "O governo brasileiro deve aproveitar a cúpula do Mercosul, em Montevideo, no Uruguai, para aproximar o bloco comercial dos mercados do Caribe e da América Central. A 69ª Cúpula do Mercosul, prevista para os dias 3 e 4 de dezembro, marca a transferência da presidência do bloco do…",
-    "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/brasil-quer-aproximar-mercosul-de-mercados-do-caribe-e-america-central",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T20:57:00Z",
-    "collectedAt": "2026-11-28T03:54:55Z"
-  },
-  {
-    "id": "dad65c9d4c2a5e83",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "STF: Dino suspende emendas parlamentares de Flávio Bolsonaro",
-    "summary": "O ministro do Supremo Tribunal Federal (STF) Flávio Dino suspendeu a execução de emendas parlamentares apresentadas pelo senador Flávio Bolsonaro (PL-RJ) ao Projeto de Lei Orçamentária Anual (Ploa) de 2027. São 14 emendas, totalizando R$ 79,3 milhões. “A fim de resguardar a higi…",
-    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/stf-dino-suspende-emendas-parlamentares-de-flavio-bolsonaro",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T20:41:00Z",
-    "collectedAt": "2026-11-28T03:54:55Z"
-  },
-  {
-    "id": "42a7a39bcd0a3d51",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Mostra no Recife destaca diversidade de filmes de animação africanos",
-    "summary": "No mês da Consciência Negra, Recife recebe neste fim de semana uma mostra especial de curta-metragens de animação de diretores africanos. São dez obras de diferentes países. Entre elas, o filme A Morte de Gandji , do nigeriano Moustapha Alassane, de 1965. A obra tem quatro minut…",
-    "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/mostra-no-recife-destaca-diversidade-de-filmes-de-animacao-africanos",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T20:35:00Z",
-    "collectedAt": "2026-11-28T03:54:55Z"
-  },
-  {
-    "id": "24fa594140b97036",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Enem 2026: resultado de pedidos de reaplicação já está disponível",
-    "summary": "Os inscritos no Exame Nacional do Ensino Médio (Enem) de 2026 que solicitaram a reaplicação de um ou dos dois dias de provas já podem conferir se o pedido foi aceito ou não. O Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep) publicou o resultado nest…",
-    "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/enem-2026-resultado-de-pedidos-de-reaplicacao-ja-esta-disponivel",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T20:30:00Z",
-    "collectedAt": "2026-11-27T21:58:40Z"
-  },
-  {
-    "id": "f822ddf298b941b8",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Projeto prevê proteção contra ofertas abusivas de crédito para idosos",
-    "summary": "O texto está em análise na Câmara dos Deputados",
-    "url": "https://www.camara.leg.br/noticias/1311429-projeto-preve-protecao-contra-ofertas-abusivas-de-credito-para-idosos",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T20:25:00Z",
-    "collectedAt": "2026-11-30T10:38:31Z"
-  },
-  {
-    "id": "0f29e12d12a83184",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Lula quer espaço de lazer e atenção para idosos",
-    "summary": "O presidente Luiz Inácio Lula da Silva disse, nesta sexta-feira (27), ter um projeto de criação de espaços de convivência para idosos , onde possam praticar atividades físicas, se entreter com música ou outras formas de lazer, além de terem acesso a atendimento médico. O preside…",
-    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-quer-espaco-de-lazer-e-atencao-para-idosos",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-27T19:51:00Z",
-    "collectedAt": "2026-11-27T21:58:40Z"
   }
 ]
