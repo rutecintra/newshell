@@ -1,0 +1,39 @@
+{
+  "id": "q-b24fa70ab34e919e",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-09T10:48:00Z",
+  "updatedAt": "2026-12-10T03:15:16Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-deve-manter-selic-em-1375-na-ultima-reuniao-do-ano",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-09T10:48:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Copom deve manter Selic em 13,75% na última reunião do ano",
+      "description": "Em meio à alta do dólar e às incertezas econômicas, o Comitê de Política Monetária (Copom) do Banco Central (BC) faz nesta quarta-feira (9) a última reunião do ano. Mesmo com a alta recente do dólar, analistas de mercado acreditam na sexta redução seguida de juros. Atualmente em…",
+      "reviewedAt": "2026-12-10T03:15:16Z"
+    }
+  }
+}
