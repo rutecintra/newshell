@@ -1,0 +1,39 @@
+{
+  "id": "q-7c410a4d0a78e46c",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "in-force",
+  "publishedAt": "2026-12-08T22:30:00Z",
+  "updatedAt": "2026-12-10T03:15:16Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inss-divulga-calendario-de-pagamentos-para-2027",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-08T22:30:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "INSS divulga calendário de pagamentos para 2027",
+      "description": "Os cerca de 35 milhões de beneficiários do Instituto Nacional do Seguro Social (INSS) já podem conferir a data de pagamento das aposentadorias, dos auxílios e das pensões em 2027. A autarquia divulgou, nesta terça-feira (8), o calendário de depósitos para todo o próximo ano. Os…",
+      "reviewedAt": "2026-12-10T03:15:16Z"
+    }
+  }
+}
