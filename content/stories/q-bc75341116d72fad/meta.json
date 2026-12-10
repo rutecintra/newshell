@@ -1,0 +1,39 @@
+{
+  "id": "q-bc75341116d72fad",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "approved",
+  "publishedAt": "2026-12-09T00:57:00Z",
+  "updatedAt": "2026-12-10T03:15:16Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1327499-camara-aprova-projeto-de-lei-que-cria-a-politica-nacional-de-arborizacao-urbana-acompanhe",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-09T00:57:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Câmara aprova projeto de lei que cria a Política Nacional de Arborização Urbana; acompanhe",
+      "description": "Proposta será enviada ao Senado. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-10T03:15:16Z"
+    }
+  }
+}
