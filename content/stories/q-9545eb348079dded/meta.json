@@ -1,0 +1,39 @@
+{
+  "id": "q-9545eb348079dded",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "introduced",
+  "publishedAt": "2026-12-09T00:38:00Z",
+  "updatedAt": "2026-12-10T03:15:16Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1327488-aprovacao-de-projeto-sobre-rede-de-dados-vai-ampliar-qualidade-do-atendimento-no-sus-diz-motta",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-09T00:38:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Aprovação de projeto sobre rede de dados vai ampliar qualidade do atendimento no SUS, diz Motta",
+      "description": "Proposta passou pelo Plenário da Câmara e seguirá para o Senado. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-10T03:15:16Z"
+    }
+  }
+}
