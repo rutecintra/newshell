@@ -1,0 +1,39 @@
+{
+  "id": "q-0eff7968e1311a9b",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-08T23:57:00Z",
+  "updatedAt": "2026-12-10T03:15:16Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/entenda-o-que-muda-com-pec-que-reduz-maioridade-penal",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-08T23:57:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Entenda o que muda com a PEC que reduz a maioridade penal",
+      "description": "Aprovada por ampla maioria em uma comissão especial da Câmara dos Deputados, nesta terça-feira (8), a Proposta de Emenda Constitucional (PEC) que reduz a maioridade penal no país para 16 anos está pronta para ser votada em plenário, o que pode ocorre ainda essa semana. Após quas…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-10T03:15:16Z"
+    }
+  }
+}
