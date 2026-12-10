@@ -1,0 +1,39 @@
+{
+  "id": "q-501438fe2930a79f",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "in-force",
+  "publishedAt": "2026-12-09T11:06:00Z",
+  "updatedAt": "2026-12-10T03:15:16Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/palacio-do-alvorada-recebe-populacao-com-programacao-musical-gratuita",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-09T11:06:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Palácio da Alvorada recebe população com programação musical gratuita",
+      "description": "A partir do dia 12 de dezembro, o Palácio do Alvorada abrirá as portas para a população com uma programação musical gratuita a céu aberto. O projeto Natal Alvorada acontece até o dia 5 de janeiro e prevê apresentações de artistas da região, corais e pequenas orquestras. Notícias…",
+      "reviewedAt": "2026-12-10T03:15:16Z"
+    }
+  }
+}
