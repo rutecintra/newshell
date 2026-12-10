@@ -1,0 +1,39 @@
+{
+  "id": "q-d2f28a93cb45ad68",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "in-force",
+  "publishedAt": "2026-12-08T23:56:00Z",
+  "updatedAt": "2026-12-10T03:15:16Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-conclui-portal-unico-para-simplificar-comercio-exterior",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-08T23:56:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Governo conclui Portal Único para simplificar comércio exterior",
+      "description": "Após 12 anos de implementação, o governo federal realizou nesta terça-feira (8), em Brasília, a entrega oficial do Portal Único de Comércio Exterior, plataforma digital criada para simplificar os procedimentos de importação e exportação no Brasil. A ferramenta integra sistemas e…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-10T03:15:16Z"
+    }
+  }
+}
