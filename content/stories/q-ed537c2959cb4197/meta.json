@@ -1,0 +1,39 @@
+{
+  "id": "q-ed537c2959cb4197",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-09T10:02:00Z",
+  "updatedAt": "2026-12-10T03:15:16Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mais-de-500-celulares-sao-recuperados-em-operacao-no-rio",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-09T10:02:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Mais de 500 celulares são recuperados em operação no Rio",
+      "description": "Agentes da Delegacia de Roubos e Furtos (DRF), com o apoio da Delegacia de Repressão a Entorpecentes (DRE), apreenderam, nessa terça-feira (8), mais de 500 aparelhos celulares numa operação contra investigados por receptação e desbloqueio de celulares roubados e furtados. Os age…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-10T03:15:16Z"
+    }
+  }
+}
