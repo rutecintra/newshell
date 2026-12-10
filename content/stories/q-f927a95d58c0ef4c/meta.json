@@ -1,0 +1,41 @@
+{
+  "id": "q-f927a95d58c0ef4c",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [
+    "women"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-08T23:37:00Z",
+  "updatedAt": "2026-12-10T03:15:16Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/maioria-das-mulheres-ja-sofreu-assedio-ou-violencia-no-trabalho",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-08T23:37:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Maioria das mulheres já sofreu assédio ou violência no trabalho",
+      "description": "Mais da metade das brasileiras (55%) afirma já ter sofrido discriminação, constrangimento, violência ou assédio no trabalho pelo fato de ser mulher, e em metade dos casos (50%) o agressor não sofreu punição. Os dados são da pesquisa Violência e assédio contra as mulheres no trab…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-10T03:15:16Z"
+    }
+  }
+}
