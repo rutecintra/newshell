@@ -1,0 +1,39 @@
+{
+  "id": "q-abdafe1aeedc1327",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "approved",
+  "publishedAt": "2026-12-09T00:09:00Z",
+  "updatedAt": "2026-12-10T03:15:16Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1327478-camara-aprova-assistencia-integral-pelo-sus-as-vitimas-de-queimaduras",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-09T00:09:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Câmara aprova assistência integral pelo SUS às vítimas de queimaduras",
+      "description": "Projeto seguirá para sanção presidencial. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-10T03:15:16Z"
+    }
+  }
+}
