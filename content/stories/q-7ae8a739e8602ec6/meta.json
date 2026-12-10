@@ -1,0 +1,39 @@
+{
+  "id": "q-7ae8a739e8602ec6",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "approved",
+  "publishedAt": "2026-12-09T01:21:00Z",
+  "updatedAt": "2026-12-10T03:15:16Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1327513-camara-aprova-politica-de-adaptacao-climatica-e-desenvolvimento-sustentavel-para-o-semiarido",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-09T01:21:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Câmara aprova política de adaptação climática e desenvolvimento sustentável para o Semiárido",
+      "description": "Projeto será enviado ao Senado. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-10T03:15:16Z"
+    }
+  }
+}
