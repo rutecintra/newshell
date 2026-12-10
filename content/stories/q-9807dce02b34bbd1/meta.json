@@ -1,0 +1,39 @@
+{
+  "id": "q-9807dce02b34bbd1",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-08T23:29:00Z",
+  "updatedAt": "2026-12-10T03:15:16Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-r-572-com-reacao-pacote-fiscal",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-08T23:29:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Dólar sobe a R$ 5,72 com reação ao pacote fiscal",
+      "description": "O dólar fechou em alta nesta terça-feira (8), cotado a R$ 5,7245 , após superar R$ 5,80 durante o pregão. No mercado de ações, o Ibovespa recuou cerca de 0,7%, aos 167,7 mil pontos , no menor patamar desde 25 de novembro. O petróleo encerrou em alta, com os preços sustentados pe…",
+      "reviewedAt": "2026-12-10T03:15:16Z"
+    }
+  }
+}
