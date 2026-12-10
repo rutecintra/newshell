@@ -1,0 +1,39 @@
+{
+  "id": "q-8c99a0b8962e18ab",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-08T22:22:00Z",
+  "updatedAt": "2026-12-10T03:15:16Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ministerio-da-defesa-aumenta-efetivo-de-combate-incendios-no-para",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-08T22:22:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Ministério da Defesa aumenta efetivo de combate a incêndios no Pará",
+      "description": "O Ministério da Defesa e das Forças Armadas anunciou nesta terça-feira (8) um reforço de 120 militares da Marinha, do Exército e da Força Aérea Brasileira (FAB) para apoiar o combate aos incêndios no estado do Pará. Segundo balanço do governo, as Forças Armadas já lançaram 996 m…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-10T03:15:16Z"
+    }
+  }
+}
