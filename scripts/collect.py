@@ -5,6 +5,7 @@ Full articles are not stored. A run writes queue files only when the metadata,
 the feed validators, or the recorded errors change.
 """
 
+import gzip
 import hashlib
 import json
 import re
@@ -155,6 +156,13 @@ def parse_feed(xml_text):
     return items[:30]
 
 
+def feed_text(body):
+    # Some feeds (g1, the Alagoas assembly) send gzip even when the request does not ask for it.
+    if body[:2] == b"\x1f\x8b":
+        body = gzip.decompress(body)
+    return body.decode("utf-8", errors="replace")
+
+
 def fetch(url, headers):
     last_error = None
     for attempt in range(3):
@@ -192,7 +200,7 @@ def collect_source(source, previous):
     if status == 304:
         state["lastSuccessAt"] = previous.get("lastSuccessAt")
         return state, [], "not-modified"
-    parsed = parse_feed(body.decode("utf-8", errors="replace"))
+    parsed = parse_feed(feed_text(body))
     collected_at = now_iso()
     items = []
     for entry in parsed:

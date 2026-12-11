@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { About, Shell } from "@/components/shell";
-import { Feed } from "@/components/feed";
+import { Feed, type Section } from "@/components/feed";
 import { editionStories, toIndexEntry } from "@/lib/content.js";
 import { formatAbsolute } from "@/lib/dates.js";
 import { fill } from "@/lib/fill.js";
@@ -9,7 +9,6 @@ import { loadDictionary } from "@/lib/i18n.js";
 import { isLocale, sectionPath } from "@/lib/routes.js";
 import type { Locale } from "@/lib/dictionary";
 
-type Section = "brazil" | "world";
 
 export async function sectionMetadata(locale: string, section: Section): Promise<Metadata> {
   if (!isLocale(locale)) return {};
