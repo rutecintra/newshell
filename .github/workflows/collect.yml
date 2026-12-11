@@ -26,12 +26,15 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # The scheduled run starts on main; keep its collector and feed list for the queue branch.
+          main_sha=$(git rev-parse HEAD)
           git fetch origin queue || true
           if git show-ref --verify --quiet refs/remotes/origin/queue; then
             git checkout -B queue origin/queue
           else
             git checkout -B queue
           fi
+          git restore --source="$main_sha" --worktree -- scripts/collect.py config/sources.json
           python3 scripts/collect.py
           git add queue/pending.json queue/state.json queue/history.json
           if git diff --cached --quiet; then
