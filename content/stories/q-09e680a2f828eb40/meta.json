@@ -1,0 +1,44 @@
+{
+  "id": "q-09e680a2f828eb40",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "politics",
+    "education",
+    "social-rights"
+  ],
+  "subtopics": [
+    "women"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-09T12:00:00Z",
+  "updatedAt": "2026-12-11T05:56:19Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168971",
+      "language": "en",
+      "kind": "report",
+      "publishedAt": "2026-12-09T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "UN lança apelo de US$ 2 bilhões para ajudar 11,1 milhões em Mianmar",
+      "description": "A ONU pede recursos para atender necessidades humanitárias em Mianmar, Sudan e Iémen, com foco em proteção e assistência básica.",
+      "short": "A ONU pediu US$ 2 bilhões para ajudar 11,1 milhões em Mianmar, enquanto o deslocamento no Sudão e o risco a mulheres grávidas no Iémen aumentam.",
+      "reviewedAt": "2026-12-11T05:56:19Z"
+    }
+  }
+}

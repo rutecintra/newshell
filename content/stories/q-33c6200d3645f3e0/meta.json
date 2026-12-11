@@ -1,0 +1,41 @@
+{
+  "id": "q-33c6200d3645f3e0",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "US",
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-10T17:08:00Z",
+  "updatedAt": "2026-12-11T05:56:19Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/nova-lei-nos-eua-pode-afetar-acesso-cannabis-medicinal-no-brasil",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-10T17:08:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Nova lei dos EUA pode restringir acesso à cannabis medicinal no Brasil",
+      "description": "A Lei Pública 119‑37, que entra em vigor nos EUA em 11 de dezembro, altera a definição de hemp e pode tornar ilegais produtos com THC acima de 0,3 %, afetando importações brasileiras.",
+      "short": "A Lei Pública 119‑37 dos EUA, que entra em vigor em 11 de dezembro, pode tornar ilegais produtos de cannabis com THC acima de 0,3 %, impactando a importação de medicamentos no Brasil.",
+      "reviewedAt": "2026-12-11T05:56:19Z"
+    }
+  }
+}

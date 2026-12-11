@@ -1,0 +1,42 @@
+{
+  "id": "q-cbfeb20c7f034acc",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "politics",
+    "education",
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-08T12:00:00Z",
+  "updatedAt": "2026-12-11T05:56:19Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168955",
+      "language": "en",
+      "kind": "report",
+      "publishedAt": "2026-12-08T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Cúpula de Jovens da ONU abre em Heidelberg, Alemanha",
+      "description": "A primeira Cúpula de Jovens da ONU reúne mais de 1.300 participantes de 180 países para discutir soluções globais.",
+      "short": "A primeira Cúpula de Jovens da ONU começou em Heidelberg, reunindo mais de 1.300 jovens de 180 países para discutir soluções globais.",
+      "reviewedAt": "2026-12-11T05:56:19Z"
+    }
+  }
+}

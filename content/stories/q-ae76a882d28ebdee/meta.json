@@ -1,0 +1,40 @@
+{
+  "id": "q-ae76a882d28ebdee",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "in-force",
+  "publishedAt": "2026-12-10T17:48:00Z",
+  "updatedAt": "2026-12-11T05:56:19Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1328177-nova-lei-fixa-prazo-maior-para-pedido-de-reparacao-por-crime-sexual-contra-criancas-e-adolescentes",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-10T17:48:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Nova lei fixa prazo maior para pedido de reparação por crime sexual contra crianças e adolescentes",
+      "description": "A Lei 15.579/26 estende o prazo para 20 anos, contado a partir da maioridade, permitindo que vítimas de abuso sexual na infância ou adolescência busquem reparação civil.",
+      "short": "A Câmara aprovou a Lei 15.579/26, que estende o prazo para 20 anos, contado a partir da maioridade, para que vítimas de crimes sexuais na infância ou adolescência possam buscar reparação civil.",
+      "reviewedAt": "2026-12-11T05:56:19Z"
+    }
+  }
+}

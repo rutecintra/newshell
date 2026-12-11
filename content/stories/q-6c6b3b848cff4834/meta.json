@@ -1,0 +1,40 @@
+{
+  "id": "q-6c6b3b848cff4834",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-09T12:00:00Z",
+  "updatedAt": "2026-12-11T05:56:19Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168966",
+      "language": "en",
+      "kind": "report",
+      "publishedAt": "2026-12-09T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Conselho de Segurança da ONU discute conflito no Congo que afeta combate ao Ebola",
+      "description": "O Conselho de Segurança da ONU analisou como a guerra contínua no leste do Congo impede a resposta ao surto de Ebola, com quase 13.000 casos e mais de 6.000 mortes.",
+      "short": "O Conselho de Segurança da ONU discutiu como a guerra no leste do Congo impede a resposta ao surto de Ebola, que já causou quase 13.000 casos e mais de 6.000 mortes.",
+      "reviewedAt": "2026-12-11T05:56:19Z"
+    }
+  }
+}

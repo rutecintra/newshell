@@ -1,0 +1,42 @@
+{
+  "id": "q-0f927599073e80bc",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [
+    "women"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-09T12:00:00Z",
+  "updatedAt": "2026-12-11T05:56:19Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168967",
+      "language": "en",
+      "kind": "report",
+      "publishedAt": "2026-12-09T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Chefe de Direitos Humanos da ONU alerta para conflitos crescentes e diminuição de liberdades",
+      "description": "O comissário destaca violência contra mulheres, crises em Sudão, DRC, Gaza e Ucrânia, e a necessidade de proteger espaços digitais e direitos humanos.",
+      "short": "O comissário de Direitos Humanos da ONU, Volker Türk, alertou sobre a escalada de conflitos e a redução das liberdades em todo o mundo, destacando a violência contra mulheres e a necessidade de proteger espaços digitais e direitos humanos.",
+      "reviewedAt": "2026-12-11T05:56:19Z"
+    }
+  }
+}

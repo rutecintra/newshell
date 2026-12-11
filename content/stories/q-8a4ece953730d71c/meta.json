@@ -1,0 +1,43 @@
+{
+  "id": "q-8a4ece953730d71c",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "education",
+    "social-rights"
+  ],
+  "subtopics": [
+    "women"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-09T12:00:00Z",
+  "updatedAt": "2026-12-11T05:56:19Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168964",
+      "language": "en",
+      "kind": "report",
+      "publishedAt": "2026-12-09T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Matt Damon defende financiamento de água para escolas em Zâmbia",
+      "description": "Estrela de Hollywood destaca a importância de poços próximos às escolas para garantir a presença de meninas na educação.",
+      "short": "Matt Damon falou na Conferência da ONU sobre água em Abu Dhabi que sem um poço próximo a uma escola em Zâmbia, as meninas teriam que caminhar seis horas para chegar à aula.",
+      "reviewedAt": "2026-12-11T05:56:19Z"
+    }
+  }
+}

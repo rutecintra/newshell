@@ -1,0 +1,44 @@
+{
+  "id": "q-eb624d74c8dc20a7",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics",
+    "education",
+    "social-rights"
+  ],
+  "subtopics": [
+    "disability"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-10T18:14:00Z",
+  "updatedAt": "2026-12-11T05:56:19Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1328297-comissao-aprova-medidas-contra-calor-extremo-em-escolas-servicos-publicos-e-transporte-coletivo",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-10T18:14:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Comissão aprova medidas contra calor extremo em escolas, serviços públicos e transporte coletivo",
+      "description": "A Câmara dos Deputados aprovou o Projeto de Lei 3887/26, que estabelece diretrizes nacionais para lidar com ondas de calor extremo em escolas, serviços públicos essenciais e transporte coletivo.",
+      "short": "A Comissão de Viação e Transportes aprovou o PL 3887/26, que cria diretrizes nacionais para proteger a saúde em escolas, serviços públicos e transporte coletivo durante ondas de calor extremo.",
+      "reviewedAt": "2026-12-11T05:56:19Z"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "q-781041670c0c2b8c",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "UA"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [
+    "women"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-09T12:00:00Z",
+  "updatedAt": "2026-12-11T05:56:19Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168969",
+      "language": "en",
+      "kind": "report",
+      "publishedAt": "2026-12-09T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Relatório da ONU aponta aumento de vítimas civis na Ucrânia",
+      "description": "O relatório da ONU destaca que o número de civis mortos e feridos na Ucrânia atingiu níveis não vistos desde 2022, com 67 mulheres mortas em um ataque a uma escola subterrânea em Komyshuvakha.",
+      "short": "A ONU revelou que 67 mulheres foram mortas em um ataque a uma escola subterrânea em Komyshuvakha, na Ucrânia, marcando o maior número de vítimas civis desde 2022.",
+      "reviewedAt": "2026-12-11T05:56:19Z"
+    }
+  }
+}

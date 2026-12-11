@@ -1,0 +1,40 @@
+{
+  "id": "q-2bae1fa7cfd6f1a5",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-10T16:39:00Z",
+  "updatedAt": "2026-12-11T05:56:19Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1328125-comissao-aprova-proposta-que-permite-repasse-de-emendas-parlamentares-durante-periodo-eleitoral",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-10T16:39:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Comissão aprova proposta que permite repasse de emendas parlamentares durante período eleitoral",
+      "description": "A Câmara dos Deputados aprovou projeto que autoriza transferências de emendas parlamentares nos três meses anteriores às eleições, beneficiando saúde e programas sociais.",
+      "short": "A Comissão de Constituição e Justiça e de Cidadania aprovou projeto que permite repasse de emendas parlamentares nos três meses anteriores às eleições, beneficiando saúde e programas sociais.",
+      "reviewedAt": "2026-12-11T05:56:19Z"
+    }
+  }
+}

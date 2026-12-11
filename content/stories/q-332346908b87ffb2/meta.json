@@ -1,0 +1,43 @@
+{
+  "id": "q-332346908b87ffb2",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "education",
+    "social-rights"
+  ],
+  "subtopics": [
+    "disability"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-10T17:32:00Z",
+  "updatedAt": "2026-12-11T05:56:19Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1328311-comissao-aprova-regras-para-inclusao-de-alunos-com-deficiencia-no-regime-escolar-especial",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-10T17:32:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Comissão aprova regras para inclusão de alunos com deficiência no regime escolar especial",
+      "description": "A Câmara aprova projeto que inclui estudantes com deficiência no regime escolar especial, permitindo flexibilização de presença para tratamentos médicos e terapias.",
+      "short": "A Comissão de Defesa dos Direitos das Pessoas com Deficiência aprovou regras que incluem estudantes com deficiência no regime escolar especial, permitindo flexibilização de presença para tratamentos médicos e terapias.",
+      "reviewedAt": "2026-12-11T05:56:19Z"
+    }
+  }
+}

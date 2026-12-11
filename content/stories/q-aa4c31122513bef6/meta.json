@@ -1,0 +1,40 @@
+{
+  "id": "q-aa4c31122513bef6",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "introduced",
+  "publishedAt": "2026-12-10T19:04:00Z",
+  "updatedAt": "2026-12-11T05:56:19Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/portal-govinho-reune-informacoes-sobre-criancas-de-ate-seis-anos",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-10T19:04:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Portal Govinho reúne informações sobre crianças de até seis anos",
+      "description": "O Govinho permite que pais acessem saúde, educação e serviços sociais de crianças sem criar contas individuais.",
+      "short": "Acesse o Govinho e veja vacinas, creche e documentos de crianças de até seis anos sem criar contas.",
+      "reviewedAt": "2026-12-11T05:56:19Z"
+    }
+  }
+}

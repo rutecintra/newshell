@@ -1,0 +1,43 @@
+{
+  "id": "q-ca0df0bbb4c61267",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "politics",
+    "social-rights"
+  ],
+  "subtopics": [
+    "women"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-09T12:00:00Z",
+  "updatedAt": "2026-12-11T05:56:19Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168970",
+      "language": "en",
+      "kind": "report",
+      "publishedAt": "2026-12-09T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "WHO pede trégua humanitária de seis meses na República Democrática do Congo para conter Ebola",
+      "description": "O chefe da OMS pediu ao Conselho de Segurança da ONU uma trégua humanitária de seis meses na RDC para permitir que equipes de saúde contenham a epidemia de Ebola em meio à violência.",
+      "short": "O chefe da OMS pediu ao Conselho de Segurança da ONU uma trégua humanitária de seis meses na RDC para conter a epidemia de Ebola.",
+      "reviewedAt": "2026-12-11T05:56:19Z"
+    }
+  }
+}

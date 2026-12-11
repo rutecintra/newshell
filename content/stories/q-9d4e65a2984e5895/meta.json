@@ -1,0 +1,43 @@
+{
+  "id": "q-9d4e65a2984e5895",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "education",
+    "social-rights"
+  ],
+  "subtopics": [
+    "racial-equality"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-10T16:43:00Z",
+  "updatedAt": "2026-12-11T05:56:19Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1328304-comissao-aprova-inclusao-de-historia-e-cultura-afro-brasileira-e-indigena-na-formacao-de-professores",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-10T16:43:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Comissão aprova inclusão de história e cultura afro-brasileira e indígena na formação de professores",
+      "description": "A Câmara aprova projeto que obriga o estudo desses temas nos cursos de formação de professores, ainda em análise.",
+      "short": "A Comissão da Amazônia e dos Povos Originários e Tradicionais aprovou projeto que obriga o estudo da história e cultura afro-brasileira e indígena nos cursos de formação de professores da educação básica.",
+      "reviewedAt": "2026-12-11T05:56:19Z"
+    }
+  }
+}

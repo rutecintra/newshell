@@ -1,0 +1,40 @@
+{
+  "id": "q-182257f0bc6914b2",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "approved",
+  "publishedAt": "2026-12-10T14:58:00Z",
+  "updatedAt": "2026-12-11T05:56:19Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/governo-libera-rs-1-milhao-para-ajuda-no-combate-a-queimadas-no-para",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-10T14:58:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Governo libera R$ 1 milhão para ajudar no combate a queimadas no Pará",
+      "description": "O governo federal liberou R$ 1,08 milhão e enviou agentes de saúde ao Pará para enfrentar a emergência causada pela fumaça de queimadas.",
+      "short": "O governo federal liberou R$ 1,08 milhão e enviou agentes de saúde ao Pará para enfrentar a emergência causada pela fumaça de queimadas.",
+      "reviewedAt": "2026-12-11T05:56:19Z"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "q-55b2edf9c5adc1cd",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-08T12:00:00Z",
+  "updatedAt": "2026-12-11T05:56:19Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168959",
+      "language": "en",
+      "kind": "report",
+      "publishedAt": "2026-12-08T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Violência ameaça resposta ao Ebola na República Democrática do Congo",
+      "description": "A violência em Kivu e Ituri está dificultando o tratamento e o enterro de pacientes com Ebola, colocando em risco a contenção da epidemia.",
+      "short": "A violência em Kivu e Ituri impede o tratamento e enterro de pacientes com Ebola, ameaçando a contenção da epidemia.",
+      "reviewedAt": "2026-12-11T05:56:19Z"
+    }
+  }
+}

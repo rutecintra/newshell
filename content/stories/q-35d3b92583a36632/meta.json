@@ -1,0 +1,40 @@
+{
+  "id": "q-35d3b92583a36632",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-08T12:00:00Z",
+  "updatedAt": "2026-12-11T05:56:19Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168958",
+      "language": "en",
+      "kind": "report",
+      "publishedAt": "2026-12-08T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Conselho de Segurança da ONU debate combate ao tráfico de drogas na África",
+      "description": "O Conselho de Segurança da ONU discutiu estratégias para enfrentar o tráfico de drogas na África, destacando impactos sociais e de segurança.",
+      "short": "O Conselho de Segurança da ONU discutiu estratégias para enfrentar o tráfico de drogas na África, destacando impactos sociais e de segurança.",
+      "reviewedAt": "2026-12-11T05:56:19Z"
+    }
+  }
+}

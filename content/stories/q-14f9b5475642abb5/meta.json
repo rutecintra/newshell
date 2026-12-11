@@ -1,0 +1,42 @@
+{
+  "id": "q-14f9b5475642abb5",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [
+    "women"
+  ],
+  "stage": "approved",
+  "publishedAt": "2026-12-10T15:04:00Z",
+  "updatedAt": "2026-12-11T05:56:19Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1328220-lei-cria-mobilizacao-de-21-dias-pelo-fim-da-violencia-e-do-racismo-contra-mulheres",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-10T15:04:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Lei cria mobilização de 21 dias pelo fim da violência e do racismo contra mulheres",
+      "description": "A Lei 15.580/26 institui a Mobilização Nacional dos 21 Dias de Ativismo pelo Fim da Violência e do Racismo contra as Mulheres, coordenada pela política federal para as mulheres.",
+      "short": "A Câmara aprovou a Lei 15.580/26 que cria a Mobilização Nacional dos 21 Dias de Ativismo pelo Fim da Violência e do Racismo contra as Mulheres, coordenada pela política federal para as mulheres.",
+      "reviewedAt": "2026-12-11T05:56:19Z"
+    }
+  }
+}

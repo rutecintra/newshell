@@ -1,0 +1,42 @@
+{
+  "id": "q-5fd97838b94bcad6",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [
+    "women"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-08T12:00:00Z",
+  "updatedAt": "2026-12-11T05:56:19Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168962",
+      "language": "en",
+      "kind": "report",
+      "publishedAt": "2026-12-08T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "UNFPA lança apelo de US$1 bilhão para combater violência de gênero em crises globais",
+      "description": "A agência da ONU busca apoio para proteger mulheres e meninas em cinco zonas de conflito, incluindo Sudão, Afeganistão, República Democrática do Congo, Palestina ocupada e Iêmen.",
+      "short": "A ONU lançou um apelo de US$1 bilhão para proteger mulheres e meninas em cinco zonas de conflito, incluindo Sudão, Afeganistão, DRC, Palestina e Iêmen.",
+      "reviewedAt": "2026-12-11T05:56:19Z"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "q-e3925ebaf6463c4a",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "education",
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-08T12:00:00Z",
+  "updatedAt": "2026-12-11T05:56:19Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168954",
+      "language": "en",
+      "kind": "report",
+      "publishedAt": "2026-12-08T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Iniciativa Aiming Higher amplia oportunidades de ensino superior para jovens refugiados",
+      "description": "A ONU lança programa que conecta refugiados a universidades e bolsas de estudo, visando superar barreiras de acesso à educação superior.",
+      "short": "A ONU lançou a iniciativa Aiming Higher, que conecta jovens refugiados a universidades e bolsas de estudo, superando barreiras de acesso à educação superior.",
+      "reviewedAt": "2026-12-11T05:56:19Z"
+    }
+  }
+}

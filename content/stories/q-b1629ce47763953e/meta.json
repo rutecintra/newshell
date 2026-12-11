@@ -1,0 +1,40 @@
+{
+  "id": "q-b1629ce47763953e",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-10T14:55:00Z",
+  "updatedAt": "2026-12-11T05:56:19Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/camara-do-df-aprova-projetos-que-autorizam-vender-ou-federalizar-brb",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-10T14:55:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Câmara do DF aprova projetos que autorizam vender ou federalizar BRB",
+      "description": "A CLDF aprovou projetos que permitem ao Governo do DF vender ou federalizar o Banco de Brasília, mas a decisão final ainda aguarda segundo turno.",
+      "short": "A CLDF aprovou projetos que permitem ao Governo do DF vender ou federalizar o Banco de Brasília, mas a decisão final ainda aguarda segundo turno.",
+      "reviewedAt": "2026-12-11T05:56:19Z"
+    }
+  }
+}

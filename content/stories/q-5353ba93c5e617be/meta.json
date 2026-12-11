@@ -1,0 +1,40 @@
+{
+  "id": "q-5353ba93c5e617be",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-10T19:16:00Z",
+  "updatedAt": "2026-12-11T05:56:19Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1328291-comissao-aprova-projeto-que-reconhece-biologos-como-profissionais-da-saude",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-10T19:16:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Comissão aprova projeto que reconhece biólogos como profissionais da saúde",
+      "description": "A Comissão de Saúde da Câmara dos Deputados aprovou o PL 3135/26, que reconhece biólogos como profissionais da saúde, mas ainda precisa de aprovação do Senado.",
+      "short": "A Comissão de Saúde aprovou o PL 3135/26, reconhecendo biólogos como profissionais da saúde, mas o projeto ainda está em discussão no Senado.",
+      "reviewedAt": "2026-12-11T05:56:19Z"
+    }
+  }
+}

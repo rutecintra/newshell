@@ -1,0 +1,40 @@
+{
+  "id": "q-f6fd597e9df0edc8",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-10T18:07:00Z",
+  "updatedAt": "2026-12-11T05:56:19Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-pec-do-ajuste-fiscal-texto-segue-para-camara",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-10T18:07:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Senado aprova PEC do ajuste fiscal; texto segue para Câmara",
+      "description": "O Senado aprovou a PEC 26/2026, que altera regras fiscais para controlar a dívida pública, e encaminha o texto à Câmara dos Deputados para votação.",
+      "short": "Senado aprovou a PEC 26/2026, que muda regras fiscais para controlar a dívida pública, e encaminha o texto à Câmara.",
+      "reviewedAt": "2026-12-11T05:56:19Z"
+    }
+  }
+}

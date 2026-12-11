@@ -1,0 +1,40 @@
+{
+  "id": "q-c4785defd400a1cc",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "approved",
+  "publishedAt": "2026-12-10T15:21:00Z",
+  "updatedAt": "2026-12-11T05:56:19Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/brasil-cria-12-reservas-particulares-com-53-mil-hectares-protegidos",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-10T15:21:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Brasil cria 12 reservas particulares com 5,3 mil hectares protegidos",
+      "description": "O Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio) criou 12 novas Reservas Particulares do Patrimônio Natural, protegendo mais de 5,3 mil hectares na Amazônia, Cerrado e Mata Atlântica.",
+      "short": "A ICMBio criou 12 Reservas Particulares do Patrimônio Natural, protegendo mais de 5,3 mil hectares na Amazônia, Cerrado e Mata Atlântica.",
+      "reviewedAt": "2026-12-11T05:56:19Z"
+    }
+  }
+}

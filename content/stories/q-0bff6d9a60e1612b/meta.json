@@ -1,0 +1,43 @@
+{
+  "id": "q-0bff6d9a60e1612b",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [
+    "lgbtqia",
+    "disability"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-10T17:46:00Z",
+  "updatedAt": "2026-12-11T05:56:19Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ministra-defende-direitos-humanos-como-base-de-sociedade-justa",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-10T17:46:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Ministra defende direitos humanos como base de sociedade justa",
+      "description": "A ministra dos Direitos Humanos e da Cidadania, Janine Mello, destaca a importância dos direitos humanos para a sociedade brasileira, abordando grupos como LGBTQIA+ e pessoas com deficiência.",
+      "short": "A ministra Janine Mello, no Dia Internacional dos Direitos Humanos, afirmou que os direitos humanos são a base de uma sociedade justa, defendendo a inclusão de LGBTQIA+ e pessoas com deficiência.",
+      "reviewedAt": "2026-12-11T05:56:19Z"
+    }
+  }
+}

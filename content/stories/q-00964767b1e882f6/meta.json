@@ -1,0 +1,41 @@
+{
+  "id": "q-00964767b1e882f6",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "politics",
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-08T12:00:00Z",
+  "updatedAt": "2026-12-11T05:56:19Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168961",
+      "language": "en",
+      "kind": "report",
+      "publishedAt": "2026-12-08T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Quase 4 milhões de sírios retornam ao lar após transição política",
+      "description": "Quase 4 milhões de refugiados e deslocados internos sírios voltaram para casa nos dois anos após a transição política, mas ainda faltam recursos humanitários para garantir a reintegração.",
+      "short": "Quase 4 milhões de sírios retornam ao lar após a transição política em 2024, mas a falta de financiamento humanitário ameaça a reintegração.",
+      "reviewedAt": "2026-12-11T05:56:19Z"
+    }
+  }
+}

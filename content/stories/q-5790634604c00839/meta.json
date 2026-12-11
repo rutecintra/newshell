@@ -1,0 +1,43 @@
+{
+  "id": "q-5790634604c00839",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "politics",
+    "social-rights"
+  ],
+  "subtopics": [
+    "disability"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-10T16:40:00Z",
+  "updatedAt": "2026-12-11T05:56:19Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1328266-comissao-aprova-obrigatoriedade-de-aeroportos-fornecerem-cadeiras-de-rodas-para-pessoas-com-deficiencia",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-10T16:40:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Comissão aprova obrigatoriedade de aeroportos fornecerem cadeiras de rodas para pessoas com deficiência",
+      "description": "A Câmara aprova projeto que obriga aeroportos a disponibilizar cadeiras de rodas e carros para pessoas com deficiência, ampliando a acessibilidade nos terminais.",
+      "short": "A Câmara aprovou projeto que obriga aeroportos a disponibilizar cadeiras de rodas e carros para pessoas com deficiência, ampliando a acessibilidade nos terminais.",
+      "reviewedAt": "2026-12-11T05:56:19Z"
+    }
+  }
+}

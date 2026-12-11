@@ -1,0 +1,40 @@
+{
+  "id": "q-c6893394c9096693",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-09T12:00:00Z",
+  "updatedAt": "2026-12-11T05:56:19Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168965",
+      "language": "en",
+      "kind": "report",
+      "publishedAt": "2026-12-09T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Esforços contra a malária salvaram 15 milhões de vidas desde 2000, mas o progresso desacelera",
+      "description": "A Organização Mundial da Saúde alerta que o avanço no combate à malária está sendo ameaçado por conflitos, mudanças climáticas e falta de financiamento.",
+      "short": "A Organização Mundial da Saúde informou que, desde 2000, os esforços contra a malária salvaram 15 milhões de vidas, mas o progresso está desacelerando devido a conflitos, clima extremo e falta de recursos.",
+      "reviewedAt": "2026-12-11T05:56:19Z"
+    }
+  }
+}
