@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { Icon } from "@/components/icons";
-import { Avatar, PostActions, topicLine } from "@/components/post";
+import { Avatar, Post } from "@/components/post";
 import { About, Shell } from "@/components/shell";
 import { Spans, StoryVisual } from "@/components/visuals";
 import { editionStories, reportSource, toIndexEntry } from "@/lib/content.js";
@@ -82,7 +82,7 @@ export async function StoryScreen({ locale, id }: { locale: string; id: string }
         key: `${key}-${index}`,
         label: index === 0 ? dict[label] : undefined,
         body: (
-          <p className="reply-text">
+          <p className="post-text">
             <Spans spans={spans} />
           </p>
         ),
@@ -160,31 +160,15 @@ export async function StoryScreen({ locale, id }: { locale: string; id: string }
       <main id="content" className="col-main">
         <article className="thread">
           {story.status === "sample" ? <p className="banner">{dict.sampleNotice}</p> : null}
-          <header className="lead-post">
-            <div className="lead-author">
-              <Avatar name={post.outlet} />
-              <p>
-                <strong>{post.outlet}</strong>
-                <span className="muted">{topicLine(post.topics, dict)}</span>
-              </p>
-            </div>
-            <h1>{copy.title}</h1>
-            <p className="lead-text">{post.short}</p>
-            <p className="lead-meta muted">
-              <time dateTime={post.sourcePublishedAt}>{formatAbsolute(post.sourcePublishedAt, locale)}</time>
-              <span className="tag">
-                {dict.stageLabel}: {dict.stages[story.stage as keyof typeof dict.stages]}
-              </span>
-            </p>
-            <PostActions post={post} dict={dict} locale={locale as Locale} />
-          </header>
+          <h1 className="visually-hidden">{copy.title}</h1>
+          <Post post={post} dict={dict} locale={locale as Locale} open={false} />
           <ol className="replies">
             {replies.map((reply) => (
               <li key={reply.key} className="reply">
-                <Avatar name={dict.siteName} brand />
+                <Avatar name={post.outlet} />
                 <div className="post-body">
                   <p className="post-head">
-                    <strong>{dict.siteName}</strong>
+                    <strong>{post.outlet}</strong>
                     {reply.label ? <span className="label">{reply.label}</span> : null}
                   </p>
                   {reply.body}

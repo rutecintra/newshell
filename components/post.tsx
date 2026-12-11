@@ -46,14 +46,16 @@ export function Post({
   dict,
   locale,
   highlight = false,
+  open = true,
 }: {
   post: PostData;
   dict: Dictionary;
   locale: Locale;
   highlight?: boolean;
+  open?: boolean;
 }) {
   return (
-    <article className="post">
+    <article className={open ? "post" : "post lead"}>
       <Avatar name={post.outlet} />
       <div className="post-body">
         <p className="post-head">
@@ -67,11 +69,13 @@ export function Post({
         </p>
         <p className="post-text">{post.short}</p>
         <p className="post-topics muted">{topicLine(post.topics, dict)}</p>
-        <Link className="post-open" href={storyPath(locale, post.id)}>
-          <span className="visually-hidden">
-            {dict.openExplanation}: {post.title}
-          </span>
-        </Link>
+        {open ? (
+          <Link className="post-open" href={storyPath(locale, post.id)}>
+            <span className="visually-hidden">
+              {dict.openExplanation}: {post.title}
+            </span>
+          </Link>
+        ) : null}
         <PostActions post={post} dict={dict} locale={locale} />
       </div>
     </article>
