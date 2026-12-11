@@ -1,9 +1,10 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
+import { formatDay } from "@/lib/dates.js";
 import { fill } from "@/lib/fill.js";
-import { sectionPath, storyPath } from "@/lib/routes.js";
+import { sectionPath } from "@/lib/routes.js";
 import {
   SUBTOPICS,
   TOPICS,
@@ -13,6 +14,9 @@ import {
   presentStories,
 } from "@/lib/search.js";
 import type { Dictionary, Locale } from "@/lib/dictionary";
+import { Icon } from "@/components/icons";
+import { type PostData } from "@/components/actions";
+import { Post } from "@/components/post";
 
 type Filters = {
   q: string;
@@ -21,20 +25,11 @@ type Filters = {
   countries: string[];
 };
 
-type StoryCard = {
-  id: string;
-  title: string;
+type StoryCard = PostData & {
   description: string;
-  topics: string[];
   subtopics: string[];
   countries: string[];
-  stage: string;
-  sourcePublishedAt: string;
-  sourcePublishedLabel: string;
-  outlet: string;
-  sourceUrl: string;
   featured: { until: string; rank: number } | null;
-  status: string;
 };
 
 const emptyFilters: Filters = { q: "", topics: [], subtopics: [], countries: [] };
@@ -50,12 +45,14 @@ export function Feed({
   stories,
   dict,
   builtAt,
+  about,
 }: {
   locale: Locale;
   section: "brazil" | "world";
   stories: StoryCard[];
   dict: Dictionary;
   builtAt: string;
+  about: ReactNode;
 }) {
   const [filters, setFilters] = useState<Filters>(emptyFilters);
   const [draft, setDraft] = useState<Filters>(emptyFilters);
@@ -91,7 +88,8 @@ export function Feed({
 
   const filtered = !isDefaultEdition(section === "world" ? filters : { ...filters, countries: [] });
   const items = presentStories(stories, section, filters, builtAt);
-  const countLabel = items.length === 1 ? dict.oneResult : fill(dict.results, { count: items.length });
+  const countLabel = items.length === 1 ? dict.oneStory : fill(dict.storyCount, { count: items.length });
+  const newest = items.map((item) => item.story.sourcePublishedAt).sort().at(-1);
   const countries = [...new Set(stories.flatMap((story) => story.countries))].sort((a, b) => {
     if (a === "INT") return 1;
     if (b === "INT") return -1;
@@ -107,8 +105,8 @@ export function Feed({
   function chip(label: string, onRemove: () => void) {
     return (
       <li key={label}>
-        <button type="button" onClick={onRemove} aria-label={fill(dict.removeFilter, { label })}>
-          {label}
+        <button type="button" className="chip" onClick={onRemove} aria-label={fill(dict.removeFilter, { label })}>
+          {label} <span aria-hidden="true">×</span>
         </button>
       </li>
     );
@@ -118,11 +116,6 @@ export function Feed({
     filters.q.trim()
       ? chip(fill(dict.chipQuery, { label: filters.q.trim() }), () => update({ ...filters, q: "" }))
       : null,
-    ...filters.topics.map((topic) =>
-      chip(fill(dict.chipTopic, { label: dict.topics[topic as keyof typeof dict.topics] }), () =>
-        update({ ...filters, topics: filters.topics.filter((item) => item !== topic) }),
-      ),
-    ),
     ...filters.subtopics.map((topic) =>
       chip(fill(dict.chipSubtopic, { label: dict.subtopics[topic as keyof typeof dict.subtopics] }), () =>
         update({ ...filters, subtopics: filters.subtopics.filter((item) => item !== topic) }),
@@ -141,115 +134,118 @@ export function Feed({
   ];
 
   return (
-    <div className="edition">
-      <h1 className="visually-hidden">{dict.sections[section]}</h1>
-      <nav className="tabs" aria-label={dict.sections[section]}>
-        {(["brazil", "world"] as const).map((item) => (
-          <Link key={item} className="tab" href={hrefFor(item)} aria-current={item === section ? "page" : undefined}>
-            {dict.sections[item]}
-          </Link>
-        ))}
-      </nav>
-      <form role="search" className="search" onSubmit={(event) => event.preventDefault()}>
-        <label htmlFor="search">{dict.searchLabel}</label>
-        <input
-          id="search"
-          type="search"
-          value={filters.q}
-          placeholder={dict.searchPlaceholder}
-          onChange={(event) => {
-            const next = { ...filters, q: event.target.value };
-            setFilters(next);
-            window.clearTimeout(timer.current);
-            timer.current = window.setTimeout(() => write(next), 200);
-          }}
-        />
-      </form>
-      <div className="topics">
-        <p id="topics-label">{dict.topicsLabel}</p>
-        <div role="group" aria-labelledby="topics-label">
-          {TOPICS.map((topic) => {
-            const pressed = filters.topics.includes(topic);
-            return (
-              <button
-                key={topic}
-                type="button"
-                aria-pressed={pressed}
-                onClick={() => update({ ...filters, topics: toggle(filters.topics, topic, TOPICS) })}
-              >
-                {dict.topics[topic as keyof typeof dict.topics]}
-                {pressed ? <span className="visually-hidden"> {dict.selected}</span> : null}
-              </button>
-            );
-          })}
-        </div>
-        <button
-          ref={filterButtonRef}
-          type="button"
-          className="filter-open"
-          aria-haspopup="dialog"
-          onClick={() => {
-            setDraft(filters);
-            dialogRef.current?.showModal();
-          }}
-        >
-          {dict.filter}
-        </button>
-      </div>
-      {filtered ? (
-        <div className="active-filters">
-          <h2>{dict.activeFilters}</h2>
-          <ul>
-            {chips}
-            <li>
-              <button type="button" onClick={() => update(emptyFilters)}>
-                {dict.clear}
-              </button>
-            </li>
-          </ul>
-        </div>
-      ) : null}
-      <p className="count" aria-live="polite">
-        {countLabel}
-      </p>
-      {items.length === 0 ? (
-        <p className="empty">
-          {dict.noResults}{" "}
-          <button type="button" onClick={() => update(emptyFilters)}>
-            {dict.clear}
-          </button>
+    <>
+      <header className="col-head">
+        <h1 className="visually-hidden">{dict.sections[section]}</h1>
+        <nav className="tabs" aria-label={dict.sections[section]}>
+          {(["brazil", "world"] as const).map((item) => (
+            <Link key={item} className="tab" href={hrefFor(item)} aria-current={item === section ? "page" : undefined}>
+              <span>{dict.sections[item]}</span>
+            </Link>
+          ))}
+        </nav>
+      </header>
+      <aside className="side" aria-label={dict.searchLabel}>
+        <form role="search" className="search" onSubmit={(event) => event.preventDefault()}>
+          <label htmlFor="search" className="visually-hidden">
+            {dict.searchLabel}
+          </label>
+          <Icon name="search" />
+          <input
+            id="search"
+            type="search"
+            value={filters.q}
+            placeholder={dict.searchPlaceholder}
+            onChange={(event) => {
+              const next = { ...filters, q: event.target.value };
+              setFilters(next);
+              window.clearTimeout(timer.current);
+              timer.current = window.setTimeout(() => write(next), 200);
+            }}
+          />
+        </form>
+        <section className="card topics" aria-labelledby="topics-label">
+          <h2 id="topics-label">{dict.topicsLabel}</h2>
+          <div className="chips">
+            {TOPICS.map((topic) => {
+              const pressed = filters.topics.includes(topic);
+              return (
+                <button
+                  key={topic}
+                  type="button"
+                  className="chip"
+                  aria-pressed={pressed}
+                  onClick={() => update({ ...filters, topics: toggle(filters.topics, topic, TOPICS) })}
+                >
+                  {dict.topics[topic as keyof typeof dict.topics]}
+                </button>
+              );
+            })}
+            <button
+              ref={filterButtonRef}
+              type="button"
+              className="chip"
+              aria-haspopup="dialog"
+              onClick={() => {
+                setDraft(filters);
+                dialogRef.current?.showModal();
+              }}
+            >
+              <Icon name="sliders" /> {dict.filter}
+            </button>
+          </div>
+          {chips.some(Boolean) ? (
+            <>
+              <h3 className="visually-hidden">{dict.activeFilters}</h3>
+              <ul className="chips active">
+                {chips}
+                <li>
+                  <button type="button" className="link-button" onClick={() => update(emptyFilters)}>
+                    {dict.clear}
+                  </button>
+                </li>
+              </ul>
+            </>
+          ) : null}
+        </section>
+        {about}
+      </aside>
+      <main id="content" className="col-main">
+        <p className="edition-line">
+          {!filtered && newest ? <strong>{fill(dict.edition, { date: formatDay(newest) })}</strong> : null}
+          <span aria-live="polite">{countLabel}</span>
         </p>
-      ) : (
-        <div className="story-list">
-          {items.map((item, index) => {
-            const story = item.story as StoryCard;
-            const className = filtered ? "compact" : index === 0 ? "lead" : item.highlight ? "highlight" : "compact";
-            return (
-              <article key={story.id} className={className}>
-                <p className="kicker">
-                  {item.highlight ? <span className="mark">{dict.highlight}</span> : null}
-                  {story.status === "sample" ? <span className="mark sample">{dict.sample}</span> : null}
-                  <span>{story.topics.map((topic) => dict.topics[topic as keyof typeof dict.topics]).join(" · ")}</span>
-                </p>
-                <h2>
-                  <Link href={storyPath(locale, story.id)}>{story.title}</Link>
-                </h2>
-                <p className="dek">{story.description}</p>
-                <p className="meta">
-                  <a href={story.sourceUrl} target="_blank" rel="noopener noreferrer">
-                    {fill(dict.readOn, { outlet: story.outlet })}
-                    <span className="visually-hidden"> {dict.newTab}</span>
-                  </a>
-                  <time dateTime={story.sourcePublishedAt}>{story.sourcePublishedLabel}</time>
-                </p>
-                <p className="stage">
-                  {dict.stageLabel}: {dict.stages[story.stage as keyof typeof dict.stages]}
-                </p>
-              </article>
-            );
-          })}
-        </div>
-      )}
+        {items.map((item) => (
+          <Post
+            key={item.story.id}
+            post={item.story as StoryCard}
+            dict={dict}
+            locale={locale}
+            highlight={item.highlight}
+          />
+        ))}
+        {filtered && items.length === 0 ? (
+          <div className="endcap">
+            <p>{dict.noResults}</p>
+            <button type="button" className="pill" onClick={() => update(emptyFilters)}>
+              {dict.clear}
+            </button>
+          </div>
+        ) : filtered ? (
+          <div className="endcap">
+            <p>{dict.endOfResults}</p>
+            <button type="button" className="pill" onClick={() => update(emptyFilters)}>
+              {dict.clear}
+            </button>
+          </div>
+        ) : (
+          <div className="endcap">
+            <Icon name="check" />
+            <h2>{dict.caughtUp}</h2>
+            <p>{dict.caughtUpText}</p>
+          </div>
+        )}
+      </main>
       <dialog
         ref={dialogRef}
         className="filter-dialog"
@@ -296,13 +292,15 @@ export function Feed({
             ))}
           </fieldset>
           <div className="dialog-actions">
-            <button type="button" onClick={() => dialogRef.current?.close()}>
+            <button type="button" className="pill" onClick={() => dialogRef.current?.close()}>
               {dict.close}
             </button>
-            <button type="submit">{dict.apply}</button>
+            <button type="submit" className="pill primary">
+              {dict.apply}
+            </button>
           </div>
         </form>
       </dialog>
-    </div>
+    </>
   );
 }

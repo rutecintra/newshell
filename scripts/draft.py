@@ -2,8 +2,9 @@
 """Draft Portuguese explanations from the queue branch.
 
 Trafilatura reads the article in memory. Groq writes the draft. The full
-article is not stored. Stories are written with status published. Merging the pull request
-is the review, and that merge is what reaches the public edition.
+article is not stored. Stories are written with status published. There is no
+review step: the draft workflow validates them and pushes straight to main,
+and Vercel publishes that push.
 """
 
 from __future__ import annotations
@@ -39,6 +40,7 @@ ISO = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$")
 RESET = re.compile(r"([0-9]*\.?[0-9]+)(ms|s|m|h)")
 SAO_PAULO = timezone(timedelta(hours=-3))
 DAILY_CAP = 30
+SHORT_MAX = 280
 # One call keeps max_tokens plus the article under the free 8,000 tokens per minute.
 MINUTE_BUDGET = 6000
 LAST_LIMIT = {}
@@ -83,6 +85,16 @@ def prose(value):
     text = TAG.sub("", str(value or ""))
     parts = [re.sub(r"\s+", " ", part).strip() for part in re.split(r"\n\s*\n", text)]
     return "\n\n".join(part for part in parts if part)
+
+
+def short_text(value, description):
+    text = clean_line(value)
+    if text and len(text) <= SHORT_MAX:
+        return text
+    text = clean_line(description)
+    if len(text) <= SHORT_MAX:
+        return text
+    return text[: SHORT_MAX - 1].rsplit(" ", 1)[0].rstrip(" ,;:.") + "…"
 
 
 def select_items(pending, known_urls, known_ids, limit):
@@ -209,6 +221,7 @@ def build_story(item, model, reviewed_at):
         locales[locale] = {
             "title": title,
             "description": description,
+            "short": short_text(copy.get("short"), description),
             "reviewedAt": reviewed_at,
         }
         markdown[locale] = "\n".join(
@@ -409,11 +422,15 @@ def ask_groq(api_key, model_name, item, article):
         "subtopics may be empty or chosen from women, lgbtqia, racial-equality, disability. "
         "countries are ISO codes or INT. stage is under-discussion, introduced, approved, or in-force. "
         "The description is exactly two sentences. "
+        "short is the news in one plain-language post that anyone understands, at most 280 characters. "
         "Together the four sections run from 150 to 300 words. "
+        "Each section is read as a thread of replies, one reply per paragraph. "
+        "Write short paragraphs separated by a blank line, one idea each, ideally under 280 characters. "
+        "Use plain everyday words and no jargon. "
         "Explain an acronym the first time it appears. Do not paste long quotations. "
         "Write every string in Portuguese. "
         "Keys: topics, subtopics, countries, stage, locales.pt-br. "
-        "locales.pt-br has title, description, whatHappened, inPlainTerms, whoMayBeAffected, whereThingsStand."
+        "locales.pt-br has title, description, short, whatHappened, inPlainTerms, whoMayBeAffected, whereThingsStand."
     )
     body = {
         "model": model_name,
@@ -485,45 +502,6 @@ def known_source_urls(stories_root):
     return urls, ids, metas
 
 
-def remote_draft_metas():
-    metas = []
-    listed = subprocess.run(
-        ["git", "ls-remote", "--heads", "origin", "draft/*"],
-        capture_output=True,
-        text=True,
-        check=False,
-    )
-    for line in listed.stdout.splitlines():
-        parts = line.split()
-        if len(parts) != 2 or "/draft/" not in parts[1]:
-            continue
-        branch = parts[1].split("refs/heads/", 1)[1]
-        subprocess.run(["git", "fetch", "--depth", "1", "origin", branch], check=False)
-        tree = subprocess.run(
-            ["git", "ls-tree", "-r", "--name-only", f"origin/{branch}", "content/stories"],
-            capture_output=True,
-            text=True,
-            check=False,
-        )
-        for path in tree.stdout.splitlines():
-            if not path.endswith("/meta.json"):
-                continue
-            shown = subprocess.run(
-                ["git", "show", f"origin/{branch}:{path}"],
-                capture_output=True,
-                text=True,
-                check=False,
-            )
-            if shown.returncode != 0:
-                continue
-            try:
-                meta = json.loads(shown.stdout)
-            except json.JSONDecodeError:
-                continue
-            metas.append(meta)
-    return metas
-
-
 def load_queue():
     fetched = subprocess.run(
         ["git", "fetch", "origin", "queue:refs/remotes/origin/queue"],
@@ -567,14 +545,9 @@ def main():
     model_name = os.environ.get("GROQ_MODEL", DEFAULT_MODEL).strip() or DEFAULT_MODEL
     requested = int(os.environ.get("DRAFT_LIMIT", str(DAILY_CAP)))
     pending = load_queue()
-    urls, ids, local_metas = known_source_urls(STORIES)
-    remote_metas = remote_draft_metas()
-    for meta in remote_metas:
-        for source in meta.get("sources") or []:
-            if source.get("url"):
-                urls.add(source["url"])
+    urls, ids, metas = known_source_urls(STORIES)
     day = datetime.now(SAO_PAULO).date().isoformat()
-    already = stories_on_day(local_metas + remote_metas, day)
+    already = stories_on_day(metas, day)
     room = max(0, DAILY_CAP - already)
     print(f"{already} stories already drafted on {day}, room for {room}")
     if room == 0:

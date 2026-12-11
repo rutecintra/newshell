@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { SiteHeader } from "@/components/site-header";
+import { About, Shell } from "@/components/shell";
 import { Feed } from "@/components/feed";
 import { editionStories, toIndexEntry } from "@/lib/content.js";
 import { formatAbsolute } from "@/lib/dates.js";
@@ -42,33 +42,25 @@ export async function SectionScreen({ locale, section }: { locale: string; secti
   const dict = loadDictionary(locale);
   const cards = editionStories()
     .filter((story) => story.sections.includes(section))
-    .map((story) => {
-      const entry = toIndexEntry(story, locale);
-      return {
-        ...entry,
-        sourcePublishedLabel: formatAbsolute(entry.sourcePublishedAt, locale),
-      };
-    });
+    .map((story) => toIndexEntry(story, locale));
   const latest = cards.map((card) => card.updatedAt).sort().at(-1);
   const sample = cards.some((card) => card.status === "sample");
 
   return (
-    <>
-      <SiteHeader locale={locale as Locale} dict={dict} />
-      <main id="content">
-        <Feed
-          locale={locale as Locale}
-          section={section}
-          stories={cards}
-          dict={dict}
-          builtAt={new Date().toISOString()}
-        />
-      </main>
-      <footer className="site-footer">
-        <p>{dict.orderedBy}</p>
-        {latest ? <p>{fill(dict.editionUpdated, { date: formatAbsolute(latest, locale) })}</p> : null}
-        {sample ? <p>{dict.sampleEdition}</p> : null}
-      </footer>
-    </>
+    <Shell locale={locale as Locale} dict={dict} current={section}>
+      <Feed
+        locale={locale as Locale}
+        section={section}
+        stories={cards}
+        dict={dict}
+        builtAt={new Date().toISOString()}
+        about={
+          <About dict={dict}>
+            {latest ? <p className="muted">{fill(dict.updatedAt, { date: formatAbsolute(latest, locale) })}</p> : null}
+            {sample ? <p className="muted">{dict.sampleEdition}</p> : null}
+          </About>
+        }
+      />
+    </Shell>
   );
 }

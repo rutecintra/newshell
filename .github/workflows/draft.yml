@@ -7,7 +7,6 @@ on:
 
 permissions:
   contents: write
-  pull-requests: write
 
 concurrency:
   group: draft
@@ -42,52 +41,26 @@ jobs:
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
           exit "$code"
-      - name: Open a pull request for each story
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - name: Validate and push to main
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          mapfile -t stories < <(git status --porcelain -- content/stories | awk '{print $NF}' | sed 's#/*$##')
-          if [ "${#stories[@]}" -eq 0 ]; then
+          count=$(git status --porcelain -- content/stories | grep -c '^??' || true)
+          if [ "$count" -eq 0 ]; then
             echo "No new drafts"
             exit 0
           fi
-          work=$(mktemp -d)
-          for path in "${stories[@]}"; do
-            id=$(basename "$path")
-            cp -R "$path" "$work/$id"
+          npm ci
+          npm run validate:content
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/stories
+          git commit -m "feat: publish $count stories"
+          for attempt in 1 2 3; do
+            git push origin HEAD:main && exit 0
+            git pull --rebase origin main
           done
-          git clean -fd content/stories
-          set +e
-          failed=0
-          for path in "$work"/*; do
-            id=$(basename "$path")
-            branch="draft/$id"
-            git checkout main || { failed=1; continue; }
-            git checkout -b "$branch" || { failed=1; continue; }
-            mkdir -p "content/stories/$id"
-            cp -R "$path/." "content/stories/$id/"
-            git add "content/stories/$id"
-            git commit -m "feat: draft explanations" || { failed=1; git checkout main; continue; }
-            if ! git push -u origin "$branch"; then
-              echo "::error::Could not push $branch"
-              failed=1
-              git checkout main
-              continue
-            fi
-            if gh pr create --base main --head "$branch" --title "feat: draft explanations" --body "Draft explanation from the queue branch. Merging this pull request publishes the story."; then
-              echo "opened $branch"
-            else
-              number=$(gh pr list --head "$branch" --base main --json number --jq '.[0].number')
-              if [ -n "$number" ] && [ "$number" != "null" ]; then
-                echo "pull request #$number already open for $branch"
-              else
-                echo "::error::GitHub Actions could not open the pull request for $branch. In Settings, Actions, General, Workflow permissions, choose read and write and allow GitHub Actions to create pull requests."
-                echo "https://github.com/${{ github.repository }}/compare/main...${branch}?expand=1"
-                failed=1
-              fi
-            fi
-            git checkout main
-          done
-          exit "$failed"
+          echo "::error::Could not push to main"
+          exit 1

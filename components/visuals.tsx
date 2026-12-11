@@ -35,22 +35,18 @@ function formatWhen(iso: string) {
   }).format(new Date(iso));
 }
 
-export function Prose({ paragraphs }: { paragraphs: Span[][] }) {
-  return paragraphs.map((paragraph, index) => (
-    <p key={index}>
-      {paragraph.map((span, spanIndex) => {
-        if (span.type === "strong") return <strong key={spanIndex}>{span.text}</strong>;
-        if (span.type === "link" && span.href) {
-          return (
-            <a key={spanIndex} href={span.href}>
-              {span.text}
-            </a>
-          );
-        }
-        return span.text;
-      })}
-    </p>
-  ));
+export function Spans({ spans }: { spans: Span[] }) {
+  return spans.map((span, index) => {
+    if (span.type === "strong") return <strong key={index}>{span.text}</strong>;
+    if (span.type === "link" && span.href) {
+      return (
+        <a key={index} href={span.href}>
+          {span.text}
+        </a>
+      );
+    }
+    return span.text;
+  });
 }
 
 function ValueTable({
@@ -185,14 +181,14 @@ function LineChart({ rows, unit }: { rows: { label: string; value: number }[]; u
   const line = points.map((point) => `${point.x},${point.y}`).join(" ");
   return (
     <svg className="line-chart" viewBox={`0 0 ${width} ${height}`} role="img">
-      <polyline points={line} fill="none" stroke="#0c3d6e" strokeWidth="3" />
+      <polyline points={line} />
       {points.map((point) => (
         <g key={point.label}>
-          <circle cx={point.x} cy={point.y} r="5" fill="#0c3d6e" />
-          <text x={point.x} y={height - 8} textAnchor="middle" fill="#1c1915" fontSize="14">
+          <circle cx={point.x} cy={point.y} r="5" />
+          <text x={point.x} y={height - 8} textAnchor="middle">
             {point.label}
           </text>
-          <text x={point.x} y={point.y - 10} textAnchor="middle" fill="#1c1915" fontSize="14">
+          <text x={point.x} y={point.y - 10} textAnchor="middle">
             {point.value}
             {unit ? unit : ""}
           </text>

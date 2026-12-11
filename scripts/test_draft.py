@@ -21,6 +21,7 @@ def model():
     locale = {
         "title": "Um fato conferido na reportagem",
         "description": "A reportagem descreve um fato. O estágio ainda depende do texto original.",
+        "short": "Uma notícia explicada em poucas palavras.",
         "whatHappened": section,
         "inPlainTerms": section,
         "whoMayBeAffected": section,
@@ -67,6 +68,17 @@ class DraftTest(unittest.TestCase):
         self.assertEqual(built["meta"]["countries"], ["BR"])
         self.assertIn("## what-happened", built["markdown"]["pt-br"])
         self.assertNotIn("en", built["markdown"])
+
+    def test_short_is_stored_and_falls_back_when_too_long_or_missing(self):
+        built = build_story(item(), model(), "2026-11-27T04:00:00Z")
+        self.assertEqual(built["meta"]["locales"]["pt-br"]["short"], "Uma notícia explicada em poucas palavras.")
+        for bad in ("palavra " * 60, None):
+            m = model()
+            m["locales"]["pt-br"]["short"] = bad
+            m["locales"]["pt-br"]["description"] = "Primeira frase longa. " + "Segunda frase com palavra. " * 20
+            short = build_story(item(), m, "2026-11-27T04:00:00Z")["meta"]["locales"]["pt-br"]["short"]
+            self.assertLessEqual(len(short), 280)
+            self.assertTrue(short.endswith("…"))
 
     def test_short_article_is_not_drafted(self):
         written = draft_items(

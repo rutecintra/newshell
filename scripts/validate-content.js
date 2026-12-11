@@ -198,6 +198,12 @@ function checkStory(story) {
       fail(`${where}: ${locale} needs title, description, and reviewedAt`);
       continue;
     }
+    if (
+      copy.short !== undefined &&
+      (typeof copy.short !== "string" || copy.short.trim() === "" || [...copy.short].length > 280)
+    ) {
+      fail(`${where}: ${locale} short must be a non-empty string of at most 280 characters`);
+    }
     if (sentenceCount(copy.description) < 2) {
       fail(`${where}: ${locale} description needs two sentences`);
     }
