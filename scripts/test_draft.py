@@ -99,16 +99,15 @@ class DraftTest(unittest.TestCase):
         copy = build_story(item(), m, "2026-11-27T04:00:00Z")["meta"]["locales"]["pt-br"]
         self.assertEqual(copy["description"], "Uma frase só")
 
-    def test_short_is_stored_and_falls_back_when_too_long_or_missing(self):
+    def test_short_is_stored_and_left_out_when_too_long_or_missing(self):
         built = build_story(item(), model(), "2026-11-27T04:00:00Z")
         self.assertEqual(built["meta"]["locales"]["pt-br"]["short"], "Uma notícia explicada em poucas palavras.")
         for bad in ("palavra " * 60, None):
             m = model()
             m["locales"]["pt-br"]["short"] = bad
-            m["locales"]["pt-br"]["description"] = "Primeira frase longa. " + "Segunda frase com palavra. " * 20
-            short = build_story(item(), m, "2026-11-27T04:00:00Z")["meta"]["locales"]["pt-br"]["short"]
-            self.assertLessEqual(len(short), 280)
-            self.assertTrue(short.endswith("…"))
+            copy = build_story(item(), m, "2026-11-27T04:00:00Z")["meta"]["locales"]["pt-br"]
+            self.assertNotIn("short", copy)
+            self.assertIn("reviewedAt", copy)
 
     def test_short_article_is_not_drafted(self):
         written = draft_items(
