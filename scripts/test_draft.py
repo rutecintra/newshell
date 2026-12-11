@@ -69,6 +69,15 @@ class DraftTest(unittest.TestCase):
         self.assertIn("## what-happened", built["markdown"]["pt-br"])
         self.assertNotIn("en", built["markdown"])
 
+    def test_reads_the_dotted_locales_key_groq_returns(self):
+        m = model()
+        m["locales.pt-br"] = m.pop("locales")["pt-br"]
+        built = build_story(item(), m, "2026-11-27T04:00:00Z")
+        copy = built["meta"]["locales"]["pt-br"]
+        self.assertEqual(copy["title"], "Um fato conferido na reportagem")
+        self.assertEqual(copy["short"], "Uma notícia explicada em poucas palavras.")
+        self.assertNotIn("relato acima", built["markdown"]["pt-br"])
+
     def test_short_is_stored_and_falls_back_when_too_long_or_missing(self):
         built = build_story(item(), model(), "2026-11-27T04:00:00Z")
         self.assertEqual(built["meta"]["locales"]["pt-br"]["short"], "Uma notícia explicada em poucas palavras.")

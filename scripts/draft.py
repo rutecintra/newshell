@@ -130,7 +130,9 @@ def parse_model_json(text):
 
 
 def locale_block(model, locale):
-    locales = model.get("locales") if isinstance(model.get("locales"), dict) else model
+    # Groq echoes the prompt's "locales.pt-br" as one literal key.
+    dotted = {key.split(".", 1)[1]: value for key, value in model.items() if key.startswith("locales.")}
+    locales = model.get("locales") if isinstance(model.get("locales"), dict) else dotted or model
     if not isinstance(locales, dict):
         return {}
     names = ("pt-br", "pt_br", "pt-BR", "pt", "portuguese")
