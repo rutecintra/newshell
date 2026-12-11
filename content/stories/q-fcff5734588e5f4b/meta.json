@@ -1,0 +1,39 @@
+{
+  "id": "q-fcff5734588e5f4b",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-30T22:54:00Z",
+  "updatedAt": "2026-12-01T02:22:52Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/fachin-defende-responsabilidade-no-debate-sobre-salario-de-ministros",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-30T22:54:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Fachin defende responsabilidade no debate sobre salário de ministros",
+      "description": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, afirmou que qualquer discussão sobre o salário de ministros da Corte deve ser feito à luz da viabilidade dos cofres públicos do país. “Está sobre a mesa essa discussão e também deve ser considerada diante das…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-01T02:22:52Z"
+    }
+  }
+}

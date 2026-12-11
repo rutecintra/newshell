@@ -1,0 +1,39 @@
+{
+  "id": "q-b32300c307efc4b0",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-30T12:00:00Z",
+  "updatedAt": "2026-12-01T02:22:52Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168900",
+      "language": "en",
+      "kind": "report",
+      "publishedAt": "2026-11-30T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Digital tools fuel a new era of human trafficking, UN report reveals",
+      "description": "Artificial intelligence and other emerging technology is bringing about a radical transformation in how human traffickers exploit and profit from their victims, the UN Office on Drugs and Crime (UNODC) said in a new report published on Monday. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-01T02:22:52Z"
+    }
+  }
+}

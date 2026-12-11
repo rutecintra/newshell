@@ -1,0 +1,39 @@
+{
+  "id": "q-9ebe0b6251f0cb75",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-03T12:16:00Z",
+  "updatedAt": "2026-12-03T15:07:14Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/eleitores-que-nao-votaram-no-1o-turno-tem-ate-hoje-para-justificar",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-03T12:16:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Eleitores que não votaram no 1º turno têm até hoje para se justificar",
+      "description": "Eleitores que não compareceram às urnas no 1º turno das eleições presidenciais deste ano têm até esta quinta-feira (3) para justificar a ausência junto à Justiça Eleitoral. A data corresponde ao 60º dia após o pleito. O pedido pode ser feito por meio do aplicativo e-Título, pelo…",
+      "reviewedAt": "2026-12-03T15:07:14Z"
+    }
+  }
+}

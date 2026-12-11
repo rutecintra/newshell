@@ -1,0 +1,39 @@
+{
+  "id": "q-cddd6670a477df19",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "approved",
+  "publishedAt": "2026-12-03T23:15:00Z",
+  "updatedAt": "2026-12-06T20:39:25Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1325930-motta-comemora-aprovacao-do-projeto-de-lei-dos-mercados-digitais",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-03T23:15:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Motta comemora aprovação do projeto de lei dos mercados digitais",
+      "description": "Presidente afirma que regras claras são necessárias diante das mudanças no setor. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-06T20:39:25Z"
+    }
+  }
+}

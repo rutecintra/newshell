@@ -1,0 +1,39 @@
+{
+  "id": "q-aa8f0a4212024a65",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-07T13:21:00Z",
+  "updatedAt": "2026-12-08T02:12:38Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1326195-comissao-aprova-inclusao-de-pessoas-com-deficiencia-na-gestao-de-desastres",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-07T13:21:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Comissão aprova inclusão de pessoas com deficiência na gestão de desastres",
+      "description": "Projeto de lei segue em análise na Câmara dos Deputados. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-08T02:12:38Z"
+    }
+  }
+}

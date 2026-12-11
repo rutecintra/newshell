@@ -1,0 +1,42 @@
+{
+  "id": "q-bec49ba5f8edc66f",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "education"
+  ],
+  "subtopics": [
+    "women",
+    "racial-equality"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-28T14:41:00Z",
+  "updatedAt": "2026-11-29T20:38:05Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/conceicao-evaristo-80-anos-escrita-literaria-como-grito-de-liberdade",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-28T14:41:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Conceição Evaristo 80 anos: escrita literária como grito de liberdade",
+      "description": "“Na minha casa faltava comida, mas não faltava conversa.” A lembrança da infância, contada por Conceição Evaristo, revela a origem de uma das principais vozes da literatura brasileira. Imersa em memórias e relatos de sua família, a menina descobriu na escrita um modo de acessar…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-11-29T20:38:05Z"
+    }
+  }
+}

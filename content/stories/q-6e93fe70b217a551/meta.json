@@ -1,0 +1,42 @@
+{
+  "id": "q-6e93fe70b217a551",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics",
+    "social-rights"
+  ],
+  "subtopics": [
+    "women"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-30T17:23:00Z",
+  "updatedAt": "2026-12-01T02:22:52Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1324115-relatorio-setorial-do-orcamento-preve-aumento-de-65-nos-recursos-para-o-ministerio-do-esporte-em-2027",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-30T17:23:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Relatório setorial do Orçamento prevê aumento de 65% nos recursos para o Ministério do Esporte em 2027",
+      "description": "Comissão deve analisar nesta semana os 16 pareceres setoriais da proposta orçamentária do ano que vem. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-01T02:22:52Z"
+    }
+  }
+}

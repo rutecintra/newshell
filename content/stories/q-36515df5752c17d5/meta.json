@@ -1,0 +1,39 @@
+{
+  "id": "q-36515df5752c17d5",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-28T18:14:00Z",
+  "updatedAt": "2026-11-29T20:38:05Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/grecia-encontra-migrantes-mortos-e-resgata-41-perto-de-creta",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-28T18:14:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Grécia encontra dois migrantes mortos e resgata 41 perto de Creta",
+      "description": "A guarda costeira grega informou, neste sábado (28), que encontrou os corpos de dois migrantes e resgatou 41 na ilha de Gavdos, no Mar Mediterrâneo, além de ter levado cerca de mil outros migrantes de embarcações ao largo de Creta até a costa, em mais de uma dúzia de operações d…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-11-29T20:38:05Z"
+    }
+  }
+}

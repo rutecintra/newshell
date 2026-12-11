@@ -1,0 +1,39 @@
+{
+  "id": "q-62f7fc6e788338b8",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-05T21:47:00Z",
+  "updatedAt": "2026-12-06T20:39:25Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/stf-governo-do-amazonas-contesta-responsabilidade-por-crise-de-fumaca",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-05T21:47:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "STF: governo do Amazonas contesta responsabilidade por crise de fumaça",
+      "description": "O governo do Amazonas apresentou ao Supremo Tribunal Federal (STF) uma manifestação com detalhamento das ações de enfrentamento aos incêndios florestais e na proteção da população afetada pela fumaça, após questionamento apresentado pelo ministro Flávio Dino . No documento, o go…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-06T20:39:25Z"
+    }
+  }
+}

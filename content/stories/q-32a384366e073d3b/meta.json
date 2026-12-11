@@ -1,0 +1,39 @@
+{
+  "id": "q-32a384366e073d3b",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-06T18:24:00Z",
+  "updatedAt": "2026-12-08T02:12:38Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-brasil-nunca-esteve-tao-preparado-para-enfrentar-el-nino",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-06T18:24:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Lula diz que Brasil nunca esteve tão preparado para enfrentar El Niño",
+      "description": "O presidente Luiz Inácio Lula da Silva afirmou neste domingo (6) que o Brasil nunca esteve tão preparado para enfrentar o El Niño . A declaração foi feita neste domingo (6) durante uma live com o deputado federal André Janones. Lula afirmou que, no último ano, o governo fez reun…",
+      "reviewedAt": "2026-12-08T02:12:38Z"
+    }
+  }
+}

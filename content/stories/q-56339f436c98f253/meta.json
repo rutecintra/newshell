@@ -1,0 +1,42 @@
+{
+  "id": "q-56339f436c98f253",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "education",
+    "social-rights"
+  ],
+  "subtopics": [
+    "disability"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-04T16:26:00Z",
+  "updatedAt": "2026-12-04T20:56:56Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1325691-comissao-aprova-reserva-de-vagas-para-pessoas-com-deficiencia-em-instituicoes-federais-de-ensino",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-04T16:26:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Comissão aprova reserva de vagas para pessoas com deficiência em instituições federais de ensino",
+      "description": "O projeto continua sendo analisado na Câmara dos Deputados. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-04T20:56:56Z"
+    }
+  }
+}

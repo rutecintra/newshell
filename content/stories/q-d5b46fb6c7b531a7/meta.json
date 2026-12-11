@@ -1,0 +1,39 @@
+{
+  "id": "q-d5b46fb6c7b531a7",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-04T12:00:00Z",
+  "updatedAt": "2026-12-05T20:38:11Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168934",
+      "language": "en",
+      "kind": "report",
+      "publishedAt": "2026-12-04T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Gaza: Suspected meningitis cases quadruple",
+      "description": "More than 570 suspected cases of meningitis have been reported in war-torn Gaza since mid-October, the World Health Organization (WHO) said on Friday, highlighting a worsening humanitarian situation as temperatures plummet. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-05T20:38:11Z"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "q-e62554438915eed0",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-30T21:59:00Z",
+  "updatedAt": "2026-12-02T10:59:07Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/helicoptero-do-samu-cai-em-rolandia-no-parana-e-deixa-tres-feridos",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-30T21:59:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Helicóptero do Samu cai em Rolândia, no Paraná, e deixa três feridos",
+      "description": "Um helicóptero do Serviço de Atendimento Móvel de Urgência (Samu) de Maringá, no Paraná, perdeu sustentação e caiu no município de Rolândia, no final da manhã desta segunda-feira (30). Segundo o Corpo de Bombeiros Militar do Paraná (CBMPR), os três ocupantes foram resgatados com…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-02T10:59:07Z"
+    }
+  }
+}

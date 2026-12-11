@@ -1,0 +1,39 @@
+{
+  "id": "q-8cda4992ae3a842f",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-06T20:42:00Z",
+  "updatedAt": "2026-12-08T02:12:38Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/bb-alcanca-resultado-historico-em-avaliacao-socioambiental",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-06T20:42:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "BB alcança resultado histórico em avaliação socioambiental",
+      "description": "O Banco do Brasil (BB) alcançou seu melhor desempenho histórico numa das principais plataformas internacionais de avaliação da gestão ambiental de empresas. No resultado de 2026 do Carbon Disclosure Project (CDP), a instituição manteve a nota máxima no quesito mudanças climática…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-08T02:12:38Z"
+    }
+  }
+}

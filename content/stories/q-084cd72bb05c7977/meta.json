@@ -1,0 +1,41 @@
+{
+  "id": "q-084cd72bb05c7977",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics",
+    "education",
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-09T10:32:00Z",
+  "updatedAt": "2026-12-10T03:15:16Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/editais-do-concurso-do-theatro-municipal-do-rio-devem-sair-em-janeiro",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-09T10:32:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Editais do concurso do Theatro Municipal do Rio devem sair em janeiro",
+      "description": "Os editais do concurso com 110 vagas para a contratação de futuros integrantes do Corpo de Baile, da orquestra, do coro e de técnicos de palco e administrativos do Theatro Municipal do Rio de Janeiro devem ser divulgados em janeiro de 2027. A expectativa é da presidente da Funda…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-10T03:15:16Z"
+    }
+  }
+}

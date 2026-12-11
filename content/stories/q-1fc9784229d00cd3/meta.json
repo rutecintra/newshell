@@ -1,0 +1,39 @@
+{
+  "id": "q-1fc9784229d00cd3",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-05T14:30:00Z",
+  "updatedAt": "2026-12-05T20:38:11Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/responsaveis-por-contratos-de-decoracao-de-natal-em-sp-sao-afastados",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-05T14:30:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Responsáveis por contratos de decoração de Natal em SP são afastados",
+      "description": "A Controladoria Geral do Município (CGM) de São Paulo determinou, nesta sexta-feira (4), o afastamento imediato dos fiscais e gestores de contratos das secretarias de Turismo e de Cultura responsáveis pela decoração natalina no Centro Histórico e na Avenida Paulista. Esses servi…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-05T20:38:11Z"
+    }
+  }
+}

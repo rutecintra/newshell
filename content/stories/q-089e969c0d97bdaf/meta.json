@@ -1,0 +1,39 @@
+{
+  "id": "q-089e969c0d97bdaf",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-27T19:36:00Z",
+  "updatedAt": "2026-11-28T20:12:44Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1323195-seminario-debatera-atuacao-da-comissao-da-amazonia-em-defesa-dos-povos-originarios-e-tradicionais",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-27T19:36:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Seminário debaterá atuação da Comissão da Amazônia em defesa dos povos originários e tradicionais",
+      "description": "Evento vai apresentar balanço de atividades da comissão neste ano. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-11-28T20:12:44Z"
+    }
+  }
+}

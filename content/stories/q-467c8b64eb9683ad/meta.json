@@ -1,0 +1,39 @@
+{
+  "id": "q-467c8b64eb9683ad",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-07T12:00:00Z",
+  "updatedAt": "2026-12-08T02:12:38Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1326178-comissao-aprova-suspensao-de-registro-profissional-de-condenado-por-violencia-contra-mulher",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-07T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Comissão aprova suspensão de registro profissional de condenado por violência contra mulher",
+      "description": "Texto segue em análise na Câmara. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-08T02:12:38Z"
+    }
+  }
+}

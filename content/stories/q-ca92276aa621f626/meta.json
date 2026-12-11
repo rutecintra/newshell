@@ -1,0 +1,39 @@
+{
+  "id": "q-ca92276aa621f626",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "approved",
+  "publishedAt": "2026-12-04T23:06:00Z",
+  "updatedAt": "2026-12-05T20:38:11Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/tse-aprova-contas-da-campanha-eleitoral-da-chapa-de-lula-e-alckmin",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-04T23:06:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "TSE aprova contas da campanha eleitoral da chapa de Lula e Alckmin",
+      "description": "O plenário do Tribunal Superior Eleitoral (TSE) aprovou as contas da campanha de reeleição do presidente Luiz Inácio Lula da Silva. A aprovação se deu sem ressalvas. O julgamento ocorreu em ambiente virtual e o voto do relator, ministro Dias Toffoli, foi seguido pelos ministros…",
+      "reviewedAt": "2026-12-05T20:38:11Z"
+    }
+  }
+}

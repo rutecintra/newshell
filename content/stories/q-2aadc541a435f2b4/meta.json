@@ -1,0 +1,39 @@
+{
+  "id": "q-2aadc541a435f2b4",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-03T23:59:00Z",
+  "updatedAt": "2026-12-04T20:56:56Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-cita-desafios-mas-ve-conquistas-para-pessoas-com-deficiencia",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-03T23:59:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Governo cita desafios, mas vê conquistas para pessoas com deficiência",
+      "description": "Ex-caminhoneiro e ex-cobrador de ônibus, Benedito Pazinatti, de 58 anos, morador de Campinas (SP), ficou cego depois de ter um descolamento de retina na queda de um toboágua numa piscina em 2010. Desde então, resolveu se tornar ativista da causa das pessoas com deficiência. Part…",
+      "reviewedAt": "2026-12-04T20:56:56Z"
+    }
+  }
+}

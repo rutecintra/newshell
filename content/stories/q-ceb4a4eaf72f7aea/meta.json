@@ -1,0 +1,39 @@
+{
+  "id": "q-ceb4a4eaf72f7aea",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-08T22:36:00Z",
+  "updatedAt": "2026-12-10T03:15:16Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/contraventor-vinicius-drumond-e-executado-em-shopping-no-rio",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-08T22:36:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Contraventor Vinícius Drumond é executado em shopping no Rio",
+      "description": "O contraventor Vinícius Pereira Drumond, de 38 anos, foi assassinado a tiros no final da manhã desta terça-feira (8) no estacionamento do subsolo do Shopping Vogue Square, na Barra da Tijuca, bairro da Zona Sudoeste do Rio de Janeiro. Vinícius era filho de Luiz Pacheco Drumond,…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-10T03:15:16Z"
+    }
+  }
+}

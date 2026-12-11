@@ -1,0 +1,39 @@
+{
+  "id": "q-17e64ef763b6302b",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "education"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-08T12:36:00Z",
+  "updatedAt": "2026-12-08T23:38:42Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-emprega-mais-jovens-inexperientes-que-paises-da-america-latina",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-08T12:36:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Brasil emprega mais jovens inexperientes que países da América Latina",
+      "description": "O começo de carreira no Brasil é mais aberto aos jovens do que em outros países da América Latina (AL). No país, 27% das empresas ouvidas na pesquisa Jovens Talentos e Empresas – edição 2026, oferecem oportunidades a jovens sem experiência. Já na América Latina, a média é de 17,…",
+      "reviewedAt": "2026-12-08T23:38:42Z"
+    }
+  }
+}

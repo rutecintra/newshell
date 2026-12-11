@@ -1,0 +1,39 @@
+{
+  "id": "q-17afe1f71965bbc6",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-08T10:59:00Z",
+  "updatedAt": "2026-12-08T23:38:42Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1326393-comissao-debate-impactos-da-pirataria-nos-mercados-de-insumos-agricolas-e-pneus",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-08T10:59:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Comissão debate impactos da pirataria nos mercados de insumos agrícolas e pneus",
+      "description": "Segundo o deputado que pediu a audiência, defensivos ilegais ameaçam safras, e o contrabando de pneus prejudica fabricantes instaladas no país. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-08T23:38:42Z"
+    }
+  }
+}

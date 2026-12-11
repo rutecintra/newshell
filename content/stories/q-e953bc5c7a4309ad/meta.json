@@ -1,0 +1,39 @@
+{
+  "id": "q-e953bc5c7a4309ad",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "introduced",
+  "publishedAt": "2026-12-03T12:02:00Z",
+  "updatedAt": "2026-12-03T15:07:14Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/brasil-tera-semana-nacional-de-educacao-cidada",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-03T12:02:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Brasil terá Semana Nacional de Educação Cidadã",
+      "description": "A Semana Nacional de Educação Cidadã passa a integrar o calendário de eventos do governo federal a partir de 2027. A programação ocorrerá anualmente na segunda semana de agosto. De acordo com a Lei nº 15.562 , publicada nesta quinta-feira (3) no Diário Oficial da União , as açõe…",
+      "reviewedAt": "2026-12-03T15:07:14Z"
+    }
+  }
+}

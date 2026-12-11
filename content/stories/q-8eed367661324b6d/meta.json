@@ -1,0 +1,39 @@
+{
+  "id": "q-8eed367661324b6d",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-04T23:51:00Z",
+  "updatedAt": "2026-12-05T20:38:11Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-e-orsi-se-encontram-no-uruguai-nova-ponte-deve-sair-do-papel",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-04T23:51:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Lula e Orsi se encontram no Uruguai; nova ponte deve sair do papel",
+      "description": "O presidente Luiz Inácio Lula da Silva se encontrou, nesta sexta-feira (4), com o presidente do Uruguai, Yamandú Orsi. O encontro bilateral entre os chefes de Estado foi no Uruguai, onde ocorria a 69ª Cúpula do Mercosul. Lula reforçou o compromisso do Brasil em construir uma nov…",
+      "reviewedAt": "2026-12-05T20:38:11Z"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "q-44a300e986fbb380",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [
+    "disability"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-04T20:33:00Z",
+  "updatedAt": "2026-12-05T20:38:11Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1326243-comissao-aprova-oferta-de-tecnologias-pelo-sus-para-diagnostico-precoce-do-autismo",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-04T20:33:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Comissão aprova oferta de tecnologias pelo SUS para diagnóstico precoce do autismo",
+      "description": "Proposta segue em análise na Câmara. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-05T20:38:11Z"
+    }
+  }
+}

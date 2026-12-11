@@ -1,0 +1,39 @@
+{
+  "id": "q-b9e9356160ced0b9",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-02T22:12:00Z",
+  "updatedAt": "2026-12-03T15:07:14Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1325105-comissao-aprova-projeto-que-criminaliza-o-disparo-em-massa-de-chamadas-telefonicas",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-02T22:12:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Comissão aprova projeto que criminaliza o disparo em massa de chamadas telefônicas",
+      "description": "Pela proposta, também se torna crime o envio de mensagens eletrônicas para oferta de produtos e serviços sem autorização do destinatário. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-03T15:07:14Z"
+    }
+  }
+}

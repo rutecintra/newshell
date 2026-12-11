@@ -1,0 +1,39 @@
+{
+  "id": "q-f31a4b04419a0393",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-08T23:29:00Z",
+  "updatedAt": "2026-12-10T03:15:16Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/agencia-brasil-ganha-o-primeiro-lugar-no-premio-caudf-de-jornalismo",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-08T23:29:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Agência Brasil ganha o primeiro lugar no Prêmio CAU/DF de Jornalismo",
+      "description": "A reportagem Arquitetura de Brasília é racista e excludente, defendem pesquisadores , do jornalista Luiz Cláudio Ferreira conquistou o primeiro lugar na categoria Texto do Prêmio CAU/DF de Jornalismo. Publicada no dia 20 de novembro, Dia da Consciência Negra, a reportagem da Agê…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-10T03:15:16Z"
+    }
+  }
+}

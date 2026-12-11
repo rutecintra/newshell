@@ -1,0 +1,39 @@
+{
+  "id": "q-32e4fab8c852fa9d",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-29T13:24:00Z",
+  "updatedAt": "2026-11-29T20:38:05Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/recordar-tv-festeja-os-79-anos-da-sambista-alcione-neste-domingo",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-29T13:24:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Recordar TV festeja os 79 anos da sambista Alcione neste domingo",
+      "description": "Em homenagem à cantora e compositora Alcione que completou 79 anos no último dia 21, o programa Recordar TV deste domingo (29), às 19h, na TV Brasil, reúne entrevistas e performances da diva com imagens raras da sambista gravadas pela extinta TVE do Rio de Janeiro na década de 1…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-11-29T20:38:05Z"
+    }
+  }
+}

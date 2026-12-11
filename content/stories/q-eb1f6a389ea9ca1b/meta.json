@@ -1,0 +1,39 @@
+{
+  "id": "q-eb1f6a389ea9ca1b",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-28T12:02:00Z",
+  "updatedAt": "2026-11-28T20:12:44Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/liderancas-comunitarias-discutem-saberes-tradicionais",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-28T12:02:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Lideranças comunitárias discutem saberes tradicionais",
+      "description": "Termina neste sábado (28) a oitava edição do Festival Pautas Sociais, iniciativa do Serviço Social do Comércio (Sesc) que está sendo realizada em Aracaju (SE). Com o tema “Desenvolvimento Comunitário: Saberes, Quereres e Fazeres”, o encontro reúne representantes comunitários de…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-11-28T20:12:44Z"
+    }
+  }
+}

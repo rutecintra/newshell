@@ -1,0 +1,39 @@
+{
+  "id": "q-07ad3e0ce77256d4",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-04T14:20:00Z",
+  "updatedAt": "2026-12-04T20:56:56Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/entidades-veem-risco-democracia-em-julgamento-da-lei-da-dosimetria",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-04T14:20:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Entidades veem risco à democracia em julgamento da Lei da Dosimetria",
+      "description": "O Pacto Pela Democracia - coalizão que reúne dezenas de organizações da sociedade civil – vê risco ao processo democrático do Brasil em função do julgamento da Lei da Dosimetria pelo Supremo Tribunal Federal (STF). A coalizão de entidades pediu que a Corte mantenha a responsabil…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-04T20:56:56Z"
+    }
+  }
+}

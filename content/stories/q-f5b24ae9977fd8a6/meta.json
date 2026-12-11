@@ -1,0 +1,39 @@
+{
+  "id": "q-f5b24ae9977fd8a6",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-07T21:58:00Z",
+  "updatedAt": "2026-12-08T23:38:42Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/negros-sao-maioria-no-servico-publico-mas-ainda-ganham-menos",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-07T21:58:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Negros são maioria no serviço público, mas ainda ganham menos",
+      "description": "As pessoas pretas e pardas formam a maioria da sociedade brasileira (55,5%), mas apresentam menores índices de escolaridade, salários e acesso ao emprego formal. Mesmo no serviço público, a lógica de discriminação persiste: os negros ocupam a maioria dos cargos (53%), mas ainda…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-08T23:38:42Z"
+    }
+  }
+}

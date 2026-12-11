@@ -1,0 +1,39 @@
+{
+  "id": "q-9306934281548ab8",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-04T22:05:00Z",
+  "updatedAt": "2026-12-06T20:39:25Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/brasil-e-bolivia-querem-abrir-rotas-para-escoamento-de-producao",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-04T22:05:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Brasil e Bolívia querem abrir rotas para escoamento de produção",
+      "description": "O presidente Luiz Inácio Lula da Silva se reuniu, nesta sexta-feira (4), com o presidente da Bolívia, Rodrigo Paz. Lula e Paz se encontraram no Uruguai, onde participaram da 69ª Cúpula do Mercosul . O Brasil está interessado no acesso ao Oceano Pacífico por um corredor amazônico…",
+      "reviewedAt": "2026-12-06T20:39:25Z"
+    }
+  }
+}

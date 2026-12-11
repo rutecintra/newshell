@@ -1,0 +1,39 @@
+{
+  "id": "q-6c97e6469a9a5a11",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-05T18:10:00Z",
+  "updatedAt": "2026-12-08T02:12:38Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/tempestades-atingem-sudeste-centro-oeste-e-sul-neste-fim-de-semana",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-05T18:10:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Tempestades atingem Sudeste, Centro-Oeste e Sul neste fim de semana",
+      "description": "O Instituto Nacional de Meteorologia (Inmet) prevê chuvas e tempestades para diversas áreas do Brasil neste fim de semana e na segunda-feira (7). Segundo o órgão, a atuação de cavados em diferentes níveis da atmosfera deverá favorecer a formação de novas áreas de instabilidade,…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-08T02:12:38Z"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "q-a5dbec02e9b310df",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-04T19:38:00Z",
+  "updatedAt": "2026-12-05T20:38:11Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1326015-comissao-aprova-suspensao-da-cnh-por-12-meses-para-agressor-que-usar-veiculo-em-violencia-contra-mulher",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-04T19:38:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Comissão aprova suspensão da CNH por 12 meses para agressor que usar veículo em violência contra mulher",
+      "description": "Proposta segue em análise na Câmara. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-05T20:38:11Z"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "q-9a103efa93f06cc2",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "in-force",
+  "publishedAt": "2026-12-01T10:50:00Z",
+  "updatedAt": "2026-12-02T10:59:07Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/fim-da-escala-6x1-exige-atualizacao-no-esocial-ate-15-de-janeiro",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-01T10:50:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Fim da escala 6x1 exige atualização no eSocial até 15 de janeiro",
+      "description": "O fim da escala 6x1, que entrará em vigor em 16 de dezembro , exigirá que tanto empresas como empregadores domésticos atualizem os dados dos trabalhadores no eSocial até 15 de janeiro. Mesmo o empregador que já concede duas folgas semanais e mantém jornada inferior a 42 horas ao…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-02T10:59:07Z"
+    }
+  }
+}

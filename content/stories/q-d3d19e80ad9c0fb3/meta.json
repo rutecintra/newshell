@@ -1,0 +1,39 @@
+{
+  "id": "q-d3d19e80ad9c0fb3",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "approved",
+  "publishedAt": "2026-12-03T20:37:00Z",
+  "updatedAt": "2026-12-06T20:39:25Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1325734-camara-aprova-projeto-que-permite-a-circulacao-de-tratores-em-acostamento-de-rodovias",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-03T20:37:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Câmara aprova projeto que permite a circulação de tratores em acostamento de rodovias",
+      "description": "Proposta será enviada ao Senado. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-06T20:39:25Z"
+    }
+  }
+}

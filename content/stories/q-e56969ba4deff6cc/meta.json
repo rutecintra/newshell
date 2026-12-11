@@ -1,0 +1,39 @@
+{
+  "id": "q-e56969ba4deff6cc",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-04T00:42:00Z",
+  "updatedAt": "2026-12-08T02:12:38Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-130-milhoes-confira-os-numeros-sorteados",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-04T00:42:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Mega-Sena acumula para R$ 130 milhões; confira os números sorteados",
+      "description": "Nenhum apostador acertou as seis dezenas do Concurso 3.094 da Mega-Sena, realizado nesta quinta-feira (3). O prêmio acumulou e está estimado em R$ 130 milhões para o próximo sorteio. Os números sorteados foram: 01 - 09 - 17 - 22 - 28 - 53 98 apostas acertaram cinco dezenas e irã…",
+      "reviewedAt": "2026-12-08T02:12:38Z"
+    }
+  }
+}

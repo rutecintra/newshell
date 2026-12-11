@@ -1,0 +1,39 @@
+{
+  "id": "q-fc06b1b0e7fa6bd8",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "education"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-03T20:13:00Z",
+  "updatedAt": "2026-12-08T02:12:38Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1325694-comissao-aprova-carteira-nacional-docente-para-outros-trabalhadores-da-educacao",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-03T20:13:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Comissão aprova carteira nacional docente para outros trabalhadores da educação",
+      "description": "A proposta segue em análise na Câmara. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-08T02:12:38Z"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "q-832b3208b8d1306c",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-07T22:30:00Z",
+  "updatedAt": "2026-12-08T23:38:42Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-fundo-para-investimentos-com-economia-de-recursos",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-07T22:30:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Pacote fiscal prevê fundo para investimentos com economia de recursos",
+      "description": "O governo federal pretende destinar metade dos recursos economizados com o corte de despesas a um fundo de investimento voltado a projetos estruturantes. A outra metade será usada para melhorar o resultado primário e contribuir para a estabilização da dívida pública. A proposta…",
+      "reviewedAt": "2026-12-08T23:38:42Z"
+    }
+  }
+}

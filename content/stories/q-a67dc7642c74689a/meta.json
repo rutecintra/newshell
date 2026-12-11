@@ -1,0 +1,41 @@
+{
+  "id": "q-a67dc7642c74689a",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [
+    "disability"
+  ],
+  "stage": "introduced",
+  "publishedAt": "2026-11-30T20:22:00Z",
+  "updatedAt": "2026-12-01T02:22:52Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/venda-de-ingressos-da-copa-do-mundo-feminina-comeca-nesta-terca-feira",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-30T20:22:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Venda de ingressos da Copa do Mundo Feminina começa nesta terça-feira",
+      "description": "A Fifa abrirá a venda de ingressos para a Copa do Mundo Feminina de futebol no Brasil no ano que vem às 10h (horário de Brasília) desta terça-feira (1º). Serão comercializadas três categorias de pacotes, com entradas de jogos a partir de R$ 30. Esta primeira etapa de vendas ante…",
+      "reviewedAt": "2026-12-01T02:22:52Z"
+    }
+  }
+}

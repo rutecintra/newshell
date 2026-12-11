@@ -1,0 +1,39 @@
+{
+  "id": "q-7cabf6e6975ea574",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-03T22:56:00Z",
+  "updatedAt": "2026-12-04T20:56:56Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-dispara-177-e-fecha-r-568-em-dia-de-tensao-fiscal",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-03T22:56:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Dólar dispara 1,77% e fecha a R$ 5,68 em dia de tensão fiscal",
+      "description": "O mercado financeiro brasileiro teve um dia de forte pressão nesta quinta-feira (3), com disparada do dólar, queda da bolsa e recuo dos preços internacionais do petróleo. A moeda norte-americana avançou quase 2% e fechou próxima de R$ 5,69. Notícias relacionadas: Governo anuncia…",
+      "reviewedAt": "2026-12-04T20:56:56Z"
+    }
+  }
+}

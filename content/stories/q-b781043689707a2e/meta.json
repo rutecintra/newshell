@@ -1,0 +1,39 @@
+{
+  "id": "q-b781043689707a2e",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-04T11:23:00Z",
+  "updatedAt": "2026-12-04T20:56:56Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/tv-brasil-transmite-ferroviaria-x-sao-paulo-pela-copinha-f-petrobras",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-04T11:23:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "TV Brasil transmite Ferroviária x São Paulo pela Copinha F Petrobras",
+      "description": "A TV Brasil transmite ao vivo, nesta sexta-feira (4), o duelo entre Ferroviária e São Paulo, válido pelas quartas de final da Copa São Paulo de Futebol Júnior Feminino, a Copinha F Petrobras. A disputa será no Estádio Dr. Oswaldo Teixeira Duarte (Canindé), em São Paulo, e a exib…",
+      "reviewedAt": "2026-12-04T20:56:56Z"
+    }
+  }
+}

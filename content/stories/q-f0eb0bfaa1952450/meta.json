@@ -1,0 +1,39 @@
+{
+  "id": "q-f0eb0bfaa1952450",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-06T18:10:00Z",
+  "updatedAt": "2026-12-08T02:12:38Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/final-da-copa-do-brasil-em-brasilia-tera-teste-para-acoes-antidrone",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-06T18:10:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Final da Copa do Brasil em Brasília terá teste para ações antidrone",
+      "description": "A final da Copa do Brasil, entre Palmeiras e Grêmio , às 16h deste domingo, em Brasília, será usada como teste para novas tecnologias, que serão usadas em jogos da Copa do Mundo Feminina , em 2027. Enquanto a Confederação Brasileira de Futebol (CBF) testa a câmera de arbitragem…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-08T02:12:38Z"
+    }
+  }
+}

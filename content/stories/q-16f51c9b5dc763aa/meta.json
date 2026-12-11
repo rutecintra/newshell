@@ -1,0 +1,39 @@
+{
+  "id": "q-16f51c9b5dc763aa",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "introduced",
+  "publishedAt": "2026-11-27T12:02:00Z",
+  "updatedAt": "2026-11-29T20:38:05Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/radio-nacional-transmite-fluminense-e-cruzeiro-pelo-brasileirao",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-27T12:02:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Rádio Nacional transmite Fluminense e Cruzeiro pelo Brasileirão",
+      "description": "As emoções do duelo entre Fluminense e Cruzeiro, válido pela 37ª rodada do Campeonato Brasileiro Série A 2026, ganham transmissão na Rádio Nacional, emissora pública da Empresa Brasil de Comunicação, nesta sexta-feira (27), a partir das 20h. A bola rola em pleno Maracanã, no Rio…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-11-29T20:38:05Z"
+    }
+  }
+}

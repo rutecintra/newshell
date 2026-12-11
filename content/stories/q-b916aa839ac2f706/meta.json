@@ -1,0 +1,39 @@
+{
+  "id": "q-b916aa839ac2f706",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-03T22:40:00Z",
+  "updatedAt": "2026-12-04T20:56:56Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/politicas-ampliam-participacao-feminina-e-transformam-instituicoes",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-03T22:40:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Políticas ampliam participação feminina e transformam instituições",
+      "description": "A reserva de crédito rural para mulheres, a ampliação de programas de apoio à produção familiar e a criação de redes de suporte à maternidade são exemplos de iniciativas que mostram como políticas públicas com perspectiva de gênero podem reduzir desigualdades. As experiências fo…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-04T20:56:56Z"
+    }
+  }
+}

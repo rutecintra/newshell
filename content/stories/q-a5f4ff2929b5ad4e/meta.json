@@ -1,0 +1,40 @@
+{
+  "id": "q-a5f4ff2929b5ad4e",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics",
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-27T23:27:00Z",
+  "updatedAt": "2026-11-28T20:12:44Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/pm-do-rio-ocupa-comunidades-de-jacarepagua-por-tempo-indeterminado",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-27T23:27:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "PM do Rio ocupa comunidades de Jacarepaguá por tempo indeterminado",
+      "description": "A Polícia Militar do Rio de Janeiro está ocupando, a partir desta sexta-feira (27), por tempo indeterminado, as comunidades dos Teixeiras e do Jordão, em Jacarepaguá, zona sudoeste do Rio. Na manhã de hoje, policiais encontraram uma cabeça humana em estado de decomposição dentro…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-11-28T20:12:44Z"
+    }
+  }
+}

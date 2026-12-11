@@ -1,0 +1,39 @@
+{
+  "id": "q-d758363865997ad2",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-30T03:15:00Z",
+  "updatedAt": "2026-12-01T02:22:52Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1323916-morre-aos-74-anos-o-deputado-eunicio-oliveira-ex-senador-e-ex-presidente-do-congresso-nacional",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-30T03:15:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Morre aos 74 anos o deputado Eunício Oliveira, ex-senador e ex-presidente do Congresso Nacional",
+      "description": "Presidente da Câmara, Hugo Motta, destaca trajetória política do deputado e decreta luto oficial de três dias. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-01T02:22:52Z"
+    }
+  }
+}

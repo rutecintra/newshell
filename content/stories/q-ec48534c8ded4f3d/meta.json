@@ -1,0 +1,39 @@
+{
+  "id": "q-ec48534c8ded4f3d",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-28T10:28:00Z",
+  "updatedAt": "2026-11-28T20:12:44Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/radio-nacional-transmite-palmeiras-e-estudiantes-de-la-plata",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-28T10:28:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Rádio Nacional transmite Palmeiras e Estudiantes de La Plata",
+      "description": "O duelo entre Palmeiras e Estudiantes de La Plata, que se enfrentam neste sábado (28), às 17h, pela grande final da Copa Libertadores 2026, ganha transmissão ao vivo pela Rádio Nacional. A partida será disputada no Estádio Centenário, em Montevidéu, no Uruguai, e vale o tetracam…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-11-28T20:12:44Z"
+    }
+  }
+}

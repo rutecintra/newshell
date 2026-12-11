@@ -1,0 +1,39 @@
+{
+  "id": "q-7acaed65d9f4a3c8",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "approved",
+  "publishedAt": "2026-12-05T17:34:00Z",
+  "updatedAt": "2026-12-06T20:39:25Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sus-mais-medicos-especialistas-supera-meta-e-chega-2036-contratos",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-05T17:34:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "SUS: Mais Médicos Especialistas supera meta e chega a 2.036 contratos",
+      "description": "O Projeto Mais Médicos Especialistas (PMM-E) bateu a marca de 2.036 profissionais em atuação em 730 estabelecimentos do Sistema Único de Saúde (SUS) localizadas em regiões historicamente desassistidas em 425 municípios dos 26 estados mais o Distrito Federal. O número foi alcança…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-06T20:39:25Z"
+    }
+  }
+}

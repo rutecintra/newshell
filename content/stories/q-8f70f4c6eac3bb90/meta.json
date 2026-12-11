@@ -1,0 +1,39 @@
+{
+  "id": "q-8f70f4c6eac3bb90",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "approved",
+  "publishedAt": "2026-12-07T22:46:00Z",
+  "updatedAt": "2026-12-08T23:38:42Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/rio-embratur-repassara-r-12-milhoes-para-escolas-do-grupo-especial",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-07T22:46:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Rio: Embratur repassará R$ 12 milhões para escolas do Grupo Especial",
+      "description": "A Liga Independente das Escolas de Samba do Rio de Janeiro (Liesa) e o Instituto Brasileiro de Turismo (Embratur) assinaram, nesta segunda-feira (7), na Cidade do Samba, zona portuária da capital fluminense, um novo termo de cooperação para apoiar os desfiles do Rio Carnaval 202…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-08T23:38:42Z"
+    }
+  }
+}

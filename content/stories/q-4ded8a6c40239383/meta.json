@@ -1,0 +1,39 @@
+{
+  "id": "q-4ded8a6c40239383",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-28T10:02:00Z",
+  "updatedAt": "2026-11-28T20:12:44Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/luiz-carlos-da-vila-recebe-homenagem-no-cena-musical-da-tv-brasil",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-28T10:02:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Luiz Carlos da Vila recebe homenagem no Cena Musical, da TV Brasil",
+      "description": "O Cena Musical da TV Brasil exibe neste sábado (28), às 23h, uma edição especial com os cantores e compositores Augusto Martins e Cláudio Jorge. A dupla apresenta o show Coisas Guardadas Pra Te Dar , espetáculo dedicado a celebrar a obra e a memória de Luiz Carlos da Vila. A edi…",
+      "reviewedAt": "2026-11-28T20:12:44Z"
+    }
+  }
+}

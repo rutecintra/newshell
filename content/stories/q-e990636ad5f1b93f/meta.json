@@ -1,0 +1,39 @@
+{
+  "id": "q-e990636ad5f1b93f",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-05T21:19:00Z",
+  "updatedAt": "2026-12-06T20:39:25Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/shows-na-central-do-brasil-iniciam-comemoracao-do-trem-do-samba",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-05T21:19:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Shows na Central do Brasil iniciam comemoração do Trem do Samba",
+      "description": "No palco montado na estação Central do Brasil, no centro do Rio de Janeiro, shows de Marquinhos de Oswaldo Cruz e das velhas guardas da Vila Isabel, Salgueiro, Mangueira e Império Serrano iniciaram na tarde de sábado (5) as comemorações da 31ª edição do Trem do Samba , tradicion…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-06T20:39:25Z"
+    }
+  }
+}

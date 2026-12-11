@@ -1,0 +1,39 @@
+{
+  "id": "q-42252daa72f08846",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "education"
+  ],
+  "subtopics": [],
+  "stage": "introduced",
+  "publishedAt": "2026-12-05T15:24:00Z",
+  "updatedAt": "2026-12-05T20:38:11Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/edital-oferece-bolsas-de-ate-r-14-mil-para-pesquisadores-da-caatinga",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-05T15:24:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Edital oferece bolsas de até R$ 14 mil para pesquisadores da Caatinga",
+      "description": "Um edital do Instituto Relva oferece, até a próxima quinta-feira (10), inscrições para concorrer a bolsas para pesquisadores que queiram integrar uma equipe multidisciplinar de estudos de restauração e desenvolvimento sustentável da Caatinga. O apoio financeiro ofertado varia de…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-05T20:38:11Z"
+    }
+  }
+}

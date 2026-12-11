@@ -1,0 +1,39 @@
+{
+  "id": "q-3da56ef505e6b50b",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-07T22:49:00Z",
+  "updatedAt": "2026-12-08T23:38:42Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/big-techs-concentram-poder-e-ameacam-democracia-diz-relatorio",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-07T22:49:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Big techs concentram poder e ameaçam democracia, diz relatório",
+      "description": "A concentração de poder das grandes empresas de tecnologia, as chamadas big techs, é uma ameaça à democracia, à autonomia digital dos Estados e à autodeterminação digital dos indivíduos. Esse fenômeno se manifesta na dependência de serviços utilizados por indivíduos, empresas e…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-08T23:38:42Z"
+    }
+  }
+}

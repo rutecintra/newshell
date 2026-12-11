@@ -1,0 +1,39 @@
+{
+  "id": "q-b592a6aaf2be8f7c",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-29T20:24:00Z",
+  "updatedAt": "2026-12-02T10:59:07Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/pluxee-cancela-cartoes-virtuais-apos-incidente-de-seguranca",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-29T20:24:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Pluxee cancela cartões virtuais após incidente de segurança",
+      "description": "A Pluxee, empresa responsável pela administração de benefícios como vale-refeição e vale-alimentação, anunciou neste domingo (29) ter cancelado preventivamente parte dos cartões virtuais de seus usuários após identificar um acesso não autorizado a uma parcela de seu ambiente tec…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-02T10:59:07Z"
+    }
+  }
+}

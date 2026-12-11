@@ -1,0 +1,39 @@
+{
+  "id": "q-6d28bccdba7f3442",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "education"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-05T14:32:00Z",
+  "updatedAt": "2026-12-05T20:38:11Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/politicas-integradas-sao-fundamentais-para-formar-gestores-escolares",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-05T14:32:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Políticas integradas são fundamentais para formar gestores escolares",
+      "description": "A falta de articulação entre carreira, formação, apoio no serviço e avaliação é um entrave para que o Brasil avance de forma sustentada no desenvolvimento de diretores escolares, mesmo diante da ampliação de cursos e normas nacionais. O diagnóstico está no documento Coerência si…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-05T20:38:11Z"
+    }
+  }
+}

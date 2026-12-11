@@ -1,0 +1,39 @@
+{
+  "id": "q-9252ad481dcfea78",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "in-force",
+  "publishedAt": "2026-12-06T19:39:00Z",
+  "updatedAt": "2026-12-08T02:12:38Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/eua-exercito-fuzila-nidal-hasan-autor-de-tiroteio-em-base-militar",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-06T19:39:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "EUA: Exército fuzila Nidal Hasan, autor de tiroteio em base militar",
+      "description": "Um pelotão de fuzilamento executou o atirador de Fort Hood, Nidal Hasan, de 56 anos, pelo massacre que ele cometeu em 2009, marcando a primeira vez em 65 anos que as Forças Armadas dos EUA executam um soldado. A execução – a primeira realizada pelo Exército por meio de pelotão d…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-08T02:12:38Z"
+    }
+  }
+}

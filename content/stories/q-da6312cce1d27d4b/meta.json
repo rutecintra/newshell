@@ -1,0 +1,39 @@
+{
+  "id": "q-da6312cce1d27d4b",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-03T10:28:00Z",
+  "updatedAt": "2026-12-03T15:07:14Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/armadilha-identifica-30-mil-ataques-hackers-falsa-itaipu-em-24h",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-03T10:28:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Armadilha identifica 30 mil ataques hackers a “falsa” Itaipu em 24h",
+      "description": "Em um intervalo de 24 horas, hackers tentaram cerca de 30 mil ataques virtuais a um sistema que eles acreditavam ser da Usina Hidrelétrica de Itaipu, a maior do país, em Foz do Iguaçu, cidade paranaense na fronteira com o Paraguai e a Argentina. Rolf Massao explica que as IAs qu…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-03T15:07:14Z"
+    }
+  }
+}

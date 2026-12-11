@@ -1,0 +1,39 @@
+{
+  "id": "q-a6caf4731cf6a49f",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "approved",
+  "publishedAt": "2026-12-08T12:11:00Z",
+  "updatedAt": "2026-12-08T23:38:42Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-amplia-renegociacao-de-divida-rural-entenda",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-08T12:11:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Governo amplia renegociação de dívida rural; entenda",
+      "description": "Produtores rurais e cooperativas agropecuárias que enfrentaram perdas de safra ou redução de renda poderão contratar novas linhas de crédito para renegociar dívidas . De acordo com a Lei nº 15.577/2026 , as taxas de juros variam entre 5% e 12% ao ano. O objetivo é reduzir os imp…",
+      "reviewedAt": "2026-12-08T23:38:42Z"
+    }
+  }
+}

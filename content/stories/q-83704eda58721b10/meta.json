@@ -1,0 +1,39 @@
+{
+  "id": "q-83704eda58721b10",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-07T10:50:00Z",
+  "updatedAt": "2026-12-08T02:12:38Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/exposicao-no-rio-revela-cotidiano-de-quem-mantem-amazonia-em-pe",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-07T10:50:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Exposição no Rio revela cotidiano de quem mantém a Amazônia em pé",
+      "description": "Fotografias, vídeos, trilha sonora e até a reconstrução da fachada de uma casa de palafita transportam visitantes para o interior da Amazônia . Essa é a experiência da exposição Afluentes: caminhos e histórias do Fundo Amazônia. A mostra, instalada na sede do Banco Nacional de D…",
+      "reviewedAt": "2026-12-08T02:12:38Z"
+    }
+  }
+}

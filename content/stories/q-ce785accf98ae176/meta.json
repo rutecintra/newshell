@@ -1,0 +1,39 @@
+{
+  "id": "q-ce785accf98ae176",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-08T13:30:00Z",
+  "updatedAt": "2026-12-08T23:38:42Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tesouro-anuncia-primeira-oferta-de-titulos-da-divida-no-mercado-chines",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-08T13:30:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Tesouro anuncia primeira oferta de títulos da dívida no mercado chinês",
+      "description": "O Tesouro Nacional anunciou nesta terça-feira (8) a primeira oferta de títulos da dívida pública brasileira no mercado chinês. A operação, conhecida como Panda Bonds, consiste na emissão de títulos por instituições estrangeiras no mercado doméstico da China na moeda oficial do p…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-08T23:38:42Z"
+    }
+  }
+}

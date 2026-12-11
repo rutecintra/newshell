@@ -1,0 +1,39 @@
+{
+  "id": "q-6f1eeaf557ac5d1e",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-04T21:49:00Z",
+  "updatedAt": "2026-12-05T20:38:11Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/b3-e-fazenda-iniciam-estudos-para-mercado-regulado-de-carbono",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-04T21:49:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "B3 e Fazenda iniciam estudos para mercado regulado de carbono",
+      "description": "A B3 e o Ministério da Fazenda iniciaram estudos técnicos para estruturar o mercado regulado de carbono no Brasil. A parceria foi formalizada nesta sexta-feira (4), em São Paulo, por meio de um Acordo de Cooperação Técnica entre a bolsa brasileira e a Secretaria Extraordinária d…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-05T20:38:11Z"
+    }
+  }
+}

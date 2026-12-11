@@ -1,0 +1,40 @@
+{
+  "id": "q-f6d503fc772fc73b",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics",
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-07T10:30:00Z",
+  "updatedAt": "2026-12-08T02:12:38Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ditadura-caminhos-da-reportagem-mostra-esforcos-para-manter-arquivos",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-07T10:30:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Ditadura: Caminhos da Reportagem mostra esforços para manter arquivos",
+      "description": "O programa Caminhos da Reportagem , da TV Brasil, vai mostrar nesta segunda-feira (7) os esforços de vítimas da ditadura e parentes de mortos e desaparecidos políticos para preservar documentos da Polícia Civil do Rio de Janeiro que podem esclarecer crimes praticados pelo regime…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-08T02:12:38Z"
+    }
+  }
+}

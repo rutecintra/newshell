@@ -1,0 +1,39 @@
+{
+  "id": "q-df28afa2f0b8be92",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-09T12:27:00Z",
+  "updatedAt": "2026-12-10T03:15:16Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1327049-comissao-externa-debate-cumprimento-das-regras-do-eca-digital-pelas-plataformas",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-09T12:27:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Comissão externa debate cumprimento das regras do ECA Digital pelas plataformas",
+      "description": "A lei que estabelece regras para a proteção de crianças e adolescentes no ambiente digital entrou em vigor em março. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-10T03:15:16Z"
+    }
+  }
+}

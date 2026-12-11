@@ -1,0 +1,39 @@
+{
+  "id": "q-0d021b77f2d1fa35",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "introduced",
+  "publishedAt": "2026-11-28T18:01:00Z",
+  "updatedAt": "2026-11-29T20:38:05Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/voces-vao-ter-muito-orgulho-dele-diz-lula-sobre-trabuco",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-28T18:01:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "“Vocês vão ter muito orgulho dele”, diz Lula sobre Trabuco",
+      "description": "O presidente Luiz Inácio Lula da Silva comentou, neste sábado (28), o convite feito ao banqueiro Luiz Carlos Trabuco para assumir o ministério da Fazenda no seu próximo mandato, que começa dia 5 de janeiro. O presidente afirmou que confia no trabalho de Trabuco e que não convida…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-11-29T20:38:05Z"
+    }
+  }
+}

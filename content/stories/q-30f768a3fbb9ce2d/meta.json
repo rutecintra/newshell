@@ -1,0 +1,39 @@
+{
+  "id": "q-30f768a3fbb9ce2d",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-04T11:53:00Z",
+  "updatedAt": "2026-12-04T20:56:56Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/frente-fria-favorece-chuvas-intensas-no-centro-oeste-e-sudeste-do-pais",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-04T11:53:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Frente fria favorece chuvas intensas no Centro-Oeste e Sudeste do país",
+      "description": "Uma frente fria permanece atuando, nesta sexta-feira (4), sobre o Centro-Oeste e Sudeste do país, favorecendo grandes acumulados de chuva especialmente no litoral paulista, sudeste de Minas Gerais e no Rio de Janeiro, informa o Instituto Nacional de Meteorologia (Inmet). Nas Reg…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-04T20:56:56Z"
+    }
+  }
+}

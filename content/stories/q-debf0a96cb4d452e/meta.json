@@ -1,0 +1,39 @@
+{
+  "id": "q-debf0a96cb4d452e",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "education"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-04T11:07:00Z",
+  "updatedAt": "2026-12-04T20:56:56Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1325697-comissao-debate-atendimento-educacional-a-criancas-e-adolescentes-com-altas-habilidades-participe",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-04T11:07:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Comissão debate atendimento educacional a crianças e adolescentes com altas habilidades; participe",
+      "description": "O debate busca discutir medidas para garantir a identificação e o acompanhamento desses estudantes na rede de ensino. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-04T20:56:56Z"
+    }
+  }
+}

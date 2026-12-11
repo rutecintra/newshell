@@ -1,0 +1,39 @@
+{
+  "id": "q-19c747da623fa38a",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-05T19:55:00Z",
+  "updatedAt": "2026-12-06T20:39:25Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/selecao-feminina-sofre-virada-do-japao-em-ultimo-compromisso-do-ano",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-05T19:55:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Seleção feminina sofre virada do Japão em último compromisso do ano",
+      "description": "A seleção brasileira feminina de futebol perdeu de virada para o Japão, por 4 a 3, nos minutos finais do último amistoso do ano, disputado neste sábado (5) no JFE Stadium Harenokuni, em Okayama. A Amarelinha abriu o placar aos cinco minutos com Priscila, mas as anfitriãs viraram…. A reportagem original está ligada nesta matéria.",
+      "reviewedAt": "2026-12-06T20:39:25Z"
+    }
+  }
+}

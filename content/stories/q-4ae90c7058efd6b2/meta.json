@@ -1,0 +1,39 @@
+{
+  "id": "q-4ae90c7058efd6b2",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "education"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-07T11:09:00Z",
+  "updatedAt": "2026-12-08T02:12:38Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/industria-precisara-qualificar-203-milhoes-de-trabalhadores-ate-2030",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-07T11:09:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Indústria precisará qualificar 20,3 milhões de trabalhadores até 2030",
+      "description": "A indústria brasileira e os setores ligados à sua cadeia produtiva precisarão qualificar 20,3 milhões de trabalhadores de 2027 a 2030. Desse total, 17,3 milhões já estão empregados e precisarão atualizar ou aprimorar suas competências. Outros 3 milhões deverão passar por formaçã…",
+      "reviewedAt": "2026-12-08T02:12:38Z"
+    }
+  }
+}

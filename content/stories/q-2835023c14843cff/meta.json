@@ -1,0 +1,39 @@
+{
+  "id": "q-2835023c14843cff",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-11-30T22:31:00Z",
+  "updatedAt": "2026-12-01T02:22:52Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/bolsa-avanca-1-e-registra-melhor-desempenho-mensal-desde-janeiro",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-11-30T22:31:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Bolsa avança 1% e registra melhor desempenho mensal desde janeiro",
+      "description": "O mercado financeiro encerrou a sessão desta segunda-feira (30) com desempenho misto. A bolsa de valores avançou 1% e fechou próxima dos 178 mil pontos, consolidando em novembro seu melhor desempenho mensal desde janeiro. Após cair 4% na sexta-feira (27), o dólar voltou a subir…",
+      "reviewedAt": "2026-12-01T02:22:52Z"
+    }
+  }
+}
