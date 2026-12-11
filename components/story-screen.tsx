@@ -7,7 +7,7 @@ import { Avatar, Post } from "@/components/post";
 import { About, Shell } from "@/components/shell";
 import { MarkRead } from "@/components/actions";
 import { Spans, StoryVisual } from "@/components/visuals";
-import { THREAD_KEYS, editionStories, reportSource, toIndexEntry } from "@/lib/content.js";
+import { THREAD_KEYS, editionStories, reportSource, splitLead, toIndexEntry } from "@/lib/content.js";
 import { formatAbsolute } from "@/lib/dates.js";
 import { fill } from "@/lib/fill.js";
 import { loadDictionary } from "@/lib/i18n.js";
@@ -55,6 +55,7 @@ export async function StoryScreen({ locale, id }: { locale: string; id: string }
   const home: "brazil" | "alagoas" | "world" = story.sections[0] ?? "brazil";
   const copy = story.locales[locale];
   const post = toIndexEntry(story, locale);
+  const { blocks } = splitLead(copy);
   const report = reportSource(story);
   const language = dict.languages[report.language as keyof typeof dict.languages] || report.language;
   const back = fill(dict.backTo, { section: dict.sections[home] });
@@ -68,7 +69,7 @@ export async function StoryScreen({ locale, id }: { locale: string; id: string }
   const replies: { key: string; body: ReactNode }[] = [];
   for (const key of THREAD_KEYS) {
     // ponytail: older drafts carry "…o relato acima…" filler from draft.py's fallback; it says nothing, so skip it.
-    const paragraphs = (copy.blocks[key] ?? []).filter(
+    const paragraphs = (blocks[key] ?? []).filter(
       (spans: Span[]) => !FILLER.has(spans.map((span) => span.text).join("")),
     );
     paragraphs.forEach((spans: Span[], index: number) => {

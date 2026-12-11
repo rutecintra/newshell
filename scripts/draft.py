@@ -72,14 +72,10 @@ def prose(value):
     return "\n\n".join(part for part in parts if part)
 
 
-def short_text(value, description):
+def short_text(value):
+    # A missing or too long post is left out: the site then opens with the thread's first sentences.
     text = clean_line(value)
-    if text and len(text) <= SHORT_MAX:
-        return text
-    text = clean_line(description)
-    if len(text) <= SHORT_MAX:
-        return text
-    return text[: SHORT_MAX - 1].rsplit(" ", 1)[0].rstrip(" ,;:.") + "…"
+    return text if text and len(text) <= SHORT_MAX else None
 
 
 def select_items(pending, known_urls, known_ids, limit):
@@ -203,12 +199,10 @@ def build_story(item, model, reviewed_at):
             top = ",".join(model.keys())
             report(f"reject {item['id']} {locale}: {count} words, keys={keys}, model={top}")
             return None
-        locales[locale] = {
-            "title": title,
-            "description": description,
-            "short": short_text(copy.get("short"), description),
-            "reviewedAt": reviewed_at,
-        }
+        locales[locale] = {"title": title, "description": description}
+        if short_text(copy.get("short")):
+            locales[locale]["short"] = short_text(copy.get("short"))
+        locales[locale]["reviewedAt"] = reviewed_at
         markdown[locale] = thread + "\n"
     meta = {
         "id": story_id(item["id"]),
@@ -405,13 +399,16 @@ def ask_groq(api_key, model_name, item, article):
         "subtopics may be empty or chosen from women, lgbtqia, racial-equality, disability. "
         "countries are ISO codes or INT. stage is under-discussion, introduced, approved, or in-force. "
         "description is one or two sentences for search engines. "
-        "short is the news in one plain-language post that anyone understands, at most 280 characters. "
+        "short is the post people see first, at most 280 characters. Open with the fact itself: "
+        "who did what, where, and what changes, as in 'A Câmara aprovou o projeto que cria...'. "
+        "No lead-in, teaser, headline fragment, or sentence like 'Projeto será enviado ao Senado' on its own. "
+        "It must make sense alone and make people want to open the thread. "
         "thread is a list of 4 to 8 short paragraphs that follow the short post like replies, "
         "150 to 300 words in all, each paragraph one idea, ideally under 280 characters. "
         "Read together, the paragraphs say naturally what happened, who is involved, where, "
         "which outlet or body reported it, whether it is already in force or still being decided, and who it affects. "
         "Write plain text only: no headings, labels, lists, or lead-ins such as 'O que aconteceu'. "
-        "Do not repeat the short post. Use plain everyday words and no jargon. "
+        "The thread continues from the short post and never repeats it. Use plain everyday words and no jargon. "
         "Explain an acronym the first time it appears. Do not paste long quotations. "
         "Write every string in Portuguese. "
         'Return this shape: {"topics": [], "subtopics": [], "countries": [], "stage": "", '
