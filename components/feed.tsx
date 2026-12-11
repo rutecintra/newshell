@@ -15,8 +15,11 @@ import {
 } from "@/lib/search.js";
 import type { Dictionary, Locale } from "@/lib/dictionary";
 import { Icon } from "@/components/icons";
-import { type PostData } from "@/components/actions";
+import { markRead, readIds, type PostData } from "@/components/actions";
 import { Post } from "@/components/post";
+
+export type Section = "brazil" | "alagoas" | "world";
+export const SECTION_ORDER: Section[] = ["brazil", "alagoas", "world"];
 
 type Filters = {
   q: string;
@@ -32,6 +35,7 @@ type StoryCard = PostData & {
   featured: { until: string; rank: number } | null;
 };
 
+const UNREAD_KEY = "newshell:unread-only";
 const emptyFilters: Filters = { q: "", topics: [], subtopics: [], countries: [] };
 
 function toggle(current: string[], value: string, order: readonly string[]) {
@@ -48,7 +52,7 @@ export function Feed({
   about,
 }: {
   locale: Locale;
-  section: "brazil" | "world";
+  section: Section;
   stories: StoryCard[];
   dict: Dictionary;
   builtAt: string;
@@ -86,8 +90,78 @@ export function Feed({
 
   useEffect(() => () => window.clearTimeout(timer.current), []);
 
+  // Read state as it was when the edition opened: posts read now stay put until the next visit.
+  const [readAtLoad, setReadAtLoad] = useState<Set<string> | null>(null);
+  const [unreadOnly, setUnreadOnly] = useState(false);
+  useEffect(() => {
+    setReadAtLoad(new Set(Object.keys(readIds())));
+    setUnreadOnly(localStorage.getItem(UNREAD_KEY) === "1");
+  }, []);
+
+  function chooseUnread(next: boolean) {
+    setUnreadOnly(next);
+    try {
+      localStorage.setItem(UNREAD_KEY, next ? "1" : "0");
+    } catch {
+      // Private mode: the choice lasts for this visit.
+    }
+  }
+
+  // A post is read once 60% of it (or 60% of the screen) has shown for its dwell time
+  // while the tab is visible. Scrolling past sooner cancels the timer.
+  useEffect(() => {
+    const timers = new Map<Element, number>();
+    const posts = [...document.querySelectorAll<HTMLElement>(".col-main .post[data-id]")];
+    const stop = (el: Element) => {
+      window.clearTimeout(timers.get(el));
+      timers.delete(el);
+    };
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          const el = entry.target as HTMLElement;
+          const screen = entry.rootBounds?.height ?? window.innerHeight;
+          const seen = entry.intersectionRatio >= 0.6 || entry.intersectionRect.height >= screen * 0.6;
+          if (!seen || document.hidden) {
+            stop(el);
+          } else if (!timers.has(el)) {
+            timers.set(
+              el,
+              window.setTimeout(() => {
+                markRead(el.dataset.id!);
+                observer.unobserve(el);
+                timers.delete(el);
+              }, Number(el.dataset.dwell)),
+            );
+          }
+        }
+      },
+      { threshold: [0, 0.6, 1] },
+    );
+    posts.forEach((el) => observer.observe(el));
+    const onVisibility = () => {
+      timers.forEach((_, el) => stop(el));
+      if (!document.hidden) {
+        // Observing again replays the current visibility, which restarts the timers.
+        posts.forEach((el) => {
+          observer.unobserve(el);
+          observer.observe(el);
+        });
+      }
+    };
+    document.addEventListener("visibilitychange", onVisibility);
+    return () => {
+      document.removeEventListener("visibilitychange", onVisibility);
+      observer.disconnect();
+      timers.forEach((id) => window.clearTimeout(id));
+    };
+  }, [filters, unreadOnly, readAtLoad, section]);
+
   const filtered = !isDefaultEdition(section === "world" ? filters : { ...filters, countries: [] });
-  const items = presentStories(stories, section, filters, builtAt);
+  const edition = presentStories(stories, section, filters, builtAt);
+  const isRead = (id: string) => readAtLoad?.has(id) ?? false;
+  const unreadCount = edition.filter((item) => !isRead(item.story.id)).length;
+  const items = unreadOnly ? edition.filter((item) => !isRead(item.story.id)) : edition;
   const countLabel = items.length === 1 ? dict.oneStory : fill(dict.storyCount, { count: items.length });
   const newest = items.map((item) => item.story.sourcePublishedAt).sort().at(-1);
   const countries = [...new Set(stories.flatMap((story) => story.countries))].sort((a, b) => {
@@ -96,7 +170,7 @@ export function Feed({
     return a.localeCompare(b);
   });
 
-  function hrefFor(target: "brazil" | "world") {
+  function hrefFor(target: Section) {
     const next = target === "world" ? filters : { ...filters, countries: [] };
     const query = filtersToQuery(next);
     return `${sectionPath(locale, target)}${query ? `?${query}` : ""}`;
@@ -138,7 +212,7 @@ export function Feed({
       <header className="col-head">
         <h1 className="visually-hidden">{dict.sections[section]}</h1>
         <nav className="tabs" aria-label={dict.sections[section]}>
-          {(["brazil", "world"] as const).map((item) => (
+          {SECTION_ORDER.map((item) => (
             <Link key={item} className="tab" href={hrefFor(item)} aria-current={item === section ? "page" : undefined}>
               <span>{dict.sections[item]}</span>
             </Link>
@@ -211,10 +285,21 @@ export function Feed({
         {about}
       </aside>
       <main id="content" className="col-main">
-        <p className="edition-line">
-          {!filtered && newest ? <strong>{fill(dict.edition, { date: formatDay(newest) })}</strong> : null}
-          <span aria-live="polite">{countLabel}</span>
-        </p>
+        <div className="edition-bar">
+          <p className="edition-line">
+            {!filtered && newest ? <strong>{fill(dict.edition, { date: formatDay(newest) })}</strong> : null}
+            <span aria-live="polite">{countLabel}</span>
+          </p>
+          <div className="read-toggle" role="radiogroup" aria-label={dict.readFilter}>
+            <button type="button" role="radio" aria-checked={!unreadOnly} onClick={() => chooseUnread(false)}>
+              {dict.allStories}
+            </button>
+            <button type="button" role="radio" aria-checked={unreadOnly} onClick={() => chooseUnread(true)}>
+              {dict.unread}
+              {readAtLoad ? <span className="count">{unreadCount}</span> : null}
+            </button>
+          </div>
+        </div>
         {items.map((item) => (
           <Post
             key={item.story.id}
@@ -222,6 +307,7 @@ export function Feed({
             dict={dict}
             locale={locale}
             highlight={item.highlight}
+            read={isRead(item.story.id)}
           />
         ))}
         {filtered && items.length === 0 ? (

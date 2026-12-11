@@ -5,6 +5,7 @@ import type { Dictionary, Locale } from "@/lib/dictionary";
 import { Icon } from "@/components/icons";
 import { avatarParts } from "@/lib/avatar.js";
 import { RelTime, SaveButton, type PostData } from "@/components/actions";
+import { dwellMs } from "@/lib/reading.js";
 import { ShareButton } from "@/components/share-sheet";
 
 export function Avatar({ name, brand = false }: { name: string; brand?: boolean }) {
@@ -47,15 +48,21 @@ export function Post({
   locale,
   highlight = false,
   open = true,
+  read = false,
 }: {
   post: PostData;
   dict: Dictionary;
   locale: Locale;
   highlight?: boolean;
   open?: boolean;
+  read?: boolean;
 }) {
   return (
-    <article className={open ? "post" : "post lead"}>
+    <article
+      className={`post${open ? "" : " lead"}${read ? " is-read" : ""}`}
+      data-id={post.id}
+      data-dwell={dwellMs(post.short)}
+    >
       <Avatar name={post.outlet} />
       <div className="post-body">
         <p className="post-head">

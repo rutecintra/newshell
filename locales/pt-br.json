@@ -4,6 +4,7 @@
   "skip": "Ir para o conteúdo",
   "sections": {
     "brazil": "Brasil",
+    "alagoas": "Alagoas",
     "world": "Mundo"
   },
   "topics": {
@@ -102,5 +103,9 @@
   "moreOptions": "Mais",
   "instagramHint": "No celular, escolha o Instagram na lista. No computador, a imagem é baixada para você publicar.",
   "readThread": "Leia a explicação completa",
-  "copyLink": "Copiar link"
+  "copyLink": "Copiar link",
+  "readFilter": "Mostrar notícias",
+  "allStories": "Todas",
+  "unread": "Não lidas",
+  "readHint": "Uma notícia conta como lida quando você abre a explicação ou fica alguns segundos com ela na tela. Fica guardado só neste navegador."
 }

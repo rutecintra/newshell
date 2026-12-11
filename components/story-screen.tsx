@@ -5,6 +5,7 @@ import type { ReactNode } from "react";
 import { Icon } from "@/components/icons";
 import { Avatar, Post } from "@/components/post";
 import { About, Shell } from "@/components/shell";
+import { MarkRead } from "@/components/actions";
 import { Spans, StoryVisual } from "@/components/visuals";
 import { THREAD_KEYS, editionStories, reportSource, toIndexEntry } from "@/lib/content.js";
 import { formatAbsolute } from "@/lib/dates.js";
@@ -51,7 +52,7 @@ export async function StoryScreen({ locale, id }: { locale: string; id: string }
   const story = editionStories().find((item) => item.id === id);
   if (!story) notFound();
   const dict = loadDictionary(locale);
-  const home: "brazil" | "world" = story.sections.includes("brazil") ? "brazil" : "world";
+  const home: "brazil" | "alagoas" | "world" = story.sections[0] ?? "brazil";
   const copy = story.locales[locale];
   const post = toIndexEntry(story, locale);
   const report = reportSource(story);
@@ -152,6 +153,7 @@ export async function StoryScreen({ locale, id }: { locale: string; id: string }
           {story.status === "sample" ? <p className="banner">{dict.sampleNotice}</p> : null}
           <h1 className="visually-hidden">{copy.title}</h1>
           <Post post={post} dict={dict} locale={locale as Locale} open={false} />
+          <MarkRead id={story.id} />
           <ol className="replies">
             {replies.map((reply) => (
               <li key={reply.key} className="reply">

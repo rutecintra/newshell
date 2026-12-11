@@ -28,7 +28,7 @@ MIN_WORDS = 80
 TOPICS = ("politics", "education", "social-rights")
 SUBTOPICS = ("women", "lgbtqia", "racial-equality", "disability")
 STAGES = ("under-discussion", "introduced", "approved", "in-force")
-SECTIONS = ("brazil", "world")
+SECTIONS = ("brazil", "alagoas", "world")
 TAG = re.compile(r"<[^>]+>")
 ISO = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$")
 RESET = re.compile(r"([0-9]*\.?[0-9]+)(ms|s|m|h)")
@@ -94,9 +94,19 @@ def select_items(pending, known_urls, known_ids, limit):
         if url in known_urls or queue_id in known_ids or story_id(queue_id) in known_ids:
             continue
         chosen.append(item)
-        if len(chosen) >= limit:
-            break
-    return chosen
+    # Take the newest of each section in turn, so a busy national feed cannot crowd out Alagoas.
+    lanes = {}
+    for item in chosen:
+        lanes.setdefault((item.get("coverage") or [""])[0], []).append(item)
+    mixed = []
+    while lanes and len(mixed) < limit:
+        for key in list(lanes):
+            mixed.append(lanes[key].pop(0))
+            if not lanes[key]:
+                del lanes[key]
+            if len(mixed) >= limit:
+                break
+    return mixed
 
 
 def parse_model_json(text):
@@ -170,9 +180,11 @@ def build_story(item, model, reviewed_at):
             if code not in countries:
                 countries.append(code)
     if not countries:
-        countries = ["BR"] if "brazil" in (item.get("coverage") or []) else ["INT"]
+        countries = ["BR"] if {"brazil", "alagoas"} & set(item.get("coverage") or []) else ["INT"]
     stage = model.get("stage") if model.get("stage") in STAGES else "under-discussion"
     sections = [section for section in item.get("coverage") or [] if section in SECTIONS]
+    if "brazil" in sections and "world" in sections:
+        sections = ["brazil"] if "BR" in countries else ["world"]
     if not sections:
         return None
     locales = {}

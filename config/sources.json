@@ -5,8 +5,14 @@
       "outlet": "Agência Brasil",
       "feedUrl": "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml",
       "language": "pt-br",
-      "coverage": ["brazil"],
-      "topics": ["politics", "education", "social-rights"],
+      "coverage": [
+        "brazil"
+      ],
+      "topics": [
+        "politics",
+        "education",
+        "social-rights"
+      ],
       "termsNote": "Public news agency RSS. The collector stores the headline, date, and link only.",
       "termsCheckedAt": "2026-11-26"
     },
@@ -15,20 +21,162 @@
       "outlet": "Câmara dos Deputados",
       "feedUrl": "https://www.camara.leg.br/noticias/rss/ultimas-noticias",
       "language": "pt-br",
-      "coverage": ["brazil"],
-      "topics": ["politics", "education", "social-rights"],
+      "coverage": [
+        "brazil"
+      ],
+      "topics": [
+        "politics",
+        "education",
+        "social-rights"
+      ],
       "termsNote": "Public legislative RSS. The collector stores the headline, date, and link only.",
       "termsCheckedAt": "2026-11-26"
     },
     {
       "id": "un-news",
-      "outlet": "UN News",
-      "feedUrl": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
-      "language": "en",
-      "coverage": ["world"],
-      "topics": ["politics", "education", "social-rights"],
-      "termsNote": "United Nations public RSS. The collector stores the headline, date, and link only.",
-      "termsCheckedAt": "2026-11-26"
+      "outlet": "ONU News",
+      "feedUrl": "https://news.un.org/feed/subscribe/pt/news/all/rss.xml",
+      "language": "pt-br",
+      "coverage": [
+        "world"
+      ],
+      "topics": [
+        "politics",
+        "education",
+        "social-rights"
+      ],
+      "termsNote": "United Nations public RSS in Portuguese. The collector stores the headline, date, and link only.",
+      "termsCheckedAt": "2026-12-11"
+    },
+    {
+      "id": "agencia-senado",
+      "outlet": "Agência Senado",
+      "feedUrl": "https://www12.senado.leg.br/noticias/feed/todasnoticias/RSS",
+      "language": "pt-br",
+      "coverage": [
+        "brazil"
+      ],
+      "topics": [
+        "politics",
+        "education",
+        "social-rights"
+      ],
+      "termsNote": "Public legislative RSS. The collector stores the headline, date, and link only.",
+      "termsCheckedAt": "2026-12-11"
+    },
+    {
+      "id": "agencia-gov",
+      "outlet": "Agência Gov",
+      "feedUrl": "https://agenciagov.ebc.com.br/noticias/RSS",
+      "language": "pt-br",
+      "coverage": [
+        "brazil"
+      ],
+      "topics": [
+        "politics",
+        "education",
+        "social-rights"
+      ],
+      "termsNote": "Public federal government RSS. The collector stores the headline, date, and link only.",
+      "termsCheckedAt": "2026-12-11"
+    },
+    {
+      "id": "bbc-brasil",
+      "outlet": "BBC News Brasil",
+      "feedUrl": "https://feeds.bbci.co.uk/portuguese/rss.xml",
+      "language": "pt-br",
+      "coverage": [
+        "brazil",
+        "world"
+      ],
+      "topics": [
+        "politics",
+        "education",
+        "social-rights"
+      ],
+      "termsNote": "Public broadcaster RSS. The collector stores the headline, date, and link only; drafts summarise in our own words and link the original.",
+      "termsCheckedAt": "2026-12-11"
+    },
+    {
+      "id": "dw-brasil",
+      "outlet": "DW Brasil",
+      "feedUrl": "https://rss.dw.com/xml/rss-br-all",
+      "language": "pt-br",
+      "coverage": [
+        "brazil",
+        "world"
+      ],
+      "topics": [
+        "politics",
+        "education",
+        "social-rights"
+      ],
+      "termsNote": "Public broadcaster RSS. The collector stores the headline, date, and link only; drafts summarise in our own words and link the original.",
+      "termsCheckedAt": "2026-12-11"
+    },
+    {
+      "id": "g1-alagoas",
+      "outlet": "g1 Alagoas",
+      "feedUrl": "https://g1.globo.com/rss/g1/al/",
+      "language": "pt-br",
+      "coverage": [
+        "alagoas"
+      ],
+      "topics": [
+        "politics",
+        "education",
+        "social-rights"
+      ],
+      "termsNote": "Commercial regional RSS. The collector stores the headline, date, and link only; drafts summarise in our own words and link the original.",
+      "termsCheckedAt": "2026-12-11"
+    },
+    {
+      "id": "gazetaweb",
+      "outlet": "Gazeta de Alagoas",
+      "feedUrl": "https://www.gazetaweb.com/rss",
+      "language": "pt-br",
+      "coverage": [
+        "alagoas"
+      ],
+      "topics": [
+        "politics",
+        "education",
+        "social-rights"
+      ],
+      "termsNote": "Commercial regional RSS. The collector stores the headline, date, and link only; drafts summarise in our own words and link the original.",
+      "termsCheckedAt": "2026-12-11"
+    },
+    {
+      "id": "alagoas-24-horas",
+      "outlet": "Alagoas 24 Horas",
+      "feedUrl": "https://www.alagoas24horas.com.br/feed/",
+      "language": "pt-br",
+      "coverage": [
+        "alagoas"
+      ],
+      "topics": [
+        "politics",
+        "education",
+        "social-rights"
+      ],
+      "termsNote": "Commercial regional RSS. The collector stores the headline, date, and link only; drafts summarise in our own words and link the original.",
+      "termsCheckedAt": "2026-12-11"
+    },
+    {
+      "id": "ale-alagoas",
+      "outlet": "Assembleia Legislativa de Alagoas",
+      "feedUrl": "https://www.al.al.leg.br/RSS",
+      "language": "pt-br",
+      "coverage": [
+        "alagoas"
+      ],
+      "topics": [
+        "politics",
+        "education",
+        "social-rights"
+      ],
+      "termsNote": "Public state legislative RSS. The collector stores the headline, date, and link only.",
+      "termsCheckedAt": "2026-12-11"
     }
   ]
 }

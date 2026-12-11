@@ -68,6 +68,22 @@ class DraftTest(unittest.TestCase):
         self.assertEqual(built["meta"]["locales"]["pt-br"]["description"], model()["locales"]["pt-br"]["description"])
         self.assertNotIn("en", built["markdown"])
 
+    def test_select_items_alternates_sections(self):
+        def entry(n, coverage):
+            return dict(item(), id=f"id{n}", url=f"https://example.com/{n}", coverage=coverage)
+        pending = [entry(1, ["brazil"]), entry(2, ["brazil"]), entry(3, ["brazil"]), entry(4, ["alagoas"]), entry(5, ["world"])]
+        chosen = select_items(pending, set(), set(), 3)
+        self.assertEqual([e["coverage"][0] for e in chosen], ["brazil", "alagoas", "world"])
+
+    def test_brazil_or_world_source_follows_the_countries(self):
+        m = model()
+        both = dict(item(), coverage=["brazil", "world"])
+        self.assertEqual(build_story(both, m, "2026-11-27T04:00:00Z")["meta"]["sections"], ["brazil"])
+        m["countries"] = ["IL"]
+        self.assertEqual(build_story(both, m, "2026-11-27T04:00:00Z")["meta"]["sections"], ["world"])
+        alagoas = dict(item(), coverage=["alagoas"])
+        self.assertEqual(build_story(alagoas, model(), "2026-11-27T04:00:00Z")["meta"]["sections"], ["alagoas"])
+
     def test_reads_the_dotted_locales_key_groq_returns(self):
         m = model()
         m["locales.pt-br"] = m.pop("locales")["pt-br"]

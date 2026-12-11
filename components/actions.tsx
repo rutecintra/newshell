@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
 import { formatAbsolute, formatAgo, shortDate } from "@/lib/dates.js";
+import { remember } from "@/lib/reading.js";
 import type { Dictionary } from "@/lib/dictionary";
 import { Icon } from "@/components/icons";
 
@@ -81,6 +82,34 @@ export function SaveButton({ post, dict }: { post: PostData; dict: Dictionary })
       <Icon name="bookmark" filled={pressed} />
     </button>
   );
+}
+
+// Read state lives in localStorage like saved posts: { storyId: firstReadAtMs }.
+const READ_KEY = "newshell:read";
+
+export function readIds(): Record<string, number> {
+  try {
+    const value = JSON.parse(localStorage.getItem(READ_KEY) ?? "{}");
+    return value && typeof value === "object" ? value : {};
+  } catch {
+    return {};
+  }
+}
+
+export function markRead(id: string) {
+  const read = readIds();
+  if (read[id]) return;
+  try {
+    localStorage.setItem(READ_KEY, JSON.stringify(remember(read, id, Date.now())));
+  } catch {
+    // Private mode or full storage: nothing to keep.
+  }
+}
+
+// Opening the explanation is the strongest signal: the story is read.
+export function MarkRead({ id }: { id: string }) {
+  useEffect(() => markRead(id), [id]);
+  return null;
 }
 
 export function RelTime({ iso }: { iso: string }) {

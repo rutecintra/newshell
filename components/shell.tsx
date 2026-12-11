@@ -4,7 +4,7 @@ import { savedPath, sectionPath } from "@/lib/routes.js";
 import type { Dictionary, Locale } from "@/lib/dictionary";
 import { Icon, type IconName } from "@/components/icons";
 
-type Current = "brazil" | "world" | "saved";
+type Current = "brazil" | "alagoas" | "world" | "saved";
 
 export function Shell({
   locale,
@@ -19,6 +19,7 @@ export function Shell({
 }) {
   const items: [Current, string, string, IconName][] = [
     ["brazil", sectionPath(locale, "brazil"), dict.sections.brazil, "home"],
+    ["alagoas", sectionPath(locale, "alagoas"), dict.sections.alagoas, "pin"],
     ["world", sectionPath(locale, "world"), dict.sections.world, "globe"],
     ["saved", savedPath(locale), dict.saved, "bookmark"],
   ];
@@ -40,7 +41,7 @@ export function Shell({
               {items.map(([key, href, label, icon]) => (
                 <li key={key}>
                   <Link className="nav-item" href={href} aria-current={key === current ? "page" : undefined}>
-                    <Icon name={icon} filled={key === current && icon !== "globe"} />
+                    <Icon name={icon} filled={key === current && icon !== "globe" && icon !== "pin"} />
                     <span>{label}</span>
                   </Link>
                 </li>
@@ -60,6 +61,7 @@ export function About({ dict, children }: { dict: Dictionary; children?: ReactNo
       <h2>{dict.about}</h2>
       <p>{dict.siteDescription}</p>
       <p className="muted">{dict.orderedBy}</p>
+      <p className="muted">{dict.readHint}</p>
       {children}
     </section>
   );

@@ -1,6 +1,8 @@
 import unittest
 
-from collect import item_id, normalize_url, parse_feed, plain_text
+import gzip
+
+from collect import feed_text, item_id, normalize_url, parse_feed, plain_text
 
 
 class CollectTest(unittest.TestCase):
@@ -33,6 +35,11 @@ class CollectTest(unittest.TestCase):
         self.assertEqual(items[0]["url"], "https://example.com/a")
         self.assertEqual(items[0]["summary"], "Short summary.")
         self.assertTrue(items[0]["publishedAt"].startswith("2026-11-26T12:00:00"))
+
+    def test_feed_text_reads_gzip_sent_without_asking(self):
+        xml = "<rss><channel><title>Alagoas</title></channel></rss>"
+        self.assertEqual(feed_text(gzip.compress(xml.encode("utf-8"))), xml)
+        self.assertEqual(feed_text(xml.encode("utf-8")), xml)
 
 
 if __name__ == "__main__":

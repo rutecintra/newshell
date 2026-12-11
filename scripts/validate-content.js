@@ -74,7 +74,7 @@ function checkSourcesFile() {
     if (!isHttps(source.feedUrl)) fail(`${where}: feedUrl must be https`);
     if (!SOURCE_LANGUAGES.includes(source.language)) fail(`${where}: language is not supported`);
     if (!Array.isArray(source.coverage) || source.coverage.some((item) => !SECTIONS.includes(item))) {
-      fail(`${where}: coverage must list brazil and/or world`);
+      fail(`${where}: coverage must list sections from ${SECTIONS.join(", ")}`);
     }
     if (!Array.isArray(source.topics) || source.topics.some((item) => !TOPICS.includes(item))) {
       fail(`${where}: topics are invalid`);

@@ -1,6 +1,6 @@
 # News, explained
 
-A static Portuguese edition of short news explanations. Brazil opens the site. World keeps up to three highlights, then the latest stories. Search and filters live in the page address. English stays off while the Groq free plan is in use.
+A static Portuguese edition of short news explanations. Brazil opens the site, Alagoas carries state and city news, and World keeps up to three highlights, then the latest stories. Search and filters live in the page address. Readers can show only unread stories: a story counts as read when its explanation is opened, or when its post stays at least 60% on screen, with the tab visible, for its reading time (about 200 ms a word, 1.5 to 8 seconds). Read state and saved stories stay in the browser's localStorage. English stays off while the Groq free plan is in use.
 
 ## Publication flow
 
@@ -19,8 +19,8 @@ flowchart TD
   vercel --> site["Public edition"]
 ```
 
-1. **Collect.** The `collect` workflow runs at minutes 17 and 47, or from the Actions tab. It reads the feeds in `config/sources.json` and, when a headline is new, commits title, date, and link to `queue/pending.json` on the `queue` branch. The article text stays out of the repository. This branch does not deploy.
-2. **Draft.** The `draft` workflow runs daily at 12:20 UTC, or from the Actions tab. It takes up to 30 queued headlines that are not drafted yet that day, extracts each article with Trafilatura, and asks Groq for the Portuguese explanation. Calls wait when the free per-minute token limit is full. Stories are written with `status: "published"`.
+1. **Collect.** The `collect` workflow runs at minutes 17 and 47, or from the Actions tab. It reads the feeds in `config/sources.json` (national, world and Alagoas outlets; gzip feeds are decoded) and, when a headline is new, commits title, date, and link to `queue/pending.json` on the `queue` branch. The article text stays out of the repository. This branch does not deploy.
+2. **Draft.** The `draft` workflow runs daily at 12:20 UTC, or from the Actions tab. It takes up to 30 queued headlines that are not drafted yet that day, alternating Brasil, Alagoas and Mundo so no section crowds out the others, extracts each article with Trafilatura, and asks Groq for the Portuguese explanation. Calls wait when the free per-minute token limit is full. Stories are written with `status: "published"`.
 3. **Validate and push.** The workflow runs `npm run validate:content`, makes one commit with all new stories, and pushes it to `main`. A story that fails validation never lands.
 4. **Publish.** Vercel deploys `main`. The story appears on [newshell-eight.vercel.app](https://newshell-eight.vercel.app). A later correction stays at the same address.
 
@@ -54,7 +54,7 @@ The Vercel project should track `main` on the Hobby plan.
 
 ## Edition files
 
-Stories live in `content/stories/<id>/` with `meta.json` and `pt-br.md`. `locales["pt-br"].short` in `meta.json` is the news in one plain post of at most 280 characters; `pt-br.md` is plain paragraphs with no headings, and each one is shown as its own reply. Older stories still carry four `##` sections; their paragraphs are read in order the same way. Interface copy is in `locales/pt-br.json`. Feed registration is `config/sources.json`.
+Stories live in `content/stories/<id>/` with `meta.json` and `pt-br.md`. `locales["pt-br"].short` in `meta.json` is the news in one plain post of at most 280 characters; `pt-br.md` is plain paragraphs with no headings, and each one is shown as its own reply. Older stories still carry four `##` sections; their paragraphs are read in order the same way. Interface copy is in `locales/pt-br.json`. Feed registration is `config/sources.json`; a source's `coverage` lists `brazil`, `alagoas` and/or `world`. A source that covers both `brazil` and `world` (BBC News Brasil, DW Brasil) files each story by the countries the model finds.
 
 `python3 scripts/collect.py` stores headlines, dates, and links in `queue/`. It does not store full articles. The scheduled workflow commits that queue on the `queue` branch only when the metadata changes.
 
