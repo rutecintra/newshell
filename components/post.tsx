@@ -3,12 +3,12 @@ import { fill } from "@/lib/fill.js";
 import { storyPath } from "@/lib/routes.js";
 import type { Dictionary, Locale } from "@/lib/dictionary";
 import { Icon } from "@/components/icons";
-import { RelTime, SaveButton, ShareButton, type PostData } from "@/components/actions";
+import { avatarParts } from "@/lib/avatar.js";
+import { RelTime, SaveButton, type PostData } from "@/components/actions";
+import { ShareButton } from "@/components/share-sheet";
 
 export function Avatar({ name, brand = false }: { name: string; brand?: boolean }) {
-  const words = name.split(/\s+/).filter((word) => /^\p{Lu}/u.test(word));
-  const initials = (words.length > 0 ? words : [name]).slice(0, 2).map((word) => word[0]).join("");
-  const tone = [...name].reduce((sum, char) => sum + char.charCodeAt(0), 0) % 5;
+  const { initials, tone } = avatarParts(name);
   return (
     <span className={brand ? "avatar brand-avatar" : `avatar tone-${tone}`} aria-hidden="true">
       {brand ? "N" : initials}
@@ -24,7 +24,7 @@ export function PostActions({ post, dict, locale }: { post: PostData; dict: Dict
   return (
     <div className="actions">
       <SaveButton post={post} dict={dict} />
-      <ShareButton path={storyPath(locale, post.id)} title={post.title} dict={dict} />
+      <ShareButton post={post} path={storyPath(locale, post.id)} dict={dict} />
       <a
         className="action"
         href={post.sourceUrl}

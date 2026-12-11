@@ -83,40 +83,6 @@ export function SaveButton({ post, dict }: { post: PostData; dict: Dictionary })
   );
 }
 
-export function ShareButton({ path, title, dict }: { path: string; title: string; dict: Dictionary }) {
-  const [status, setStatus] = useState("");
-
-  async function share() {
-    const url = new URL(path, window.location.origin).toString();
-    if (typeof navigator.share === "function") {
-      try {
-        await navigator.share({ title, url });
-        return;
-      } catch (error) {
-        if (error instanceof DOMException && error.name === "AbortError") return;
-      }
-    }
-    try {
-      await navigator.clipboard.writeText(url);
-      setStatus(dict.copied);
-      window.setTimeout(() => setStatus(""), 2500);
-    } catch {
-      window.prompt(dict.copyFallback, url);
-    }
-  }
-
-  return (
-    <>
-      <button type="button" className="action" aria-label={dict.share} title={dict.share} onClick={share}>
-        <Icon name="share" />
-      </button>
-      <span className="action-status" role="status">
-        {status}
-      </span>
-    </>
-  );
-}
-
 export function RelTime({ iso }: { iso: string }) {
   const [now, setNow] = useState<number | null>(null);
   useEffect(() => setNow(Date.now()), []);

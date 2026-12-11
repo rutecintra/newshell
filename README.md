@@ -54,7 +54,7 @@ The Vercel project should track `main` on the Hobby plan.
 
 ## Edition files
 
-Stories live in `content/stories/<id>/` with `meta.json` and `pt-br.md`. `locales["pt-br"].short` in `meta.json` is the news in one plain post of at most 280 characters; each paragraph of `pt-br.md` is shown as its own reply. Interface copy is in `locales/pt-br.json`. Feed registration is `config/sources.json`.
+Stories live in `content/stories/<id>/` with `meta.json` and `pt-br.md`. `locales["pt-br"].short` in `meta.json` is the news in one plain post of at most 280 characters; `pt-br.md` is plain paragraphs with no headings, and each one is shown as its own reply. Older stories still carry four `##` sections; their paragraphs are read in order the same way. Interface copy is in `locales/pt-br.json`. Feed registration is `config/sources.json`.
 
 `python3 scripts/collect.py` stores headlines, dates, and links in `queue/`. It does not store full articles. The scheduled workflow commits that queue on the `queue` branch only when the metadata changes.
 

@@ -22,10 +22,7 @@ def model():
         "title": "Um fato conferido na reportagem",
         "description": "A reportagem descreve um fato. O estágio ainda depende do texto original.",
         "short": "Uma notícia explicada em poucas palavras.",
-        "whatHappened": section,
-        "inPlainTerms": section,
-        "whoMayBeAffected": section,
-        "whereThingsStand": section,
+        "thread": [section, section, section, section],
     }
     return {
         "topics": ["education", "not-a-topic"],
@@ -66,7 +63,9 @@ class DraftTest(unittest.TestCase):
         self.assertEqual(built["meta"]["status"], "published")
         self.assertEqual(built["meta"]["topics"], ["education"])
         self.assertEqual(built["meta"]["countries"], ["BR"])
-        self.assertIn("## what-happened", built["markdown"]["pt-br"])
+        self.assertNotIn("##", built["markdown"]["pt-br"])
+        self.assertEqual(built["markdown"]["pt-br"].count("\n\n"), 3)
+        self.assertEqual(built["meta"]["locales"]["pt-br"]["description"], model()["locales"]["pt-br"]["description"])
         self.assertNotIn("en", built["markdown"])
 
     def test_reads_the_dotted_locales_key_groq_returns(self):
@@ -77,6 +76,12 @@ class DraftTest(unittest.TestCase):
         self.assertEqual(copy["title"], "Um fato conferido na reportagem")
         self.assertEqual(copy["short"], "Uma notícia explicada em poucas palavras.")
         self.assertNotIn("relato acima", built["markdown"]["pt-br"])
+
+    def test_a_one_sentence_description_gets_no_filler(self):
+        m = model()
+        m["locales"]["pt-br"]["description"] = "Uma frase só"
+        copy = build_story(item(), m, "2026-11-27T04:00:00Z")["meta"]["locales"]["pt-br"]
+        self.assertEqual(copy["description"], "Uma frase só")
 
     def test_short_is_stored_and_falls_back_when_too_long_or_missing(self):
         built = build_story(item(), model(), "2026-11-27T04:00:00Z")

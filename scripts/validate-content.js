@@ -53,10 +53,6 @@ function isHttps(value) {
   }
 }
 
-function sentenceCount(value) {
-  return (String(value).match(/[.!?](?:\s|$)/g) || []).length;
-}
-
 function readJson(file) {
   return JSON.parse(fs.readFileSync(file, "utf8"));
 }
@@ -204,12 +200,11 @@ function checkStory(story) {
     ) {
       fail(`${where}: ${locale} short must be a non-empty string of at most 280 characters`);
     }
-    if (sentenceCount(copy.description) < 2) {
-      fail(`${where}: ${locale} description needs two sentences`);
-    }
-    for (const key of EXPLANATION_KEYS) {
-      if (!copy.blocks[key] || copy.blocks[key].length === 0) {
-        fail(`${where}: ${locale} is missing ${key}`);
+    if (!copy.blocks.thread) {
+      for (const key of EXPLANATION_KEYS) {
+        if (!copy.blocks[key] || copy.blocks[key].length === 0) {
+          fail(`${where}: ${locale} is missing ${key}`);
+        }
       }
     }
     const words = explanationWordCount(copy.blocks);

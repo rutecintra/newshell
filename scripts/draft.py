@@ -29,12 +29,6 @@ TOPICS = ("politics", "education", "social-rights")
 SUBTOPICS = ("women", "lgbtqia", "racial-equality", "disability")
 STAGES = ("under-discussion", "introduced", "approved", "in-force")
 SECTIONS = ("brazil", "world")
-FIELDS = (
-    ("what-happened", "whatHappened"),
-    ("in-plain-terms", "inPlainTerms"),
-    ("who-may-be-affected", "whoMayBeAffected"),
-    ("where-things-stand", "whereThingsStand"),
-)
 TAG = re.compile(r"<[^>]+>")
 ISO = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$")
 RESET = re.compile(r"([0-9]*\.?[0-9]+)(ms|s|m|h)")
@@ -66,15 +60,6 @@ def story_id(queue_id):
 
 def now_iso():
     return datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
-
-
-def word_count(locale_copy):
-    text = " ".join(locale_copy[field] for _, field in FIELDS)
-    return len([word for word in text.split() if word])
-
-
-def sentence_count(value):
-    return len(re.findall(r"[.!?](?:\s|$)", value))
 
 
 def clean_line(value):
@@ -162,13 +147,10 @@ def long_strings(value, found=None):
     return found
 
 
-def field_text(block, field):
-    snake = re.sub(r"(?<!^)(?=[A-Z])", "_", field).lower()
-    kebab = snake.replace("_", "-")
-    for key in (field, snake, kebab):
-        if block.get(key):
-            return block.get(key)
-    return ""
+def thread_text(value):
+    if isinstance(value, list):
+        value = "\n\n".join(str(part) for part in value)
+    return prose(value)
 
 
 def build_story(item, model, reviewed_at):
@@ -200,25 +182,14 @@ def build_story(item, model, reviewed_at):
         copy = locale_block(model, locale)
         title = clean_line(copy.get("title") or item.get("title"))
         description = clean_line(copy.get("description") or item.get("summary"))
-        fields = {field: prose(field_text(copy, field)) for _, field in FIELDS}
-        count = word_count(fields)
-        if count < MIN_WORDS and len(recovered.split()) >= MIN_WORDS:
-            fields = {
-                "whatHappened": recovered,
-                "inPlainTerms": "O mecanismo é o que o relato acima descreve.",
-                "whoMayBeAffected": "As pessoas afetadas são as que o relato acima nomeia.",
-                "whereThingsStand": "O estágio é só o que o relato acima afirma.",
-            }
-            count = word_count(fields)
-        if description and sentence_count(description) < 2:
-            description = description.rstrip(".") + ". A reportagem original está ligada nesta matéria."
-        if not title or sentence_count(description) < 2 or count < MIN_WORDS:
+        thread = thread_text(copy.get("thread"))
+        if len(thread.split()) < MIN_WORDS and len(recovered.split()) >= MIN_WORDS:
+            thread = recovered
+        count = len(thread.split())
+        if not title or not description or count < MIN_WORDS:
             keys = ",".join(copy.keys()) if copy else "missing"
             top = ",".join(model.keys())
             report(f"reject {item['id']} {locale}: {count} words, keys={keys}, model={top}")
-            return None
-        if any(not fields[field] for _, field in FIELDS):
-            print(f"reject {item['id']} {locale}: a section is empty")
             return None
         locales[locale] = {
             "title": title,
@@ -226,9 +197,7 @@ def build_story(item, model, reviewed_at):
             "short": short_text(copy.get("short"), description),
             "reviewedAt": reviewed_at,
         }
-        markdown[locale] = "\n".join(
-            f"## {heading}\n\n{fields[field]}\n" for heading, field in FIELDS
-        )
+        markdown[locale] = thread + "\n"
     meta = {
         "id": story_id(item["id"]),
         "status": "published",
@@ -423,16 +392,18 @@ def ask_groq(api_key, model_name, item, article):
         "topics must be chosen from politics, education, social-rights. "
         "subtopics may be empty or chosen from women, lgbtqia, racial-equality, disability. "
         "countries are ISO codes or INT. stage is under-discussion, introduced, approved, or in-force. "
-        "The description is exactly two sentences. "
+        "description is one or two sentences for search engines. "
         "short is the news in one plain-language post that anyone understands, at most 280 characters. "
-        "Together the four sections run from 150 to 300 words. "
-        "Each section is read as a thread of replies, one reply per paragraph. "
-        "Write short paragraphs separated by a blank line, one idea each, ideally under 280 characters. "
-        "Use plain everyday words and no jargon. "
+        "thread is a list of 4 to 8 short paragraphs that follow the short post like replies, "
+        "150 to 300 words in all, each paragraph one idea, ideally under 280 characters. "
+        "Read together, the paragraphs say naturally what happened, who is involved, where, "
+        "which outlet or body reported it, whether it is already in force or still being decided, and who it affects. "
+        "Write plain text only: no headings, labels, lists, or lead-ins such as 'O que aconteceu'. "
+        "Do not repeat the short post. Use plain everyday words and no jargon. "
         "Explain an acronym the first time it appears. Do not paste long quotations. "
         "Write every string in Portuguese. "
-        "Keys: topics, subtopics, countries, stage, locales.pt-br. "
-        "locales.pt-br has title, description, short, whatHappened, inPlainTerms, whoMayBeAffected, whereThingsStand."
+        'Return this shape: {"topics": [], "subtopics": [], "countries": [], "stage": "", '
+        '"locales": {"pt-br": {"title": "", "description": "", "short": "", "thread": []}}}.'
     )
     body = {
         "model": model_name,

@@ -6,7 +6,7 @@ import { Icon } from "@/components/icons";
 import { Avatar, Post } from "@/components/post";
 import { About, Shell } from "@/components/shell";
 import { Spans, StoryVisual } from "@/components/visuals";
-import { editionStories, reportSource, toIndexEntry } from "@/lib/content.js";
+import { THREAD_KEYS, editionStories, reportSource, toIndexEntry } from "@/lib/content.js";
 import { formatAbsolute } from "@/lib/dates.js";
 import { fill } from "@/lib/fill.js";
 import { loadDictionary } from "@/lib/i18n.js";
@@ -44,13 +44,6 @@ export async function storyMetadata(locale: string, id: string): Promise<Metadat
   };
 }
 
-const sections = [
-  ["what-happened", "whatHappened"],
-  ["in-plain-terms", "inPlainTerms"],
-  ["who-may-be-affected", "whoMayBeAffected"],
-  ["where-things-stand", "whereThingsStand"],
-] as const;
-
 type Span = { type: string; text: string; href?: string };
 
 export async function StoryScreen({ locale, id }: { locale: string; id: string }) {
@@ -71,8 +64,8 @@ export async function StoryScreen({ locale, id }: { locale: string; id: string }
     "O estágio é só o que o relato acima afirma.",
   ]);
   // Each paragraph is one reply; visuals follow their section; corrections and sources close the thread.
-  const replies: { key: string; label?: string; body: ReactNode }[] = [];
-  for (const [key, label] of sections) {
+  const replies: { key: string; body: ReactNode }[] = [];
+  for (const key of THREAD_KEYS) {
     // ponytail: older drafts carry "…o relato acima…" filler from draft.py's fallback; it says nothing, so skip it.
     const paragraphs = (copy.blocks[key] ?? []).filter(
       (spans: Span[]) => !FILLER.has(spans.map((span) => span.text).join("")),
@@ -80,7 +73,6 @@ export async function StoryScreen({ locale, id }: { locale: string; id: string }
     paragraphs.forEach((spans: Span[], index: number) => {
       replies.push({
         key: `${key}-${index}`,
-        label: index === 0 ? dict[label] : undefined,
         body: (
           <p className="post-text">
             <Spans spans={spans} />
@@ -105,7 +97,6 @@ export async function StoryScreen({ locale, id }: { locale: string; id: string }
   if (story.corrections.length > 0) {
     replies.push({
       key: "corrections",
-      label: dict.corrections,
       body: (
         <ul className="plain-list">
           {story.corrections.map((correction: { at: string; summary: Record<string, string> }) => (
@@ -120,7 +111,6 @@ export async function StoryScreen({ locale, id }: { locale: string; id: string }
   }
   replies.push({
     key: "sources",
-    label: dict.sourcesHeading,
     body: (
       <>
         <ul className="plain-list sources">
@@ -169,7 +159,6 @@ export async function StoryScreen({ locale, id }: { locale: string; id: string }
                 <div className="post-body">
                   <p className="post-head">
                     <strong>{post.outlet}</strong>
-                    {reply.label ? <span className="label">{reply.label}</span> : null}
                   </p>
                   {reply.body}
                 </div>
