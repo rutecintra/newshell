@@ -1,5 +1,285 @@
 [
   {
+    "id": "7684396f7935f1c6",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Câmara conclui votação de projeto do ajuste fiscal que taxa big techs; texto segue para sanção",
+    "summary": "Deputados aprovaram emenda do Senado sobre tributação, em alguns casos, de Fundos de Investimento Imobiliário (FII) e Fundos de Investimento nas Cadeias Produtivas Agroindustriais (Fiagro)",
+    "url": "https://www.camara.leg.br/noticias/1328526-camara-conclui-votacao-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-texto-segue-para-sancao",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-11T03:29:00Z",
+    "collectedAt": "2026-12-11T09:52:48Z"
+  },
+  {
+    "id": "edc49c63fe9bbbc3",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Câmara aprova em 1º turno o texto-base da PEC do ajuste fiscal",
+    "summary": "Votação da proposta deve prosseguir nesta sexta-feira (11)",
+    "url": "https://www.camara.leg.br/noticias/1328507-camara-aprova-em-1o-turno-o-texto-base-da-pec-do-ajuste-fiscal",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-11T02:34:00Z",
+    "collectedAt": "2026-12-11T09:52:48Z"
+  },
+  {
+    "id": "af3117c85aafa156",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Agência climática dos EUA confirma El Niño intenso até março de 2027",
+    "summary": "O fenômeno El Niño ainda será intenso até março de 2027, diminuindo sua força e chegando à neutralidade por volta de junho. Há possibilidade remota do fenômeno La Niña se iniciar a partir de setembro, segundo o informe. As informações são do Departamento Nacional de Oceanos e At…",
+    "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/agencia-climatica-dos-eua-confirma-el-nino-intenso-ate-marco-de-2027",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-11T00:51:00Z",
+    "collectedAt": "2026-12-11T09:52:47Z"
+  },
+  {
+    "id": "847e5298653799ce",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Câmara começa a analisar PEC do ajuste fiscal",
+    "summary": "A Câmara dos Deputados começou há pouco a análise da proposta de Emenda à Constituição (PEC) 26/2026, que trata do ajuste fiscal. O texto, que foi aprovado pelo Senado no início da tarde desta quinta-feira (10), muda regras fiscais, orçamentárias e administrativas, quando a dívi…",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-comeca-analisar-pec-do-ajuste-fiscal",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-11T00:39:00Z",
+    "collectedAt": "2026-12-11T09:52:47Z"
+  },
+  {
+    "id": "771b9cbd7b71db94",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Mega-Sena acumula para R$ 12 milhões; confira os números sorteados",
+    "summary": "Nenhum apostador acertou as seis dezenas do Concurso 3.097 da Mega-Sena, realizado nesta quinta-feira (10). O prêmio acumulou e está estimado em R$ 12 milhões para o próximo sorteio. Os números sorteados foram: 08 - 12 - 33 - 37 - 39 - 60 38 apostas acertaram cinco dezenas e irã…",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-12-milhoes-confira-os-numeros-sorteados",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-11T00:34:00Z",
+    "collectedAt": "2026-12-11T09:52:47Z"
+  },
+  {
+    "id": "7e2fb48d7ebb56e5",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "PEC do ajuste fiscal: Motta anuncia acordo para retirar limite a repasses aos estados",
+    "summary": "O texto-base da proposta foi aprovado em 1º turno no Plenário da Câmara",
+    "url": "https://www.camara.leg.br/noticias/1328515-pec-do-ajuste-fiscal-motta-anuncia-acordo-para-retirar-limite-a-repasses-aos-estados",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-11T00:31:00Z",
+    "collectedAt": "2026-12-11T09:52:48Z"
+  },
+  {
+    "id": "55962e21be5f72bd",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Paraná confirma duas mortes em acidentes relacionados às chuvas",
+    "summary": "O Corpo de Bombeiros Militares do Paraná (CBMPR) confirmou duas vítimas fatais em acidentes relacionados às chuvas intensas que atingiram a região na última quarta-feira (9), na região de Curitiba. A Defesa Civil do Rio Grande do Sul também relatou danos intensos em dez cidades.…",
+    "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/parana-confirma-duas-mortes-em-acidentes-relacionados-chuvas",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-11T00:12:00Z",
+    "collectedAt": "2026-12-11T09:52:47Z"
+  },
+  {
+    "id": "30324b0eaa56622f",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Deputados analisam PEC do ajuste fiscal vinda do Senado; acompanhe",
+    "summary": "",
+    "url": "https://www.camara.leg.br/noticias/1328416-deputados-analisam-pec-do-ajuste-fiscal-vinda-do-senado-acompanhe",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-10T23:54:00Z",
+    "collectedAt": "2026-12-11T09:52:48Z"
+  },
+  {
+    "id": "b3835dccf63ee4c2",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Câmara do Rio aprova taxa para turistas que se hospedarem na cidade",
+    "summary": "A Câmara Municipal do Rio de Janeiro aprovou, nesta quinta-feira (10), a criação de uma taxa para turistas brasileiros e estrangeiros que se hospedarem na cidade. O valor será de R$ 20 por dia para cada pessoa. O projeto de lei seguirá para sanção ou veto da Prefeitura. A cobran…",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/camara-do-rio-aprova-taxa-para-turistas-que-se-hospedarem-na-cidade",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-10T23:38:00Z",
+    "collectedAt": "2026-12-11T09:52:47Z"
+  },
+  {
+    "id": "1d7622f8748ef6a7",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Lula tem fé inabalável na democracia, diz Nunes Marques em diplomação",
+    "summary": "O presidente do Tribunal Superior Eleitoral (TSE), ministro Kassio Nunes Marques, disse, nesta quinta-feira (10), que o presidente reeleito Luiz Inácio Lula da Silva tem “uma fé inabalável na democracia e no Brasil”. O ministro discursou após a diplomação de Lula e do vice-presi…",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/lula-tem-fe-inabalavel-na-democracia-diz-nunes-marques-em-diplomacao",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-10T23:33:00Z",
+    "collectedAt": "2026-12-11T09:52:47Z"
+  },
+  {
+    "id": "75693b9dcddca78f",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Enade: 81% dos alunos de EAD e tecnológicos são 1º da família no curso",
+    "summary": "No Brasil, 81% dos concluintes dos cursos tecnológicos e no ensino a distância (EAD) em 2025 são os primeiros da família a chegar ao ensino superior. No ensino presencial, esse índice cai para 57%, ou seja, 43% têm pelo menos um dos pais com diploma universitário. Entre os estud…",
+    "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enade-81-dos-alunos-de-ead-e-tecnologicos-sao-1o-da-familia-no-curso",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-10T23:29:00Z",
+    "collectedAt": "2026-12-11T09:52:47Z"
+  },
+  {
+    "id": "d7675f4beb583c22",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Dólar sobe 1,71% e fecha próximo de R$ 5,80 em dia de aversão ao risco",
+    "summary": "O dólar fechou em forte alta nesta quinta-feira (10), com valorização de cerca de 1,7% e cotação próxima de R$ 5,80, enquanto o Ibovespa recuou aproximadamente 1,5%, pressionado pelas incertezas em torno do pacote fiscal do governo brasileiro e pela perspectiva de juros mais ele…",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-171-e-fecha-proximo-de-r-580-em-dia-de-aversao-ao-risco",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-10T23:15:00Z",
+    "collectedAt": "2026-12-11T09:52:47Z"
+  },
+  {
+    "id": "a0b8a85675619641",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Desoneração de gasolina e etanol é prorrogada até fim do ano",
+    "summary": "Em mais um adiamento, o governo federal prorrogou até 31 de dezembro de 2026 a desoneração dos tributos federais que incidem sobre a gasolina e o etanol. A decisão mantém zeradas as alíquotas de impostos sobre os combustíveis e preserva a subvenção econômica concedida ao etanol…",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-de-gasolina-e-etanol-e-prorrogada-ate-fim-do-ano",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-10T22:56:00Z",
+    "collectedAt": "2026-12-11T09:52:47Z"
+  },
+  {
+    "id": "d5df3d34d214d8c8",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Projeto do ajuste fiscal que taxa big techs e aumenta tributo de bancos volta à Câmara",
+    "summary": "Proposta foi aprovada com alterações no Senado",
+    "url": "https://www.camara.leg.br/noticias/1328496-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-aumenta-tributo-de-bancos-volta-a-camara",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-10T22:50:00Z",
+    "collectedAt": "2026-12-11T09:52:48Z"
+  },
+  {
+    "id": "51ffa6ceaea0e5b5",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Ministério da Saúde recebe 25 mil doses de vacina contra mpox",
+    "summary": "O Ministério da Saúde recebeu, nesta quinta-feira (10), 25 mil doses da vacina contra a mpox para o Sistema Único de Saúde (SUS). Cada frasco permitirá até cinco aplicações, o que representa potencial para vacinar mais de 60 mil pessoas, considerando esquema vacinal de duas dose…",
+    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-10T22:44:00Z",
+    "collectedAt": "2026-12-11T09:52:47Z"
+  },
+  {
+    "id": "306e62fb1f4a0c3a",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Ambientalistas e órgãos públicos defendem saídas para animais silvestres em canais artificiais",
+    "summary": "Manifesto de 103 entidades pede lei federal; estudo mapeou 504 km de canais de irrigação na divisa entre Bahia, Minas Gerais e Goiás",
+    "url": "https://www.camara.leg.br/noticias/1328459-ambientalistas-e-orgaos-publicos-defendem-saidas-para-animais-silvestres-em-canais-artificiais",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-10T21:47:00Z",
+    "collectedAt": "2026-12-11T09:52:48Z"
+  },
+  {
+    "id": "cc9ef01fab94d804",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Projeto protege herdeiro excluído da divisão de bens ocultos em holdings",
+    "summary": "Texto está em análise na Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/noticias/1307036-projeto-protege-herdeiro-excluido-da-divisao-de-bens-ocultos-em-holdings",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-10T21:38:00Z",
+    "collectedAt": "2026-12-11T09:52:48Z"
+  },
+  {
+    "id": "d5d2518fe8e3c0b2",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova fim de contribuição social de 0,2% das empresas destinada ao Incra",
+    "summary": "Projeto segue em análise na Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/noticias/1328279-comissao-aprova-fim-de-contribuicao-social-de-02-das-empresas-destinada-ao-incra",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-10T20:35:00Z",
+    "collectedAt": "2026-12-11T09:52:48Z"
+  },
+  {
+    "id": "8eb6768535f443cc",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Defensores dos animais querem garantir recursos federais para políticas de proteção de cães e gatos",
+    "summary": "Participantes de audiência pública discutiram fontes de financiamento para ações de proteção, identificação e controle populacional",
+    "url": "https://www.camara.leg.br/noticias/1328395-defensores-dos-animais-querem-garantir-recursos-federais-para-politicas-de-protecao-de-caes-e-gatos",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-10T20:24:00Z",
+    "collectedAt": "2026-12-11T09:52:48Z"
+  },
+  {
+    "id": "803d2b3284f08020",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Chega à Câmara a proposta de emenda constitucional do novo ajuste fiscal",
+    "summary": "Segundo o governo, as novas medidas devem gerar uma economia de aproximadamente R$ 78 bilhões por ano",
+    "url": "https://www.camara.leg.br/noticias/1328430-chega-a-camara-a-proposta-de-emenda-constitucional-do-novo-ajuste-fiscal",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-10T20:09:00Z",
+    "collectedAt": "2026-12-11T09:52:48Z"
+  },
+  {
     "id": "5353ba93c5e617be",
     "sourceId": "camara-noticias",
     "outlet": "Câmara dos Deputados",
@@ -11,7 +291,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-10T19:16:00Z",
-    "collectedAt": "2026-12-10T19:43:46Z"
+    "collectedAt": "2026-12-11T09:52:48Z"
   },
   {
     "id": "aa4c31122513bef6",
@@ -39,7 +319,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-10T18:14:00Z",
-    "collectedAt": "2026-12-10T19:43:46Z"
+    "collectedAt": "2026-12-11T09:52:48Z"
   },
   {
     "id": "f6fd597e9df0edc8",
@@ -67,7 +347,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-10T17:48:00Z",
-    "collectedAt": "2026-12-10T19:43:46Z"
+    "collectedAt": "2026-12-11T09:52:48Z"
   },
   {
     "id": "0bff6d9a60e1612b",
@@ -95,7 +375,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-10T17:32:00Z",
-    "collectedAt": "2026-12-10T19:43:46Z"
+    "collectedAt": "2026-12-11T09:52:48Z"
   },
   {
     "id": "33c6200d3645f3e0",
@@ -123,7 +403,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-10T16:43:00Z",
-    "collectedAt": "2026-12-10T19:43:46Z"
+    "collectedAt": "2026-12-11T09:52:48Z"
   },
   {
     "id": "5790634604c00839",
@@ -137,7 +417,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-10T16:40:00Z",
-    "collectedAt": "2026-12-10T19:43:46Z"
+    "collectedAt": "2026-12-11T09:52:48Z"
   },
   {
     "id": "2bae1fa7cfd6f1a5",
@@ -151,7 +431,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-10T16:39:00Z",
-    "collectedAt": "2026-12-10T19:43:46Z"
+    "collectedAt": "2026-12-11T09:52:48Z"
   },
   {
     "id": "c4785defd400a1cc",
@@ -179,7 +459,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-10T15:04:00Z",
-    "collectedAt": "2026-12-10T19:43:46Z"
+    "collectedAt": "2026-12-11T09:52:48Z"
   },
   {
     "id": "182257f0bc6914b2",
@@ -235,7 +515,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-10T14:22:00Z",
-    "collectedAt": "2026-12-10T19:43:46Z"
+    "collectedAt": "2026-12-11T09:52:48Z"
   },
   {
     "id": "9f109e441ce852ad",
@@ -277,7 +557,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-10T13:55:00Z",
-    "collectedAt": "2026-12-10T19:43:46Z"
+    "collectedAt": "2026-12-11T09:52:48Z"
   },
   {
     "id": "932fa94aa990adce",
@@ -362,6 +642,132 @@
     ],
     "publishedAt": "2026-12-10T12:00:00Z",
     "collectedAt": "2026-12-10T19:43:46Z"
+  },
+  {
+    "id": "201d8071241e9e9b",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
+    "summary": "The UN can put in place a mechanism to allow grain, fertilizer and other critical commodities to move across the Black Sea, but only if the parties have the political will, the head of the UN Office for Project Services (UNOPS) said on Thursday.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168983",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-10T12:00:00Z",
+    "collectedAt": "2026-12-11T09:52:48Z"
+  },
+  {
+    "id": "9f6d15b22945cb40",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
+    "summary": "The international community must invest more in preventing genocide amid rising global tensions, rapid technological change and challenges to the international legal order, the UN’s Special Adviser on the Prevention of Genocide warned on Thursday.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168982",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-10T12:00:00Z",
+    "collectedAt": "2026-12-11T09:52:48Z"
+  },
+  {
+    "id": "269f970e20a3ff54",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "World News in Brief: Deadly floods in Gaza, Human Rights under attack, and famine risk in Yemen",
+    "summary": "More people in Gaza are being killed, injured and displaced as heavy rain continues to batter the territory, where many are living in unsafe conditions amid severely damaged infrastructure. The warning issued on Thursday by the UN Office for the Coordination of Humanitarian Affa…",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168981",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-10T12:00:00Z",
+    "collectedAt": "2026-12-11T09:52:48Z"
+  },
+  {
+    "id": "b50ff7230f2ad1f7",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
+    "summary": "A record 8.7 million people in South Sudan are projected to face high levels of acute food insecurity during next year’s lean season, after dry spells and conflict wrecked this year’s harvest, three UN agencies warned on Thursday.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168980",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-10T12:00:00Z",
+    "collectedAt": "2026-12-11T09:52:48Z"
+  },
+  {
+    "id": "83c08f9fad7ff077",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "‘A minister of water without water’: UN conference closes with call for action, not just talk",
+    "summary": "For most of the ministers in Abu Dhabi this week, water scarcity is a line in a policy paper. For Pemmy Majodina, it is something she grew up with – and her home village still lives with it.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168977",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-10T12:00:00Z",
+    "collectedAt": "2026-12-11T09:52:48Z"
+  },
+  {
+    "id": "5afdff43bd07faf6",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "Security Council LIVE: Afghanistan in the spotlight",
+    "summary": "Amid sporadic deadly violence, soaring opium production, growing hunger and rising calls for the Taliban to end discriminatory restrictions against women and girls, the UN Security Council focused on Afghanistan on Thursday, with briefings by top UN officials and civil society o…",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168975",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-10T12:00:00Z",
+    "collectedAt": "2026-12-11T09:52:48Z"
+  },
+  {
+    "id": "ddaba7434a1ce89c",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "Myanmar: Families turn to opium cultivation as poverty and displacement deepen",
+    "summary": "Opium poppy cultivation in Myanmar rose by nine per cent to 58,100 hectares in 2026. Cultivation in northern Shan State increased by 48 per cent. Buying food is the main reason farmers give for growing opium.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168973",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-10T12:00:00Z",
+    "collectedAt": "2026-12-11T09:52:48Z"
+  },
+  {
+    "id": "ed1e48d27e54cd51",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "‘Stand with children’: UNICEF launches $7.63 billion appeal for 2027",
+    "summary": "The UN child rights agency, UNICEF, is seeking $7.63 billion to deliver lifesaving assistance to 73 million children worldwide next year.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168972",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-10T12:00:00Z",
+    "collectedAt": "2026-12-11T09:52:48Z"
+  },
+  {
+    "id": "c6d890fc17019b55",
+    "sourceId": "un-news",
+    "outlet": "UN News",
+    "title": "‘You can be anyone you want to be’: Forced to marry at 14, Malawian woman reclaims her future",
+    "summary": "Thabisa Msakwiza was just 14 when her childhood was suddenly upended. Pregnant by a fellow student, the Malawian schoolgirl was swiftly forced into marriage – and instead of staying in school as planned, she became a wife and mother.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168960",
+    "language": "en",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-10T12:00:00Z",
+    "collectedAt": "2026-12-11T09:52:48Z"
   },
   {
     "id": "1f26c02962d0e21b",
@@ -865,7 +1271,7 @@
       "world"
     ],
     "publishedAt": "2026-12-09T12:00:00Z",
-    "collectedAt": "2026-12-10T04:10:41Z"
+    "collectedAt": "2026-12-11T09:52:48Z"
   },
   {
     "id": "ca0df0bbb4c61267",
@@ -879,7 +1285,7 @@
       "world"
     ],
     "publishedAt": "2026-12-09T12:00:00Z",
-    "collectedAt": "2026-12-10T04:10:41Z"
+    "collectedAt": "2026-12-11T09:52:48Z"
   },
   {
     "id": "781041670c0c2b8c",
@@ -893,7 +1299,7 @@
       "world"
     ],
     "publishedAt": "2026-12-09T12:00:00Z",
-    "collectedAt": "2026-12-10T04:10:41Z"
+    "collectedAt": "2026-12-11T09:52:48Z"
   },
   {
     "id": "0f927599073e80bc",
@@ -907,7 +1313,7 @@
       "world"
     ],
     "publishedAt": "2026-12-09T12:00:00Z",
-    "collectedAt": "2026-12-10T04:10:41Z"
+    "collectedAt": "2026-12-11T09:52:48Z"
   },
   {
     "id": "6c6b3b848cff4834",
@@ -921,7 +1327,7 @@
       "world"
     ],
     "publishedAt": "2026-12-09T12:00:00Z",
-    "collectedAt": "2026-12-10T04:10:41Z"
+    "collectedAt": "2026-12-11T09:52:48Z"
   },
   {
     "id": "c6893394c9096693",
@@ -935,7 +1341,7 @@
       "world"
     ],
     "publishedAt": "2026-12-09T12:00:00Z",
-    "collectedAt": "2026-12-10T04:10:41Z"
+    "collectedAt": "2026-12-11T09:52:48Z"
   },
   {
     "id": "8a4ece953730d71c",
@@ -949,7 +1355,7 @@
       "world"
     ],
     "publishedAt": "2026-12-09T12:00:00Z",
-    "collectedAt": "2026-12-10T04:10:41Z"
+    "collectedAt": "2026-12-11T09:52:48Z"
   },
   {
     "id": "292444e3233a1e80",
@@ -1873,7 +2279,7 @@
       "world"
     ],
     "publishedAt": "2026-12-08T12:00:00Z",
-    "collectedAt": "2026-12-10T04:10:41Z"
+    "collectedAt": "2026-12-11T09:52:48Z"
   },
   {
     "id": "5fd97838b94bcad6",
@@ -1887,7 +2293,7 @@
       "world"
     ],
     "publishedAt": "2026-12-08T12:00:00Z",
-    "collectedAt": "2026-12-10T04:10:41Z"
+    "collectedAt": "2026-12-11T09:52:48Z"
   },
   {
     "id": "00964767b1e882f6",
@@ -1901,7 +2307,7 @@
       "world"
     ],
     "publishedAt": "2026-12-08T12:00:00Z",
-    "collectedAt": "2026-12-10T04:10:41Z"
+    "collectedAt": "2026-12-11T09:52:48Z"
   },
   {
     "id": "55b2edf9c5adc1cd",
@@ -1915,7 +2321,7 @@
       "world"
     ],
     "publishedAt": "2026-12-08T12:00:00Z",
-    "collectedAt": "2026-12-10T04:10:41Z"
+    "collectedAt": "2026-12-11T09:52:48Z"
   },
   {
     "id": "35d3b92583a36632",
@@ -1929,7 +2335,7 @@
       "world"
     ],
     "publishedAt": "2026-12-08T12:00:00Z",
-    "collectedAt": "2026-12-10T04:10:41Z"
+    "collectedAt": "2026-12-11T09:52:48Z"
   },
   {
     "id": "d310a191a4189d7d",
@@ -1943,7 +2349,7 @@
       "world"
     ],
     "publishedAt": "2026-12-08T12:00:00Z",
-    "collectedAt": "2026-12-10T04:10:41Z"
+    "collectedAt": "2026-12-11T09:52:48Z"
   },
   {
     "id": "cbfeb20c7f034acc",
@@ -1957,7 +2363,7 @@
       "world"
     ],
     "publishedAt": "2026-12-08T12:00:00Z",
-    "collectedAt": "2026-12-10T04:10:41Z"
+    "collectedAt": "2026-12-11T09:52:48Z"
   },
   {
     "id": "e3925ebaf6463c4a",
@@ -1971,7 +2377,7 @@
       "world"
     ],
     "publishedAt": "2026-12-08T12:00:00Z",
-    "collectedAt": "2026-12-10T04:10:41Z"
+    "collectedAt": "2026-12-11T09:52:48Z"
   },
   {
     "id": "d55ec1909230416c",
@@ -1985,7 +2391,7 @@
       "world"
     ],
     "publishedAt": "2026-12-08T12:00:00Z",
-    "collectedAt": "2026-12-10T04:10:41Z"
+    "collectedAt": "2026-12-11T09:52:48Z"
   },
   {
     "id": "5451bb0a0f7ddbfa",
@@ -2545,7 +2951,7 @@
       "world"
     ],
     "publishedAt": "2026-12-07T12:00:00Z",
-    "collectedAt": "2026-12-10T04:10:41Z"
+    "collectedAt": "2026-12-11T09:52:48Z"
   },
   {
     "id": "38cd039e41afffb9",
@@ -2559,7 +2965,7 @@
       "world"
     ],
     "publishedAt": "2026-12-07T12:00:00Z",
-    "collectedAt": "2026-12-10T04:10:41Z"
+    "collectedAt": "2026-12-11T09:52:48Z"
   },
   {
     "id": "b8e503dc8689f826",
@@ -2573,7 +2979,7 @@
       "world"
     ],
     "publishedAt": "2026-12-07T12:00:00Z",
-    "collectedAt": "2026-12-10T04:10:41Z"
+    "collectedAt": "2026-12-11T09:52:48Z"
   },
   {
     "id": "dfc041165ac026e0",
@@ -2587,7 +2993,7 @@
       "world"
     ],
     "publishedAt": "2026-12-07T12:00:00Z",
-    "collectedAt": "2026-12-10T04:10:41Z"
+    "collectedAt": "2026-12-11T09:52:48Z"
   },
   {
     "id": "76297b7ba8b52337",
@@ -2601,7 +3007,7 @@
       "world"
     ],
     "publishedAt": "2026-12-07T12:00:00Z",
-    "collectedAt": "2026-12-10T04:10:41Z"
+    "collectedAt": "2026-12-11T09:52:48Z"
   },
   {
     "id": "17a47b5d971815f2",
@@ -5192,411 +5598,5 @@
     ],
     "publishedAt": "2026-12-01T18:54:00Z",
     "collectedAt": "2026-12-02T11:21:24Z"
-  },
-  {
-    "id": "c505fdcac0609d22",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Medida provisória permite prorrogação de contratos temporários para emergências ambientais",
-    "summary": "O texto já está em vigor, mas precisa ser aprovado por deputados e senadores para virar lei",
-    "url": "https://www.camara.leg.br/noticias/1324466-medida-provisoria-permite-prorrogacao-de-contratos-temporarios-para-emergencias-ambientais",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-01T18:48:00Z",
-    "collectedAt": "2026-12-02T11:21:24Z"
-  },
-  {
-    "id": "e094885f5184d215",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão aprova programa de recuperação ambiental para pequenos produtores da Amazônia",
-    "summary": "Projeto de lei segue em análise na Câmara",
-    "url": "https://www.camara.leg.br/noticias/1324563-comissao-aprova-programa-de-recuperacao-ambiental-para-pequenos-produtores-da-amazonia",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-01T18:38:00Z",
-    "collectedAt": "2026-12-02T11:21:24Z"
-  },
-  {
-    "id": "1d40c36a35580fc9",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão aprova incentivo a tecnologias de conforto no transporte público urbano",
-    "summary": "Projeto original tornava obrigatório o sistema de ar-condicionado nos ônibus, mas relator propôs diretriz que dá autonomia aos municípios",
-    "url": "https://www.camara.leg.br/noticias/1324569-comissao-aprova-incentivo-a-tecnologias-de-conforto-no-transporte-publico-urbano",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-01T18:31:00Z",
-    "collectedAt": "2026-12-02T11:21:24Z"
-  },
-  {
-    "id": "0a70d5721a76840c",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão aprova venda a policiais e bombeiros de armas excedentes das corporações",
-    "summary": "Proposta segue em análise na Câmara",
-    "url": "https://www.camara.leg.br/noticias/1324508-comissao-aprova-venda-a-policiais-e-bombeiros-de-armas-excedentes-das-corporacoes",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-01T18:21:00Z",
-    "collectedAt": "2026-12-02T11:21:24Z"
-  },
-  {
-    "id": "d01e639d15866972",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão aprova criação de sistema nacional para integrar dados das forças policiais",
-    "summary": "O projeto segue em análise na Câmara dos Deputados",
-    "url": "https://www.camara.leg.br/noticias/1324462-comissao-aprova-criacao-de-sistema-nacional-para-integrar-dados-das-forcas-policiais",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-01T17:48:00Z",
-    "collectedAt": "2026-12-02T11:21:24Z"
-  },
-  {
-    "id": "c56673efae605319",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "World’s deepest lake sends telltale climate signals as UN Water Conference nears",
-    "summary": "Thousands of miles from Siberia, visitors to UN Headquarters in New York are being drawn into the world of Lake Baikal – the deepest lake on Earth and home to roughly 20 per cent of the world’s lake freshwater.",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1168913",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-07T13:30:17Z"
-  },
-  {
-    "id": "47b0838a51ad4460",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "World News in Brief: Guterres condemns West Bank church attacks, first Ebola vaccine trial doses given, Yemen water crisis",
-    "summary": "UN Secretary-General António Guterres on Tuesday strongly condemned an arson attack by Israeli settlers on a church in the Palestinian village of Taybeh and a separate attack on another church near the village of Aboud, in the occupied West Bank.",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1168914",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-07T13:30:17Z"
-  },
-  {
-    "id": "f9376cb9da232bc4",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "From millet fields to ‘organic districts’: Local action offers hope as global progress stalls",
-    "summary": "It started as a savings group of 15 women in India. Today, the Bibifathima Swa Sahaya Sangha supports more than 5,000 farmers across 30 villages, promoting millet-based multicropping, solar-powered processing units and seed banks that conserve more than 250 indigenous varieties.",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1168911",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-07T13:30:17Z"
-  },
-  {
-    "id": "f193049e3b9a95a1",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "Search for Syria’s 250,000 missing crucial for peace and stability",
-    "summary": "Around 250,000 people are still missing in Syria and determining what happened to them is critical for the country’s progress.",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1168908",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-07T13:30:17Z"
-  },
-  {
-    "id": "f1550c732cec8fe5",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "Record 1.5 million displaced in Haiti, UN migration agency reports",
-    "summary": "Roughly 1.5 million people are internally displaced across Haiti, the highest number ever recorded by the International Organization for Migration (IOM), while more than 283,000 citizens were forcibly returned from neighbouring countries this year alone.",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1168907",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-07T13:30:17Z"
-  },
-  {
-    "id": "9121d4275cecf6c5",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "Lebanon: UN's Türk urges accountability for Israel ‘crimes against humanity’",
-    "summary": "UN human rights chief Volker Türk issued an urgent call to Israel on Tuesday to allow displaced Lebanese to return to their homes in the country’s shattered south, alleging that their forced displacement and many other grave abuses likely amounted to crimes against humanity.",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1168906",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-12-01T12:00:00Z",
-    "collectedAt": "2026-12-07T13:30:17Z"
-  },
-  {
-    "id": "91b78e6c3022670e",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Cancelado debate sobre os efeitos do fim do regime de transição do pedágio free flow",
-    "summary": "",
-    "url": "https://www.camara.leg.br/noticias/1323199-cancelado-debate-sobre-os-efeitos-do-fim-do-regime-de-transicao-do-pedagio-free-flow",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-01T11:35:00Z",
-    "collectedAt": "2026-12-01T12:18:20Z"
-  },
-  {
-    "id": "be6a520c07c22c56",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Brasil terá campanha permanente para prevenir casos de engasgo",
-    "summary": "A campanha permanente Recrutando Anjos passará a vigorar em todo o país com a finalidade de prevenir casos de engasgo . Uma das principais medidas da Lei n° 15.556/2026 é divulgar informações sobre primeiros socorros. A nova legislação entra em vigor em 180 dias e determina que…",
-    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-tera-campanha-permanente-para-prevenir-casos-de-engasgo",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-01T11:34:00Z",
-    "collectedAt": "2026-12-01T12:18:17Z"
-  },
-  {
-    "id": "3da08ba24c9237a4",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Tribunal de Justiça do Rio tem novo presidente para os próximos 2 anos",
-    "summary": "O desembargador Elton Martinez Carvalho Leme foi eleito presidente do Tribunal de Justiça do Rio de Janeiro (TJRJ) no biênio 2027/2028, em sessão realizada nessa segunda-feira (30). Ele substituirá o atual presidente, desembargador Ricardo Couto de Castro, que assumiu a Corte em…",
-    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tribunal-de-justica-do-rio-tem-novo-presidente-para-os-proximos-2-anos",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-01T11:28:00Z",
-    "collectedAt": "2026-12-01T12:18:17Z"
-  },
-  {
-    "id": "46cab095defd755a",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Cancelado debate sobre mortandade de peixes em rios no sul do Pará",
-    "summary": "",
-    "url": "https://www.camara.leg.br/noticias/1323205-cancelado-debate-sobre-mortandade-de-peixes-em-rios-no-sul-do-para",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-01T11:25:00Z",
-    "collectedAt": "2026-12-01T12:18:20Z"
-  },
-  {
-    "id": "4c64fe098c2ea780",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Inmet mantém aviso de grande perigo para tempestades na Região Sul",
-    "summary": "O Instituto Nacional de Meteorologia (Inmet) mantém aviso vermelho de grande perigo para tempestade no noroeste do Rio Grande do Sul, centro e oeste de Santa Catarina e as áreas sudoeste, oeste, norte e centro do Paraná. Em toda a Região Sul, há risco de tempestade. Nas regiões…",
-    "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-mantem-aviso-de-grande-perigo-para-tempestades-na-regiao-sul",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-01T11:23:00Z",
-    "collectedAt": "2026-12-01T12:18:17Z"
-  },
-  {
-    "id": "fbd132482f51d40c",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Alerta de poluição do ar começa a ser usado em aldeias indígenas",
-    "summary": "A poluição do ar pode provocar irritação nos olhos, garganta, tosse e agravar doenças respiratórias, como asma e bronquite. O problema afeta habitantes das cidades, como Santarém, no oeste do Pará, por causa dos incêndios florestais, assim como indígenas, nas florestas. Para ant…",
-    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/alerta-de-poluicao-do-ar-comeca-ser-usado-em-aldeias-indigenas",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-01T11:02:00Z",
-    "collectedAt": "2026-12-01T12:18:17Z"
-  },
-  {
-    "id": "9a103efa93f06cc2",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Fim da escala 6x1 exige atualização no eSocial até 15 de janeiro",
-    "summary": "O fim da escala 6x1, que entrará em vigor em 16 de dezembro , exigirá que tanto empresas como empregadores domésticos atualizem os dados dos trabalhadores no eSocial até 15 de janeiro. Mesmo o empregador que já concede duas folgas semanais e mantém jornada inferior a 42 horas ao…",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/fim-da-escala-6x1-exige-atualizacao-no-esocial-ate-15-de-janeiro",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-01T10:50:00Z",
-    "collectedAt": "2026-12-01T12:18:17Z"
-  },
-  {
-    "id": "21b3f72d55f132e9",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "EBC anuncia nesta terça-feira vencedores do Prêmio Rádio MEC",
-    "summary": "A Empresa Brasil de Comunicação ( EBC ) anuncia nesta terça-feira (1º), a partir das 21h, os vencedores do 22º Prêmio Rádio MEC. Apresentado por Sidney Ferreira, o evento será transmitido pela emissora, nas frequências 800 kHz AM (Rio de Janeiro e Brasília), em FM 99,3 MHz (Rio…",
-    "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ebc-anuncia-nesta-terca-feira-vencedores-do-premio-radio-mec",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-01T10:30:00Z",
-    "collectedAt": "2026-12-01T12:18:17Z"
-  },
-  {
-    "id": "4a7a550aed3d2666",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Hoje é Dia: datas, fatos e feriados de dezembro de 2026",
-    "summary": "Chegamos ao final do ano. Dezembro é um mês dedicado a reflexões e uma oportunidade para fazer um balanço do que aconteceu em 2026. Iniciamos esta edição do Hoje é Dia falando da mobilização mais importante do mês. O Dezembro Vermelho começa no dia 1º, com o Dia Mundial de Comba…",
-    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/hoje-e-dia-datas-fatos-e-feriados-de-dezembro-de-2026",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-01T10:30:00Z",
-    "collectedAt": "2026-12-01T12:18:17Z"
-  },
-  {
-    "id": "a5c3c313abedc590",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Mega-Sena sorteia prêmio de R$ 88 milhões nesta terça-feira",
-    "summary": "A Mega-Sena sorteia nesta terça-feira (1º) prêmio estimado em R$ 88 milhões. As seis dezenas do concurso 3.093 serão sorteadas a partir das 21h (horário de Brasília) no Espaço da Sorte, em São Paulo. As apostas podem ser feitas até às 20h (horário de Brasília) em casas lotéricas…",
-    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/mega-sena-sorteia-premio-de-r-88-milhoes-nesta-terca-feira",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-01T10:02:00Z",
-    "collectedAt": "2026-12-01T12:18:17Z"
-  },
-  {
-    "id": "3c242f2b9fff4efd",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Petrópolis teve em novembro volume de chuva 90% superior ao esperado",
-    "summary": "O município de Petrópolis, na região serrana do Rio, registrou nos meses de setembro, outubro e novembro chuvas acima da média. Dados do Setor do Monitoramento da Secretaria de Proteção e Defesa Civil, mostraram que só em novembro foram notificados 380 milímetros (mm) de chuva,…",
-    "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/petropolis-teve-em-novembro-volume-de-chuva-90-superior-ao-esperado",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-01T09:45:00Z",
-    "collectedAt": "2026-12-01T12:18:17Z"
-  },
-  {
-    "id": "eb3d11f12d69d0c5",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Comitiva de ministros vai ao Pará reforçar combate a incêndios",
-    "summary": "Uma comitiva interministerial estará nesta terça-feira (1º) em Santarém (PA) para fortalecer as ações de combate aos incêndios florestais e prestar apoio às comunidades atingidas no Amazonas, Pará e Amapá. A agenda inclui sobrevoo nas áreas afetadas, reunião com autoridades loca…",
-    "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/comitiva-de-ministros-vai-ao-para-reforcar-combate-incendios",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-01T00:46:00Z",
-    "collectedAt": "2026-12-01T12:18:17Z"
-  },
-  {
-    "id": "fcff5734588e5f4b",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Fachin defende responsabilidade no debate sobre salário de ministros",
-    "summary": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, afirmou que qualquer discussão sobre o salário de ministros da Corte deve ser feito à luz da viabilidade dos cofres públicos do país. “Está sobre a mesa essa discussão e também deve ser considerada diante das…",
-    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/fachin-defende-responsabilidade-no-debate-sobre-salario-de-ministros",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-30T22:54:00Z",
-    "collectedAt": "2026-11-30T23:43:16Z"
-  },
-  {
-    "id": "d7f45e64c3ff08e9",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Lucas Pinheiro fatura mais uma etapa da Copa do Mundo de esqui alpino",
-    "summary": "O esquiador brasileiro Lucas Pinheiro Braathen enfileirou a terceira vitória na Copa do Mundo de esqui alpino e mantém a liderança tanto no ranking do slalom gigante quanto no ranking geral da competição. No último domingo (29) ele ganhou pela primeira vez a etapa de Cooper Mont…",
-    "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/lucas-pinheiro-fatura-mais-uma-etapa-da-copa-do-mundo-de-esqui-alpino",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-30T22:49:00Z",
-    "collectedAt": "2026-11-30T23:43:16Z"
-  },
-  {
-    "id": "dd65a7b0e5b66bce",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Alckmin vai comandar o ministério da Segurança Pública",
-    "summary": "O vice-presidente da República, Geraldo Alckmin, será o ministro da pasta da Segurança Pública, a ser criada no próximo mandato do presidente Luiz Inácio Lula da Silva, cujo início será em 5 de janeiro. Lula convidou Alckmin na tarde desta segunda-feira (30), em reunião no Palác…",
-    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/alckmin-vai-comandar-o-ministerio-da-seguranca-publica",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-30T22:45:00Z",
-    "collectedAt": "2026-11-30T23:43:16Z"
-  },
-  {
-    "id": "2835023c14843cff",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Bolsa avança 1% e registra melhor desempenho mensal desde janeiro",
-    "summary": "O mercado financeiro encerrou a sessão desta segunda-feira (30) com desempenho misto. A bolsa de valores avançou 1% e fechou próxima dos 178 mil pontos, consolidando em novembro seu melhor desempenho mensal desde janeiro. Após cair 4% na sexta-feira (27), o dólar voltou a subir…",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/bolsa-avanca-1-e-registra-melhor-desempenho-mensal-desde-janeiro",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-30T22:31:00Z",
-    "collectedAt": "2026-11-30T23:43:16Z"
-  },
-  {
-    "id": "7a8dc081bd23a48b",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Lula entrega títulos de domínio a 17 comunidades quilombolas",
-    "summary": "O presidente Luiz Inácio Lula da Silva entregou, nesta segunda-feira (30), 26 títulos de domínio a 17 territórios quilombolas. O evento ocorreu no Palácio do Planalto e marcou a celebração ao Mês da Consciência Negra. O presidente também promulgou decretos de interesse social de…",
-    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-entrega-titulos-de-dominio-17-comunidades-quilombolas",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-30T22:15:00Z",
-    "collectedAt": "2026-11-30T23:43:16Z"
-  },
-  {
-    "id": "e62554438915eed0",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Helicóptero do Samu cai em Rolândia, no Paraná, e deixa três feridos",
-    "summary": "Um helicóptero do Serviço de Atendimento Móvel de Urgência (Samu) de Maringá, no Paraná, perdeu sustentação e caiu no município de Rolândia, no final da manhã desta segunda-feira (30). Segundo o Corpo de Bombeiros Militar do Paraná (CBMPR), os três ocupantes foram resgatados com…",
-    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/helicoptero-do-samu-cai-em-rolandia-no-parana-e-deixa-tres-feridos",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-11-30T21:59:00Z",
-    "collectedAt": "2026-11-30T23:43:16Z"
   }
 ]
