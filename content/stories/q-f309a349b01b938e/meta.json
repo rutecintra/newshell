@@ -1,0 +1,40 @@
+{
+  "id": "q-f309a349b01b938e",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "AL"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "in-force",
+  "publishedAt": "2026-12-11T22:41:27Z",
+  "updatedAt": "2026-12-12T05:55:12Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Gazeta de Alagoas",
+      "url": "https://www.gazetaweb.com/noticias/brasil/mutirao-do-juri-encerra-50-sessoes-de-julgamento-em-maceio-964907",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-11T22:41:27Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Mutirão do Júri encerra 50 sessões de julgamento em Maceió",
+      "description": "O Poder Judiciário de Alagoas concluiu o Mutirão do Júri, realizando 50 sessões em Maceió, com 34 condenações, 19 absolvições e 4 desclassificações.",
+      "short": "O Poder Judiciário de Alagoas encerrou o Mutirão do Júri em Maceió, com 50 sessões, 34 condenações, 19 absolvições e 4 desclassificações.",
+      "reviewedAt": "2026-12-12T05:55:12Z"
+    }
+  }
+}

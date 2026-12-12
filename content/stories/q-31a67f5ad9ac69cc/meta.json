@@ -1,0 +1,40 @@
+{
+  "id": "q-31a67f5ad9ac69cc",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-11T12:00:00Z",
+  "updatedAt": "2026-12-12T05:55:12Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "ONU News",
+      "url": "https://news.un.org/feed/view/pt/story/2026/12/1855138",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-11T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Dia Internacional das Montanhas destaca pastores como guardiões dos ecossistemas",
+      "description": "A ONU celebra o papel dos pastores de montanha na regeneração de solos e na manutenção dos ciclos da água, reconhecendo sua importância para a vida e a economia rural.",
+      "short": "A ONU celebra o Dia Internacional das Montanhas, reconhecendo pastores como guardiões que regeneram solos e mantêm ciclos da água, apoiando a vida e a economia rural.",
+      "reviewedAt": "2026-12-12T05:55:12Z"
+    }
+  }
+}

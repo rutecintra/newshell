@@ -1,0 +1,44 @@
+{
+  "id": "q-cacb74e6f761e78c",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "politics",
+    "education",
+    "social-rights"
+  ],
+  "subtopics": [
+    "women"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-11T12:00:00Z",
+  "updatedAt": "2026-12-12T05:55:12Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "ONU News",
+      "url": "https://news.un.org/feed/view/pt/story/2026/12/1855156",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-11T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Unicef celebra 80 anos ouvindo as gerações que vão moldar o futuro",
+      "description": "Unicef marcou seu 80º aniversário na Assembleia Geral da ONU, reunindo crianças, jovens e líderes para discutir desafios e sonhos das crianças em todo o mundo.",
+      "short": "Unicef celebra 80 anos na Assembleia Geral da ONU, reunindo crianças, jovens e líderes para discutir desafios e sonhos das crianças em todo o mundo.",
+      "reviewedAt": "2026-12-12T05:55:12Z"
+    }
+  }
+}

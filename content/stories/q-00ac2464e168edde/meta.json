@@ -1,0 +1,40 @@
+{
+  "id": "q-00ac2464e168edde",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-11T22:35:04Z",
+  "updatedAt": "2026-12-12T05:55:12Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Gazeta de Alagoas",
+      "url": "https://www.gazetaweb.com/noticias/brasil/quina-acumula-e-premio-chega-a-r-14-milhoes-confira-os-numeros-do-concurso-7184-964906",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-11T22:35:04Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Quina acumula e prêmio chega a R$ 14 milhões; confira os números do concurso 7184",
+      "description": "A Quina acumulou o prêmio principal de R$ 14 milhões após ninguém acertar as cinco dezenas do concurso 7184, que sorteou os números 03, 27, 36, 42 e 79.",
+      "short": "A Quina acumulou o prêmio principal de R$ 14 milhões após ninguém acertar as cinco dezenas do concurso 7184, que sorteou os números 03, 27, 36, 42 e 79.",
+      "reviewedAt": "2026-12-12T05:55:12Z"
+    }
+  }
+}

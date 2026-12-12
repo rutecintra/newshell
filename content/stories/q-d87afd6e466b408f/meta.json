@@ -1,0 +1,40 @@
+{
+  "id": "q-d87afd6e466b408f",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "education"
+  ],
+  "subtopics": [],
+  "stage": "in-force",
+  "publishedAt": "2026-12-12T00:01:00Z",
+  "updatedAt": "2026-12-12T05:55:12Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/brasileiro-vence-premio-oceanos-2026-na-categoria-poesia",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-12T00:01:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Edimilson de Almeida Pereira vence Prêmio Oceanos 2026 na poesia",
+      "description": "O poeta brasileiro Edimilson de Almeida Pereira foi premiado com R$ 150 mil pelo livro Porte Étoile na edição 2026 do Prêmio Oceanos.",
+      "short": "Edimilson de Almeida Pereira venceu o Prêmio Oceanos 2026 na categoria poesia com o livro Porte Étoile, recebendo R$ 150 mil.",
+      "reviewedAt": "2026-12-12T05:55:12Z"
+    }
+  }
+}

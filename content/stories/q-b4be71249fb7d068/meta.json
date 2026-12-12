@@ -1,0 +1,40 @@
+{
+  "id": "q-b4be71249fb7d068",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-11T22:04:40Z",
+  "updatedAt": "2026-12-12T05:55:12Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Gazeta de Alagoas",
+      "url": "https://www.gazetaweb.com/alagoas/agente-socioeducativo-morto-por-disparo-acidental-recebe-homenagens-no-sepultamento-964904",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-11T22:04:40Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Agente socioeducativo Igor Pereira morre em disparo acidental em Maceió",
+      "description": "Igor Pereira, agente socioeducativo, faleceu após ser atingido por disparo acidental enquanto limpava arma em Maceió. Família, colegas e vereadora Olívia Tenório prestaram homenagens no sepultamento.",
+      "short": "Igor Pereira, agente socioeducativo, morreu em Maceió após disparo acidental enquanto limpava arma. Família, colegas e vereadora Olívia Tenório prestaram homenagens no sepultamento.",
+      "reviewedAt": "2026-12-12T05:55:12Z"
+    }
+  }
+}

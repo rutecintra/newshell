@@ -1,0 +1,42 @@
+{
+  "id": "q-6c171cbeb35d7f8a",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [
+    "women"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-11T12:00:00Z",
+  "updatedAt": "2026-12-12T05:55:12Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "ONU News",
+      "url": "https://news.un.org/feed/view/pt/story/2026/12/1855143",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-11T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Desemprego na América Latina desacelera, mas informalidade permanece alta",
+      "description": "Relatório da OIT aponta queda lenta no desemprego e estagnação da informalidade na região, destacando desigualdades de gênero e a necessidade de políticas de emprego de qualidade.",
+      "short": "A OIT alerta que, na América Latina, o desemprego diminui mais lentamente e a informalidade permanece alta, com desigualdades de gênero e a necessidade de criar empregos de qualidade.",
+      "reviewedAt": "2026-12-12T05:55:12Z"
+    }
+  }
+}

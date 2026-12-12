@@ -1,0 +1,40 @@
+{
+  "id": "q-29fac3f36da24505",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "approved",
+  "publishedAt": "2026-12-11T22:49:00Z",
+  "updatedAt": "2026-12-12T05:55:12Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-575-nesta-sexta-feira-mas-sobe-074-na-semana",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-11T22:49:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Dólar cai para R$ 5,75 nesta sexta-feira, mas sobe 0,74% na semana",
+      "description": "O dólar fechou em queda nesta sexta-feira, acompanhando o enfraquecimento da moeda estadunidense no exterior e a aprovação do pacote de ajuste fiscal no Brasil.",
+      "short": "Dólar fechou em queda nesta sexta-feira, acompanhando o enfraquecimento da moeda estadunidense no exterior e a aprovação do pacote de ajuste fiscal no Brasil.",
+      "reviewedAt": "2026-12-12T05:55:12Z"
+    }
+  }
+}

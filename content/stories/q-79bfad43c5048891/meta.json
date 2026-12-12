@@ -1,0 +1,40 @@
+{
+  "id": "q-79bfad43c5048891",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "MZ"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "introduced",
+  "publishedAt": "2026-12-11T12:00:00Z",
+  "updatedAt": "2026-12-12T05:55:12Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "ONU News",
+      "url": "https://news.un.org/feed/view/pt/story/2026/12/1855146",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-11T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Unodc treina 300 jovens em Moçambique para combater fraudes digitais",
+      "description": "O Escritório das Nações Unidas sobre Drogas e Crime lançou a segunda fase do projeto SaferCyber em Maputo, capacitando 300 jovens em literacia digital e prevenção de cibercrime.",
+      "short": "Unodc treina 300 jovens em Moçambique para combater fraudes digitais.",
+      "reviewedAt": "2026-12-12T05:55:12Z"
+    }
+  }
+}

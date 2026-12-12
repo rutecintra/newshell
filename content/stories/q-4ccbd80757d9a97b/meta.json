@@ -1,0 +1,40 @@
+{
+  "id": "q-4ccbd80757d9a97b",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-11T23:45:41Z",
+  "updatedAt": "2026-12-12T05:55:12Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Gazeta de Alagoas",
+      "url": "https://www.gazetaweb.com/noticias/policia/duplo-homicidio-homens-sao-mortos-a-tiros-no-benedito-bentes-em-maceio-964908",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-11T23:45:41Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Dois homens são mortos a tiros no Benedito Bentes, em Maceió",
+      "description": "Dois homens foram assassinados a tiros no conjunto Selma Bandeira, em Maceió, e a investigação está em andamento.",
+      "short": "Dois homens foram mortos a tiros no conjunto Selma Bandeira, em Maceió, na noite de sexta-feira. A Polícia Civil já iniciou a investigação.",
+      "reviewedAt": "2026-12-12T05:55:12Z"
+    }
+  }
+}

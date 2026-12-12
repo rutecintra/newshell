@@ -1,0 +1,40 @@
+{
+  "id": "q-a8239372827dd267",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-11T20:58:15Z",
+  "updatedAt": "2026-12-12T05:55:12Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Gazeta de Alagoas",
+      "url": "https://www.gazetaweb.com/noticias/mundo/homem-ataca-manifestantes-contrarios-a-javier-milei-com-motosserra-964885",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-11T20:58:15Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Homem ataca manifestantes contra Javier Milei com motosserra em Mar del Plata",
+      "description": "Um médico armado com motosserra feriu manifestantes e um policial durante protesto contra o presidente argentino Javier Milei.",
+      "short": "Um médico de 50 anos atacou manifestantes contra Javier Milei em Mar del Plata, usando uma motosserra e ferindo uma mulher e um policial.",
+      "reviewedAt": "2026-12-12T05:55:12Z"
+    }
+  }
+}

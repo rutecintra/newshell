@@ -1,0 +1,40 @@
+{
+  "id": "q-cac36559dd0dac9d",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "introduced",
+  "publishedAt": "2026-12-11T22:30:00Z",
+  "updatedAt": "2026-12-12T05:55:12Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-portaria-estende-compensacao-de-folgas-mais-categorias",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-11T22:30:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Escala 5x2: portaria estende compensação de folgas a mais categorias",
+      "description": "O Ministério do Trabalho e Emprego publicou a Portaria 2.184/2026, que amplia a compensação de folgas e garante salário preservado para trabalhadores remunerados por hora, dia, tarefa ou peça.",
+      "short": "O Ministério do Trabalho e Emprego publicou a Portaria 2.184/2026, que amplia a compensação de folgas e garante salário preservado para trabalhadores remunerados por hora, dia, tarefa ou peça.",
+      "reviewedAt": "2026-12-12T05:55:12Z"
+    }
+  }
+}

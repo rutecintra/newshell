@@ -1,0 +1,40 @@
+{
+  "id": "q-344190064eea21d9",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "UA"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-11T12:00:00Z",
+  "updatedAt": "2026-12-12T05:55:12Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "ONU News",
+      "url": "https://news.un.org/feed/view/pt/story/2026/12/1855145",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-11T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Escalada de ataques e rigor do inverno pioram crise em Kyiv, diz ONU",
+      "description": "A ONU alerta que bombardeios em Kyiv e Kharkiv estão destruindo infra‑estruturas críticas de energia, água e alimentos, agravando a crise humanitária no inverno.",
+      "short": "A ONU alerta que bombardeios em Kyiv e Kharkiv estão destruindo infra‑estruturas críticas de energia, água e alimentos, agravando a crise humanitária no inverno.",
+      "reviewedAt": "2026-12-12T05:55:12Z"
+    }
+  }
+}

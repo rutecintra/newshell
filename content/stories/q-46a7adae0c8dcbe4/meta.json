@@ -1,0 +1,40 @@
+{
+  "id": "q-46a7adae0c8dcbe4",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "approved",
+  "publishedAt": "2026-12-11T23:08:00Z",
+  "updatedAt": "2026-12-12T05:55:12Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-promulga-emenda-do-ajuste-fiscal-0",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-11T23:08:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Congresso promulga emenda constitucional do ajuste fiscal",
+      "description": "O Congresso Nacional aprovou a Emenda Constitucional 143, que traz medidas de ajuste fiscal para controlar a dívida pública e alterar regras de financiamento de campanhas e tributação de grandes empresas digitais.",
+      "short": "O Congresso Nacional promulgou a Emenda Constitucional 143, que traz medidas de ajuste fiscal para controlar a dívida pública e alterar regras de financiamento de campanhas e tributação de grandes empresas digitais.",
+      "reviewedAt": "2026-12-12T05:55:12Z"
+    }
+  }
+}

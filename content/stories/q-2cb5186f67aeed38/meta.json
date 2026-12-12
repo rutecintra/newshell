@@ -1,0 +1,40 @@
+{
+  "id": "q-2cb5186f67aeed38",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "approved",
+  "publishedAt": "2026-12-11T21:32:00Z",
+  "updatedAt": "2026-12-12T05:55:12Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-amplia-limite-de-credito-estados-e-municipios-em-r-1-bilhao",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-11T21:32:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "CMN amplia limite de crédito a estados e municípios em R$ 1 bilhão",
+      "description": "O Conselho Monetário Nacional aumentou em R$ 1 bilhão o limite de crédito para governos locais, facilitando empréstimos com garantia da União até o fim do ano.",
+      "short": "CMN aprovou aumento de R$ 1 bilhão no limite de crédito para estados, municípios e DF, permitindo mais empréstimos com garantia da União até 31/12/2026.",
+      "reviewedAt": "2026-12-12T05:55:12Z"
+    }
+  }
+}

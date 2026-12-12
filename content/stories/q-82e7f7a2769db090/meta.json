@@ -1,0 +1,40 @@
+{
+  "id": "q-82e7f7a2769db090",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-11T21:01:24Z",
+  "updatedAt": "2026-12-12T05:55:12Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Gazeta de Alagoas",
+      "url": "https://www.gazetaweb.com/blogs/claudiohumberto/governo-lula-boicota-r2-bi-da-prefeitura-de-sp-964909",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-11T21:01:24Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Prefeitura de São Paulo não consegue acessar R$2 bi de crédito aprovado",
+      "description": "O município de São Paulo enfrenta bloqueio de acesso a mais de R$2 bilhões em operações de crédito aprovadas, apesar de seu rating triplo A.",
+      "short": "Prefeitura de São Paulo não consegue acessar R$2 bi de crédito aprovado, apesar de ter rating triplo A.",
+      "reviewedAt": "2026-12-12T05:55:12Z"
+    }
+  }
+}

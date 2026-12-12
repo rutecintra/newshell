@@ -1,0 +1,43 @@
+{
+  "id": "q-269f970e20a3ff54",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [
+    "women",
+    "racial-equality"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-10T12:00:00Z",
+  "updatedAt": "2026-12-12T05:55:12Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168981",
+      "language": "en",
+      "kind": "report",
+      "publishedAt": "2026-12-10T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Inundações mortais em Gaza e ameaças aos direitos humanos",
+      "description": "A ONU relata mortes e deslocamentos em Gaza devido a fortes chuvas, enquanto o Dia dos Direitos Humanos destaca ataques a liberdades fundamentais.",
+      "short": "A ONU relata mortes e deslocamentos em Gaza por inundações, enquanto o Dia dos Direitos Humanos destaca ataques a liberdades fundamentais.",
+      "reviewedAt": "2026-12-12T05:55:12Z"
+    }
+  }
+}

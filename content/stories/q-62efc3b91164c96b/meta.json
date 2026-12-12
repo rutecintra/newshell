@@ -1,0 +1,42 @@
+{
+  "id": "q-62efc3b91164c96b",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [
+    "women"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-12T01:52:32Z",
+  "updatedAt": "2026-12-12T05:55:12Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "BBC News Brasil",
+      "url": "https://www.bbc.com/portuguese/watch/cvze7k39r9wwo?at_campaign=rss&at_medium=RSS",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-12T01:52:32Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Ministra da Cultura responde às críticas de artistas",
+      "description": "Margareth Menezes defende sua gestão e se mostra aberta ao diálogo após cartas abertas de artistas.",
+      "short": "Margareth Menezes, Ministra da Cultura, responde a cartas abertas de artistas que criticam sua gestão, dizendo que está aberta ao diálogo e não ao desrespeito.",
+      "reviewedAt": "2026-12-12T05:55:12Z"
+    }
+  }
+}

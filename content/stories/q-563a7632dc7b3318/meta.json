@@ -1,0 +1,40 @@
+{
+  "id": "q-563a7632dc7b3318",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "introduced",
+  "publishedAt": "2026-12-11T21:30:01Z",
+  "updatedAt": "2026-12-12T05:55:12Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Gazeta de Alagoas",
+      "url": "https://www.gazetaweb.com/noticias/diversao-variedades/tv-e-celebridades/series/fernanda-montenegro-ganha-retrato-dos-bastidores-em-documentario-que-estreia-sabado-964867",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-11T21:30:01Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Documentário “Fernanda” estreia no Universal+",
+      "description": "O filme traz a trajetória da atriz Fernanda Montenegro, com bastidores de obras e leitura de Simone de Beauvoir.",
+      "short": "O documentário “Fernanda”, sobre a atriz Fernanda Montenegro, estreia no Universal+ neste sábado (12).",
+      "reviewedAt": "2026-12-12T05:55:12Z"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "q-9f6d15b22945cb40",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "politics",
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-10T12:00:00Z",
+  "updatedAt": "2026-12-12T05:55:12Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168982",
+      "language": "en",
+      "kind": "report",
+      "publishedAt": "2026-12-10T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "A ONU alerta que a prevenção de genocídio precisa de mais investimento",
+      "description": "O Conselheiro Especial da ONU sobre Prevenção de Genocídio destaca a necessidade de maior investimento e alerta para novos riscos, como tecnologias emergentes e ataques a instituições internacionais.",
+      "short": "A ONU alerta que a prevenção de genocídio precisa de mais investimento, destacando riscos de tecnologias emergentes e ataques a instituições internacionais.",
+      "reviewedAt": "2026-12-12T05:55:12Z"
+    }
+  }
+}

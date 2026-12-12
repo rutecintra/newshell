@@ -1,0 +1,40 @@
+{
+  "id": "q-b50ff7230f2ad1f7",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-10T12:00:00Z",
+  "updatedAt": "2026-12-12T05:55:12Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168980",
+      "language": "en",
+      "kind": "report",
+      "publishedAt": "2026-12-10T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Sudão do Sul enfrenta risco de fome em cinco condados, com 8,7 milhões de pessoas em perigo",
+      "description": "Um relatório da ONU alerta que 8,7 milhões de sul-sudaneses podem enfrentar fome severa na próxima estação seca, exigindo ação urgente.",
+      "short": "Sudão do Sul enfrenta risco de fome em cinco condados, com 8,7 milhões de pessoas em perigo",
+      "reviewedAt": "2026-12-12T05:55:12Z"
+    }
+  }
+}

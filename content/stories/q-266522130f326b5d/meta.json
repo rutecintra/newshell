@@ -1,0 +1,40 @@
+{
+  "id": "q-266522130f326b5d",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-11T23:25:00Z",
+  "updatedAt": "2026-12-12T05:55:12Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/livros-vencedores-do-premio-sesc-de-literatura-2026-sao-lancados-no-rj",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-11T23:25:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Livros vencedores do Prêmio Sesc de Literatura 2026 são lançados no RJ",
+      "description": "Três obras premiadas foram lançadas em evento no Sesc Copacabana, com Itamar Vieira Junior como mestre de cerimônia.",
+      "short": "Livros vencedores do Prêmio Sesc de Literatura 2026 foram lançados no Sesc Copacabana, RJ, com Itamar Vieira Junior como mestre de cerimônia.",
+      "reviewedAt": "2026-12-12T05:55:12Z"
+    }
+  }
+}

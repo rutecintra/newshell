@@ -1,0 +1,40 @@
+{
+  "id": "q-201d8071241e9e9b",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-10T12:00:00Z",
+  "updatedAt": "2026-12-12T05:55:12Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168983",
+      "language": "en",
+      "kind": "report",
+      "publishedAt": "2026-12-10T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "ONU pronta a ajudar na movimentação de grãos e fertilizantes pelo Mar Negro",
+      "description": "O chefe da ONU pode criar um mecanismo para transportar commodities críticas pelo Mar Negro, mas depende da vontade política das partes envolvidas.",
+      "short": "A ONU pode criar um mecanismo para transportar grãos e fertilizantes pelo Mar Negro, mas só se houver vontade política das partes.",
+      "reviewedAt": "2026-12-12T05:55:12Z"
+    }
+  }
+}

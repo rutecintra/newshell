@@ -1,0 +1,43 @@
+{
+  "id": "q-188e000f762445a9",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "AF",
+    "SY",
+    "UA",
+    "LB"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-11T12:00:00Z",
+  "updatedAt": "2026-12-12T05:55:12Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "ONU News",
+      "url": "https://news.un.org/feed/view/pt/story/2026/12/1855151",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-11T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Acnur pede US$ 50 milhões para proteger deslocados internos em inverno extremo",
+      "description": "A Agência das Nações Unidas para os Refugiados busca recursos para ajudar milhões de deslocados internos em Afeganistão, Síria, Ucrânia e Líbano a enfrentar temperaturas abaixo de zero.",
+      "short": "Acnur pede US$ 50 milhões para proteger deslocados internos em Afeganistão, Síria, Ucrânia e Líbano de temperaturas abaixo de zero.",
+      "reviewedAt": "2026-12-12T05:55:12Z"
+    }
+  }
+}

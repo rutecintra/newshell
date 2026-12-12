@@ -1,0 +1,40 @@
+{
+  "id": "q-9203ac7bec6d8d37",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-11T21:57:00Z",
+  "updatedAt": "2026-12-12T05:55:12Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "DW Brasil",
+      "url": "https://www.dw.com/pt-br/como-a-entrada-da-china-na-omc-mudou-o-comércio-global/a-80206044?maca=bra-rss-br-all-1030-xml-mrss",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-11T21:57:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Como a entrada da China na OMC mudou o comércio global",
+      "description": "A adesão da China à Organização Mundial do Comércio, 25 anos atrás, remodelou a economia mundial, gerando debate sobre seus benefícios e custos.",
+      "short": "A China entrou na OMC 25 anos atrás e mudou o comércio global, gerando debate sobre se foi um erro ou um ganho para o mundo.",
+      "reviewedAt": "2026-12-12T05:55:12Z"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "q-7cc702f322671d9b",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "education"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-11T22:04:00Z",
+  "updatedAt": "2026-12-12T05:55:12Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/presenca-de-negros-na-pos-graduacao-chega-35-brancos-sao-maioria",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-11T22:04:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Presença de negros na pós-graduação chega a 35%; brancos são maioria",
+      "description": "O Censo da Pós-Graduação mostra 35,3% de alunos e professores negros, mas 60,7% são brancos.",
+      "short": "A Capes divulgou que 35,3% dos participantes da pós-graduação são negros, enquanto 60,7% são brancos.",
+      "reviewedAt": "2026-12-12T05:55:12Z"
+    }
+  }
+}
