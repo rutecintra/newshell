@@ -1,22 +1,70 @@
 {
   "feeds": {
     "agencia-brasil": {
-      "etag": "\"1796981592-1\"",
-      "lastModified": "Fri, 11 Dec 2026 09:33:12 GMT",
+      "etag": "\"1797037986-1\"",
+      "lastModified": "Sat, 12 Dec 2026 01:13:06 GMT",
       "lastError": null,
-      "lastSuccessAt": "2026-12-11T09:52:47Z"
+      "lastSuccessAt": "2026-12-12T03:23:58Z"
     },
     "camara-noticias": {
       "etag": null,
       "lastModified": null,
-      "lastError": null,
-      "lastSuccessAt": "2026-12-11T09:52:48Z"
+      "lastSuccessAt": "2026-12-11T09:52:48Z",
+      "lastError": "<urlopen error timed out>"
     },
     "un-news": {
       "etag": null,
       "lastModified": null,
       "lastError": null,
-      "lastSuccessAt": "2026-12-11T09:52:48Z"
+      "lastSuccessAt": "2026-12-12T03:27:02Z"
+    },
+    "agencia-senado": {
+      "etag": null,
+      "lastModified": null,
+      "lastError": null,
+      "lastSuccessAt": "2026-12-12T03:27:03Z"
+    },
+    "agencia-gov": {
+      "etag": null,
+      "lastModified": null,
+      "lastError": null,
+      "lastSuccessAt": "2026-12-12T03:27:04Z"
+    },
+    "bbc-brasil": {
+      "etag": null,
+      "lastModified": null,
+      "lastError": null,
+      "lastSuccessAt": "2026-12-12T03:27:04Z"
+    },
+    "dw-brasil": {
+      "etag": null,
+      "lastModified": null,
+      "lastError": null,
+      "lastSuccessAt": "2026-12-12T03:27:04Z"
+    },
+    "g1-alagoas": {
+      "etag": null,
+      "lastModified": null,
+      "lastError": null,
+      "lastSuccessAt": "2026-12-12T03:27:06Z"
+    },
+    "gazetaweb": {
+      "etag": null,
+      "lastModified": null,
+      "lastError": null,
+      "lastSuccessAt": "2026-12-12T03:27:06Z"
+    },
+    "alagoas-24-horas": {
+      "etag": "\"2b9a0615ccd8d4d71851369617a7559a\"",
+      "lastModified": "Fri, 11 Dec 2026 21:19:08 GMT",
+      "lastError": null,
+      "lastSuccessAt": "2026-12-12T03:27:07Z"
+    },
+    "ale-alagoas": {
+      "etag": "\"||421382|pt-br|1|Sunburst Theme\"",
+      "lastModified": null,
+      "lastError": null,
+      "lastSuccessAt": "2026-12-12T03:27:08Z"
     }
   }
 }
