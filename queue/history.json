@@ -1,5 +1,76 @@
 [
   {
+    "at": "2026-12-12T18:58:13Z",
+    "feeds": [
+      {
+        "id": "agencia-brasil",
+        "status": "ok",
+        "items": 10,
+        "error": null
+      },
+      {
+        "id": "camara-noticias",
+        "status": "ok",
+        "items": 20,
+        "error": null
+      },
+      {
+        "id": "un-news",
+        "status": "ok",
+        "items": 30,
+        "error": null
+      },
+      {
+        "id": "agencia-senado",
+        "status": "ok",
+        "items": 15,
+        "error": null
+      },
+      {
+        "id": "agencia-gov",
+        "status": "ok",
+        "items": 15,
+        "error": null
+      },
+      {
+        "id": "bbc-brasil",
+        "status": "ok",
+        "items": 30,
+        "error": null
+      },
+      {
+        "id": "dw-brasil",
+        "status": "ok",
+        "items": 30,
+        "error": null
+      },
+      {
+        "id": "g1-alagoas",
+        "status": "ok",
+        "items": 30,
+        "error": null
+      },
+      {
+        "id": "gazetaweb",
+        "status": "ok",
+        "items": 20,
+        "error": null
+      },
+      {
+        "id": "alagoas-24-horas",
+        "status": "ok",
+        "items": 20,
+        "error": null
+      },
+      {
+        "id": "ale-alagoas",
+        "status": "ok",
+        "items": 25,
+        "error": null
+      }
+    ]
+  },
+  {
     "at": "2026-12-12T03:27:08Z",
     "feeds": [
       {
