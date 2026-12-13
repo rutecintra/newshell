@@ -1,5 +1,900 @@
 [
   {
+    "id": "a99cfaa70a02ec72",
+    "sourceId": "bbc-brasil",
+    "outlet": "BBC News Brasil",
+    "title": "Do ecoturismo ao 'egoturismo': a 'tempestade perfeita' que levou paraíso mexicano de Tulum ao colapso",
+    "summary": "Tulum, o famoso destino turístico do Caribe mexicano, enfrenta uma forte crise que tem diversas causas. Seus moradores se perguntam o que deu errado e o que é preciso corrigir.",
+    "url": "https://www.bbc.com/portuguese/articles/cmwy807639zlo?at_campaign=rss&at_medium=RSS",
+    "language": "pt-br",
+    "coverage": [
+      "brazil",
+      "world"
+    ],
+    "publishedAt": "2026-12-13T22:57:36Z",
+    "collectedAt": "2026-12-13T23:49:41Z"
+  },
+  {
+    "id": "ee19f238a742b895",
+    "sourceId": "dw-brasil",
+    "outlet": "DW Brasil",
+    "title": "Enfraquecido, Trump abre cúpula do G20 em busca de holofotes",
+    "summary": "Após perder o controle do Congresso nas últimas eleições, Trump recebe líderes das principais economias mundiais em Miami. Mas não deverá sair do encontro com mais do que alguns poucos acordos comerciais.",
+    "url": "https://www.dw.com/pt-br/enfraquecido-trump-abre-cúpula-do-g20-em-busca-de-holofotes/a-80214163?maca=bra-rss-br-all-1030-xml-mrss",
+    "language": "pt-br",
+    "coverage": [
+      "brazil",
+      "world"
+    ],
+    "publishedAt": "2026-12-13T22:26:00Z",
+    "collectedAt": "2026-12-13T23:49:44Z"
+  },
+  {
+    "id": "45722f9a64aafa52",
+    "sourceId": "bbc-brasil",
+    "outlet": "BBC News Brasil",
+    "title": "500 currículos enviados e nada: a luta de uma universitária para encontrar emprego na China",
+    "summary": "Para os recém-formados chineses, a ideia de que os diplomas levarão a uma vida melhor no país não está se confirmando enquanto a economia em desaceleração passa por um momento de transição.",
+    "url": "https://www.bbc.com/portuguese/articles/c6z74zv2e7e8o?at_campaign=rss&at_medium=RSS",
+    "language": "pt-br",
+    "coverage": [
+      "brazil",
+      "world"
+    ],
+    "publishedAt": "2026-12-13T22:22:04Z",
+    "collectedAt": "2026-12-13T23:49:41Z"
+  },
+  {
+    "id": "a3c3d4a9545b27a3",
+    "sourceId": "alagoas-24-horas",
+    "outlet": "Alagoas 24 Horas",
+    "title": "Corinthians provoca Palmeiras: “Mundial é para poucos”",
+    "summary": "O Corinthians usou as redes sociais para provocar o Palmeiras neste sábado (12), após a eliminação do rival na Copa Intercontinental. O Timão publicou uma foto de suas taças do Mundial de Clubes e a frase “Mundial é para poucos”, alfinetando o Verdão. A provocação ocorre horas d…",
+    "url": "https://www.alagoas24horas.com.br/1780541/corinthians-provoca-palmeiras-mundial-e-para-poucos",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-13T21:04:05Z",
+    "collectedAt": "2026-12-13T23:49:48Z"
+  },
+  {
+    "id": "3a9dcee1471d9599",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Título da Copinha coroa ano histórico da Ferroviária na base feminina",
+    "summary": "A conquista do título inédito da Copinha F Petrobras no último sábado (12), ao golear o Fluminense por 4 a 0 no Canindé, em São Paulo, corou uma temporada histórica da Associação Ferroviária de Esportes no futebol feminino de base. Foram seis finais em sete possíveis e quatro tí…",
+    "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-13T21:02:00Z",
+    "collectedAt": "2026-12-13T23:49:37Z"
+  },
+  {
+    "id": "241b9e6ec173b108",
+    "sourceId": "alagoas-24-horas",
+    "outlet": "Alagoas 24 Horas",
+    "title": "PSG x Mamelodi Sundowns: horário e onde assistir final do Intercontinental",
+    "summary": "Está definida a final da Copa Intercontinental da Fifa 2026. PSG, da França, e Mamelodi Sundowns, da África do Sul, vão se enfrentar na próxima quarta-feira (16), às 13h (de Brasília), no Estádio Ahmad Bin Ali, em Al Rayyan, no Catar. A equipe sul-africana conseguiu a vaga na fi…",
+    "url": "https://www.alagoas24horas.com.br/1780538/psg-x-mamelodi-sundowns-horario-e-onde-assistir-final-do-intercontinental",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-13T20:59:28Z",
+    "collectedAt": "2026-12-13T23:49:48Z"
+  },
+  {
+    "id": "70ae3e60570c70bf",
+    "sourceId": "alagoas-24-horas",
+    "outlet": "Alagoas 24 Horas",
+    "title": "Hugo Calderano é campeão do WTT Finals após virada histórica",
+    "summary": "Hugo Calderano escreveu mais um capítulo histórico para o tênis de mesa brasileiro neste domingo (13). O brasileiro venceu o japonês Shunsuke Togami por 4 sets a 3 na final do WTT Finals, em Hong Kong, e conquistou pela primeira vez o título da competição. Com o resultado, o car…",
+    "url": "https://www.alagoas24horas.com.br/1780535/hugo-calderano-e-campeao-do-wtt-finals-apos-virada-historica",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-13T20:56:49Z",
+    "collectedAt": "2026-12-13T23:49:48Z"
+  },
+  {
+    "id": "b047ffb96a852e73",
+    "sourceId": "alagoas-24-horas",
+    "outlet": "Alagoas 24 Horas",
+    "title": "PM flagra crimes ambientais e tráfico de drogas em ações no interior",
+    "summary": "A Polícia Militar de Alagoas (PM-AL) resgatou 61 aves silvestres e apreendeu 900 pinos de cocaína durante ações distintas entre o sábado (12) e o domingo (13), no interior do estado. As ocorrências foram atendidas pelo Batalhão de Polícia Ambiental (BPA) e pelo 3º Batalhão de Po…",
+    "url": "https://www.alagoas24horas.com.br/1780532/pm-flagra-crimes-ambientais-e-trafico-de-drogas-em-acoes-no-interior",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-13T20:53:16Z",
+    "collectedAt": "2026-12-13T23:49:48Z"
+  },
+  {
+    "id": "eb24de09df0ef734",
+    "sourceId": "alagoas-24-horas",
+    "outlet": "Alagoas 24 Horas",
+    "title": "Sósia de Marília Mendonça vai ao aniversário de Léo e gera polêmica na web",
+    "summary": "Ruth Moreira, mãe da cantora Marília Mendonça, foi alvo de críticas nas redes sociais após convidar Mariana Brandão, sósia da artista, para o aniversário de 7 anos de Léo. O menino é fruto do relacionamento de Marília com Murilo Huff. Mariana postou em suas redes sociais, nesse…",
+    "url": "https://www.alagoas24horas.com.br/1780529/sosia-de-marilia-mendonca-vai-ao-aniversario-de-leo-e-gera-polemica-na-web",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-13T20:48:25Z",
+    "collectedAt": "2026-12-13T23:49:48Z"
+  },
+  {
+    "id": "e2547d695857680d",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "China habilita mais sete frigoríficos brasileiros para exportação",
+    "summary": "A China autorizou mais sete estabelecimentos brasileiros a exportar carnes para o mercado asiático. O anúncio foi feito na última sexta-feira (11) pela Administração-Geral de Aduanas da China (GACC) e contempla três unidades produtoras de carne bovina, três de carne de aves e um…",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/china-habilita-mais-sete-frigorificos-brasileiros-para-exportacao",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-13T20:44:00Z",
+    "collectedAt": "2026-12-13T23:49:37Z"
+  },
+  {
+    "id": "85a412e24aaddc33",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "Presidente de Cuba diz que país se prepara para possível ataque dos EUA",
+    "summary": "Presidente de Cuba diz que país se prepara para possível ataque dos EUA. Emilio Flores/Anadolu via Getty Images O presidente cubano, Miguel Díaz-Canel Bermúdez, afirmou que a população se prepara para defender o país de uma possível agressão militar dos Estados Unidos (EUA). A d…",
+    "url": "https://www.gazetaweb.com/noticias/mundo/presidente-de-cuba-diz-que-pais-se-prepara-para-possivel-ataque-dos-eua-965164",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-13T20:30:00Z",
+    "collectedAt": "2026-12-13T23:49:47Z"
+  },
+  {
+    "id": "3e0d6a6589994fcf",
+    "sourceId": "alagoas-24-horas",
+    "outlet": "Alagoas 24 Horas",
+    "title": "Morre vilão de “Duro de Matar” e “Máquina Mortífera”",
+    "summary": "O ator e artista marcial Al Leong faleceu aos 74 anos na última quinta-feira (10), como foi comunicado ao “The Hollywood Reporter” por um porta-voz da família. Leong é mais conhecido por suas atuações como vilão nos filmes de ação “Máquina Mortífera” e “Duro de Matar”. De modo g…",
+    "url": "https://www.alagoas24horas.com.br/1780526/morre-vilao-de-duro-de-matar-e-maquina-mortifera",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-13T20:26:32Z",
+    "collectedAt": "2026-12-13T23:49:48Z"
+  },
+  {
+    "id": "e5aabf7f1c6bb187",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "PA: Força Nacional do SUS amplia assistência a atingidos por queimadas",
+    "summary": "As populações afetadas pelas queimadas e pela estiagem em Santarém, no oeste do Pará, contam desde sábado (12) com o auxílio de mais 34 profissionais da Força Nacional do Sistema Único de Saúde (FN-SUS). Com isso, o efetivo totaliza 44 pessoas destinadas à missão, incluindo os d…",
+    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/pa-forca-nacional-do-sus-amplia-assistencia-atingidos-por-queimadas",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-13T20:25:00Z",
+    "collectedAt": "2026-12-13T23:49:37Z"
+  },
+  {
+    "id": "8434d12ca8c5b89a",
+    "sourceId": "alagoas-24-horas",
+    "outlet": "Alagoas 24 Horas",
+    "title": "Pai é morto na frente das filhas gêmeas após discussão com atual companheiro da mãe das crianças",
+    "summary": "Um pai de 38 anos foi assassinado com um tiro na frente das filhas gêmeas de 5 anos após devolver as crianças na casa da mãe delas em Lages, principal cidade da Serra de Santa Catarina, informou a Polícia Militar. O suspeito é o atual companheiro da mulher, um homem de 20 anos.…",
+    "url": "https://www.alagoas24horas.com.br/1780523/pai-e-morto-na-frente-das-filhas-gemeas-apos-discussao-com-atual-companheiro-da-mae-das-criancas",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-13T20:16:36Z",
+    "collectedAt": "2026-12-13T23:49:48Z"
+  },
+  {
+    "id": "304d80ec06275d67",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "Lula chega a Miami para Cúpula do G20 e prevê reuniões com rivais de Trump",
+    "summary": "Lula chega a Miami para Cúpula do G20 e prevê reuniões com rivais de Trump. • Ricardo Stuckert / PR O presidente Luiz Inácio Lula da Silva (PT) pousou em Miami, nos Estados Unidos, no final da tarde deste domingo (20). O petista participará da Cúpula do G20, que acontece nesta s…",
+    "url": "https://www.gazetaweb.com/noticias/mundo/lula-chega-a-miami-para-cupula-do-g20-e-preve-reunioes-com-rivais-de-trump-965162",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-13T20:00:00Z",
+    "collectedAt": "2026-12-13T23:49:47Z"
+  },
+  {
+    "id": "561255dce53513ce",
+    "sourceId": "alagoas-24-horas",
+    "outlet": "Alagoas 24 Horas",
+    "title": "Mulher morre após sofrer descarga elétrica no sertão",
+    "summary": "Uma mulher identificada como Josineide Rodrigues da Silva, de 56 anos, morreu após sofrer uma descarga elétrica na tarde do sábado (12), no município de Canapi, no Sertão de Alagoas. De acordo com informações colhidas pela reportagem do Sertão 142, o acidente aconteceu na área e…",
+    "url": "https://www.alagoas24horas.com.br/1780520/mulher-morre-apos-sofrer-descarga-eletrica-no-sertao-2",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-13T19:51:07Z",
+    "collectedAt": "2026-12-13T23:49:48Z"
+  },
+  {
+    "id": "848057cda028f535",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Brasil terá CEP Digital para identificar endereços com mais precisão",
+    "summary": "O Brasil terá um novo sistema de identificação de endereços, chamado CEP Digital. A iniciativa foi regulamentada pelo Ministério das Comunicações por meio de uma portaria publicada na última quinta-feira (10). A proposta é ampliar a precisão na localização de residências e estab…",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasil-tera-cep-digital-para-identificar-enderecos-com-mais-precisao",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-13T19:51:00Z",
+    "collectedAt": "2026-12-13T23:49:37Z"
+  },
+  {
+    "id": "92983b39fc3154a7",
+    "sourceId": "alagoas-24-horas",
+    "outlet": "Alagoas 24 Horas",
+    "title": "Acusado de tráfico é preso com munições na Barra de São Miguel",
+    "summary": "Um homem foi preso em flagrante por tráfico de drogas na noite deste sábado (12), no Centro da Barra de São Miguel, no Litoral Sul de Alagoas. Durante a ocorrência, a Polícia Militar apreendeu porções de cocaína e maconha, duas munições de calibre .38, balanças de precisão e trê…",
+    "url": "https://www.alagoas24horas.com.br/1780517/acusado-de-trafico-e-preso-com-municoes-na-barra-de-sao-miguel",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-13T19:44:52Z",
+    "collectedAt": "2026-12-13T23:49:48Z"
+  },
+  {
+    "id": "1db44b0121b48f1b",
+    "sourceId": "alagoas-24-horas",
+    "outlet": "Alagoas 24 Horas",
+    "title": "Motociclista sofre grave acidente próximo ao viaduto de Palmeira dos Índios",
+    "summary": "Um motociclista identificado como Alexandre da Silva, de 46 anos, ficou gravemente ferido após sofrer um acidente de trânsito na manhã deste domingo (13), nas proximidades do viaduto, em Palmeira dos Índios. De acordo com as primeiras informações, a vítima, que reside no sítio B…",
+    "url": "https://www.alagoas24horas.com.br/1780515/motociclista-sofre-grave-acidente-proximo-ao-viaduto-de-palmeira-dos-indios",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-13T19:39:56Z",
+    "collectedAt": "2026-12-13T23:49:48Z"
+  },
+  {
+    "id": "7632c6f48a7114ae",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Naufrágio no RS: buscas por 15 pescadores continuam neste domingo",
+    "summary": "As buscas pelos 15 pescadores desaparecidos após o naufrágio da embarcação Alalunga V continuam neste domingo (13) no litoral norte do Rio Grande do Sul. A operação, coordenada pela Marinha do Brasil, conta com o apoio da Força Aérea Brasileira (FAB) e abrange uma área de aproxi…",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/naufragio-no-rs-buscas-por-15-pescadores-continuam-neste-domingo",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-13T19:37:00Z",
+    "collectedAt": "2026-12-13T23:49:37Z"
+  },
+  {
+    "id": "e69de8c5fd88023a",
+    "sourceId": "alagoas-24-horas",
+    "outlet": "Alagoas 24 Horas",
+    "title": "Toalha que não enxuga? Veja como resolver o problema na lavagem",
+    "summary": "Sensações ruins da vida: sair do banho, pegar a toalha e perceber que ela espalha mais água do que a absorve, dando a impressão de que não seca nada direito. A culpa está no uso excessivo de produtos durante a lavagem, principalmente o amaciante. Ele deixa as roupas na máquina b…",
+    "url": "https://www.alagoas24horas.com.br/1780512/toalha-que-nao-enxuga-veja-como-resolver-o-problema-na-lavagem",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-13T19:35:16Z",
+    "collectedAt": "2026-12-13T23:49:48Z"
+  },
+  {
+    "id": "31981897ba70e2c9",
+    "sourceId": "alagoas-24-horas",
+    "outlet": "Alagoas 24 Horas",
+    "title": "Conheça a formiga com picada que causa dor comparada a um tiro",
+    "summary": "Uma dor tão intensa que é frequentemente comparada à de um tiro e que pode durar até 24 horas. Na Floresta Amazônica, esse efeito é causado por um único inseto: a formiga-tucandeira. Considerada uma das maiores formigas do mundo, a espécie é encontrada com frequência em áreas de…",
+    "url": "https://www.alagoas24horas.com.br/1780509/conheca-a-formiga-com-picada-que-causa-dor-comparada-a-um-tiro",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-13T19:23:46Z",
+    "collectedAt": "2026-12-13T23:49:48Z"
+  },
+  {
+    "id": "4d3d1586244d67aa",
+    "sourceId": "dw-brasil",
+    "outlet": "DW Brasil",
+    "title": "Novo governo de Israel critica \"tragédia humana\" em Gaza",
+    "summary": "Ministro do Exterior Yair Lapid diz que situação de palestinos \"não contribui em nada para a segurança de Israel\" e critica \"colonos terroristas\", mas descarta a criação de um Estado palestino \"nos próximos anos\".",
+    "url": "https://www.dw.com/pt-br/novo-governo-de-israel-critica-tragédia-humana-em-gaza/a-80213922?maca=bra-rss-br-all-1030-xml-mrss",
+    "language": "pt-br",
+    "coverage": [
+      "brazil",
+      "world"
+    ],
+    "publishedAt": "2026-12-13T19:21:00Z",
+    "collectedAt": "2026-12-13T23:49:44Z"
+  },
+  {
+    "id": "ca821acac091e461",
+    "sourceId": "alagoas-24-horas",
+    "outlet": "Alagoas 24 Horas",
+    "title": "Morre aos 25 anos a cantora sertaneja Bianca Almeida; causa será investigada",
+    "summary": "Morreu na noite deste sábado (12) a cantora sertaneja Bianca Stephany Almeida Rodrigues, de 25 anos. A morte aconteceu em Marília (SP), município a 435 km da capital. De acordo com as primeiras informações, ela foi encontrada inconsciente em Lupércio (SP), chegou a ser levada ao…",
+    "url": "https://www.alagoas24horas.com.br/1780506/morre-aos-25-anos-a-cantora-sertaneja-bianca-almeida-causa-sera-investigada",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-13T19:16:10Z",
+    "collectedAt": "2026-12-13T23:49:48Z"
+  },
+  {
+    "id": "16919fd33ef2de8f",
+    "sourceId": "alagoas-24-horas",
+    "outlet": "Alagoas 24 Horas",
+    "title": "Turista baiana fica ferida após sofrer acidente com quadriciclo na Praia do Gunga",
+    "summary": "Uma turista baiana de 27 anos ficou ferida após sofrer um acidente com um quadriciclo na tarde deste domingo (13), na Praia do Gunga, no município de Roteiro, Litoral Sul de Alagoas. ACOMPANHE O ALAGOAS 24 HORAS NO INSTAGRAM De acordo com informações do Corpo de Bombeiros Milita…",
+    "url": "https://www.alagoas24horas.com.br/1780503/turista-baiana-fica-ferida-apos-sofrer-acidente-com-quadriciclo-na-praia-do-gunga",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-13T19:02:25Z",
+    "collectedAt": "2026-12-13T23:49:48Z"
+  },
+  {
+    "id": "df9e1412aee580d7",
+    "sourceId": "bbc-brasil",
+    "outlet": "BBC News Brasil",
+    "title": "O alto custo da guerra contra o narcotráfico no México, que deixou meio milhão de mortos e 130 mil desaparecidos em 20 anos",
+    "summary": "A Operação Conjunta Michoacán teve como objetivo combater as violentas gangues do crime organizado do México. Mas, duas décadas depois, os assassinatos continuam e a sensação é de que não irão terminar tão cedo.",
+    "url": "https://www.bbc.com/portuguese/articles/cm702y551d99o?at_campaign=rss&at_medium=RSS",
+    "language": "pt-br",
+    "coverage": [
+      "brazil",
+      "world"
+    ],
+    "publishedAt": "2026-12-13T18:58:04Z",
+    "collectedAt": "2026-12-13T23:49:41Z"
+  },
+  {
+    "id": "3f5dfd4fa95474ec",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "Dino antecipa voto e defende início da escala 5x2 em 16 de dezembro",
+    "summary": "Dino antecipa voto e defende início da escala 5x2 em 16 de dezembro. IGO ESTRELA/METRÓPOLES @igoestrela Após parecer da Procuradoria-Geral da República (PGR) que considerou insuficiente o prazo para as empresas se adequarem à escala 5×2, o ministro Flávio Dino, do Supremo Tribun…",
+    "url": "https://www.gazetaweb.com/noticias/brasil/dino-antecipa-voto-e-defende-inicio-da-escala-5x2-em-16-de-dezembro-965163",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-13T18:51:48Z",
+    "collectedAt": "2026-12-13T23:49:47Z"
+  },
+  {
+    "id": "02908e6191829059",
+    "sourceId": "alagoas-24-horas",
+    "outlet": "Alagoas 24 Horas",
+    "title": "Homem baleado em atentado em chácara morre no hospital",
+    "summary": "Uma das vítimas do atentado a tiros registrado na madrugada deste domingo (13), na zona rural de Arapiraca, no Agreste de Alagoas, morreu após dar entrada no Hospital de Emergência do Agreste (HEA). O homem, identificado como Wendson, foi baleado em frente a uma chácara, no Síti…",
+    "url": "https://www.alagoas24horas.com.br/1780500/homem-baleado-em-atentado-em-chacara-morre-no-hospital",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-13T18:43:49Z",
+    "collectedAt": "2026-12-13T23:49:48Z"
+  },
+  {
+    "id": "a3ccf499a9f9a744",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "Mãe encontra perna de adulto no lugar do corpo da filha bebê durante exumação",
+    "summary": "Mãe encontra perna de adulto no lugar do corpo da filha bebê durante exumação. REPRODUÇÃO Uma mulher foi surpreendida ao encontrar apenas um osso da perna de um adulto no lugar onde deveria estar o corpo da filha, durante uma exumação em um cemitério de Guarujá, no litoral de Sã…",
+    "url": "https://www.gazetaweb.com/noticias/brasil/mae-encontra-perna-de-adulto-no-lugar-do-corpo-da-filha-bebe-durante-exumacao-965158",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-13T18:29:07Z",
+    "collectedAt": "2026-12-13T23:49:47Z"
+  },
+  {
+    "id": "dc2111664ba2a2b3",
+    "sourceId": "alagoas-24-horas",
+    "outlet": "Alagoas 24 Horas",
+    "title": "Atentado a tiros deixa dois jovens mortos e um ferido; polícia investiga",
+    "summary": "Um atentado a tiros deixou uma pessoa ferida e provocou a morte de dois jovens, no começo da tarde deste domingo, 13, no Cleto Marques Luz, parte alta da capital. Imagens divulgadas nas redes sociais mostram dois jovens caídos em via pública e um terceiro ferido. Os mortos foram…",
+    "url": "https://www.alagoas24horas.com.br/1780496/atentados-a-tiros-deixa-dois-jovens-mortos-e-um-ferido-policia-investiga",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-13T18:18:10Z",
+    "collectedAt": "2026-12-13T23:49:48Z"
+  },
+  {
+    "id": "8394ef037d721003",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "Lula ficará fora de resort de Trump durante cúpula do G20; veja imagens do hotel onde presidente vai se hospedar",
+    "summary": "Foto: Ricardo Stuckert/PR/Reprodução/ND Mais O presidente Luiz Inácio Lula da Silva (PT) ficará hospedado em um hotel diferente do resort de Donald Trump durante a cúpula do G20, que será realizada nesta segunda (14) e terça-feira (15), nos Estados Unidos.De acordo com a Folha d…",
+    "url": "https://www.gazetaweb.com/noticias/mundo/lula-ficara-fora-de-resort-de-trump-durante-cupula-do-g20-veja-imagens-do-hotel-onde-presidente-vai-se-hospedar-965157",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-13T18:10:56Z",
+    "collectedAt": "2026-12-13T23:49:47Z"
+  },
+  {
+    "id": "e82fa3a45a883b83",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "Marcelo Teixeira confirma renovação de Neymar Pai e aponta dívidas como maior desafio",
+    "summary": "(Foto: Matheus Belo/Santos FC) Reeleito neste sábado (12) para comandar o Santos no triênio 2027-2029, Marcelo Teixeira começou a traçar as diretrizes administrativas e financeiras da próxima gestão. Além de priorizar a renovação de contratos e a busca por reforços para o elenco…",
+    "url": "https://www.gazetaweb.com/noticias/esportes/nacional/marcelo-teixeira-confirma-renovacao-de-neymar-pai-e-aponta-dividas-como-maior-desafio-965147",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-13T18:09:30Z",
+    "collectedAt": "2026-12-13T23:49:47Z"
+  },
+  {
+    "id": "15f59043062b73c0",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "Motociclista por app de MG desaparecido em Maceió é encontrado",
+    "summary": "O motociclista por aplicativo Marco Gabriel Souza Freitas, de 40 anos, que estava desaparecido em Maceió, foi encontrado e já está em casa, segundo informações da família. A motocicleta utilizada por ele durante o trabalho também foi localizada e entregue à proprietária.Natural…",
+    "url": "https://www.gazetaweb.com/noticias/tv-gazeta/motociclista-por-app-de-mg-desaparecido-em-maceio-e-encontrado-965156",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-13T18:04:41Z",
+    "collectedAt": "2026-12-13T23:49:47Z"
+  },
+  {
+    "id": "206a1e2e17b8368e",
+    "sourceId": "alagoas-24-horas",
+    "outlet": "Alagoas 24 Horas",
+    "title": "Lee Majors, ator de “O Homem de Seis Milhões de Dólares”, morre aos 87 anos",
+    "summary": "O ator Lee Majors, que se tornou conhecido mundialmente por produções como “O Homem de Seis Milhões de Dólares” e “O Dublê”, morreu aos 87 anos. A informação foi confirmada pela esposa dele, Faith Majors, que repercutiu a morte nas redes sociais. Segundo um comunicado de Faith e…",
+    "url": "https://www.alagoas24horas.com.br/1780493/lee-majors-ator-de-o-homem-de-seis-milhoes-de-dolares-morre-aos-87-anos",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-13T18:02:09Z",
+    "collectedAt": "2026-12-13T23:49:48Z"
+  },
+  {
+    "id": "f3189a0f9664a268",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "Ser responsável custa caro. Ser irresponsável pode ter financiamento",
+    "summary": "(Foto: Divulgação/LIkedin) Tenho acompanhado algumas movimentações do mercado da bola e confesso que, em determinados momentos, fico me perguntando de onde alguns clubes vão tirar dinheiro para pagar os salários que estão oferecendo.Imaginem dois clubes disputando a contratação…",
+    "url": "https://www.gazetaweb.com/blogs/blog-do-marlon/ser-responsavel-custa-caro-ser-irresponsavel-pode-ter-financiamento-965108",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-13T18:00:15Z",
+    "collectedAt": "2026-12-13T23:49:47Z"
+  },
+  {
+    "id": "fea3784120a4579e",
+    "sourceId": "alagoas-24-horas",
+    "outlet": "Alagoas 24 Horas",
+    "title": "Michelle rebate críticas de Flávio e diz que aliança é com Jair Bolsonaro",
+    "summary": "A ex-primeira-dama Michelle Bolsonaro (PL-DF) respondeu a uma fala de seu enteado Flávio Bolsonaro (PL-RJ) na qual ele faz uma cobrança para que a senadora eleita apoie a candidatura de Rogério Marinho (PL-RN) à Presidência do Senado Federal. Segundo o senador fluminense, a madr…",
+    "url": "https://www.alagoas24horas.com.br/1780490/michelle-rebate-criticas-de-flavio-e-diz-que-alianca-e-com-jair-bolsonaro",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-13T17:55:48Z",
+    "collectedAt": "2026-12-13T23:49:48Z"
+  },
+  {
+    "id": "f7e06ab7d1a0ffdb",
+    "sourceId": "alagoas-24-horas",
+    "outlet": "Alagoas 24 Horas",
+    "title": "Mega-Sena acumula para R$ 34 milhões; confira dezenas sorteadas",
+    "summary": "Nenhum apostador acertou as seis dezenas do Concurso 3.098 da Mega-Sena, realizado neste domingo (13), no Espaço da Sorte, em São Paulo. O prêmio acumulou e está estimado em R$ 16 milhões para o próximo sorteio, marcado para terça-feira (15). Os números sorteados hoje foram: 14…",
+    "url": "https://www.alagoas24horas.com.br/1780488/mega-sena-acumula-para-r-34-milhoes-confira-dezenas-sorteadas",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-13T17:50:34Z",
+    "collectedAt": "2026-12-13T23:49:48Z"
+  },
+  {
+    "id": "ce997d75fa30098b",
+    "sourceId": "alagoas-24-horas",
+    "outlet": "Alagoas 24 Horas",
+    "title": "Lula viaja para o G20 e prevê reuniões com China, México e Canadá",
+    "summary": "O presidente Luiz Inácio Lula da Silva embarca neste domingo (13) para Miami, nos Estados Unidos, onde participa da cúpula do G20, marcada para segunda-feira (14) e terça-feira (15). A previsão é que o avião presidencial decole de Brasília nesta manhã, com retorno ao Brasil na m…",
+    "url": "https://www.alagoas24horas.com.br/1780483/lula-viaja-para-o-g20-e-preve-reunioes-com-china-mexico-e-canada",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-13T17:45:58Z",
+    "collectedAt": "2026-12-13T23:49:48Z"
+  },
+  {
+    "id": "69f055667544c4d4",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "Rayssa Leal tem quedas consecutivas e fica fora do pódio no SLS Super Crown",
+    "summary": "Zhe Ji/Getty Images Após o tetracampeonato seguido, Rayssa Leal teve duas fortes quedas e ficou fora do pódio do SLS Super Crown 2027 neste domingo (13). A brasileira teve uma das notas mais altas da competição, com um 8,5 na primeira manobra apresentada, mas não conseguiu super…",
+    "url": "https://www.gazetaweb.com/noticias/esportes/nacional/rayssa-leal-tem-quedas-consecutivas-e-fica-fora-do-podio-no-sls-super-crown-965148",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-13T17:45:30Z",
+    "collectedAt": "2026-12-13T23:49:47Z"
+  },
+  {
+    "id": "e097843e8ded9b1f",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "Incêndio em vegetação deixa trecho da AL-110 coberto por fumaça em Arapiraca",
+    "summary": "Um incêndio em uma área de vegetação nas proximidades da rodovia AL-110 comprometeu a visibilidade de motoristas que trafegavam pela zona rural de Arapiraca, no Agreste de Alagoas, na tarde deste domingo (13).O fogo começou na região do Pé Leve e se espalhou em direção à estrada…",
+    "url": "https://www.gazetaweb.com/noticias/arapiraca/incendio-em-vegetacao-deixa-trecho-da-al-110-coberto-por-fumaca-em-arapiraca-965155",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-13T17:42:24Z",
+    "collectedAt": "2026-12-13T23:49:47Z"
+  },
+  {
+    "id": "5360a804d73d06d2",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "Previsão do tempo: confira como fica o clima em Alagoas no início da semana",
+    "summary": "Dados da Semarh mostram como ficam as condições do tempo nas regiões alagoanas nos próximos dias. GazetaWeb.com O início da semana será marcado por variação nas condições do tempo em Alagoas. A previsão para esta segunda-feira (14) indica possibilidade de chuva passageira durant…",
+    "url": "https://www.gazetaweb.com/alagoas/previsao-do-tempo-confira-como-fica-o-clima-em-alagoas-no-inicio-da-semana-965154",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-13T17:31:26Z",
+    "collectedAt": "2026-12-13T23:49:47Z"
+  },
+  {
+    "id": "55732cc92425f52b",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "Posse de Lula terá 38 atrações musicais em Brasília; veja quem está confirmado",
+    "summary": "Posse de Lula terá 38 atrações musicais em Brasília; veja quem está confirmado. Foto: Reprodução/ND Mais O governo federal confirmou 38 atrações musicais para a festa de posse de Lula (PT), no quarto mandato, marcada para 5 de janeiro de 2027, em Brasília. A programação, batizad…",
+    "url": "https://www.gazetaweb.com/noticias/brasil/posse-de-lula-tera-38-atracoes-musicais-em-brasilia-veja-quem-esta-confirmado-965153",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-13T17:27:06Z",
+    "collectedAt": "2026-12-13T23:49:47Z"
+  },
+  {
+    "id": "29b1b3f16518e8ba",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "Jogador de flag football morre após sofrer parada cardiorrespiratória",
+    "summary": "Jogador de flag football morre após sofrer parada cardiorrespiratória. Imagem cedida ao Metrópoles O jogador Brian Meschick, mais conhecido como Chatuba, sofreu uma parada cardiorrespiratória e morreu neste domingo (13/12), no Estádio Defelê, na Vila Planalto (DF). O atleta, de…",
+    "url": "https://www.gazetaweb.com/noticias/esportes/nacional/jogador-de-flag-football-morre-apos-sofrer-parada-cardiorrespiratoria-965152",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-13T17:23:42Z",
+    "collectedAt": "2026-12-13T23:49:47Z"
+  },
+  {
+    "id": "6d52455ab5f9739a",
+    "sourceId": "dw-brasil",
+    "outlet": "DW Brasil",
+    "title": "Ataques com drones agravam onda de violência na Colômbia",
+    "summary": "Seis militares morrem e outros ficam feridos em ofensivas com explosivos. Ataques também atingem civis, enquanto governo promete resposta contundente contra guerrilhas e organizações criminosas.",
+    "url": "https://www.dw.com/pt-br/ataques-com-drones-agravam-onda-de-violência-na-colômbia/a-80213457?maca=bra-rss-br-all-1030-xml-mrss",
+    "language": "pt-br",
+    "coverage": [
+      "brazil",
+      "world"
+    ],
+    "publishedAt": "2026-12-13T17:10:00Z",
+    "collectedAt": "2026-12-13T23:49:44Z"
+  },
+  {
+    "id": "3688d369331aa097",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "TV Brasil celebra os 91 anos da cantora Alaíde Costa neste domingo",
+    "summary": "Em tributo à cantora Alaíde Costa, que completou 91 anos no último dia 8, o programa Recordar TV apresenta na TV Brasil o encontro da diva com o compositor Maurício Tapajós e o produtor e compositor Hermínio Bello de Carvalho, neste domingo (13), às 19h. A homenagem mescla entre…",
+    "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-celebra-os-91-anos-da-cantora-alaide-costa-neste-domingo",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-13T17:05:00Z",
+    "collectedAt": "2026-12-13T23:49:37Z"
+  },
+  {
+    "id": "1b009eb92216e3ea",
+    "sourceId": "dw-brasil",
+    "outlet": "DW Brasil",
+    "title": "Torcida grita \"Mussolini\" em jogo do Campeonato Italiano",
+    "summary": "Coro em estádio de Roma veio após jogador bisneto do ditador fascista italiano marcar um gol em partida do Lazio contra o AS Roma. Nos gramados, ele usa apenas o primeiro nome, Romano.",
+    "url": "https://www.dw.com/pt-br/torcida-grita-mussolini-em-jogo-do-campeonato-italiano/a-80213460?maca=bra-rss-br-all-1030-xml-mrss",
+    "language": "pt-br",
+    "coverage": [
+      "brazil",
+      "world"
+    ],
+    "publishedAt": "2026-12-13T17:01:00Z",
+    "collectedAt": "2026-12-13T23:49:44Z"
+  },
+  {
+    "id": "b5ffdb42a62a0c73",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "Justiça condena 5 homens a 400 anos de prisão por sequestros no interior",
+    "summary": "Justiça condena 5 homens a 400 anos de prisão por sequestros no interior. Reprodução/Polícia Militar de Piracicaba São Paulo — O Tribunal de Justiça de São Paulo (TJSP) condenou cinco réus a penas que, somadas, ultrapassam os 400 anos de prisão por uma onda de sequestros, pratic…",
+    "url": "https://www.gazetaweb.com/noticias/brasil/justica-condena-5-homens-a-400-anos-de-prisao-por-sequestros-no-interior-965150",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-13T16:45:23Z",
+    "collectedAt": "2026-12-13T23:49:47Z"
+  },
+  {
+    "id": "c91cdf6d022e7812",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "Homem coloca sofá na frente de ônibus e provoca confusão em avenida movimentada",
+    "summary": "Imagens que circulam nas redes sociais mostram um homem, que ainda não teve a identidade divulgada, colocando um sofá na frente de um ônibus na tarde desSe sábado (12), na Avenida Afrânio Peixoto, conhecida como Avenida Suburbana, no Subúrbio Ferroviário de Salvador. Homem coloc…",
+    "url": "https://www.gazetaweb.com/noticias/brasil/homem-coloca-sofa-na-frente-de-onibus-e-provoca-confusao-em-avenida-movimentada-965149",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-13T16:41:02Z",
+    "collectedAt": "2026-12-13T23:49:47Z"
+  },
+  {
+    "id": "6a6ba370cb79767a",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Oscar do Turismo: Rio é eleito melhor destino de praia sul-americano",
+    "summary": "Conhecida no mundo pela orla de Copacabana, com seu calçado icônico de pedras portuguesas, a cidade do Rio de Janeiro recebeu nesse sábado (12) dois prêmios internacionais de turismo concedidos pelo World Travel Awards. A premiação internacional reconhece destinos e empresas do…",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/oscar-do-turismo-rio-e-eleito-melhor-destino-de-praia-sul-americano",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-13T16:28:00Z",
+    "collectedAt": "2026-12-13T23:49:37Z"
+  },
+  {
+    "id": "ce9c35c520c55fd6",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "Novo chanceler promete mudanças em Israel após queda de Netanyahu",
+    "summary": "Novo chanceler promete mudanças em Israel após queda de Netanyahu. Evelyn Hockstein - Pool/Getty Images O novo chanceler de Israel, Yair Lapid, prometeu uma série de mudanças no país sob o novo governo de Gadi Eisenkot, mas descartou a criação de um Estado palestino independente…",
+    "url": "https://www.gazetaweb.com/noticias/mundo/novo-chanceler-promete-mudancas-em-israel-apos-queda-de-netanyahu-965146",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-13T16:18:49Z",
+    "collectedAt": "2026-12-13T23:49:47Z"
+  },
+  {
+    "id": "c93f9c5b95228456",
+    "sourceId": "dw-brasil",
+    "outlet": "DW Brasil",
+    "title": "Corrida espacial expõe falhas nas leis que regulam o espaço",
+    "summary": "Com cada vez mais satélites em órbita, aumentam os riscos de colisões e o acúmulo de lixo espacial. Tratados internacionais têm poucas regras obrigatórias e quase não preveem sanções. União Europeia busca impor limites.",
+    "url": "https://www.dw.com/pt-br/corrida-espacial-expõe-falhas-nas-leis-que-regulam-o-espaço/a-80212837?maca=bra-rss-br-all-1030-xml-mrss",
+    "language": "pt-br",
+    "coverage": [
+      "brazil",
+      "world"
+    ],
+    "publishedAt": "2026-12-13T16:14:00Z",
+    "collectedAt": "2026-12-13T23:49:44Z"
+  },
+  {
+    "id": "7f4473e543fe3522",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "Irmãs de 11 meses e 2 anos morrem em incêndio dentro de casa",
+    "summary": "Irmãs de 11 meses e 2 anos morrem em incêndio dentro de casa. Recife — Foto: Reprodução/Instagram Duas irmãs, de apenas 11 meses e 2 anos, morreram após um incêndio atingir a casa onde estavam, na comunidade 21 de Abril, no bairro da Várzea, na Zona Oeste do Recife. A ocorrência…",
+    "url": "https://www.gazetaweb.com/noticias/brasil/irmas-de-11-meses-e-2-anos-morrem-em-incendio-dentro-de-casa-965145",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-13T16:06:24Z",
+    "collectedAt": "2026-12-13T23:49:47Z"
+  },
+  {
+    "id": "afcabdcaf6e74934",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "Motociclista perde controle da direção e morre ao bater em estacas em São Brás",
+    "summary": "Motociclista perde controle da direção e morre ao bater em estacas em São Brás. Foto: Reprodução Um jovem identificado apenas como Plínio morreu em um acidente de motocicleta na madrugada deste domingo (13), nas proximidades do povoado Sampaio, na zona rural de São Brás, no inte…",
+    "url": "https://www.gazetaweb.com/noticias/interior/motociclista-perde-controle-da-direcao-e-morre-ao-bater-em-estacas-em-sao-bras-965144",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-13T16:01:08Z",
+    "collectedAt": "2026-12-13T23:49:47Z"
+  },
+  {
+    "id": "9b2747a2583a30ce",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "Homem é preso por esfaquear jovem 12 vezes após desafio na internet",
+    "summary": "Homem é preso por esfaquear jovem 12 vezes após desafio na internet. Reprodução São Paulo – Fabiano Junior Rodrigues de Souza, de 21 anos, foi preso na manhã deste domingo (13/12), suspeito de atacar uma jovem, de 19 anos, com 12 facadas por conta de um desafio feito na internet…",
+    "url": "https://www.gazetaweb.com/noticias/brasil/homem-e-preso-por-esfaquear-jovem-12-vezes-apos-desafio-na-internet-965143",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-13T15:49:26Z",
+    "collectedAt": "2026-12-13T23:49:47Z"
+  },
+  {
+    "id": "2353961a51a675a6",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "Motorista é morto a facadas após aceitar corrida por grupo de mensagens",
+    "summary": "Foto: Divulgação Polícia Civil do Distrito Federal (PCDF) solucionou, em menos de 12 horas, o latrocínio — roubo seguido de morte — de um motorista de 40 anos, ocorrido na madrugada da última quinta-feira (10), no Condomínio Del Lago II, no Itapoã. Uma mulher foi presa em flagra…",
+    "url": "https://www.gazetaweb.com/noticias/brasil/motorista-e-morto-a-facadas-apos-aceitar-corrida-por-grupo-de-mensagens-965141",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-13T15:37:34Z",
+    "collectedAt": "2026-12-13T23:49:47Z"
+  },
+  {
+    "id": "91b4118e873f5ead",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Rio: lenda do jornalismo policial, Luarlindo Ernesto morre aos 82 anos",
+    "summary": "O jornalista Luarlindo Ernesto, um dos repórteres investigativos mais antigos em atividade no Rio de Janeiro, morreu nesse sábado (12), aos 82 anos. Luar, como era carinhosamente chamado, estava internado com uma infecção pulmonar desde quinta-feira (10), no Hospital AmericanCor…",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/rio-lenda-do-jornalismo-policial-luarlindo-ernesto-morre-aos-82-anos",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-13T15:37:00Z",
+    "collectedAt": "2026-12-13T23:49:37Z"
+  },
+  {
+    "id": "79fc924b1ed7aac5",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Anatel abre inscrições para concurso de fotos e vídeos",
+    "summary": "Estão abertas as inscrições para o 4º Concurso de Fotos e Vídeos da Agência Nacional de Telecomunicações (Anatel). Os candidatos podem se inscrever gratuitamente até 3 de janeiro de 2027, pelo site da Agência. Com o tema Mundo Digital: Mais Respeito e Proteção, a edição 2027 do…",
+    "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/anatel-abre-inscricoes-para-concurso-de-fotos-e-videos",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-13T15:01:00Z",
+    "collectedAt": "2026-12-13T23:49:37Z"
+  },
+  {
+    "id": "2b8c1b42748abecb",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Mega-Sena acumula para R$ 34 milhões; confira dezenas sorteadas",
+    "summary": "Nenhum apostador acertou as seis dezenas do Concurso 3.098 da Mega-Sena, realizado neste domingo (13), no Espaço da Sorte, em São Paulo. O prêmio acumulou e está estimado em R$ 16 milhões para o próximo sorteio, marcado para terça-feira (15). Os números sorteados hoje foram: 14…",
+    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-34-milhoes-confira-dezenas-sorteadas",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-13T14:57:00Z",
+    "collectedAt": "2026-12-13T23:49:37Z"
+  },
+  {
+    "id": "73699b8baeddda7d",
+    "sourceId": "bbc-brasil",
+    "outlet": "BBC News Brasil",
+    "title": "Fãs de 'Orgulho e Preconceito' se revoltam com cena 'feminista' em nova série: qual limite para reinventar um clássico?",
+    "summary": "\"Errado, errado, errado\", diz um biógrafo de Austen, enquanto a nova série enfrenta críticas por reescrever alguns dos personagens.",
+    "url": "https://www.bbc.com/portuguese/articles/c60md3z98ylzo?at_campaign=rss&at_medium=RSS",
+    "language": "pt-br",
+    "coverage": [
+      "brazil",
+      "world"
+    ],
+    "publishedAt": "2026-12-13T14:34:52Z",
+    "collectedAt": "2026-12-13T23:49:41Z"
+  },
+  {
+    "id": "9d062ca733413404",
+    "sourceId": "dw-brasil",
+    "outlet": "DW Brasil",
+    "title": "Sérvia investiga possível sabotagem em explosões que devastaram cidade",
+    "summary": "Autoridades investigam causas da tragédia em fábrica de explosivos perto de Belgrado, que feriu mais de 1,7 mil. Número de mortos sobe para 13. Equipes de resgate continuam buscas. Governo decreta três dias de luto.",
+    "url": "https://www.dw.com/pt-br/sérvia-investiga-possível-sabotagem-em-explosões-que-devastaram-cidade/a-80212287?maca=bra-rss-br-all-1030-xml-mrss",
+    "language": "pt-br",
+    "coverage": [
+      "brazil",
+      "world"
+    ],
+    "publishedAt": "2026-12-13T13:03:00Z",
+    "collectedAt": "2026-12-13T23:49:44Z"
+  },
+  {
+    "id": "e9fa752b522dc15c",
+    "sourceId": "dw-brasil",
+    "outlet": "DW Brasil",
+    "title": "Coreia do Norte coloca bases militares japonesas na mira",
+    "summary": "Pyongyang reage à instalação de mísseis de longo alcance no Japão e anuncia novas coordenadas para suas armas estratégicas. Governo japonês afirma que armamentos têm finalidade defensiva.",
+    "url": "https://www.dw.com/pt-br/coreia-do-norte-coloca-bases-militares-japonesas-na-mira/a-80212108?maca=bra-rss-br-all-1030-xml-mrss",
+    "language": "pt-br",
+    "coverage": [
+      "brazil",
+      "world"
+    ],
+    "publishedAt": "2026-12-13T11:18:00Z",
+    "collectedAt": "2026-12-13T23:49:44Z"
+  },
+  {
+    "id": "cc6d61e9b462594d",
+    "sourceId": "bbc-brasil",
+    "outlet": "BBC News Brasil",
+    "title": "'Gigantesco', 'monstruoso' e 'turbinado': Como o Super El Niño faz cientistas terem novas perguntas sobre as mudanças climáticas",
+    "summary": "Os cientistas do clima costumam ser bastante cautelosos na escolha das palavras. Ponderam cada termo para garantir que ele corresponda às evidências científicas. Por isso, quando recorrem a expressões desse tipo, é preciso prestar atenção.",
+    "url": "https://www.bbc.com/portuguese/articles/cxp80rydl174o?at_campaign=rss&at_medium=RSS",
+    "language": "pt-br",
+    "coverage": [
+      "brazil",
+      "world"
+    ],
+    "publishedAt": "2026-12-13T09:54:44Z",
+    "collectedAt": "2026-12-13T23:49:41Z"
+  },
+  {
+    "id": "405c319abc9cc2ec",
+    "sourceId": "dw-brasil",
+    "outlet": "DW Brasil",
+    "title": "Como games retratam o nazismo para novas gerações",
+    "summary": "De caçadores de nazistas a sobreviventes do Holocausto: desenvolvedores usam os videogames para discutir memória, culpa e responsabilidade histórica.",
+    "url": "https://www.dw.com/pt-br/como-games-retratam-o-nazismo-para-novas-gerações/a-80193147?maca=bra-rss-br-all-1030-xml-mrss",
+    "language": "pt-br",
+    "coverage": [
+      "brazil",
+      "world"
+    ],
+    "publishedAt": "2026-12-13T09:34:00Z",
+    "collectedAt": "2026-12-13T23:49:44Z"
+  },
+  {
     "id": "c9b978d7b84856dd",
     "sourceId": "g1-alagoas",
     "outlet": "g1 Alagoas",
@@ -11,7 +906,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-13T04:06:58Z",
-    "collectedAt": "2026-12-13T07:58:51Z"
+    "collectedAt": "2026-12-13T23:49:47Z"
   },
   {
     "id": "0d29bf350a6a9460",
@@ -112,7 +1007,7 @@
       "world"
     ],
     "publishedAt": "2026-12-12T22:41:00Z",
-    "collectedAt": "2026-12-13T07:58:49Z"
+    "collectedAt": "2026-12-13T23:49:44Z"
   },
   {
     "id": "953ebc531cd473ab",
@@ -201,7 +1096,7 @@
       "world"
     ],
     "publishedAt": "2026-12-12T21:11:00Z",
-    "collectedAt": "2026-12-13T07:58:49Z"
+    "collectedAt": "2026-12-13T23:49:44Z"
   },
   {
     "id": "111dc027ee318a75",
@@ -692,7 +1587,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-12T17:35:00Z",
-    "collectedAt": "2026-12-13T07:58:54Z"
+    "collectedAt": "2026-12-13T23:49:50Z"
   },
   {
     "id": "ba4655c9fa9c936f",
@@ -790,7 +1685,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-12T16:58:12Z",
-    "collectedAt": "2026-12-13T07:58:51Z"
+    "collectedAt": "2026-12-13T23:49:47Z"
   },
   {
     "id": "d4a70f33adc9f75a",
@@ -1130,7 +2025,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-12T15:16:55Z",
-    "collectedAt": "2026-12-13T07:58:51Z"
+    "collectedAt": "2026-12-13T23:49:47Z"
   },
   {
     "id": "87883bb6c669753c",
@@ -1495,7 +2390,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-12T13:25:56Z",
-    "collectedAt": "2026-12-13T07:58:51Z"
+    "collectedAt": "2026-12-13T23:49:47Z"
   },
   {
     "id": "7b3f31c41e255970",
@@ -1524,7 +2419,7 @@
       "world"
     ],
     "publishedAt": "2026-12-12T13:23:00Z",
-    "collectedAt": "2026-12-13T07:58:49Z"
+    "collectedAt": "2026-12-13T23:49:44Z"
   },
   {
     "id": "74f1659297e6f8f0",
@@ -1566,7 +2461,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-12T12:44:33Z",
-    "collectedAt": "2026-12-13T07:58:51Z"
+    "collectedAt": "2026-12-13T23:49:47Z"
   },
   {
     "id": "c422840f73b3b545",
@@ -1665,7 +2560,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-12T04:05:34Z",
-    "collectedAt": "2026-12-13T07:58:51Z"
+    "collectedAt": "2026-12-13T23:49:47Z"
   },
   {
     "id": "62efc3b91164c96b",
@@ -1862,7 +2757,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-11T22:02:00Z",
-    "collectedAt": "2026-12-13T07:58:43Z"
+    "collectedAt": "2026-12-13T23:49:38Z"
   },
   {
     "id": "9203ac7bec6d8d37",
@@ -1877,7 +2772,7 @@
       "world"
     ],
     "publishedAt": "2026-12-11T21:57:00Z",
-    "collectedAt": "2026-12-13T07:58:49Z"
+    "collectedAt": "2026-12-13T23:49:44Z"
   },
   {
     "id": "442ea0a609edbc35",
@@ -1947,7 +2842,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-11T21:28:44Z",
-    "collectedAt": "2026-12-13T07:58:45Z"
+    "collectedAt": "2026-12-13T23:49:40Z"
   },
   {
     "id": "fb18c9ac9ddea0a6",
@@ -1975,7 +2870,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-11T21:21:00Z",
-    "collectedAt": "2026-12-13T07:58:43Z"
+    "collectedAt": "2026-12-13T23:49:38Z"
   },
   {
     "id": "fb570989ea9d6a01",
@@ -2087,7 +2982,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-11T20:49:23Z",
-    "collectedAt": "2026-12-13T07:58:45Z"
+    "collectedAt": "2026-12-13T23:49:40Z"
   },
   {
     "id": "a8efd17c548b4854",
@@ -2129,7 +3024,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-11T20:39:50Z",
-    "collectedAt": "2026-12-13T07:58:45Z"
+    "collectedAt": "2026-12-13T23:49:40Z"
   },
   {
     "id": "c412125da8393da1",
@@ -2143,7 +3038,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-11T20:37:53Z",
-    "collectedAt": "2026-12-13T07:58:45Z"
+    "collectedAt": "2026-12-13T23:49:40Z"
   },
   {
     "id": "1b5518b14853b2b4",
@@ -2185,7 +3080,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-11T20:28:45Z",
-    "collectedAt": "2026-12-13T07:58:45Z"
+    "collectedAt": "2026-12-13T23:49:40Z"
   },
   {
     "id": "70bfd6ad164b972a",
@@ -2227,7 +3122,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-11T20:18:43Z",
-    "collectedAt": "2026-12-13T07:58:45Z"
+    "collectedAt": "2026-12-13T23:49:40Z"
   },
   {
     "id": "6c21dd7328452299",
@@ -2241,7 +3136,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-11T20:18:37Z",
-    "collectedAt": "2026-12-13T07:58:51Z"
+    "collectedAt": "2026-12-13T23:49:47Z"
   },
   {
     "id": "3f68af23045c3cf0",
@@ -2255,7 +3150,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-11T20:15:27Z",
-    "collectedAt": "2026-12-13T07:58:45Z"
+    "collectedAt": "2026-12-13T23:49:40Z"
   },
   {
     "id": "b204266081ed1c37",
@@ -2269,7 +3164,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-11T20:15:00Z",
-    "collectedAt": "2026-12-13T07:58:54Z"
+    "collectedAt": "2026-12-13T23:49:50Z"
   },
   {
     "id": "fee04cb369a70787",
@@ -2326,7 +3221,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-11T20:10:00Z",
-    "collectedAt": "2026-12-13T07:58:54Z"
+    "collectedAt": "2026-12-13T23:49:50Z"
   },
   {
     "id": "201cbe9b194e784c",
@@ -2354,7 +3249,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-11T20:06:52Z",
-    "collectedAt": "2026-12-13T07:58:45Z"
+    "collectedAt": "2026-12-13T23:49:40Z"
   },
   {
     "id": "aac795b045262842",
@@ -2369,7 +3264,7 @@
       "world"
     ],
     "publishedAt": "2026-12-11T20:04:23Z",
-    "collectedAt": "2026-12-13T07:58:46Z"
+    "collectedAt": "2026-12-13T23:49:41Z"
   },
   {
     "id": "a1ffd27e72e7835d",
@@ -2397,7 +3292,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-11T19:51:06Z",
-    "collectedAt": "2026-12-13T07:58:51Z"
+    "collectedAt": "2026-12-13T23:49:47Z"
   },
   {
     "id": "b2fb122f5c778ea9",
@@ -2425,7 +3320,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-11T19:45:14Z",
-    "collectedAt": "2026-12-13T07:58:45Z"
+    "collectedAt": "2026-12-13T23:49:40Z"
   },
   {
     "id": "81b92c558f86eb26",
@@ -2439,7 +3334,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-11T19:45:00Z",
-    "collectedAt": "2026-12-13T07:58:43Z"
+    "collectedAt": "2026-12-13T23:49:38Z"
   },
   {
     "id": "d82eb29f94de74c1",
@@ -2595,7 +3490,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-11T19:13:00Z",
-    "collectedAt": "2026-12-13T07:58:45Z"
+    "collectedAt": "2026-12-13T23:49:40Z"
   },
   {
     "id": "897e339b9d2464fc",
@@ -2610,7 +3505,7 @@
       "world"
     ],
     "publishedAt": "2026-12-11T19:10:00Z",
-    "collectedAt": "2026-12-13T07:58:49Z"
+    "collectedAt": "2026-12-13T23:49:44Z"
   },
   {
     "id": "a309a51f7cc542cd",
@@ -2666,7 +3561,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-11T18:53:00Z",
-    "collectedAt": "2026-12-13T07:58:43Z"
+    "collectedAt": "2026-12-13T23:49:38Z"
   },
   {
     "id": "d2e43c5824de0e18",
@@ -2680,7 +3575,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-11T18:52:39Z",
-    "collectedAt": "2026-12-13T07:58:45Z"
+    "collectedAt": "2026-12-13T23:49:40Z"
   },
   {
     "id": "ba1fd7c27f3aeacd",
@@ -2722,7 +3617,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-11T18:51:00Z",
-    "collectedAt": "2026-12-13T07:58:43Z"
+    "collectedAt": "2026-12-13T23:49:38Z"
   },
   {
     "id": "31063ebc5aa52b61",
@@ -2750,7 +3645,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-11T18:49:00Z",
-    "collectedAt": "2026-12-13T07:58:43Z"
+    "collectedAt": "2026-12-13T23:49:38Z"
   },
   {
     "id": "9c86d831c6903871",
@@ -2779,7 +3674,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-11T18:30:40Z",
-    "collectedAt": "2026-12-13T07:58:45Z"
+    "collectedAt": "2026-12-13T23:49:40Z"
   },
   {
     "id": "5a347ebb1d686681",
@@ -2793,7 +3688,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-11T18:30:00Z",
-    "collectedAt": "2026-12-13T07:58:54Z"
+    "collectedAt": "2026-12-13T23:49:50Z"
   },
   {
     "id": "eeb8ce1614799163",
@@ -2821,7 +3716,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-11T18:26:56Z",
-    "collectedAt": "2026-12-13T07:58:51Z"
+    "collectedAt": "2026-12-13T23:49:47Z"
   },
   {
     "id": "e07a2f6f1f4a57ac",
@@ -2836,7 +3731,7 @@
       "world"
     ],
     "publishedAt": "2026-12-11T18:22:00Z",
-    "collectedAt": "2026-12-13T07:58:49Z"
+    "collectedAt": "2026-12-13T23:49:44Z"
   },
   {
     "id": "2afecf509a7a9622",
@@ -2850,7 +3745,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-11T18:19:00Z",
-    "collectedAt": "2026-12-13T07:58:43Z"
+    "collectedAt": "2026-12-13T23:49:38Z"
   },
   {
     "id": "c1412250ab90f5d6",
@@ -2864,7 +3759,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-11T18:11:26Z",
-    "collectedAt": "2026-12-13T07:58:45Z"
+    "collectedAt": "2026-12-13T23:49:40Z"
   },
   {
     "id": "28f68a2ce2e0e460",
@@ -2879,7 +3774,7 @@
       "world"
     ],
     "publishedAt": "2026-12-11T18:05:40Z",
-    "collectedAt": "2026-12-13T07:58:46Z"
+    "collectedAt": "2026-12-13T23:49:41Z"
   },
   {
     "id": "07d3c5b7611bfaf4",
@@ -2923,7 +3818,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-11T17:55:00Z",
-    "collectedAt": "2026-12-13T07:58:43Z"
+    "collectedAt": "2026-12-13T23:49:38Z"
   },
   {
     "id": "937f25a2eb7900d0",
@@ -2968,7 +3863,7 @@
       "world"
     ],
     "publishedAt": "2026-12-11T17:40:59Z",
-    "collectedAt": "2026-12-13T07:58:46Z"
+    "collectedAt": "2026-12-13T23:49:41Z"
   },
   {
     "id": "b3ad9e83bf695cd8",
@@ -2982,7 +3877,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-11T17:28:41Z",
-    "collectedAt": "2026-12-13T07:58:45Z"
+    "collectedAt": "2026-12-13T23:49:40Z"
   },
   {
     "id": "40c923ca46b71278",
@@ -2996,7 +3891,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-11T17:09:46Z",
-    "collectedAt": "2026-12-13T07:58:45Z"
+    "collectedAt": "2026-12-13T23:49:40Z"
   },
   {
     "id": "b913e6f479fb243a",
@@ -3010,7 +3905,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-11T17:07:24Z",
-    "collectedAt": "2026-12-13T07:58:54Z"
+    "collectedAt": "2026-12-13T23:49:50Z"
   },
   {
     "id": "1a91c4a0831147c1",
@@ -3024,7 +3919,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-11T16:58:33Z",
-    "collectedAt": "2026-12-13T07:58:54Z"
+    "collectedAt": "2026-12-13T23:49:50Z"
   },
   {
     "id": "cd357c0f8c9c3607",
@@ -3038,7 +3933,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-11T16:48:00Z",
-    "collectedAt": "2026-12-13T07:58:43Z"
+    "collectedAt": "2026-12-13T23:49:38Z"
   },
   {
     "id": "c11f0e5280bcdb6c",
@@ -3067,7 +3962,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-11T16:40:00Z",
-    "collectedAt": "2026-12-13T07:58:43Z"
+    "collectedAt": "2026-12-13T23:49:38Z"
   },
   {
     "id": "a25f662a9b530182",
@@ -3096,7 +3991,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-11T16:14:00Z",
-    "collectedAt": "2026-12-13T07:58:43Z"
+    "collectedAt": "2026-12-13T23:49:38Z"
   },
   {
     "id": "18c311d5dbea4d0a",
@@ -3111,7 +4006,7 @@
       "world"
     ],
     "publishedAt": "2026-12-11T16:13:00Z",
-    "collectedAt": "2026-12-13T07:58:49Z"
+    "collectedAt": "2026-12-13T23:49:44Z"
   },
   {
     "id": "695f7cac0c6ff1b9",
@@ -3126,7 +4021,7 @@
       "world"
     ],
     "publishedAt": "2026-12-11T15:43:00Z",
-    "collectedAt": "2026-12-13T07:58:49Z"
+    "collectedAt": "2026-12-13T23:49:44Z"
   },
   {
     "id": "fba71415d93da080",
@@ -3140,7 +4035,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-11T15:40:00Z",
-    "collectedAt": "2026-12-13T07:58:43Z"
+    "collectedAt": "2026-12-13T23:49:38Z"
   },
   {
     "id": "0f8ddd0893c0c3d0",
@@ -3154,7 +4049,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-11T15:23:00Z",
-    "collectedAt": "2026-12-13T07:58:43Z"
+    "collectedAt": "2026-12-13T23:49:38Z"
   },
   {
     "id": "6845980edd065a0d",
@@ -3168,7 +4063,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-11T15:12:00Z",
-    "collectedAt": "2026-12-13T07:58:43Z"
+    "collectedAt": "2026-12-13T23:49:38Z"
   },
   {
     "id": "fa0a69a2ceaf56d9",
@@ -3182,7 +4077,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-11T15:10:00Z",
-    "collectedAt": "2026-12-13T07:58:43Z"
+    "collectedAt": "2026-12-13T23:49:38Z"
   },
   {
     "id": "7fadcc034714c36d",
@@ -3196,7 +4091,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-11T14:46:57Z",
-    "collectedAt": "2026-12-13T07:58:51Z"
+    "collectedAt": "2026-12-13T23:49:47Z"
   },
   {
     "id": "c3e0ff647ea1b62d",
@@ -3210,7 +4105,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-11T14:44:00Z",
-    "collectedAt": "2026-12-13T07:58:43Z"
+    "collectedAt": "2026-12-13T23:49:38Z"
   },
   {
     "id": "3574a6219858a3cb",
@@ -3224,7 +4119,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-11T14:43:00Z",
-    "collectedAt": "2026-12-13T07:58:43Z"
+    "collectedAt": "2026-12-13T23:49:38Z"
   },
   {
     "id": "e34f04889793ce4e",
@@ -3238,7 +4133,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-11T14:33:00Z",
-    "collectedAt": "2026-12-13T07:58:43Z"
+    "collectedAt": "2026-12-13T23:49:38Z"
   },
   {
     "id": "23e718d3b0faf3cb",
@@ -3253,7 +4148,7 @@
       "world"
     ],
     "publishedAt": "2026-12-11T14:15:00Z",
-    "collectedAt": "2026-12-13T07:58:49Z"
+    "collectedAt": "2026-12-13T23:49:44Z"
   },
   {
     "id": "07718b6dd4d31b74",
@@ -3268,7 +4163,7 @@
       "world"
     ],
     "publishedAt": "2026-12-11T14:05:00Z",
-    "collectedAt": "2026-12-13T07:58:49Z"
+    "collectedAt": "2026-12-13T23:49:44Z"
   },
   {
     "id": "92b4986465849984",
@@ -3282,7 +4177,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-11T13:44:00Z",
-    "collectedAt": "2026-12-13T07:58:43Z"
+    "collectedAt": "2026-12-13T23:49:38Z"
   },
   {
     "id": "c01d57d2ccffa69b",
@@ -3296,7 +4191,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-11T13:23:53Z",
-    "collectedAt": "2026-12-13T07:58:51Z"
+    "collectedAt": "2026-12-13T23:49:47Z"
   },
   {
     "id": "186a69051f810389",
@@ -3310,7 +4205,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-11T13:13:00Z",
-    "collectedAt": "2026-12-13T07:58:43Z"
+    "collectedAt": "2026-12-13T23:49:38Z"
   },
   {
     "id": "a7f2bfe2eadfac1a",
@@ -3324,7 +4219,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-11T12:29:46Z",
-    "collectedAt": "2026-12-13T07:58:51Z"
+    "collectedAt": "2026-12-13T23:49:47Z"
   },
   {
     "id": "288c3a0bafa730db",
@@ -3339,7 +4234,7 @@
       "world"
     ],
     "publishedAt": "2026-12-11T12:17:00Z",
-    "collectedAt": "2026-12-13T07:58:49Z"
+    "collectedAt": "2026-12-13T23:49:44Z"
   },
   {
     "id": "e8a13bae29389ea3",
@@ -3354,7 +4249,7 @@
       "world"
     ],
     "publishedAt": "2026-12-11T12:07:00Z",
-    "collectedAt": "2026-12-13T07:58:49Z"
+    "collectedAt": "2026-12-13T23:49:44Z"
   },
   {
     "id": "cacb74e6f761e78c",
@@ -3368,7 +4263,7 @@
       "world"
     ],
     "publishedAt": "2026-12-11T12:00:00Z",
-    "collectedAt": "2026-12-13T07:58:44Z"
+    "collectedAt": "2026-12-13T23:49:39Z"
   },
   {
     "id": "188e000f762445a9",
@@ -3382,7 +4277,7 @@
       "world"
     ],
     "publishedAt": "2026-12-11T12:00:00Z",
-    "collectedAt": "2026-12-13T07:58:44Z"
+    "collectedAt": "2026-12-13T23:49:39Z"
   },
   {
     "id": "344190064eea21d9",
@@ -3396,7 +4291,7 @@
       "world"
     ],
     "publishedAt": "2026-12-11T12:00:00Z",
-    "collectedAt": "2026-12-13T07:58:44Z"
+    "collectedAt": "2026-12-13T23:49:39Z"
   },
   {
     "id": "79bfad43c5048891",
@@ -3410,7 +4305,7 @@
       "world"
     ],
     "publishedAt": "2026-12-11T12:00:00Z",
-    "collectedAt": "2026-12-13T07:58:44Z"
+    "collectedAt": "2026-12-13T23:49:39Z"
   },
   {
     "id": "6c171cbeb35d7f8a",
@@ -3424,7 +4319,7 @@
       "world"
     ],
     "publishedAt": "2026-12-11T12:00:00Z",
-    "collectedAt": "2026-12-13T07:58:44Z"
+    "collectedAt": "2026-12-13T23:49:39Z"
   },
   {
     "id": "31a67f5ad9ac69cc",
@@ -3438,7 +4333,7 @@
       "world"
     ],
     "publishedAt": "2026-12-11T12:00:00Z",
-    "collectedAt": "2026-12-13T07:58:44Z"
+    "collectedAt": "2026-12-13T23:49:39Z"
   },
   {
     "id": "813bdbf759e76bdd",
@@ -3452,7 +4347,7 @@
       "world"
     ],
     "publishedAt": "2026-12-11T12:00:00Z",
-    "collectedAt": "2026-12-13T07:58:44Z"
+    "collectedAt": "2026-12-13T23:49:39Z"
   },
   {
     "id": "a1a63b711c33bbf7",
@@ -3481,7 +4376,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-11T11:49:43Z",
-    "collectedAt": "2026-12-13T07:58:51Z"
+    "collectedAt": "2026-12-13T23:49:47Z"
   },
   {
     "id": "adb2ee534266dce3",
@@ -3496,7 +4391,7 @@
       "world"
     ],
     "publishedAt": "2026-12-11T11:47:40Z",
-    "collectedAt": "2026-12-13T07:58:46Z"
+    "collectedAt": "2026-12-13T23:49:41Z"
   },
   {
     "id": "6cdb0155d8fb5fe5",
@@ -3511,7 +4406,7 @@
       "world"
     ],
     "publishedAt": "2026-12-11T11:41:00Z",
-    "collectedAt": "2026-12-13T07:58:46Z"
+    "collectedAt": "2026-12-13T23:49:41Z"
   },
   {
     "id": "f15a5985e57d29b5",
@@ -3526,7 +4421,7 @@
       "world"
     ],
     "publishedAt": "2026-12-11T10:53:38Z",
-    "collectedAt": "2026-12-13T07:58:46Z"
+    "collectedAt": "2026-12-13T23:49:41Z"
   },
   {
     "id": "5300b79dc4a96714",
@@ -3556,7 +4451,7 @@
       "world"
     ],
     "publishedAt": "2026-12-11T10:04:38Z",
-    "collectedAt": "2026-12-13T07:58:46Z"
+    "collectedAt": "2026-12-13T23:49:41Z"
   },
   {
     "id": "2474b7e5e6e15607",
@@ -3570,7 +4465,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-11T04:06:16Z",
-    "collectedAt": "2026-12-13T07:58:51Z"
+    "collectedAt": "2026-12-13T23:49:47Z"
   },
   {
     "id": "7684396f7935f1c6",
@@ -3822,7 +4717,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-10T21:28:26Z",
-    "collectedAt": "2026-12-13T07:58:51Z"
+    "collectedAt": "2026-12-13T23:49:47Z"
   },
   {
     "id": "94a492cdb6ae647c",
@@ -3836,7 +4731,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-10T21:07:24Z",
-    "collectedAt": "2026-12-13T07:58:54Z"
+    "collectedAt": "2026-12-13T23:49:50Z"
   },
   {
     "id": "d9cad5ad9ad56ec9",
@@ -3865,7 +4760,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-10T20:50:00Z",
-    "collectedAt": "2026-12-13T07:58:54Z"
+    "collectedAt": "2026-12-13T23:49:50Z"
   },
   {
     "id": "db3f95b078db2915",
@@ -3880,7 +4775,7 @@
       "world"
     ],
     "publishedAt": "2026-12-10T20:45:54Z",
-    "collectedAt": "2026-12-13T07:58:46Z"
+    "collectedAt": "2026-12-13T23:49:41Z"
   },
   {
     "id": "ef4d2bc61e293484",
@@ -3894,7 +4789,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-10T20:40:00Z",
-    "collectedAt": "2026-12-13T07:58:54Z"
+    "collectedAt": "2026-12-13T23:49:50Z"
   },
   {
     "id": "80db507d40c0affc",
@@ -3909,7 +4804,7 @@
       "world"
     ],
     "publishedAt": "2026-12-10T20:36:00Z",
-    "collectedAt": "2026-12-13T07:58:49Z"
+    "collectedAt": "2026-12-13T23:49:44Z"
   },
   {
     "id": "d5d2518fe8e3c0b2",
@@ -3951,7 +4846,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-10T20:10:00Z",
-    "collectedAt": "2026-12-13T07:58:54Z"
+    "collectedAt": "2026-12-13T23:49:50Z"
   },
   {
     "id": "803d2b3284f08020",
@@ -3979,7 +4874,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-10T19:54:35Z",
-    "collectedAt": "2026-12-13T07:58:51Z"
+    "collectedAt": "2026-12-13T23:49:47Z"
   },
   {
     "id": "a1c3bd1eda6f231d",
@@ -3994,7 +4889,7 @@
       "world"
     ],
     "publishedAt": "2026-12-10T19:42:00Z",
-    "collectedAt": "2026-12-13T07:58:49Z"
+    "collectedAt": "2026-12-13T23:49:44Z"
   },
   {
     "id": "ee0d597476ed6a05",
@@ -4009,7 +4904,7 @@
       "world"
     ],
     "publishedAt": "2026-12-10T19:30:00Z",
-    "collectedAt": "2026-12-13T07:58:49Z"
+    "collectedAt": "2026-12-13T23:49:44Z"
   },
   {
     "id": "5353ba93c5e617be",
@@ -4066,7 +4961,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-10T18:35:50Z",
-    "collectedAt": "2026-12-13T07:58:51Z"
+    "collectedAt": "2026-12-13T23:49:47Z"
   },
   {
     "id": "eb624d74c8dc20a7",
@@ -4094,7 +4989,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-10T18:07:40Z",
-    "collectedAt": "2026-12-13T07:58:51Z"
+    "collectedAt": "2026-12-13T23:49:47Z"
   },
   {
     "id": "f6fd597e9df0edc8",
@@ -4151,7 +5046,7 @@
       "world"
     ],
     "publishedAt": "2026-12-10T17:42:59Z",
-    "collectedAt": "2026-12-13T07:58:46Z"
+    "collectedAt": "2026-12-13T23:49:41Z"
   },
   {
     "id": "332346908b87ffb2",
@@ -4180,7 +5075,7 @@
       "world"
     ],
     "publishedAt": "2026-12-10T17:12:54Z",
-    "collectedAt": "2026-12-13T07:58:46Z"
+    "collectedAt": "2026-12-13T23:49:41Z"
   },
   {
     "id": "33c6200d3645f3e0",
@@ -4251,7 +5146,7 @@
       "world"
     ],
     "publishedAt": "2026-12-10T16:30:00Z",
-    "collectedAt": "2026-12-13T07:58:49Z"
+    "collectedAt": "2026-12-13T23:49:44Z"
   },
   {
     "id": "c81236c5e97a6548",
@@ -4265,7 +5160,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-10T16:03:30Z",
-    "collectedAt": "2026-12-13T07:58:51Z"
+    "collectedAt": "2026-12-13T23:49:47Z"
   },
   {
     "id": "c4785defd400a1cc",
@@ -4351,7 +5246,7 @@
       "world"
     ],
     "publishedAt": "2026-12-10T14:44:33Z",
-    "collectedAt": "2026-12-13T07:58:46Z"
+    "collectedAt": "2026-12-13T23:49:41Z"
   },
   {
     "id": "297b3513ae5a5b5b",
@@ -4365,7 +5260,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-10T14:41:22Z",
-    "collectedAt": "2026-12-13T07:58:51Z"
+    "collectedAt": "2026-12-13T23:49:47Z"
   },
   {
     "id": "bae0b67aa177ee1e",
@@ -4421,7 +5316,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-10T14:09:45Z",
-    "collectedAt": "2026-12-13T07:58:51Z"
+    "collectedAt": "2026-12-13T23:49:47Z"
   },
   {
     "id": "5c9ad42aa7f123dd",
@@ -4478,7 +5373,7 @@
       "world"
     ],
     "publishedAt": "2026-12-10T13:41:00Z",
-    "collectedAt": "2026-12-13T07:58:49Z"
+    "collectedAt": "2026-12-13T23:49:44Z"
   },
   {
     "id": "d76b31d6cbf0a614",
@@ -4535,7 +5430,7 @@
       "world"
     ],
     "publishedAt": "2026-12-10T12:54:00Z",
-    "collectedAt": "2026-12-13T07:58:49Z"
+    "collectedAt": "2026-12-13T23:49:44Z"
   },
   {
     "id": "c393c086832e2838",
@@ -4563,7 +5458,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-10T12:15:49Z",
-    "collectedAt": "2026-12-13T07:58:51Z"
+    "collectedAt": "2026-12-13T23:49:47Z"
   },
   {
     "id": "296faf1b33b6d1ef",
@@ -4578,7 +5473,7 @@
       "world"
     ],
     "publishedAt": "2026-12-10T12:09:35Z",
-    "collectedAt": "2026-12-13T07:58:46Z"
+    "collectedAt": "2026-12-13T23:49:41Z"
   },
   {
     "id": "66623447d6af5e92",
@@ -4732,7 +5627,7 @@
       "world"
     ],
     "publishedAt": "2026-12-10T12:00:00Z",
-    "collectedAt": "2026-12-13T07:58:44Z"
+    "collectedAt": "2026-12-13T23:49:39Z"
   },
   {
     "id": "4e6af5ef586792ce",
@@ -4746,7 +5641,7 @@
       "world"
     ],
     "publishedAt": "2026-12-10T12:00:00Z",
-    "collectedAt": "2026-12-13T07:58:44Z"
+    "collectedAt": "2026-12-13T23:49:39Z"
   },
   {
     "id": "059b3b7ba71e5e66",
@@ -4760,7 +5655,7 @@
       "world"
     ],
     "publishedAt": "2026-12-10T12:00:00Z",
-    "collectedAt": "2026-12-13T07:58:44Z"
+    "collectedAt": "2026-12-13T23:49:39Z"
   },
   {
     "id": "3ab881fbf1457b79",
@@ -4774,894 +5669,6 @@
       "world"
     ],
     "publishedAt": "2026-12-10T12:00:00Z",
-    "collectedAt": "2026-12-13T07:58:44Z"
-  },
-  {
-    "id": "1f26c02962d0e21b",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão cancela debate sobre regras para a produção e venda de suplementos alimentares",
-    "summary": "",
-    "url": "https://www.camara.leg.br/noticias/1327105-comissao-cancela-debate-sobre-regras-para-a-producao-e-venda-de-suplementos-alimentares",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-10T11:49:00Z",
-    "collectedAt": "2026-12-10T19:43:46Z"
-  },
-  {
-    "id": "088513ae49cd607c",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Audiência discute impacto da inteligência artificial na violência sexual contra crianças e adolescentes",
-    "summary": "",
-    "url": "https://www.camara.leg.br/noticias/1327189-audiencia-discute-impacto-da-inteligencia-artificial-na-violencia-sexual-contra-criancas-e-adolescentes",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-10T11:40:00Z",
-    "collectedAt": "2026-12-10T19:43:46Z"
-  },
-  {
-    "id": "7d6526fed183f811",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Cancelado debate sobre cumprimento das regras do ECA Digital pelas plataformas",
-    "summary": "A lei que estabelece regras para a proteção de crianças e adolescentes no ambiente digital entrou em vigor em março",
-    "url": "https://www.camara.leg.br/noticias/1327049-cancelado-debate-sobre-cumprimento-das-regras-do-eca-digital-pelas-plataformas",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-10T11:40:00Z",
-    "collectedAt": "2026-12-10T19:43:46Z"
-  },
-  {
-    "id": "5bf77d99c98a324d",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão debate direitos de bancários com transtorno do espectro autista",
-    "summary": "",
-    "url": "https://www.camara.leg.br/noticias/1327584-comissao-debate-direitos-de-bancarios-com-transtorno-do-espectro-autista",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-10T11:38:00Z",
-    "collectedAt": "2026-12-10T19:43:46Z"
-  },
-  {
-    "id": "5cc57086cf35ee3d",
-    "sourceId": "bbc-brasil",
-    "outlet": "BBC News Brasil",
-    "title": "O que a direita radical pode fazer com seu novo poder na Alemanha — e até onde pode chegar?",
-    "summary": "A AfD expôs seus planos em um extenso manifesto, bem como em um plano de ação de 100 dias para o governo.",
-    "url": "https://www.bbc.com/portuguese/articles/cq4gnye02344o?at_campaign=rss&at_medium=RSS",
-    "language": "pt-br",
-    "coverage": [
-      "brazil",
-      "world"
-    ],
-    "publishedAt": "2026-12-10T11:37:34Z",
-    "collectedAt": "2026-12-13T07:58:46Z"
-  },
-  {
-    "id": "17619a948a971a06",
-    "sourceId": "dw-brasil",
-    "outlet": "DW Brasil",
-    "title": "Alemanha torna todos os adultos doadores de órgãos",
-    "summary": "Para diminuir fila de transplantes, Parlamento alemão adota modelo de consentimento presumido para a doação de órgãos. Mais de 8 mil pessoas esperam por um transplante na Alemanha.",
-    "url": "https://www.dw.com/pt-br/alemanha-torna-todos-os-adultos-doadores-de-órgãos/a-80188741?maca=bra-rss-br-all-1030-xml-mrss",
-    "language": "pt-br",
-    "coverage": [
-      "brazil",
-      "world"
-    ],
-    "publishedAt": "2026-12-10T10:52:00Z",
-    "collectedAt": "2026-12-12T03:27:04Z"
-  },
-  {
-    "id": "095db574f0928a87",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "Saiba como grupo suspeito de comercializar peças de veículos roubados de SP para Nordeste atuava em Teresina",
-    "summary": "A ação ocorre em oito estados e prevê o cumprimento de quase 100 mandados judiciais. Divulgação Ascom/PCBA O grupo suspeito de comprar peças de veículos roubados em São Paulo e revendê-las a estabelecimentos comerciais no Nordeste realizava o desmanche dos automóveis no próprio…",
-    "url": "https://g1.globo.com/pi/piaui/noticia/2026/12/10/operacao-veiculos-roubados.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-10T10:22:53Z",
-    "collectedAt": "2026-12-13T07:58:51Z"
-  },
-  {
-    "id": "60a46624eca433d0",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "Grupo suspeito de vender peças de veículos roubados de SP para o Nordeste é alvo de operação em 8 estados",
-    "summary": "Deputado eleito da Bahia é preso em operação contra esquema de peças roubadas Um grupo suspeito de comprar peças de veículos roubados em São Paulo e revender para estabelecimentos comerciais no Nordeste é alvo de uma operação da Polícia Civil nesta quinta-feira (10). Dentre os s…",
-    "url": "https://g1.globo.com/ba/bahia/noticia/2026/12/10/grupo-suspeito-de-vender-pecas-de-veiculos-roubados-de-sp-para-o-nordeste-e-alvo-de-operacao-em-8-estados.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-10T08:53:31Z",
-    "collectedAt": "2026-12-13T07:58:51Z"
-  },
-  {
-    "id": "f2f95049f31be267",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para Maceió (AL): sol com algumas nuvens; chove rápido durante o dia e à noite",
-    "summary": "Previsão do tempo hoje em Maceió g1 A previsão do tempo para esta quinta-feira (10) para Maceió (AL) é de sol com algumas nuvens. Chove rápido durante o dia e à noite. As máximas são de 31ºC e as mínimas de 25ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã,…",
-    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/10/previsao-do-tempo-hoje-para-maceio-al-sol-com-algumas-nuvens-e-chuva-passageira-durante-o-dia-a-noite-o-tempo-fica-firme.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-10T04:06:35Z",
-    "collectedAt": "2026-12-13T07:58:51Z"
-  },
-  {
-    "id": "cbdaa5573af5b76b",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Câmara aprova perda automática de cargo público em casos de condenação por estupro",
-    "summary": "Texto será enviado ao Senado",
-    "url": "https://www.camara.leg.br/noticias/1328059-camara-aprova-perda-automatica-de-cargo-publico-em-casos-de-condenacao-por-estupro",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-10T03:41:00Z",
-    "collectedAt": "2026-12-10T04:10:41Z"
-  },
-  {
-    "id": "228f01e46599e813",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Câmara aprova isenções tributárias a bens e serviços relacionados à Copa do Mundo de Futebol Feminino",
-    "summary": "Texto será enviado ao Senado",
-    "url": "https://www.camara.leg.br/noticias/1328076-camara-aprova-isencoes-tributarias-a-bens-e-servicos-relacionados-a-copa-do-mundo-de-futebol-feminino",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-10T02:58:00Z",
-    "collectedAt": "2026-12-10T04:10:41Z"
-  },
-  {
-    "id": "abafc10c7a25183f",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Câmara aprova projeto do ajuste fiscal que taxa big techs e rejeita liberação de cigarros eletrônicos",
-    "summary": "Texto vai ao Senado",
-    "url": "https://www.camara.leg.br/noticias/1328054-camara-aprova-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-rejeita-liberacao-de-cigarros-eletronicos",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-10T02:47:00Z",
-    "collectedAt": "2026-12-10T04:10:41Z"
-  },
-  {
-    "id": "4ecc4888c5242d33",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Câmara aprova projeto de pacote fiscal do governo",
-    "summary": "O plenário da Câmara dos Deputados aprovou na noite desta quarta-feira (9) o projeto de lei que institui parte do novo pacote fiscal apresentado pelo governo federal. A proposta prevê medidas de arrecadação que incluem a tributação das grandes plataformas digitais, as chamadas b…",
-    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-projeto-de-pacote-fiscal-do-governo",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-10T02:26:00Z",
-    "collectedAt": "2026-12-10T04:10:40Z"
-  },
-  {
-    "id": "6e0492657dd90eea",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Proposta de liberação da venda de vapes no país gera críticas em Plenário",
-    "summary": "Medida foi incluída pelo relator em projeto que integra a segunda fase do ajuste fiscal do governo",
-    "url": "https://www.camara.leg.br/noticias/1328064-proposta-de-liberacao-da-venda-de-vapes-no-pais-gera-criticas-em-plenario",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-10T02:18:00Z",
-    "collectedAt": "2026-12-10T04:10:41Z"
-  },
-  {
-    "id": "55eba9e2dcf5b1de",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Deputados aprovam texto-base de projeto do ajuste fiscal que taxa big techs; acompanhe",
-    "summary": "Proposta segue em análise no Plenário da Câmara",
-    "url": "https://www.camara.leg.br/noticias/1327986-deputados-aprovam-texto-base-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-acompanhe",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-10T01:30:00Z",
-    "collectedAt": "2026-12-10T04:10:41Z"
-  },
-  {
-    "id": "4ec9596282834849",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Relator defende taxar plataformas digitais como parte de ajuste fiscal maior",
-    "summary": "Plenário da Câmara analisa a proposta",
-    "url": "https://www.camara.leg.br/noticias/1328038-relator-defende-taxar-plataformas-digitais-como-parte-de-ajuste-fiscal-maior",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-10T00:31:00Z",
-    "collectedAt": "2026-12-10T04:10:41Z"
-  },
-  {
-    "id": "cb4765c3e1a1eaae",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Setor produtivo e centrais sindicais criticam manutenção da Taxa Selic",
-    "summary": "Entidades do setor produtivo e centrais sindicais criticaram a decisão do Comitê de Política Monetária (Copom) do Banco Central de manter a taxa básica de juros (Selic) em 13,75% ao ano. Para representantes da indústria, da construção civil e do mercado imobiliário, a medida pro…",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-e-centrais-sindicais-criticam-manutencao-da-taxa-selic",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-10T00:28:00Z",
-    "collectedAt": "2026-12-10T04:10:40Z"
-  },
-  {
-    "id": "6dc28438ab5e3c66",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Aline Rocha leva medalha inédita para o país no Mundial do parabiatlo",
-    "summary": "A paranaense Aline Rocha estreou em grande estilo na Copa do Mundo de parabiatlo, em Vuokatti (Finlândia), que abre a temporada 2026/27. Primeira campeã mundial de esqui cross-country do Brasil (2023), a atleta voltou a fazer história ao faturar o bronze, medalha inédita para o…",
-    "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/aline-rocha-leva-medalha-inedita-para-o-pais-no-mundial-do-parabiatlo",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-10T00:15:00Z",
-    "collectedAt": "2026-12-10T04:10:40Z"
-  },
-  {
-    "id": "0351359fb3f4e3e6",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Inmet emite alerta vermelho para cinco estados por onda de calor",
-    "summary": "O Instituto Nacional de Meteorologia (Inmet) emitiu um aviso vermelho de grande perigo para onda de calor até o dia 14 de dezembro. Nos próximos dias, as temperaturas máximas devem permanecer acima da média em áreas do Nordeste e do norte de Minas Gerais. Em algumas localidades,…",
-    "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-emite-alerta-vermelho-para-cinco-estados-por-onda-de-calor",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-09T23:59:00Z",
-    "collectedAt": "2026-12-10T04:10:40Z"
-  },
-  {
-    "id": "ee3c97325b7effa7",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Aos 92 anos, Luiza Erundina se despede da Câmara dos Deputados após 28 anos de mandato",
-    "summary": "Depois de sete mandatos consecutivos como deputada federal, ela foi eleita deputada estadual em São Paulo",
-    "url": "https://www.camara.leg.br/noticias/1328001-aos-92-anos-luiza-erundina-se-despede-da-camara-dos-deputados-apos-28-anos-de-mandato",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-09T23:59:00Z",
-    "collectedAt": "2026-12-10T04:10:41Z"
-  },
-  {
-    "id": "1e9d6f6bd89e6a76",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Reforma tributária: Senado aprova CBS de 10,5% para 2027",
-    "summary": "O plenário do Senado Federal aprovou nesta quarta-feira (9) a alíquota de referência de 10,5% para a Contribuição sobre Bens e Serviços (CBS), novo tributo federal sobre o consumo que começa a valer em 2027. A proposta foi aprovada em votação simbólica e agora será promulgada pe…",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-09T23:48:00Z",
-    "collectedAt": "2026-12-10T04:10:40Z"
-  },
-  {
-    "id": "7b108e89ab63742a",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Estado de São Paulo registra enchentes e alagamentos com chuvas fortes",
-    "summary": "O estado de São Paulo registrou chuvas intensas nesta quarta-feira (9), atingindo principalmente a região central do estado, desde Piracicaba até a região metropolitana. A Defesa Civil estadual emitiu 51 alertas para risco de chuvas e alagamentos. Também houve registro de extrav…",
-    "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sao-paulo-registra-enchentes-e-alagamentos-com-chuvas-fortes-hoje",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-09T23:42:00Z",
-    "collectedAt": "2026-12-10T04:10:40Z"
-  },
-  {
-    "id": "bd2cbc177d57990c",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Mulheres mostram avanços e desafios nos 300 dias do Pacto contra o Feminicídio",
-    "summary": "Participantes de debate pedem atenção a cidades de até 10 mil habitantes e dados mais detalhados sobre as vítimas",
-    "url": "https://www.camara.leg.br/noticias/1327969-mulheres-mostram-avancos-e-desafios-nos-300-dias-do-pacto-contra-o-feminicidio",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-09T23:28:00Z",
-    "collectedAt": "2026-12-10T04:10:41Z"
-  },
-  {
-    "id": "3a84e49802ce47d3",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Câmara aprova a Convenção Interamericana sobre Proteção dos Direitos Humanos dos Idosos",
-    "summary": "Texto segue para o Senado",
-    "url": "https://www.camara.leg.br/noticias/1327976-camara-aprova-a-convencao-interamericana-sobre-protecao-dos-direitos-humanos-dos-idosos",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-09T23:25:00Z",
-    "collectedAt": "2026-12-10T04:10:41Z"
-  },
-  {
-    "id": "6ae23d54621d942a",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Governo reconhece mais oito cidades do Pará afetadas por desastres",
-    "summary": "O Ministério da Integração e do Desenvolvimento Regional (MIDR) reconheceu nesta quarta-feira (9) a situação de emergência em mais oito cidades paraenses afetadas por desastres. Com a medida, as prefeituras estão aptas a solicitar recursos do governo federal para ações de defesa…",
-    "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-reconhece-mais-oito-cidades-do-para-afetadas-por-desastres",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-09T23:16:00Z",
-    "collectedAt": "2026-12-10T04:10:40Z"
-  },
-  {
-    "id": "50414ff279e6d954",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Câmara aprova projeto que inclui educação financeira nos ensinos fundamental e médio",
-    "summary": "Texto será enviado à sanção presidencial",
-    "url": "https://www.camara.leg.br/noticias/1327961-camara-aprova-projeto-que-inclui-educacao-financeira-nos-ensinos-fundamental-e-medio",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-09T23:15:00Z",
-    "collectedAt": "2026-12-10T04:10:41Z"
-  },
-  {
-    "id": "1205091de76d8729",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Gilberto Gil recebe da USP título de doutor honoris causa",
-    "summary": "O cantor, compositor e ex-ministro da Cultura Gilberto Gil recebeu, nesta quarta-feira (9), da Universidade de São Paulo (USP), o título de doutor honoris causa . A cerimônia foi realizada no auditório do Centro de Difusão Internacional (CDI), localizado na Cidade Universitária.…",
-    "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/gilberto-gil-recebe-da-usp-titulo-de-doutor-honoris-causa",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-09T23:11:00Z",
-    "collectedAt": "2026-12-10T04:10:40Z"
-  },
-  {
-    "id": "964d404146908a47",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Dólar cai 0,70% e fecha abaixo de R$ 5,70 em dia de Copom",
-    "summary": "O dólar fechou em queda nesta quarta-feira (9), abaixo de R$ 5,70, enquanto os investidores acompanharam a decisão do Federal Reserve (Fed), nos Estados Unidos, e aguardavam o anúncio do Comitê de Política Monetária (Copom), no Brasil. Na bolsa, o Ibovespa avançou 0,23%, aos 168…",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-070-e-fecha-abaixo-de-r-570-em-dia-de-copom",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-09T22:58:00Z",
-    "collectedAt": "2026-12-10T04:10:40Z"
-  },
-  {
-    "id": "57accc7d33978295",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Câmara aprova projeto sobre compras no SUS e criação de política de diagnóstico e vigilância laboratorial",
-    "summary": "Proposta permite ao Ministério da Saúde gerenciar compras centralizadas destinadas ao SUS demandadas por estados e municípios",
-    "url": "https://www.camara.leg.br/noticias/1327916-camara-aprova-projeto-sobre-compras-no-sus-e-criacao-de-politica-de-diagnostico-e-vigilancia-laboratorial",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-09T22:58:00Z",
-    "collectedAt": "2026-12-10T04:10:41Z"
-  },
-  {
-    "id": "759d455da8486ba1",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Relator exclui taxação de alta renda do agro de pacote fiscal",
-    "summary": "O relator do novo pacote fiscal em tramitação na Câmara dos Deputados, Claudio Cajado (PP-BA), informou nesta quarta-feira (9) que excluiu da proposta a cobrança de Imposto de Renda (IR) mínimo de 10% para produtores rurais com renda anual superior a R$ 600 mil. Com isso, a arre…",
-    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/relator-exclui-taxacao-de-alta-renda-do-agro-de-pacote-fiscal",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-09T22:49:00Z",
-    "collectedAt": "2026-12-10T04:10:40Z"
-  },
-  {
-    "id": "d8a88dd63114360b",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão aprova mudanças no Código de Trânsito; texto permite a jovens de 16 e 17 anos dirigir com acompanhante",
-    "summary": "Projeto ainda será analisado pelo Plenário da Câmara",
-    "url": "https://www.camara.leg.br/noticias/1327905-comissao-aprova-mudancas-no-codigo-de-transito-texto-permite-a-jovens-de-16-e-17-anos-dirigir-com-acompanhante",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-09T22:00:00Z",
-    "collectedAt": "2026-12-10T04:10:41Z"
-  },
-  {
-    "id": "b30d4ada2a1352d9",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Câmara aprova prorrogação de prazo para estados aplicarem recursos em conectividade das escolas",
-    "summary": "Projeto será enviado à sanção presidencial",
-    "url": "https://www.camara.leg.br/noticias/1327892-camara-aprova-prorrogacao-de-prazo-para-estados-aplicarem-recursos-em-conectividade-das-escolas",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-09T21:51:00Z",
-    "collectedAt": "2026-12-10T04:10:41Z"
-  },
-  {
-    "id": "b39e76e709d32e27",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão Mista de Orçamento aprova Lei de Diretrizes Orçamentárias de 2027",
-    "summary": "LDO estabelece meta de superávit de R$ 73,22 bilhões (0,5% do PIB) em 2027, com limite de tolerância de R$ 36,61 bilhões",
-    "url": "https://www.camara.leg.br/noticias/1327882-comissao-mista-de-orcamento-aprova-lei-de-diretrizes-orcamentarias-de-2027",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-09T21:33:00Z",
-    "collectedAt": "2026-12-10T04:10:41Z"
-  },
-  {
-    "id": "3f7518a4b11ea014",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Câmara inicia votações do dia e aprova urgência para projeto sobre educação a aluno com deficiência; acompanhe",
-    "summary": "",
-    "url": "https://www.camara.leg.br/noticias/1327851-camara-inicia-votacoes-do-dia-e-aprova-urgencia-para-projeto-sobre-educacao-a-aluno-com-deficiencia-acompanhe",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-09T21:18:00Z",
-    "collectedAt": "2026-12-10T04:10:41Z"
-  },
-  {
-    "id": "ea6c411432d47d92",
-    "sourceId": "ale-alagoas",
-    "outlet": "Assembleia Legislativa de Alagoas",
-    "title": "Projeto que cria Comenda Kara Véia é discutido em segundo turno",
-    "summary": "",
-    "url": "https://www.al.al.leg.br/comunicacao/noticias/ordem-do-dia_09-12-2026",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-09T20:25:00Z",
-    "collectedAt": "2026-12-13T07:58:54Z"
-  },
-  {
-    "id": "27d3bc5e202c5199",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Lei de renegociação de dívidas rurais é sancionada com vetos",
-    "summary": "Os vetos serão analisados pelo Congresso Nacional",
-    "url": "https://www.camara.leg.br/noticias/1327300-lei-de-renegociacao-de-dividas-rurais-e-sancionada-com-vetos",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-09T20:07:00Z",
-    "collectedAt": "2026-12-10T04:10:41Z"
-  },
-  {
-    "id": "51e59169b323326c",
-    "sourceId": "dw-brasil",
-    "outlet": "DW Brasil",
-    "title": "El Niño, agropecuária e crime explicam queimadas na Amazônia",
-    "summary": "Fogo avança em floresta, deixando rastro de destruição, enquanto fumaça causa de problemas de saúde na região. Bioma teve o mês de novembro com o maior número de focos de calor em 22 anos, segundo dados do Inpe.",
-    "url": "https://www.dw.com/pt-br/el-niño-agropecuária-e-crime-explicam-queimadas-na-amazônia/a-80177032?maca=bra-rss-br-all-1030-xml-mrss",
-    "language": "pt-br",
-    "coverage": [
-      "brazil",
-      "world"
-    ],
-    "publishedAt": "2026-12-09T20:03:00Z",
-    "collectedAt": "2026-12-13T07:58:49Z"
-  },
-  {
-    "id": "56a8c84ee6ac4435",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "Bombeira civil morre após colisão entre moto e caçamba no Litoral Norte de AL",
-    "summary": "Bombeira civil Jizele Roberta da Silva Arquivo pessoal A bombeira civil Jizele Roberta da Silva morreu após uma colisão entre uma motocicleta e uma caçamba na manhã desta quarta-feira (9), no povoado Barra de Camaragibe, em Passo de Camaragibe, no Litoral Norte de Alagoas. O con…",
-    "url": "https://g1.globo.com/al/alagoas/noticia/2026/12/09/bombeira-civil-morre-apos-colisao-entre-moto-e-cacamba-no-litoral-norte-de-al.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-09T19:48:03Z",
-    "collectedAt": "2026-12-13T07:58:51Z"
-  },
-  {
-    "id": "9ad79ae7ea6dc060",
-    "sourceId": "dw-brasil",
-    "outlet": "DW Brasil",
-    "title": "Por que um dos principais matemáticos do mundo se recusa a usar IA",
-    "summary": "A inteligência artificial já avança sobre alguns dos maiores desafios da matemática. Peter Scholze, vencedor da Medalha Fields, explica por que evita a tecnologia e o que acredita que ela ainda não consegue substituir.",
-    "url": "https://www.dw.com/pt-br/por-que-um-dos-principais-matemáticos-do-mundo-se-recusa-a-usar-ia/a-80182825?maca=bra-rss-br-all-1030-xml-mrss",
-    "language": "pt-br",
-    "coverage": [
-      "brazil",
-      "world"
-    ],
-    "publishedAt": "2026-12-09T19:48:00Z",
-    "collectedAt": "2026-12-13T07:58:49Z"
-  },
-  {
-    "id": "e96597417d6d3d45",
-    "sourceId": "ale-alagoas",
-    "outlet": "Assembleia Legislativa de Alagoas",
-    "title": "Sala de Apoio Legislativo recebe nome de Thales de Menezes",
-    "summary": "",
-    "url": "https://www.al.al.leg.br/comunicacao/noticias/sala-de-apoio-legislativo-recebe-nome-de-thales-de-menezes",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-09T19:35:00Z",
-    "collectedAt": "2026-12-13T07:58:54Z"
-  },
-  {
-    "id": "71e15bdd004e44cf",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Lei altera cálculo do ITR para imóveis rurais atingidos por calamidade pública",
-    "summary": "",
-    "url": "https://www.camara.leg.br/noticias/1327078-lei-altera-calculo-do-itr-para-imoveis-rurais-atingidos-por-calamidade-publica",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-09T19:14:00Z",
-    "collectedAt": "2026-12-10T04:10:41Z"
-  },
-  {
-    "id": "ac77a80241b8eaa6",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Projeto proíbe qualquer tipo de perdão a condenados por crimes contra crianças",
-    "summary": "",
-    "url": "https://www.camara.leg.br/noticias/1307034-projeto-proibe-qualquer-tipo-de-perdao-a-condenados-por-crimes-contra-criancas",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-09T18:22:00Z",
-    "collectedAt": "2026-12-10T04:10:41Z"
-  },
-  {
-    "id": "5a9cb3c132dc8f6b",
-    "sourceId": "bbc-brasil",
-    "outlet": "BBC News Brasil",
-    "title": "'Quando desmatamento cai, queimadas aumentam': por que o fogo avança na Amazônia sob Lula",
-    "summary": "Após pesquisar carbono liberado pela floresta diante das queimadas, cientista climática Luciana Gatti afirma que a Amazônia já perdeu parte de sua capacidade de frear eventos climáticos extremos.",
-    "url": "https://www.bbc.com/portuguese/articles/crd61w62pp4eo?at_campaign=rss&at_medium=RSS",
-    "language": "pt-br",
-    "coverage": [
-      "brazil",
-      "world"
-    ],
-    "publishedAt": "2026-12-09T18:19:02Z",
-    "collectedAt": "2026-12-13T07:58:46Z"
-  },
-  {
-    "id": "c55e05c3f288084f",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão debate preservação do Galo Mura como patrimônio cultural brasileiro",
-    "summary": "",
-    "url": "https://www.camara.leg.br/noticias/1327125-comissao-debate-preservacao-do-galo-mura-como-patrimonio-cultural-brasileiro",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-09T17:55:00Z",
-    "collectedAt": "2026-12-10T04:10:41Z"
-  },
-  {
-    "id": "1061919d4fe95660",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Lei estabelece regras para compartilhamento de postes entre empresas de energia e de telecomunicações",
-    "summary": "Texto surgiu de projeto aprovado pela Câmara e pelo Senado",
-    "url": "https://www.camara.leg.br/noticias/1326495-lei-estabelece-regras-para-compartilhamento-de-postes-entre-empresas-de-energia-e-de-telecomunicacoes",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-09T17:54:00Z",
-    "collectedAt": "2026-12-10T04:10:41Z"
-  },
-  {
-    "id": "bfb4dc403d0439ac",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "Acusado de matar vereador em AL é preso com documentos falsos em SP após 9 anos foragido",
-    "summary": "Acusado de matar vereador alagoano é preso em AL O homem acusado de matar o vereador Neirivan de Oliveira Silva, em Craíbas, no Agreste de Alagoas, foi preso no sábado (5), em Casa Branca, no interior de São Paulo. Fabiano Rodrigues da Silva, conhecido como Bil do Tonho Domingos…",
-    "url": "https://g1.globo.com/al/alagoas/noticia/2026/12/09/acusado-de-matar-vereador-em-al-e-preso-com-documentos-falsos-em-sp-apos-9-anos-foragido.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-09T17:49:01Z",
-    "collectedAt": "2026-12-13T07:58:51Z"
-  },
-  {
-    "id": "1d3c9c42586fa6b5",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "VÍDEOS: Jornal da Manhã de quarta-feira, 9 de dezembro",
-    "summary": "",
-    "url": "https://g1.globo.com/al/alagoas/edicao/2026/12/09/videos-jornal-da-manha-de-quarta-feira-9-de-dezembro.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-09T16:52:06Z",
-    "collectedAt": "2026-12-13T07:58:51Z"
-  },
-  {
-    "id": "8f840354a12dad52",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "VÍDEOS: AB1 de quarta-feira, 9 de dezembro de 2026",
-    "summary": "",
-    "url": "https://g1.globo.com/al/alagoas/edicao/2026/12/09/videos-ab1-de-quarta-feira-9-de-dezembro-de-2026.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-09T16:36:56Z",
-    "collectedAt": "2026-12-13T07:58:51Z"
-  },
-  {
-    "id": "f814a94577ebe973",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "Cinco vítimas de queda de roda-gigante em AL seguem internadas em estado grave, informa HEA",
-    "summary": "Cinco pessoas permanecem internadas em estado grave após roda-gigante desabar em Igaci, AL Cinco pessoas que estavam na roda-gigante que desabou na noite de domingo (6), em Igaci, no Agreste de Alagoas, permanecem internadas em estado grave no Hospital de Emergência do Agreste (…",
-    "url": "https://g1.globo.com/al/alagoas/noticia/2026/12/09/cinco-vitimas-de-queda-de-roda-gigante-em-al-seguem-internadas-em-estado-grave-informa-hea.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-09T14:46:25Z",
-    "collectedAt": "2026-12-13T07:58:51Z"
-  },
-  {
-    "id": "a97919edae12a777",
-    "sourceId": "dw-brasil",
-    "outlet": "DW Brasil",
-    "title": "As ligações de um político da AfD com grupos militares russos",
-    "summary": "Jurij Kofner participou de treinamento de tiro na Rússia e propôs integrar uma organização juvenil militar-patriótica russa.",
-    "url": "https://www.dw.com/pt-br/as-ligações-de-um-político-da-afd-com-grupos-militares-russos/a-80153728?maca=bra-rss-br-all-1030-xml-mrss",
-    "language": "pt-br",
-    "coverage": [
-      "brazil",
-      "world"
-    ],
-    "publishedAt": "2026-12-09T14:23:00Z",
-    "collectedAt": "2026-12-13T07:58:49Z"
-  },
-  {
-    "id": "1582de0397bd7cbe",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "VÍDEOS: AB 2 de terça-feira, 9 de dezembro de 2026",
-    "summary": "",
-    "url": "https://g1.globo.com/al/alagoas/edicao/2026/12/09/videos-ab-2-de-terca-feira-9-de-dezembro-de-2026.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-09T13:51:57Z",
-    "collectedAt": "2026-12-12T18:58:11Z"
-  },
-  {
-    "id": "fd31da61a5771b42",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "TCE de Alagoas elege novos dirigentes para o biênio 2027-2028",
-    "summary": "Conselheiro Bruno Toledo foi eleito presidente por unanimidade. Nova gestão terá como prioridades o fortalecimento da fiscalização preventiva, a modernização dos processos e o monitoramento das políticas públicas. O Tribunal de Contas do Estado de Alagoas (TCE-AL) elegeu, em ses…",
-    "url": "https://g1.globo.com/al/alagoas/especial-publicitario/tribunal-de-contas-do-estado-de-alagoas/noticia/2026/12/09/tce-de-alagoas-elege-novos-dirigentes-para-o-bienio-2027-2028.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-09T12:58:40Z",
-    "collectedAt": "2026-12-12T03:27:06Z"
-  },
-  {
-    "id": "058f776b40f7a60d",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "TCE-AL homenageia Otávio Lessa com a Medalha Ministro Guilherme Palmeira",
-    "summary": "Honraria reconhece os relevantes serviços prestados à causa pública e a contribuição do conselheiro para o fortalecimento institucional do Tribunal de Contas de Alagoas. O Tribunal de Contas do Estado de Alagoas (TCE-AL) homenageou o conselheiro Otávio Lessa de Geraldo Santos, c…",
-    "url": "https://g1.globo.com/al/alagoas/especial-publicitario/tribunal-de-contas-do-estado-de-alagoas/noticia/2026/12/09/tce-al-homenageia-otavio-lessa-com-a-medalha-ministro-guilherme-palmeira.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-09T12:32:06Z",
-    "collectedAt": "2026-12-12T03:27:06Z"
-  },
-  {
-    "id": "df28afa2f0b8be92",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão externa debate cumprimento das regras do ECA Digital pelas plataformas",
-    "summary": "A lei que estabelece regras para a proteção de crianças e adolescentes no ambiente digital entrou em vigor em março",
-    "url": "https://www.camara.leg.br/noticias/1327049-comissao-externa-debate-cumprimento-das-regras-do-eca-digital-pelas-plataformas",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-09T12:27:00Z",
-    "collectedAt": "2026-12-09T12:48:27Z"
-  },
-  {
-    "id": "37aeeb413e05ff59",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "Operação prende sete suspeitos de integrar organização criminosa em Alagoas e São Paulo",
-    "summary": "Operação prende suspeitos integrar facção que traficava drogas em Coruripe Divulgação/SSP-AL Sete pessoas foram presas nesta quarta-feira (9), suspeitas de integrar uma organização criminosa investigada por tráfico de drogas e porte ilegal de armas em Coruripe, no Litoral Sul de…",
-    "url": "https://g1.globo.com/al/alagoas/noticia/2026/12/09/operacao-prende-sete-suspeitos-de-integrar-organizacao-criminosa-em-alagoas-e-sao-paulo.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-09T12:04:39Z",
-    "collectedAt": "2026-12-12T03:27:06Z"
-  },
-  {
-    "id": "09e680a2f828eb40",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "World News in Brief: $2 billion appeal for Myanmar, Blue Nile displacement doubles in Sudan, pregnant women at risk in Yemen",
-    "summary": "The UN and partners launched a $2 billion appeal to provide life-saving assistance and protection to 11.1 million people in Myanmar in 2027.",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1168971",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-12-09T12:00:00Z",
-    "collectedAt": "2026-12-11T09:52:48Z"
-  },
-  {
-    "id": "ca0df0bbb4c61267",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
-    "summary": "At a UN Security Council meeting on Wednesday, the head of the World Health Organization called for a six-month humanitarian truce in the Democratic Republic of Congo (DRC) to allow health teams to contain the deadly Ebola epidemic.",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1168970",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-12-09T12:00:00Z",
-    "collectedAt": "2026-12-11T09:52:48Z"
-  },
-  {
-    "id": "781041670c0c2b8c",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
-    "summary": "Civilians had gathered in an underground school in Komyshuvakha, a frontline settlement in Ukraine’s Zaporizhzhia region, to collect humanitarian aid on 2 November when Russian aerial glide bombs struck, collapsing the structure and burying those sheltering inside.",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1168969",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-12-09T12:00:00Z",
-    "collectedAt": "2026-12-11T09:52:48Z"
-  },
-  {
-    "id": "0f927599073e80bc",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "UN rights chief warns of worsening conflicts, shrinking freedoms",
-    "summary": "From Sudanese youngsters risking their lives to deliver aid to an Indigenous radio journalist in Mexico who survived an assassination attempt, human rights activists are showing extraordinary courage amid growing threats to fundamental freedoms, the UN’s top rights official said…",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1168967",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-12-09T12:00:00Z",
-    "collectedAt": "2026-12-11T09:52:48Z"
-  },
-  {
-    "id": "6c6b3b848cff4834",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "Security Council LIVE: Continued fighting in DR Congo impacts Ebola response",
-    "summary": "The UN Security Council met on Wednesday to discuss the situation in the Democratic Republic of the Congo (DRC) against the backdrop of the country’s worst Ebola outbreak, with nearly 13,000 cases and more than 6,000 deaths since May.",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1168966",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-12-09T12:00:00Z",
-    "collectedAt": "2026-12-11T09:52:48Z"
-  },
-  {
-    "id": "c6893394c9096693",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "Malaria efforts have saved 15 million lives since 2000 – but progress is slowing",
-    "summary": "Global efforts to fight malaria have prevented an estimated 2.5 billion cases and saved 15 million lives since 2000, the World Health Organization (WHO) said on Wednesday.",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1168965",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-12-09T12:00:00Z",
-    "collectedAt": "2026-12-11T09:52:48Z"
-  },
-  {
-    "id": "8a4ece953730d71c",
-    "sourceId": "un-news",
-    "outlet": "UN News",
-    "title": "‘I saw myself in this kid’: Matt Damon joins UN push to finance water from the bottom up",
-    "summary": "When Hollywood star Matt Damon met a schoolgirl in rural Zambia who dreamed of becoming a nurse, he had a flashback to being 14. On Wednesday he told the UN Water Conference in Abu Dhabi that without a well near her remote home, she would never have been in class.",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1168964",
-    "language": "en",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-12-09T12:00:00Z",
-    "collectedAt": "2026-12-11T09:52:48Z"
-  },
-  {
-    "id": "5c0c110553b191ff",
-    "sourceId": "un-news",
-    "outlet": "ONU News",
-    "title": "Apelo do Unicef destaca necessidades crescentes das crianças em crise",
-    "summary": "Cerca de 203 milhões de crianças precisarão de ajuda humanitária no próximo ano; novo pedido procura garantir apoio essencial a 73 milhões de menores nos contextos mais afetados do mundo.",
-    "url": "https://news.un.org/feed/view/pt/story/2026/12/1855131",
-    "language": "pt-br",
-    "coverage": [
-      "world"
-    ],
-    "publishedAt": "2026-12-09T12:00:00Z",
-    "collectedAt": "2026-12-13T07:58:44Z"
+    "collectedAt": "2026-12-13T23:49:39Z"
   }
 ]
