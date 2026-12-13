@@ -1,0 +1,40 @@
+{
+  "id": "q-813bdbf759e76bdd",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "GW"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-11T12:00:00Z",
+  "updatedAt": "2026-12-13T04:35:09Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "ONU News",
+      "url": "https://news.un.org/feed/view/pt/story/2026/12/1855158",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-11T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Representante da ONU visita Guiné-Bissau para discutir transição política",
+      "description": "A ONU acompanha a extensão da transição até novembro de 2027, buscando diálogo e estabilidade no país africano.",
+      "short": "Representante da ONU visita Guiné-Bissau para discutir a extensão da transição até novembro de 2027, buscando diálogo e estabilidade no país africano.",
+      "reviewedAt": "2026-12-13T04:35:09Z"
+    }
+  }
+}

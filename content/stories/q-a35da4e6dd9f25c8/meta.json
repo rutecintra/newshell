@@ -1,0 +1,40 @@
+{
+  "id": "q-a35da4e6dd9f25c8",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "approved",
+  "publishedAt": "2026-12-12T17:48:00Z",
+  "updatedAt": "2026-12-13T04:35:09Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/servia-decreta-luto-nacional-de-tres-dias-apos-explosao-em-fabrica",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-12T17:48:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Sérvia decreta luto nacional de três dias após explosão em fábrica",
+      "description": "A Sérvia decretou três dias de luto nacional após a explosão na fábrica de explosivos perto de Belgrado, que matou pelo menos 11 pessoas.",
+      "short": "Sérvia decretou luto nacional de três dias após a explosão na fábrica de explosivos perto de Belgrado, que matou pelo menos 11 pessoas.",
+      "reviewedAt": "2026-12-13T04:35:09Z"
+    }
+  }
+}

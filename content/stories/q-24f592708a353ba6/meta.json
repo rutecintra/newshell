@@ -1,0 +1,42 @@
+{
+  "id": "q-24f592708a353ba6",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [
+    "women"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-12T15:37:02Z",
+  "updatedAt": "2026-12-13T04:35:09Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Gazeta de Alagoas",
+      "url": "https://www.gazetaweb.com/noticias/brasil/marido-mata-mulher-em-briga-por-divida-se-dopa-de-remedio-e-chama-policia-965070",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-12T15:37:02Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Marido mata esposa em briga por dívida e se entrega à polícia",
+      "description": "Um homem de 49 anos foi preso em São Paulo após matar sua esposa de 47 anos em um conflito sobre dívida, ingerir opioide e chamar a polícia.",
+      "short": "Marido de 49 anos foi preso em São Paulo depois de matar a esposa de 47 anos em briga por dívida, se entregar e chamar a polícia.",
+      "reviewedAt": "2026-12-13T04:35:09Z"
+    }
+  }
+}

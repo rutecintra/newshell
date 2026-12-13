@@ -1,0 +1,40 @@
+{
+  "id": "q-4e6af5ef586792ce",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-10T12:00:00Z",
+  "updatedAt": "2026-12-13T04:35:09Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "ONU News",
+      "url": "https://news.un.org/feed/view/pt/story/2026/12/1855137",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-10T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Jovens brasileiros ganham prêmio global com solução para captar água da chuva",
+      "description": "Instituto Águas Resilientes, liderado por Erley Bispo e Verena Meirelles, recebeu reconhecimento internacional na Conferência da ONU sobre Água em Abu Dhabi, com planos de expansão para o Nordeste do Brasil.",
+      "short": "Jovens brasileiros ganharam prêmio global na ONU por tecnologia de captação de água da chuva, com planos de expansão para o Nordeste.",
+      "reviewedAt": "2026-12-13T04:35:09Z"
+    }
+  }
+}

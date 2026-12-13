@@ -1,0 +1,40 @@
+{
+  "id": "q-2b878c32f8f5aed3",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-12T18:10:39Z",
+  "updatedAt": "2026-12-13T04:35:09Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1780327/chega-de-calote-site-recebe-denuncias-de-salarios-atrasados-de-terceirizados-em-maceio",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-12T18:10:39Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Chega de Calote: site recebe denúncias de salários atrasados de terceirizados em Maceió",
+      "description": "Vereador Leonardo Dias lança portal para registrar atrasos salariais de trabalhadores terceirizados na Prefeitura de Maceió.",
+      "short": "Vereador Leonardo Dias lançou o site www.chegadecalote.com para registrar atrasos salariais de terceirizados na Prefeitura de Maceió.",
+      "reviewedAt": "2026-12-13T04:35:09Z"
+    }
+  }
+}

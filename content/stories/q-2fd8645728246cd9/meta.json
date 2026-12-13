@@ -1,0 +1,42 @@
+{
+  "id": "q-2fd8645728246cd9",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [
+    "women"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-10T12:00:00Z",
+  "updatedAt": "2026-12-13T04:35:09Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "ONU News",
+      "url": "https://news.un.org/feed/view/pt/story/2026/12/1855142",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-10T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Conferência da ONU sobre água encerra com forte apelo à ação",
+      "description": "Em Abu Dhabi, a ONU concluiu a conferência de água com mais de US$ 53 bilhões em financiamento e um chamado urgente para alcançar a meta de água e saneamento global.",
+      "short": "A ONU concluiu a conferência de água em Abu Dhabi com mais de US$ 53 bilhões em financiamento e um apelo urgente para atingir a meta global de água e saneamento.",
+      "reviewedAt": "2026-12-13T04:35:09Z"
+    }
+  }
+}

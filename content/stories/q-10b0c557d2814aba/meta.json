@@ -1,0 +1,40 @@
+{
+  "id": "q-10b0c557d2814aba",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-12T17:40:00Z",
+  "updatedAt": "2026-12-13T04:35:09Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-alerta-para-temporais-no-estado-de-sp-ate-domingo",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-12T17:40:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Defesa Civil alerta para temporais no estado de SP até domingo",
+      "description": "A Defesa Civil de São Paulo emitiu alertas sobre tempestades, raios e queda de granizo que podem atingir diversas cidades até domingo, com risco de inundações e deslizamentos.",
+      "short": "Defesa Civil alerta para temporais no estado de SP até domingo, com risco de inundações e deslizamentos.",
+      "reviewedAt": "2026-12-13T04:35:09Z"
+    }
+  }
+}

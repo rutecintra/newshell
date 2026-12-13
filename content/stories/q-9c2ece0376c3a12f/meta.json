@@ -1,0 +1,40 @@
+{
+  "id": "q-9c2ece0376c3a12f",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-12T17:16:34Z",
+  "updatedAt": "2026-12-13T04:35:09Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1780334/vai-a-praia-ima-alerta-para-11-trechos-improprios-para-banho-em-alagoas",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-12T17:16:34Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "IMA alerta para 11 trechos impróprios para banho em Alagoas",
+      "description": "O Instituto do Meio Ambiente de Alagoas identificou 11 trechos de praias e rios que não são seguros para banho, alertando os moradores e turistas.",
+      "short": "IMA alerta: 11 trechos de praias e rios em Alagoas não são seguros para banho.",
+      "reviewedAt": "2026-12-13T04:35:09Z"
+    }
+  }
+}

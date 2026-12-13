@@ -1,0 +1,40 @@
+{
+  "id": "q-ddaba7434a1ce89c",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-10T12:00:00Z",
+  "updatedAt": "2026-12-13T04:35:09Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168973",
+      "language": "en",
+      "kind": "report",
+      "publishedAt": "2026-12-10T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Famílias em Myanmar recorrem ao cultivo de maconha como meio de sobrevivência",
+      "description": "O cultivo de maconha em Myanmar aumentou 9% em 2026, refletindo pobreza e deslocamento. A ONU destaca a falta de acesso a mercados e serviços públicos como causa principal.",
+      "short": "Famílias em Myanmar estão cultivando maconha para sobreviver, pois a falta de acesso a alimentos e serviços básicos os força a recorrer a essa prática.",
+      "reviewedAt": "2026-12-13T04:35:09Z"
+    }
+  }
+}

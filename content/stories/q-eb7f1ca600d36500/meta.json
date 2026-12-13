@@ -1,0 +1,40 @@
+{
+  "id": "q-eb7f1ca600d36500",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-12T15:48:01Z",
+  "updatedAt": "2026-12-13T04:35:09Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Gazeta de Alagoas",
+      "url": "https://www.gazetaweb.com/noticias/brasil/pm-de-folga-e-morto-a-tiros-por-motociclista-enquanto-jantava-em-comercio-965073",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-12T15:48:01Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Policial de folga é morto a tiros por motociclista em Fortaleza",
+      "description": "Um primeiro-sargento da PMCE foi morto a tiros em um comércio no bairro Passaré, em Fortaleza, após um confronto com um motociclista armado.",
+      "short": "Policial de folga é morto a tiros por motociclista em Fortaleza. O primeiro-sargento Lécio Ferreira Gomes, 46, foi baleado na cabeça após disparar contra o suspeito que apontou arma em clientes.",
+      "reviewedAt": "2026-12-13T04:35:09Z"
+    }
+  }
+}

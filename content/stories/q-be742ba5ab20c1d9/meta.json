@@ -1,0 +1,40 @@
+{
+  "id": "q-be742ba5ab20c1d9",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-12T17:04:00Z",
+  "updatedAt": "2026-12-13T04:35:09Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/governo-confirma-mais-31-atracoes-musicais-para-posse-de-lula",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-12T17:04:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Governo confirma mais 31 atrações musicais para a posse de Lula",
+      "description": "O governo federal anunciou 31 novas atrações para a posse de Lula, totalizando 38 artistas no Festival do Brasil, em 5 de janeiro em Brasília.",
+      "short": "Governo confirma mais 31 atrações musicais para a posse de Lula, totalizando 38 artistas no Festival do Brasil, em 5 de janeiro em Brasília.",
+      "reviewedAt": "2026-12-13T04:35:09Z"
+    }
+  }
+}

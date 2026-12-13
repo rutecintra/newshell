@@ -1,0 +1,40 @@
+{
+  "id": "q-3d0fcdbd26353246",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-12T17:32:20Z",
+  "updatedAt": "2026-12-13T04:35:09Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Assembleia Legislativa de Alagoas",
+      "url": "https://www.al.al.leg.br/comunicacao/noticias/assembleia-legislativa-manifesta-pesar-pelo-falecimento-da-mae-do-deputado-francisco-tenorio",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-12T17:32:20Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Assembleia Legislativa manifesta pesar pelo falecimento da mãe do deputado Francisco Tenório",
+      "description": "A Assembleia Legislativa de Alagoas lamenta a morte da mãe do deputado Francisco Tenório, expressando condolências e solidariedade.",
+      "short": "A Assembleia Legislativa de Alagoas lamenta a morte da mãe do deputado Francisco Tenório, expressando condolências e solidariedade.",
+      "reviewedAt": "2026-12-13T04:35:09Z"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "q-b67099b5798ba29d",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-12T16:40:00Z",
+  "updatedAt": "2026-12-13T04:35:09Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "DW Brasil",
+      "url": "https://www.dw.com/pt-br/centenas-de-pessoas-vão-a-zoológico-no-japão-homenagear-macaco-punch/a-80209421?maca=bra-rss-br-all-1030-xml-mrss",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-12T16:40:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Centenas de pessoas vão ao zoológico no Japão para homenagear macaco Punch",
+      "description": "Centenas de admiradores se reuniram no Jardim Zoológico de Ichikawa para prestar homenagem ao macaco Punch, que faleceu repentinamente aos 16 meses.",
+      "short": "Centenas de pessoas se reuniram no Jardim Zoológico de Ichikawa para prestar homenagem ao macaco Punch, que faleceu repentinamente aos 16 meses.",
+      "reviewedAt": "2026-12-13T04:35:09Z"
+    }
+  }
+}

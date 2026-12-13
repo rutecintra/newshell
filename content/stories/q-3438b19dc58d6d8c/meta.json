@@ -1,0 +1,40 @@
+{
+  "id": "q-3438b19dc58d6d8c",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "in-force",
+  "publishedAt": "2026-12-12T17:09:00Z",
+  "updatedAt": "2026-12-13T04:35:09Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-inaugura-base-em-recife-para-agilizar-resposta-emergencias",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-12T17:09:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Saúde inaugura base em Recife para agilizar resposta a emergências",
+      "description": "O Ministério da Saúde abre uma base da Força Nacional do SUS em Recife para reforçar a resposta a eventos climáticos extremos no Nordeste.",
+      "short": "O Ministério da Saúde inaugurou uma base da Força Nacional do SUS em Recife para reforçar a resposta a eventos climáticos extremos no Nordeste.",
+      "reviewedAt": "2026-12-13T04:35:09Z"
+    }
+  }
+}

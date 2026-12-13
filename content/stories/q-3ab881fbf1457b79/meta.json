@@ -1,0 +1,40 @@
+{
+  "id": "q-3ab881fbf1457b79",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-10T12:00:00Z",
+  "updatedAt": "2026-12-13T04:35:09Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "ONU News",
+      "url": "https://news.un.org/feed/view/pt/story/2026/12/1855133",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-10T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Projeto de nutrição no Haiti ajuda crianças e gestantes a superar a desnutrição",
+      "description": "O Fundo Humanitário para o Haiti apoia tratamento nutricional em áreas afetadas por violência e deslocamento, beneficiando milhares de crianças e gestantes.",
+      "short": "A ONU e a ONG Fonkoze lançaram um projeto que oferece tratamento nutricional a mais de 1.100 crianças menores de cinco anos e apoio a 2.500 gestantes no Haiti, enfrentando a crise de desnutrição causada pela violência e deslocamento.",
+      "reviewedAt": "2026-12-13T04:35:09Z"
+    }
+  }
+}

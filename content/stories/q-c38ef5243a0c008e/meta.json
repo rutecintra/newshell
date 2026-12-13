@@ -1,0 +1,40 @@
+{
+  "id": "q-c38ef5243a0c008e",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "education"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-12T16:21:00Z",
+  "updatedAt": "2026-12-13T04:35:09Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "DW Brasil",
+      "url": "https://www.dw.com/pt-br/mulher-mais-velha-do-mundo-morre-aos-117-anos-no-reino-unido/a-80209377?maca=bra-rss-br-all-1030-xml-mrss",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-12T16:21:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Ethel Caterham, a britânica mais velha do mundo, morre aos 117 anos",
+      "description": "A última pessoa viva a alcançar 117 anos faleceu no Reino Unido, deixando um legado de experiências históricas e de fundação de escola infantil.",
+      "short": "Ethel Caterham, a britânica mais velha do mundo, morreu aos 117 anos, deixando um legado de experiências históricas e de fundação de escola infantil.",
+      "reviewedAt": "2026-12-13T04:35:09Z"
+    }
+  }
+}

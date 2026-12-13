@@ -1,0 +1,40 @@
+{
+  "id": "q-de594e93844d48fd",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-12T18:37:42Z",
+  "updatedAt": "2026-12-13T04:35:09Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "BBC News Brasil",
+      "url": "https://www.bbc.com/portuguese/articles/cv8e0j51p359o?at_campaign=rss&at_medium=RSS",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-12T18:37:42Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Venezuela publica relatório de dívida de 242% do PIB",
+      "description": "O relatório revela a maior dívida externa do mundo em relação ao PIB, gerando dúvidas sobre a renegociação da dívida.",
+      "short": "A Venezuela divulgou um relatório que mostra sua dívida externa em 242% do PIB, a maior do mundo, levantando dúvidas sobre a renegociação da dívida.",
+      "reviewedAt": "2026-12-13T04:35:09Z"
+    }
+  }
+}

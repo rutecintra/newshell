@@ -1,0 +1,40 @@
+{
+  "id": "q-30c2e07e15e56038",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-12T15:36:10Z",
+  "updatedAt": "2026-12-13T04:35:09Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Gazeta de Alagoas",
+      "url": "https://www.gazetaweb.com/noticias/esportes/nacional/possivel-rival-do-palmeiras-psg-vence-paris-fc-com-time-misto-no-campeonato-frances-965069",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-12T15:36:10Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "PSG vence Paris FC 2 a 0 na 14ª rodada da Ligue 1",
+      "description": "O PSG, poupando parte do elenco, derrotou o Paris FC por 2 a 0, mantendo a liderança da Ligue 1.",
+      "short": "PSG venceu Paris FC 2 a 0 na 14ª rodada da Ligue 1, mantendo a liderança.",
+      "reviewedAt": "2026-12-13T04:35:09Z"
+    }
+  }
+}

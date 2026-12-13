@@ -1,0 +1,40 @@
+{
+  "id": "q-391f81933c728fbc",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-12T16:26:00Z",
+  "updatedAt": "2026-12-13T04:35:09Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-pedidos-de-adiamento-da-escala-5x2",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-12T16:26:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Lula contesta pedidos de adiamento da escala 5x2",
+      "description": "O presidente Lula criticou pedidos de adiamento da nova jornada de trabalho 5x2, defendendo sua implementação imediata.",
+      "short": "Lula criticou pedidos de adiamento da escala 5x2, defendendo sua entrada em vigor imediata.",
+      "reviewedAt": "2026-12-13T04:35:09Z"
+    }
+  }
+}

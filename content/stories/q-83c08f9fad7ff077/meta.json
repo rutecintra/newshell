@@ -1,0 +1,43 @@
+{
+  "id": "q-83c08f9fad7ff077",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "politics",
+    "social-rights"
+  ],
+  "subtopics": [
+    "women"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-10T12:00:00Z",
+  "updatedAt": "2026-12-13T04:35:09Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168977",
+      "language": "en",
+      "kind": "report",
+      "publishedAt": "2026-12-10T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Conferência da ONU sobre água conclui com pedido de ação, não apenas conversa",
+      "description": "A ONU encerrou a Conferência Mundial da Água em Abu Dhabi com um apelo à ação concreta, destacando financiamento de US$ 43,2 bilhões e a iniciativa Blue Access da Water.org.",
+      "short": "A ONU encerrou a Conferência Mundial da Água em Abu Dhabi com um apelo à ação concreta, destacando financiamento de US$ 43,2 bilhões e a iniciativa Blue Access da Water.org.",
+      "reviewedAt": "2026-12-13T04:35:09Z"
+    }
+  }
+}

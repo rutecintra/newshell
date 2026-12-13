@@ -1,0 +1,42 @@
+{
+  "id": "q-3ad70f0319da3666",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [
+    "women"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-12T15:41:32Z",
+  "updatedAt": "2026-12-13T04:35:09Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Gazeta de Alagoas",
+      "url": "https://www.gazetaweb.com/noticias/brasil/investigador-da-policia-civil-e-preso-suspeito-de-estuprar-estagiaria-dentro-de-delegacia-965071",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-12T15:41:32Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Investigador da Polícia Civil do Amazonas é preso suspeito de estuprar estagiária dentro de delegacia",
+      "description": "Um investigador da Polícia Civil do Amazonas foi preso em Brasília por suspeita de estupro de uma estagiária na delegacia de Manaus.",
+      "short": "Investigador da Polícia Civil do Amazonas foi preso em Brasília por suspeita de estupro de estagiária na delegacia de Manaus.",
+      "reviewedAt": "2026-12-13T04:35:09Z"
+    }
+  }
+}

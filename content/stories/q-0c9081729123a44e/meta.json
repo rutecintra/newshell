@@ -1,0 +1,42 @@
+{
+  "id": "q-0c9081729123a44e",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [
+    "disability"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-12T16:27:21Z",
+  "updatedAt": "2026-12-13T04:35:09Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "BBC News Brasil",
+      "url": "https://www.bbc.com/portuguese/articles/c820qegglv6ro?at_campaign=rss&at_medium=RSS",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-12T16:27:21Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Médica italiana investiga alegações de cura em Lourdes",
+      "description": "A médica Giana Monami aplica rigor científico para analisar relatos de curas no santuário de Lourdes, na França, onde pessoas com deficiência buscam alívio físico e espiritual.",
+      "short": "A médica Giana Monami, da Itália, investiga cientificamente as alegações de cura no santuário de Lourdes, na França, onde pessoas com deficiência buscam alívio físico e espiritual.",
+      "reviewedAt": "2026-12-13T04:35:09Z"
+    }
+  }
+}

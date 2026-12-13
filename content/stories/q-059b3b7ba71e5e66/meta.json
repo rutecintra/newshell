@@ -1,0 +1,43 @@
+{
+  "id": "q-059b3b7ba71e5e66",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [
+    "racial-equality",
+    "women"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-10T12:00:00Z",
+  "updatedAt": "2026-12-13T04:35:09Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "ONU News",
+      "url": "https://news.un.org/feed/view/pt/story/2026/12/1855134",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-10T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "ONU destaca ameaça aos direitos humanos no Dia dos Direitos Humanos",
+      "description": "A ONU alerta para vigilância crescente, repressão a protestos e retrocessos na igualdade de gênero e racial, pedindo união global para proteger valores fundamentais.",
+      "short": "ONU alerta que direitos humanos enfrentam ataques deliberados, pedindo união global para proteger igualdade de gênero e racial.",
+      "reviewedAt": "2026-12-13T04:35:09Z"
+    }
+  }
+}

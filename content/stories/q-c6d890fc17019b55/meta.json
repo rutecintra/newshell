@@ -1,0 +1,42 @@
+{
+  "id": "q-c6d890fc17019b55",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "MW"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [
+    "women"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-10T12:00:00Z",
+  "updatedAt": "2026-12-13T04:35:09Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168960",
+      "language": "en",
+      "kind": "report",
+      "publishedAt": "2026-12-10T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Malawi: Jovem de 14 anos tem casamento anulada e volta à escola",
+      "description": "A jovem Thabisa Msakwiza, vítima de casamento infantil, teve seu casamento anulada e retomou a educação com apoio de iniciativas locais.",
+      "short": "Thabisa Msakwiza, de 14 anos, foi forçada a casar e teve o casamento anulada, voltando à escola com apoio da Spotlight Initiative em Malawi.",
+      "reviewedAt": "2026-12-13T04:35:09Z"
+    }
+  }
+}

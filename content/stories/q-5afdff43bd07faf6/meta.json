@@ -1,0 +1,42 @@
+{
+  "id": "q-5afdff43bd07faf6",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [
+    "women"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-10T12:00:00Z",
+  "updatedAt": "2026-12-13T04:35:09Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168975",
+      "language": "en",
+      "kind": "report",
+      "publishedAt": "2026-12-10T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Conselho de Segurança da ONU destaca situação no Afeganistão",
+      "description": "O Conselho de Segurança da ONU discutiu violência, produção de ópio e restrições a mulheres no Afeganistão.",
+      "short": "O Conselho de Segurança da ONU destacou a violência, o aumento da produção de ópio e as restrições a mulheres no Afeganistão.",
+      "reviewedAt": "2026-12-13T04:35:09Z"
+    }
+  }
+}
