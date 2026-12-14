@@ -1,0 +1,40 @@
+{
+  "id": "q-31981897ba70e2c9",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-13T19:23:46Z",
+  "updatedAt": "2026-12-14T03:49:43Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1780509/conheca-a-formiga-com-picada-que-causa-dor-comparada-a-um-tiro",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-13T19:23:46Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "A formiga-tucandeira causa dor comparável a um tiro",
+      "description": "A formiga-tucandeira, encontrada na Amazônia, tem picada que provoca dor intensa e pode durar até 24 horas.",
+      "short": "A formiga-tucandeira, encontrada na Amazônia, tem picada que provoca dor intensa e pode durar até 24 horas.",
+      "reviewedAt": "2026-12-14T03:49:43Z"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "q-b047ffb96a852e73",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-13T20:53:16Z",
+  "updatedAt": "2026-12-14T03:49:43Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1780532/pm-flagra-crimes-ambientais-e-trafico-de-drogas-em-acoes-no-interior",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-13T20:53:16Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "PM-AL resgata 61 aves e apreende 900 pinos de cocaína no interior",
+      "description": "Polícia Militar de Alagoas realiza operações de resgate de fauna e combate ao tráfico de drogas no interior do estado.",
+      "short": "PM-AL resgata 61 aves silvestres e apreende 900 pinos de cocaína em ações distintas no interior do estado.",
+      "reviewedAt": "2026-12-14T03:49:43Z"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "q-6a6ba370cb79767a",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-13T16:28:00Z",
+  "updatedAt": "2026-12-14T03:49:43Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/oscar-do-turismo-rio-e-eleito-melhor-destino-de-praia-sul-americano",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-13T16:28:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Rio de Janeiro recebe dois prêmios internacionais de turismo",
+      "description": "O Rio foi eleito melhor destino de praia e de turismo esportivo na América do Sul pelo World Travel Awards.",
+      "short": "Rio de Janeiro foi eleito melhor destino de praia e de turismo esportivo na América do Sul pelo World Travel Awards, recebendo dois prêmios internacionais de turismo.",
+      "reviewedAt": "2026-12-14T03:49:43Z"
+    }
+  }
+}

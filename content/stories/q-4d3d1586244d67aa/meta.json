@@ -1,0 +1,40 @@
+{
+  "id": "q-4d3d1586244d67aa",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "IL"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-13T19:21:00Z",
+  "updatedAt": "2026-12-14T03:49:43Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "DW Brasil",
+      "url": "https://www.dw.com/pt-br/novo-governo-de-israel-critica-tragédia-humana-em-gaza/a-80213922?maca=bra-rss-br-all-1030-xml-mrss",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-13T19:21:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Ministro das Relações Exteriores de Israel critica violência em Gaza e rejeita criação de Estado palestino nos próximos anos",
+      "description": "Yair Lapid descreve a situação em Gaza como uma tragédia humana e se opõe à criação de um Estado palestino em curto prazo, enquanto promete melhorar relações com palestinos e combater violência de colonos.",
+      "short": "Yair Lapid descreve a situação em Gaza como uma tragédia humana e se opõe à criação de um Estado palestino em curto prazo, enquanto promete melhorar relações com palestinos e combater violência de colonos.",
+      "reviewedAt": "2026-12-14T03:49:43Z"
+    }
+  }
+}

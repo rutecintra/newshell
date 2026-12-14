@@ -1,0 +1,40 @@
+{
+  "id": "q-7632c6f48a7114ae",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-13T19:37:00Z",
+  "updatedAt": "2026-12-14T03:49:43Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/naufragio-no-rs-buscas-por-15-pescadores-continuam-neste-domingo",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-13T19:37:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Busca por 15 pescadores desaparecidos no RS continua",
+      "description": "Operação de resgate coordenada pela Marinha do Brasil e apoio da Força Aérea continua na região de Tramandaí, após naufrágio da embarcação Alalunga V.",
+      "short": "A Marinha do Brasil e a Força Aérea continuam a busca por 15 pescadores desaparecidos após o naufrágio da embarcação Alalunga V no litoral norte do Rio Grande do Sul.",
+      "reviewedAt": "2026-12-14T03:49:43Z"
+    }
+  }
+}

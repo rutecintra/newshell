@@ -1,0 +1,40 @@
+{
+  "id": "q-e69de8c5fd88023a",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-13T19:35:16Z",
+  "updatedAt": "2026-12-14T03:49:43Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1780512/toalha-que-nao-enxuga-veja-como-resolver-o-problema-na-lavagem",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-13T19:35:16Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Toalha que não enxuga? Veja como resolver o problema na lavagem",
+      "description": "Dicas práticas para limpar e secar toalhas que não absorvem água, usando vinagre, bicarbonato e sabão líquido.",
+      "short": "A culpa está no amaciante: ele deixa a toalha com película que impede a absorção. Use vinagre e sabão líquido para limpar e secar melhor.",
+      "reviewedAt": "2026-12-14T03:49:43Z"
+    }
+  }
+}

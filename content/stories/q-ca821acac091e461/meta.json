@@ -1,0 +1,40 @@
+{
+  "id": "q-ca821acac091e461",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-13T19:16:10Z",
+  "updatedAt": "2026-12-14T03:49:43Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1780506/morre-aos-25-anos-a-cantora-sertaneja-bianca-almeida-causa-sera-investigada",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-13T19:16:10Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Morre aos 25 anos a cantora sertaneja Bianca Almeida",
+      "description": "A cantora Bianca Stephany Almeida Rodrigues, de 25 anos, faleceu em Marília (SP). A causa do óbito será investigada pela Polícia Civil e Instituto Médico Legal.",
+      "short": "Morre aos 25 anos a cantora sertaneja Bianca Almeida, em Marília (SP). A causa do óbito será investigada.",
+      "reviewedAt": "2026-12-14T03:49:43Z"
+    }
+  }
+}

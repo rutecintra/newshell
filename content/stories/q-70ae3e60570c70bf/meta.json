@@ -1,0 +1,40 @@
+{
+  "id": "q-70ae3e60570c70bf",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-13T20:56:49Z",
+  "updatedAt": "2026-12-14T03:49:43Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1780535/hugo-calderano-e-campeao-do-wtt-finals-apos-virada-historica",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-13T20:56:49Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Hugo Calderano conquista título histórico no WTT Finals em Hong Kong",
+      "description": "O brasileiro Hugo Calderano vence o japonês Shunsuke Togami por 4 sets a 3, tornando-se o primeiro atleta sul‑americano a levantar o troféu do WTT Finals.",
+      "short": "Hugo Calderano venceu Shunsuke Togami por 4 sets a 3 na final do WTT Finals em Hong Kong, se tornando o primeiro atleta sul‑americano a ganhar o torneio.",
+      "reviewedAt": "2026-12-14T03:49:43Z"
+    }
+  }
+}

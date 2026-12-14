@@ -1,0 +1,40 @@
+{
+  "id": "q-8434d12ca8c5b89a",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-13T20:16:36Z",
+  "updatedAt": "2026-12-14T03:49:43Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1780523/pai-e-morto-na-frente-das-filhas-gemeas-apos-discussao-com-atual-companheiro-da-mae-das-criancas",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-13T20:16:36Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Pai é morto na frente das filhas gêmeas após discussão com atual companheiro da mãe das crianças",
+      "description": "Um pai de 38 anos foi assassinado em Lages, SC, depois de devolver as crianças na casa da mãe, em confronto com o atual companheiro.",
+      "short": "Pai de 38 anos foi morto com um tiro na frente das filhas gêmeas de 5 anos em Lages, SC, depois de devolver as crianças na casa da mãe, em confronto com o atual companheiro.",
+      "reviewedAt": "2026-12-14T03:49:43Z"
+    }
+  }
+}

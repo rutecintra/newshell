@@ -1,0 +1,40 @@
+{
+  "id": "q-c93f9c5b95228456",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-13T16:14:00Z",
+  "updatedAt": "2026-12-14T03:49:43Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "DW Brasil",
+      "url": "https://www.dw.com/pt-br/corrida-espacial-expõe-falhas-nas-leis-que-regulam-o-espaço/a-80212837?maca=bra-rss-br-all-1030-xml-mrss",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-13T16:14:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Corrida espacial expõe falhas nas leis que regulam o espaço",
+      "description": "A expansão de satélites e o acúmulo de lixo espacial revelam lacunas nas regras internacionais, sem sanções claras, enquanto a União Europeia busca impor limites.",
+      "short": "A expansão de satélites e o acúmulo de lixo espacial revelam lacunas nas regras internacionais, sem sanções claras, enquanto a União Europeia busca impor limites.",
+      "reviewedAt": "2026-12-14T03:49:43Z"
+    }
+  }
+}

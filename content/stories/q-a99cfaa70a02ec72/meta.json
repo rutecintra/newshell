@@ -1,0 +1,40 @@
+{
+  "id": "q-a99cfaa70a02ec72",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "MX"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-13T22:57:36Z",
+  "updatedAt": "2026-12-14T03:49:43Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "BBC News Brasil",
+      "url": "https://www.bbc.com/portuguese/articles/cmwy807639zlo?at_campaign=rss&at_medium=RSS",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-13T22:57:36Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Tulum enfrenta crise de turismo e investimento, com queda de 33% no tráfego aéreo em 2026",
+      "description": "O destino mexicano de Tulum sofre colapso turístico, com queda de 70% nas visitas à região arqueológica e fechamento de hotéis, enquanto o governo reduz fundos de promoção e investe em obras polêmicas.",
+      "short": "Tulum enfrenta crise de turismo e investimento, com queda de 33% no tráfego aéreo em 2026",
+      "reviewedAt": "2026-12-14T03:49:43Z"
+    }
+  }
+}

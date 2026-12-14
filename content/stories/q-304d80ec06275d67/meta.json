@@ -1,0 +1,40 @@
+{
+  "id": "q-304d80ec06275d67",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "US"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-13T20:00:00Z",
+  "updatedAt": "2026-12-14T03:49:43Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Gazeta de Alagoas",
+      "url": "https://www.gazetaweb.com/noticias/mundo/lula-chega-a-miami-para-cupula-do-g20-e-preve-reunioes-com-rivais-de-trump-965162",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-13T20:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Lula chega a Miami para Cúpula do G20 e prevê reuniões com rivais de Trump",
+      "description": "O presidente Lula chega a Miami para participar da Cúpula do G20, onde terá encontros bilaterais e trilaterais com líderes chineses, mexicanos e canadenses.",
+      "short": "Lula chegou a Miami para a Cúpula do G20, onde terá encontros bilaterais com Xi Jinping e uma inédita reunião trilateral com Claudia Sheinbaum e Mark Carney.",
+      "reviewedAt": "2026-12-14T03:49:43Z"
+    }
+  }
+}

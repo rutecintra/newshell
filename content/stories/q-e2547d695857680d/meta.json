@@ -1,0 +1,41 @@
+{
+  "id": "q-e2547d695857680d",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "CN",
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "approved",
+  "publishedAt": "2026-12-13T20:44:00Z",
+  "updatedAt": "2026-12-14T03:49:43Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/china-habilita-mais-sete-frigorificos-brasileiros-para-exportacao",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-13T20:44:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "China habilita mais sete frigoríficos brasileiros para exportação",
+      "description": "A China autorizou sete frigoríficos brasileiros a exportar carnes para o mercado asiático, ampliando a presença do agronegócio brasileiro na China.",
+      "short": "China habilita mais sete frigoríficos brasileiros para exportação de carnes.",
+      "reviewedAt": "2026-12-14T03:49:43Z"
+    }
+  }
+}

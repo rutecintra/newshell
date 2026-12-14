@@ -1,0 +1,40 @@
+{
+  "id": "q-85a412e24aaddc33",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "CU"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-13T20:30:00Z",
+  "updatedAt": "2026-12-14T03:49:43Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Gazeta de Alagoas",
+      "url": "https://www.gazetaweb.com/noticias/mundo/presidente-de-cuba-diz-que-pais-se-prepara-para-possivel-ataque-dos-eua-965164",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-13T20:30:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Presidente de Cuba alerta população sobre possível ataque dos EUA",
+      "description": "O presidente cubano Miguel Díaz-Canel afirmou que o país está se preparando para defender-se de uma possível agressão militar dos Estados Unidos.",
+      "short": "Presidente de Cuba alerta população sobre possível ataque dos EUA",
+      "reviewedAt": "2026-12-14T03:49:43Z"
+    }
+  }
+}

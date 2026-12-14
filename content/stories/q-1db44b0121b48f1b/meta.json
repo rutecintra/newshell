@@ -1,0 +1,40 @@
+{
+  "id": "q-1db44b0121b48f1b",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-13T19:39:56Z",
+  "updatedAt": "2026-12-14T03:49:43Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1780515/motociclista-sofre-grave-acidente-proximo-ao-viaduto-de-palmeira-dos-indios",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-13T19:39:56Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Motociclista sofre grave acidente próximo ao viaduto de Palmeira dos Índios",
+      "description": "Motociclista de 46 anos fica gravemente ferido em acidente perto do viaduto em Palmeira dos Índios, Alagoas.",
+      "short": "Motociclista de 46 anos fica gravemente ferido em acidente perto do viaduto em Palmeira dos Índios, Alagoas.",
+      "reviewedAt": "2026-12-14T03:49:43Z"
+    }
+  }
+}

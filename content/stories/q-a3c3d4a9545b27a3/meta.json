@@ -1,0 +1,40 @@
+{
+  "id": "q-a3c3d4a9545b27a3",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-13T21:04:05Z",
+  "updatedAt": "2026-12-14T03:49:43Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1780541/corinthians-provoca-palmeiras-mundial-e-para-poucos",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-13T21:04:05Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Corinthians provoca Palmeiras com taças do Mundial",
+      "description": "Corinthians postou foto de suas taças do Mundial de Clubes e frase ‘Mundial é para poucos’ após a eliminação do Palmeiras na Copa Intercontinental.",
+      "short": "Corinthians postou foto de suas taças do Mundial de Clubes e frase ‘Mundial é para poucos’ após a eliminação do Palmeiras na Copa Intercontinental.",
+      "reviewedAt": "2026-12-14T03:49:43Z"
+    }
+  }
+}

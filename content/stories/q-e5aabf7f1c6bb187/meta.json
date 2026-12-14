@@ -1,0 +1,42 @@
+{
+  "id": "q-e5aabf7f1c6bb187",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [
+    "racial-equality"
+  ],
+  "stage": "in-force",
+  "publishedAt": "2026-12-13T20:25:00Z",
+  "updatedAt": "2026-12-14T03:49:43Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/pa-forca-nacional-do-sus-amplia-assistencia-atingidos-por-queimadas",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-13T20:25:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Força Nacional do SUS amplia assistência a atingidos por queimadas em Santarém",
+      "description": "A Força Nacional do SUS reforça a atenção primária em Santarém, Pará, com 44 profissionais para atender comunidades indígenas, ribeirinhos, quilombolas e pescadores afetados por queimadas e estiagem.",
+      "short": "A Força Nacional do SUS aumentou o efetivo para 44 profissionais em Santarém, Pará, para atender comunidades indígenas, ribeirinhos, quilombolas e pescadores afetados por queimadas e estiagem.",
+      "reviewedAt": "2026-12-14T03:49:43Z"
+    }
+  }
+}

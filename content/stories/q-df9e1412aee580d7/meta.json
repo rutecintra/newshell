@@ -1,0 +1,40 @@
+{
+  "id": "q-df9e1412aee580d7",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "MX"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-13T18:58:04Z",
+  "updatedAt": "2026-12-14T03:49:43Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "BBC News Brasil",
+      "url": "https://www.bbc.com/portuguese/articles/cm702y551d99o?at_campaign=rss&at_medium=RSS",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-13T18:58:04Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Operação Conjunta Michoacán marcou início da guerra contra o narcotráfico no México",
+      "description": "A operação de 2006, com 6,5 mil soldados, iniciou um conflito que já custou meio milhão de vidas e 130 mil desaparecidos.",
+      "short": "A Operação Conjunta Michoacán, iniciada em 11 de dezembro de 2006 com 6,5 mil soldados, marcou o início da guerra contra o narcotráfico no México, que já custou meio milhão de mortos e 130 mil desaparecidos.",
+      "reviewedAt": "2026-12-14T03:49:43Z"
+    }
+  }
+}

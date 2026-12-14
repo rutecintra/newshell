@@ -1,0 +1,40 @@
+{
+  "id": "q-92983b39fc3154a7",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-13T19:44:52Z",
+  "updatedAt": "2026-12-14T03:49:43Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1780517/acusado-de-trafico-e-preso-com-municoes-na-barra-de-sao-miguel",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-13T19:44:52Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Homem é preso em flagrante por tráfico de drogas na Barra de São Miguel",
+      "description": "Polícia Militar apreende drogas, munições e celulares ao prender suspeito em Barra de São Miguel, Alagoas.",
+      "short": "Polícia Militar prendeu um homem em flagrante por tráfico de drogas na Barra de São Miguel, Alagoas, apreendendo cocaína, maconha, munições e celulares.",
+      "reviewedAt": "2026-12-14T03:49:43Z"
+    }
+  }
+}

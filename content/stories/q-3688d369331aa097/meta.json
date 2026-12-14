@@ -1,0 +1,40 @@
+{
+  "id": "q-3688d369331aa097",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-13T17:05:00Z",
+  "updatedAt": "2026-12-14T03:49:43Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-celebra-os-91-anos-da-cantora-alaide-costa-neste-domingo",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-13T17:05:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "TV Brasil homenageia Alaíde Costa em especial de Recordar TV",
+      "description": "A emissora celebra os 91 anos da cantora Alaíde Costa com entrevista e performance no programa Recordar TV.",
+      "short": "A TV Brasil celebra os 91 anos da cantora Alaíde Costa com entrevista e performance no programa Recordar TV, exibido neste domingo às 19h.",
+      "reviewedAt": "2026-12-14T03:49:43Z"
+    }
+  }
+}

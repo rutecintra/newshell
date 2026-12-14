@@ -1,0 +1,40 @@
+{
+  "id": "q-91b4118e873f5ead",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-13T15:37:00Z",
+  "updatedAt": "2026-12-14T03:49:43Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/rio-lenda-do-jornalismo-policial-luarlindo-ernesto-morre-aos-82-anos",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-13T15:37:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Luarlindo Ernesto, lenda do jornalismo policial, morre aos 82 anos",
+      "description": "O jornalista Luarlindo Ernesto, conhecido por suas investigações no Rio de Janeiro, faleceu em 12 de dezembro de 2026.",
+      "short": "Luarlindo Ernesto, lenda do jornalismo policial, morre aos 82 anos.",
+      "reviewedAt": "2026-12-14T03:49:43Z"
+    }
+  }
+}

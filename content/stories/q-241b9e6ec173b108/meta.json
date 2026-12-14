@@ -1,0 +1,42 @@
+{
+  "id": "q-241b9e6ec173b108",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "FR",
+    "ZA",
+    "QA"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-13T20:59:28Z",
+  "updatedAt": "2026-12-14T03:49:43Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1780538/psg-x-mamelodi-sundowns-horario-e-onde-assistir-final-do-intercontinental",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-13T20:59:28Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "PSG x Mamelodi Sundowns: horário e onde assistir final do Intercontinental",
+      "description": "A final da Copa Intercontinental da FIFA 2026 entre PSG e Mamelodi Sundowns está marcada para 16 de dezembro, às 13h (horário de Brasília), no Estádio Ahmad Bin Ali, em Al Rayyan, Catar.",
+      "short": "PSG x Mamelodi Sundowns: final da Copa Intercontinental da FIFA 2026 marcada para 16 de dezembro, às 13h (horário de Brasília), no Estádio Ahmad Bin Ali, em Al Rayyan, Catar.",
+      "reviewedAt": "2026-12-14T03:49:43Z"
+    }
+  }
+}

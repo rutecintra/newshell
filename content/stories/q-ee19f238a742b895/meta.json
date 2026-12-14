@@ -1,0 +1,40 @@
+{
+  "id": "q-ee19f238a742b895",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "EU"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-13T22:26:00Z",
+  "updatedAt": "2026-12-14T03:49:43Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "DW Brasil",
+      "url": "https://www.dw.com/pt-br/enfraquecido-trump-abre-cúpula-do-g20-em-busca-de-holofotes/a-80214163?maca=bra-rss-br-all-1030-xml-mrss",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-13T22:26:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Trump abre cúpula do G20 em Miami em busca de holofotes",
+      "description": "O presidente dos EUA, Donald Trump, recebe líderes mundiais em Miami para discutir IA e cadeias de abastecimento, mas não espera grandes acordos comerciais.",
+      "short": "Trump abre a cúpula do G20 em Miami, buscando visibilidade, mas não espera grandes acordos comerciais.",
+      "reviewedAt": "2026-12-14T03:49:43Z"
+    }
+  }
+}

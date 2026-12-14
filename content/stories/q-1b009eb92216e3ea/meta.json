@@ -1,0 +1,43 @@
+{
+  "id": "q-1b009eb92216e3ea",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "IT"
+  ],
+  "topics": [
+    "politics",
+    "social-rights"
+  ],
+  "subtopics": [
+    "racial-equality"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-13T17:01:00Z",
+  "updatedAt": "2026-12-14T03:49:43Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "DW Brasil",
+      "url": "https://www.dw.com/pt-br/torcida-grita-mussolini-em-jogo-do-campeonato-italiano/a-80213460?maca=bra-rss-br-all-1030-xml-mrss",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-13T17:01:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Torcida do Lazio grita \"Mussolini\" em jogo contra AS Roma",
+      "description": "Fãs do Lazio invocaram o nome do ditador fascista em estádio de Roma, gerando protestos e debate sobre o fascismo e o direito à liberdade de expressão no esporte.",
+      "short": "Torcida do Lazio grita \"Mussolini\" em jogo contra AS Roma, provocando protestos e debate sobre fascismo no esporte.",
+      "reviewedAt": "2026-12-14T03:49:43Z"
+    }
+  }
+}

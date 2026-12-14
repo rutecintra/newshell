@@ -1,0 +1,40 @@
+{
+  "id": "q-848057cda028f535",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-13T19:51:00Z",
+  "updatedAt": "2026-12-14T03:49:43Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasil-tera-cep-digital-para-identificar-enderecos-com-mais-precisao",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-13T19:51:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Brasil terá CEP Digital para identificar endereços com mais precisão",
+      "description": "O Ministério das Comunicações regulamenta o CEP Digital, que usará geolocalização para melhorar a entrega de serviços e a gestão pública.",
+      "short": "A Câmara aprovou o projeto que cria o CEP Digital, um sistema de geolocalização que vai melhorar a entrega de correspondências e serviços públicos no Brasil.",
+      "reviewedAt": "2026-12-14T03:49:43Z"
+    }
+  }
+}

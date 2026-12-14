@@ -1,0 +1,41 @@
+{
+  "id": "q-45722f9a64aafa52",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "CN"
+  ],
+  "topics": [
+    "education",
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-13T22:22:04Z",
+  "updatedAt": "2026-12-14T03:49:43Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "BBC News Brasil",
+      "url": "https://www.bbc.com/portuguese/articles/c6z74zv2e7e8o?at_campaign=rss&at_medium=RSS",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-13T22:22:04Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Xiao Zhang envia mais de 500 currículos e ainda não encontra emprego em Pequim",
+      "description": "Estudante chinesa enfrenta desemprego juvenil em meio a crise econômica e mudanças tecnológicas.",
+      "short": "Xiao Zhang enviou mais de 500 currículos em Pequim e ainda não conseguiu emprego, refletindo a crise de emprego entre jovens graduados na China.",
+      "reviewedAt": "2026-12-14T03:49:43Z"
+    }
+  }
+}

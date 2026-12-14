@@ -1,0 +1,40 @@
+{
+  "id": "q-3a9dcee1471d9599",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-13T21:02:00Z",
+  "updatedAt": "2026-12-14T03:49:43Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-13T21:02:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Ferroviária conquista Copinha F e marca temporada histórica na base feminina",
+      "description": "A Associação Ferroviária de Esportes vence a Copinha F Petrobras, coroando uma temporada repleta de títulos estaduais e nacionais na base feminina.",
+      "short": "A Ferroviária venceu a Copinha F Petrobras, goleando o Fluminense 4 a 0 no Canindé, e completou uma temporada histórica com seis finais em sete possíveis, incluindo quatro títulos nacionais e estaduais.",
+      "reviewedAt": "2026-12-14T03:49:43Z"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "q-eb24de09df0ef734",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-13T20:48:25Z",
+  "updatedAt": "2026-12-14T03:49:43Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1780529/sosia-de-marilia-mendonca-vai-ao-aniversario-de-leo-e-gera-polemica-na-web",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-13T20:48:25Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Sósia de Marília Mendonça vai ao aniversário de Léo e gera polêmica na web",
+      "description": "Mãe da cantora convida sósia para festa de 7 anos de filho, causando críticas nas redes sociais.",
+      "short": "Ruth Moreira convidou a sósia de Marília Mendonça para o aniversário de 7 anos de Léo, gerando polêmica nas redes sociais.",
+      "reviewedAt": "2026-12-14T03:49:43Z"
+    }
+  }
+}
