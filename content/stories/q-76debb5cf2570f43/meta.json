@@ -1,0 +1,40 @@
+{
+  "id": "q-76debb5cf2570f43",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-14T13:20:00Z",
+  "updatedAt": "2026-12-15T10:08:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-vota-favoravel-manutencao-do-inicio-da-escala-5x2-nesta-quarta",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-14T13:20:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Dino vota favorável à manutenção do início da escala 5x2 nesta quarta",
+      "description": "O ministro Flávio Dino decidiu antecipar o voto sobre a transição para a escala de trabalho 5×2, mantendo o início previsto para 16 de dezembro.",
+      "short": "O ministro Flávio Dino votou para manter o início da escala de trabalho 5×2 nesta quarta, 16 de dezembro, garantindo a transição de 44 para 42 horas semanais.",
+      "reviewedAt": "2026-12-15T10:08:18Z"
+    }
+  }
+}

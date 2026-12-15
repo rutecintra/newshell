@@ -1,0 +1,40 @@
+{
+  "id": "q-8a0ab913b1a1f54d",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-14T11:58:00Z",
+  "updatedAt": "2026-12-15T10:08:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/predio-em-chamas-esta-sob-risco-de-desabamento-proximo-25-de-marco",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-14T11:58:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Incêndio em prédio próximo à 25 de Março coloca risco de desabamento",
+      "description": "Um incêndio atingiu sete imóveis no centro de São Paulo, deixando um prédio de dez andares em chamas e com risco de desabamento. Quatro ruas foram interditadas pelo Corpo de Bombeiros.",
+      "short": "Incêndio em prédio próximo à 25 de Março coloca risco de desabamento",
+      "reviewedAt": "2026-12-15T10:08:18Z"
+    }
+  }
+}

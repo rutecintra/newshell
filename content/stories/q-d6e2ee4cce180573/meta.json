@@ -1,0 +1,40 @@
+{
+  "id": "q-d6e2ee4cce180573",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "AL"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "approved",
+  "publishedAt": "2026-12-14T12:14:37Z",
+  "updatedAt": "2026-12-15T10:08:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1780624/foragido-por-homicidio-e-preso-apos-briga-entre-torcidas-organizadas-na-ponta-verde",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-14T12:14:37Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Foragido por homicídio é preso após briga entre torcidas organizadas na Ponta Verde",
+      "description": "Um jovem de 22 anos, foragido por homicídio, foi preso após briga entre torcidas organizadas em Maceió.",
+      "short": "Um jovem de 22 anos, foragido por homicídio, foi preso após briga entre torcidas organizadas na Ponta Verde, em Maceió.",
+      "reviewedAt": "2026-12-15T10:08:18Z"
+    }
+  }
+}

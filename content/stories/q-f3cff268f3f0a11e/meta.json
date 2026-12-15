@@ -1,0 +1,40 @@
+{
+  "id": "q-f3cff268f3f0a11e",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "education"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-14T13:55:07Z",
+  "updatedAt": "2026-12-15T10:08:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "BBC News Brasil",
+      "url": "https://www.bbc.com/portuguese/articles/cv2jxgkyykro?at_campaign=rss&at_medium=RSS",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-14T13:55:07Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Historiadores questionam a imagem tradicional de Jesus",
+      "description": "Especialistas sugerem que Jesus era moreno e baixo, contrariando a representação branca comum.",
+      "short": "A BBC News Brasil relata que historiadores afirmam que Jesus era moreno, baixinho e com cabelos curtos, diferente da imagem branca e barbuda que muitos conhecem.",
+      "reviewedAt": "2026-12-15T10:08:18Z"
+    }
+  }
+}

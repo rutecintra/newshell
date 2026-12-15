@@ -1,0 +1,40 @@
+{
+  "id": "q-17b8f674e95f86a0",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-14T12:37:45Z",
+  "updatedAt": "2026-12-15T10:08:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1780630/milho-no-pulmao-caso-de-menino-serve-de-alerta-para-problema-comum-em-criancas-veja-riscos-da-broncoaspiracao",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-14T12:37:45Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Milho no pulmão: caso de menino serve de alerta para problema comum em crianças; veja riscos da broncoaspiração",
+      "description": "Um menino de 1 ano e 2 meses ficou internado na UTI após engasgar um caroço de milho, ilustrando os riscos da broncoaspiração em crianças.",
+      "short": "A família de Arthur Monteiro, de 1 ano e 2 meses, relatou que o menino engasgou um caroço de milho em Cruzeiro do Sul, Acre, e foi transferido para Santa Catarina para remoção do objeto. O caso destaca os perigos da broncoaspiração em crianças.",
+      "reviewedAt": "2026-12-15T10:08:18Z"
+    }
+  }
+}

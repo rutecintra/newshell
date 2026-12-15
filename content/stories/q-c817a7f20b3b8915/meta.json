@@ -1,0 +1,40 @@
+{
+  "id": "q-c817a7f20b3b8915",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-14T12:45:58Z",
+  "updatedAt": "2026-12-15T10:08:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "g1 Alagoas",
+      "url": "https://g1.globo.com/al/alagoas/noticia/2026/12/14/menino-de-11-anos-e-morto-com-tiro-no-peito-na-zona-rural-de-quebrangulo-em-alagoas.ghtml",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-14T12:45:58Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Menino de 11 anos é morto com tiro no peito na zona rural de Quebrangulo, em Alagoas",
+      "description": "Um garoto de 11 anos foi fatalmente atingido por um disparo na zona rural de Quebrangulo, Alagoas, e morreu no local. A investigação continua.",
+      "short": "Pedro Henrique Barbosa da Silva, 11, foi morto com tiro no peito na zona rural de Quebrangulo, Alagoas. Suspeito amigo do pai fugiu em motocicleta. Polícia Civil investiga.",
+      "reviewedAt": "2026-12-15T10:08:18Z"
+    }
+  }
+}

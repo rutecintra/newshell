@@ -1,0 +1,40 @@
+{
+  "id": "q-eca857d299eb2725",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-14T12:47:25Z",
+  "updatedAt": "2026-12-15T10:08:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1780634/dino-antecipa-voto-e-defende-manter-inicio-da-5x2-no-dia-16-de-dezembro",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-14T12:47:25Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Ministro Dino defende início da escala 5×2 em 16 de dezembro",
+      "description": "O ministro Flávio Dino do STF pediu que a transição para a jornada de 42 horas semanais comece em 16 de dezembro, mantendo o prazo aprovado pelo Congresso.",
+      "short": "Ministro Dino do STF pediu que a transição para a jornada de 42 horas semanais comece em 16 de dezembro, mantendo o prazo aprovado pelo Congresso.",
+      "reviewedAt": "2026-12-15T10:08:18Z"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "q-b7c64b0e109f42ee",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-14T12:02:44Z",
+  "updatedAt": "2026-12-15T10:08:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Senado",
+      "url": "https://www12.senado.leg.br/noticias/audios/2026/12/debate-aponta-preocupacao-com-avanco-da-ia-e-vulnerabilidade-cibernetica",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-14T12:02:44Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Câmara debate riscos da IA e cibersegurança no Brasil",
+      "description": "Audiência pública da CCT discute ameaças cibernéticas e soberania digital diante do avanço da inteligência artificial.",
+      "short": "A CCT promoveu audiência pública para discutir riscos da IA e cibersegurança no Brasil, destacando perdas de até R$ 45 bilhões por ano e ameaças à segurança nacional.",
+      "reviewedAt": "2026-12-15T10:08:18Z"
+    }
+  }
+}

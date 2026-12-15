@@ -1,0 +1,41 @@
+{
+  "id": "q-170e861f0a2638d3",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics",
+    "education"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-14T11:55:00Z",
+  "updatedAt": "2026-12-15T10:08:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1328722-comissao-aprova-projeto-de-incentivo-a-empreendedores-cientificos",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-14T11:55:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Comissão aprova projeto de incentivo a empreendedores científicos",
+      "description": "A Câmara dos Deputados aprovou o Projeto de Lei 4037/26, que cria diretrizes para o Programa Cientista Empreendedor, visando transformar pesquisas em negócios de base tecnológica.",
+      "short": "A Comissão de Ciência, Tecnologia e Inovação aprovou o PL 4037/26, que cria diretrizes para o Programa Cientista Empreendedor, incentivando a criação de empresas de base tecnológica a partir de pesquisas científicas.",
+      "reviewedAt": "2026-12-15T10:08:18Z"
+    }
+  }
+}

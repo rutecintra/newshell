@@ -1,0 +1,40 @@
+{
+  "id": "q-119cfa61de5e12be",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-14T13:29:00Z",
+  "updatedAt": "2026-12-15T10:08:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1328242-comissao-externa-sobre-pirataria-pode-votar-relatorio-final-nesta-terca-feira",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-14T13:29:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Comissão externa sobre pirataria pode votar relatório final nesta terça-feira",
+      "description": "A Câmara dos Deputados vai decidir sobre o relatório final da comissão que propõe medidas para combater a pirataria digital e fortalecer a economia formal.",
+      "short": "A Câmara dos Deputados vai votar o relatório final da comissão sobre pirataria nesta terça-feira, com propostas para criar autoridades e sistemas de combate ao crime digital.",
+      "reviewedAt": "2026-12-15T10:08:18Z"
+    }
+  }
+}

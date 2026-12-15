@@ -1,0 +1,40 @@
+{
+  "id": "q-a666a811d1ee1b91",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "in-force",
+  "publishedAt": "2026-12-14T11:51:35Z",
+  "updatedAt": "2026-12-15T10:08:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1780619/pf-altera-forma-de-emissao-de-passaporte-a-partir-desta-segunda-14-saiba-como-vai-funcionar",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-14T11:51:35Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Polícia Federal muda emissão de passaporte para usar conta Gov.br",
+      "description": "A Polícia Federal já implementou a nova regra que exige login em conta Gov.br para emitir passaporte, agilizando o processo e aumentando a segurança digital.",
+      "short": "A Polícia Federal já mudou a emissão de passaporte: agora é preciso estar logado na conta Gov.br para solicitar e retirar o documento. O sistema preenche dados automaticamente e exige conta nível bronze ou superior.",
+      "reviewedAt": "2026-12-15T10:08:18Z"
+    }
+  }
+}

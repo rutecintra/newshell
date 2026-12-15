@@ -1,0 +1,40 @@
+{
+  "id": "q-0f21e7282f7debec",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "in-force",
+  "publishedAt": "2026-12-14T11:27:36Z",
+  "updatedAt": "2026-12-15T10:08:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1780602/instagram-whatsapp-e-outras-plataformas-da-meta-tem-instabilidade-ao-redor-do-mundo",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-14T11:27:36Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Meta resolve instabilidade em WhatsApp, Instagram e Facebook",
+      "description": "A Meta corrigiu falhas que afetaram anúncios e APIs de negócios, restabelecendo serviços no início da manhã de 14 de dezembro.",
+      "short": "Meta corrigiu falhas que afetaram anúncios e APIs de negócios no WhatsApp, Instagram e Facebook, restabelecendo serviços no início da manhã de 14 de dezembro.",
+      "reviewedAt": "2026-12-15T10:08:18Z"
+    }
+  }
+}

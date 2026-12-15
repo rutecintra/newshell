@@ -1,0 +1,40 @@
+{
+  "id": "q-00ede6cba9f40dee",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "CN"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-14T12:39:00Z",
+  "updatedAt": "2026-12-15T10:08:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/terremoto-na-china-mata-pelo-menos-61-pessoas-e-danifica-casas",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-14T12:39:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Terremoto na China mata pelo menos 61 pessoas e danifica casas",
+      "description": "Um terremoto de magnitude 5,8 no noroeste da China causou mais de 60 mortes, mais de 100 feridos e milhares de casas danificadas.",
+      "short": "Terremoto de 5,8 na China matou 61 pessoas e danificou mais de 6.300 casas em Gansu.",
+      "reviewedAt": "2026-12-15T10:08:18Z"
+    }
+  }
+}

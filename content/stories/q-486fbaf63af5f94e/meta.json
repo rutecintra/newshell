@@ -1,0 +1,40 @@
+{
+  "id": "q-486fbaf63af5f94e",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "AL"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "approved",
+  "publishedAt": "2026-12-14T12:27:03Z",
+  "updatedAt": "2026-12-15T10:08:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "g1 Alagoas",
+      "url": "https://g1.globo.com/al/alagoas/especial-publicitario/tribunal-de-contas-do-estado-de-alagoas/noticia/2026/12/14/acao-em-delmiro-gouveia-encerra-ciclo-de-fiscalizacoes-do-tce-al.ghtml",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-14T12:27:03Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Ação em Delmiro Gouveia encerra ciclo de fiscalizações do TCE-AL",
+      "description": "O Tribunal de Contas do Estado de Alagoas concluiu fiscalizações na Prefeitura de Delmiro Gouveia, verificando a contabilização de emendas parlamentares e a implantação do SIAFIC.",
+      "short": "O Tribunal de Contas do Estado de Alagoas concluiu fiscalizações na Prefeitura de Delmiro Gouveia, verificando a contabilização de emendas parlamentares e a implantação do SIAFIC.",
+      "reviewedAt": "2026-12-15T10:08:18Z"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "q-78106f55d426a25e",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-14T13:14:47Z",
+  "updatedAt": "2026-12-15T10:08:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1780642/jovem-morre-em-hospital-apos-ser-alvejado-na-porta-de-residencia",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-14T13:14:47Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Jovem de 18 anos morre após ser alvejado em Coruripe",
+      "description": "Um jovem de 18 anos morreu em hospital depois de ser alvejado na porta de sua residência em Coruripe, Alagoas. O caso segue investigação da Polícia Civil.",
+      "short": "Um jovem de 18 anos morreu em hospital após ser alvejado na porta de sua residência em Coruripe, Alagoas. O caso segue investigação da Polícia Civil.",
+      "reviewedAt": "2026-12-15T10:08:18Z"
+    }
+  }
+}

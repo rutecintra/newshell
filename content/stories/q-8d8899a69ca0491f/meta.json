@@ -1,0 +1,40 @@
+{
+  "id": "q-8d8899a69ca0491f",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "IL"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-14T11:45:00Z",
+  "updatedAt": "2026-12-15T10:08:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "DW Brasil",
+      "url": "https://www.dw.com/pt-br/derrotado-nas-urnas-netanyahu-incita-protestos-contra-novo-governo/a-80218287?maca=bra-rss-br-all-1030-xml-mrss",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-14T11:45:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Netanyahu incita protestos contra novo governo em Israel",
+      "description": "Ex‑primeiro‑ministro Netanyahu mobiliza manifestantes de ultradireita em Tel Aviv, exigindo a queda da coalizão liderada por Gadi Eisenkot e acusando o governo de ameaçar a identidade judaica do Estado.",
+      "short": "Netanyahu incita protestos de ultradireita em Tel Aviv contra o novo governo de Gadi Eisenkot, alegando que a identidade judaica do Estado está ameaçada.",
+      "reviewedAt": "2026-12-15T10:08:18Z"
+    }
+  }
+}

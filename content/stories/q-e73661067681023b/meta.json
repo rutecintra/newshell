@@ -1,0 +1,40 @@
+{
+  "id": "q-e73661067681023b",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-14T13:35:00Z",
+  "updatedAt": "2026-12-15T10:08:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1329027-novo-relatorio-da-receita-do-orcamento-de-2027-preve-acrescimo-total-de-r-522-bilhoes",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-14T13:35:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Receita do Orçamento de 2027 aumenta em R$ 52,2 bilhões",
+      "description": "A Câmara dos Deputados analisará a revisão do relatório da Receita do Orçamento de 2027, que prevê um acréscimo de R$ 52,2 bilhões, incluindo a nova Cide-Digital e aumento de CSLL para bancos.",
+      "short": "A Câmara dos Deputados analisará a revisão do relatório da Receita do Orçamento de 2027, que prevê um acréscimo de R$ 52,2 bilhões, incluindo a nova Cide-Digital e aumento de CSLL para bancos.",
+      "reviewedAt": "2026-12-15T10:08:18Z"
+    }
+  }
+}

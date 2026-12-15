@@ -1,0 +1,42 @@
+{
+  "id": "q-a0ca6fec1ba9ccc0",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "NL"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [
+    "women"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-14T13:36:23Z",
+  "updatedAt": "2026-12-15T10:08:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "BBC News Brasil",
+      "url": "https://www.bbc.com/portuguese/articles/c68x02nnn0j0o?at_campaign=rss&at_medium=RSS",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-14T13:36:23Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Mulher holandesa remove 250 tatuagens feitas em relacionamento abusivo",
+      "description": "Joke, de 53 anos, está apagando tatuagens que simbolizam controle e violência doméstica, com apoio de campanha de remoção de tatuagens para vítimas de abuso.",
+      "short": "Joke, de 53 anos, está apagando 250 tatuagens feitas em relacionamento abusivo, recuperando o controle sobre seu corpo.",
+      "reviewedAt": "2026-12-15T10:08:18Z"
+    }
+  }
+}

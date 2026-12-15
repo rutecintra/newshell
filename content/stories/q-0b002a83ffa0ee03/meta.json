@@ -1,0 +1,40 @@
+{
+  "id": "q-0b002a83ffa0ee03",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-14T11:34:14Z",
+  "updatedAt": "2026-12-15T10:08:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1780605/brasileiro-recebe-convite-para-trabalhar-na-selecao-da-china",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-14T11:34:14Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Paulinho recebe convite para integrar comissão técnica da seleção chinesa",
+      "description": "Paulinho, diretor executivo do Cruzeiro, foi convidado pela Associação Chinesa de Futebol para trabalhar na seleção nacional da China.",
+      "short": "Paulinho, diretor executivo do Cruzeiro, recebeu convite oficial da Associação Chinesa de Futebol para integrar a comissão técnica da seleção nacional da China.",
+      "reviewedAt": "2026-12-15T10:08:18Z"
+    }
+  }
+}

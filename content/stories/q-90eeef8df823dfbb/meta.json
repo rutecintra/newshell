@@ -1,0 +1,40 @@
+{
+  "id": "q-90eeef8df823dfbb",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-14T12:39:56Z",
+  "updatedAt": "2026-12-15T10:08:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1780607/sarney-apresenta-boa-evolucao-e-segue-sem-previsao-de-alta-diz-boletim-2",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-14T12:39:56Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Sarney apresenta boa evolução e segue sem previsão de alta, diz boletim",
+      "description": "Ex‑presidente José Sarney, 96 anos, mostra melhora clínica após internação por infecção urinária, mas ainda não tem alta prevista.",
+      "short": "Ex‑presidente José Sarney, 96 anos, mostra boa evolução clínica após internação por infecção urinária, mas ainda não tem previsão de alta.",
+      "reviewedAt": "2026-12-15T10:08:18Z"
+    }
+  }
+}

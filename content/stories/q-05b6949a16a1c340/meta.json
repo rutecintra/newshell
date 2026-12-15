@@ -1,0 +1,40 @@
+{
+  "id": "q-05b6949a16a1c340",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-14T13:27:43Z",
+  "updatedAt": "2026-12-15T10:08:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1780649/policia-investiga-assassinato-de-ex-diretor-da-mancha-azul",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-14T13:27:43Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Polícia investiga assassinato de ex-diretor da Mancha Azul",
+      "description": "Polícia Civil de Alagoas investiga homicídio qualificado de Manoel Messias Andrade do Nascimento Neto, 31 anos, em Maceió.",
+      "short": "Polícia Civil de Alagoas investiga homicídio qualificado de Manoel Messias Andrade do Nascimento Neto, 31 anos, em Maceió.",
+      "reviewedAt": "2026-12-15T10:08:18Z"
+    }
+  }
+}

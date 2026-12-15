@@ -1,0 +1,40 @@
+{
+  "id": "q-284ee7efa000ac45",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-14T13:27:00Z",
+  "updatedAt": "2026-12-15T10:08:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1328994-comissao-pode-votar-nesta-terca-feira-a-medida-provisoria-do-desenrola-brasil-3-0",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-14T13:27:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Comissão pode votar nesta terça-feira a medida provisória do Desenrola Brasil 3.0",
+      "description": "A MP 1393/26, que cria o Desenrola Brasil 3.0, será votada na comissão mista do Senado nesta terça-feira, com o relator Cid Gomes apresentando parecer favorável.",
+      "short": "A Comissão mista do Senado votará a MP 1393/26, que cria o Desenrola Brasil 3.0, nesta terça-feira, com o relator Cid Gomes apresentando parecer favorável.",
+      "reviewedAt": "2026-12-15T10:08:18Z"
+    }
+  }
+}

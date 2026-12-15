@@ -1,0 +1,44 @@
+{
+  "id": "q-72e8f2acd362413e",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics",
+    "education",
+    "social-rights"
+  ],
+  "subtopics": [
+    "women"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-14T13:23:00Z",
+  "updatedAt": "2026-12-15T10:08:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1329012-camara-pode-votar-nesta-segunda-feira-propostas-de-combate-a-violencia-contra-a-mulher",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-14T13:23:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Câmara pode votar nesta segunda-feira propostas de combate à violência contra a mulher",
+      "description": "A Câmara dos Deputados tem sessão marcada para votar projetos que equiparam misoginia ao crime de racismo e que tornam crime incentivar o suicídio em casos de violência doméstica.",
+      "short": "A Câmara pode votar nesta segunda-feira propostas que equiparam misoginia ao crime de racismo e que tornam crime incentivar o suicídio em casos de violência doméstica.",
+      "reviewedAt": "2026-12-15T10:08:18Z"
+    }
+  }
+}

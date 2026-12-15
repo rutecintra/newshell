@@ -1,0 +1,40 @@
+{
+  "id": "q-76756d75529cbb17",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-14T11:24:49Z",
+  "updatedAt": "2026-12-15T10:08:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "g1 Alagoas",
+      "url": "https://g1.globo.com/al/alagoas/noticia/2026/12/14/carro-derruba-postes-e-danifica-iluminacao-de-natal-no-jaragua-em-maceio.ghtml",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-14T11:24:49Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Carro derruba postes e danifica iluminação de Natal no Jaraguá, em Maceió",
+      "description": "Um carro colidiu com postes de iluminação natalina na Rua Sá e Albuquerque, causando danos e interrupção do trânsito no bairro do Jaraguá, em Maceió.",
+      "short": "Um carro derrubou postes e danificou a iluminação de Natal na Rua Sá e Albuquerque, no Jaraguá, em Maceió, causando bloqueio de trânsito.",
+      "reviewedAt": "2026-12-15T10:08:18Z"
+    }
+  }
+}

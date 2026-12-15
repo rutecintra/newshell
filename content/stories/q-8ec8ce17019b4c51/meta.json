@@ -1,0 +1,40 @@
+{
+  "id": "q-8ec8ce17019b4c51",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "approved",
+  "publishedAt": "2026-12-14T12:51:51Z",
+  "updatedAt": "2026-12-15T10:08:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Senado",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/14/promulgada-lei-que-destina-r-300-milhoes-a-acoes-de-defesa-civil",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-14T12:51:51Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Lei de R$ 300 milhões para defesa civil é promulgada",
+      "description": "O Senado aprovou e promulgou a Lei 15.581/2026, que cria um crédito extraordinário de R$ 300 milhões para o Ministério da Integração e do Desenvolvimento Regional, destinado a socorro e reconstrução após desastres.",
+      "short": "A Câmara aprovou o projeto que cria crédito de R$ 300 milhões para o Ministério da Integração e do Desenvolvimento Regional, destinado a socorro a vítimas de desastres e reconstrução de áreas afetadas.",
+      "reviewedAt": "2026-12-15T10:08:18Z"
+    }
+  }
+}

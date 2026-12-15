@@ -1,0 +1,42 @@
+{
+  "id": "q-4bc9d862740bd360",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics",
+    "social-rights"
+  ],
+  "subtopics": [
+    "racial-equality"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-14T11:42:52Z",
+  "updatedAt": "2026-12-15T10:08:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Senado",
+      "url": "https://www12.senado.leg.br/noticias/audios/2026/12/consulta-a-indigenas-sobre-mineracao-divide-opinioes-no-senado",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-14T11:42:52Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Consulta a indígenas sobre mineração divide opiniões no Senado",
+      "description": "Debate no Senado sobre como consultar comunidades indígenas sobre mineração em terras indígenas, com posições divergentes de grupos indígenas e produtores.",
+      "reviewedAt": "2026-12-15T10:08:18Z"
+    }
+  }
+}
