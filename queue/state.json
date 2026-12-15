@@ -1,70 +1,70 @@
 {
   "feeds": {
     "agencia-brasil": {
-      "etag": "\"1797257012-1\"",
-      "lastModified": "Mon, 14 Dec 2026 14:03:32 GMT",
+      "etag": "\"1797333303-1\"",
+      "lastModified": "Tue, 15 Dec 2026 11:15:03 GMT",
       "lastError": null,
-      "lastSuccessAt": "2026-12-14T14:09:33Z"
+      "lastSuccessAt": "2026-12-15T11:29:11Z"
     },
     "camara-noticias": {
       "etag": null,
       "lastModified": null,
       "lastError": null,
-      "lastSuccessAt": "2026-12-14T14:09:35Z"
+      "lastSuccessAt": "2026-12-15T11:29:18Z"
     },
     "un-news": {
       "etag": null,
       "lastModified": null,
       "lastError": null,
-      "lastSuccessAt": "2026-12-14T14:09:35Z"
+      "lastSuccessAt": "2026-12-15T11:29:18Z"
     },
     "agencia-senado": {
       "etag": null,
       "lastModified": null,
-      "lastError": null,
-      "lastSuccessAt": "2026-12-14T14:09:37Z"
+      "lastSuccessAt": "2026-12-14T14:09:37Z",
+      "lastError": "not well-formed (invalid token): line 197, column 48"
     },
     "agencia-gov": {
       "etag": null,
       "lastModified": null,
       "lastError": null,
-      "lastSuccessAt": "2026-12-14T14:09:37Z"
+      "lastSuccessAt": "2026-12-15T11:29:20Z"
     },
     "bbc-brasil": {
       "etag": null,
       "lastModified": null,
       "lastError": null,
-      "lastSuccessAt": "2026-12-14T14:09:38Z"
+      "lastSuccessAt": "2026-12-15T11:29:21Z"
     },
     "dw-brasil": {
       "etag": null,
       "lastModified": null,
       "lastError": null,
-      "lastSuccessAt": "2026-12-14T14:09:38Z"
+      "lastSuccessAt": "2026-12-15T11:29:21Z"
     },
     "g1-alagoas": {
       "etag": null,
       "lastModified": null,
       "lastError": null,
-      "lastSuccessAt": "2026-12-14T14:09:41Z"
+      "lastSuccessAt": "2026-12-15T11:29:23Z"
     },
     "gazetaweb": {
       "etag": null,
       "lastModified": null,
       "lastError": null,
-      "lastSuccessAt": "2026-12-14T14:09:41Z"
+      "lastSuccessAt": "2026-12-15T11:29:23Z"
     },
     "alagoas-24-horas": {
-      "etag": "\"26eff0a44a3ae49cb3a2fcfb322f0812\"",
-      "lastModified": "Mon, 14 Dec 2026 13:55:19 GMT",
+      "etag": "\"abbde4e4f924f98f2deed7d689c207bb\"",
+      "lastModified": "Tue, 15 Dec 2026 11:27:25 GMT",
       "lastError": null,
-      "lastSuccessAt": "2026-12-14T14:09:43Z"
+      "lastSuccessAt": "2026-12-15T11:29:24Z"
     },
     "ale-alagoas": {
-      "etag": "\"||421410|pt-br|1|Sunburst Theme\"",
+      "etag": "\"||421633|pt-br|0|Sunburst Theme\"",
       "lastModified": null,
       "lastError": null,
-      "lastSuccessAt": "2026-12-14T14:09:44Z"
+      "lastSuccessAt": "2026-12-15T11:29:25Z"
     }
   }
 }
