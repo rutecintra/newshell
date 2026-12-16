@@ -1,0 +1,40 @@
+{
+  "id": "q-90c2010ba7783167",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-16T04:30:40Z",
+  "updatedAt": "2026-12-16T05:59:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "g1 Alagoas",
+      "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-uniao-dos-palmares-al-sol-com-algumas-nuvens-nao-chove.ghtml",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-16T04:30:40Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Previsão do tempo hoje em União dos Palmares (AL)",
+      "description": "Sol com algumas nuvens, máxima de 34°C e mínima de 22°C.",
+      "short": "A previsão do tempo para União dos Palmares (AL) hoje é sol com algumas nuvens, sem chuva, com máxima de 34°C e mínima de 22°C.",
+      "reviewedAt": "2026-12-16T05:59:18Z"
+    }
+  }
+}

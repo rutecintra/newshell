@@ -1,0 +1,43 @@
+{
+  "id": "q-552f6e93cf6b0b68",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "RU",
+    "UA"
+  ],
+  "topics": [
+    "politics",
+    "education",
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-15T12:00:00Z",
+  "updatedAt": "2026-12-16T05:59:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "ONU News",
+      "url": "https://news.un.org/feed/view/pt/story/2026/12/1855173",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-15T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Comissão ONU denuncia regime russo em escolas da Ucrânia como crime contra humanidade",
+      "description": "A ONU acusa a Rússia de impor currículo patriótico-militar nas escolas ucranianas ocupadas, violando direitos culturais e educacionais das crianças.",
+      "short": "A ONU acusou a Rússia de impor currículo patriótico-militar nas escolas ucranianas ocupadas, violando direitos culturais e educacionais das crianças.",
+      "reviewedAt": "2026-12-16T05:59:18Z"
+    }
+  }
+}

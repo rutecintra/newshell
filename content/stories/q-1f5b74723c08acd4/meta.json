@@ -1,0 +1,42 @@
+{
+  "id": "q-1f5b74723c08acd4",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "politics",
+    "education",
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-15T12:00:00Z",
+  "updatedAt": "2026-12-16T05:59:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "ONU News",
+      "url": "https://news.un.org/feed/view/pt/story/2026/12/1855178",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-15T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Fórum de Governança da Internet em Nairobi destaca necessidade de governança global da IA",
+      "description": "O Fórum de Governança da Internet (IGF) em Nairobi reúne mais de 11 mil participantes para discutir o rápido avanço da inteligência artificial e a importância de regras inclusivas e eficazes.",
+      "short": "A ONU e mais de 11 mil participantes se reuniram em Nairobi para discutir como a inteligência artificial está remodelando a internet e a necessidade de regras globais inclusivas.",
+      "reviewedAt": "2026-12-16T05:59:18Z"
+    }
+  }
+}

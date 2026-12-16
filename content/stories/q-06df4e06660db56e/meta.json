@@ -1,0 +1,42 @@
+{
+  "id": "q-06df4e06660db56e",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "BI"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [
+    "disability"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-14T12:00:00Z",
+  "updatedAt": "2026-12-16T05:59:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "ONU News",
+      "url": "https://news.un.org/feed/view/pt/story/2026/12/1855165",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-14T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "El Niño coloca mais de 2 milhões de crianças em risco no Burundi",
+      "description": "O fenômeno climático extremo ameaça água, saúde, nutrição, educação e proteção de crianças no Burundi, exigindo ação urgente da ONU e do governo local.",
+      "short": "El Niño coloca mais de 2 milhões de crianças em risco no Burundi, ameaçando água, saúde, nutrição, educação e proteção.",
+      "reviewedAt": "2026-12-16T05:59:18Z"
+    }
+  }
+}

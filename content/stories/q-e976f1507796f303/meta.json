@@ -1,0 +1,40 @@
+{
+  "id": "q-e976f1507796f303",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-16T02:34:45Z",
+  "updatedAt": "2026-12-16T05:59:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Senado",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/15/pec-que-acaba-com-reeleicao-pode-ser-votada-nesta-quarta-diz-davi",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-16T02:34:45Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "PEC que acaba com reeleição pode ser votada nesta quarta, diz Davi",
+      "description": "O presidente do Senado, Davi Alcolumbre, anunciou que a PEC 12/2022, que elimina a reeleição e estabelece mandato de cinco anos, pode ser votada nesta quarta-feira.",
+      "short": "O presidente do Senado, Davi Alcolumbre, anunciou que a PEC 12/2022, que elimina a reeleição e estabelece mandato de cinco anos, pode ser votada nesta quarta-feira.",
+      "reviewedAt": "2026-12-16T05:59:18Z"
+    }
+  }
+}

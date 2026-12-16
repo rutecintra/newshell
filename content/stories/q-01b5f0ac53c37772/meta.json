@@ -1,0 +1,42 @@
+{
+  "id": "q-01b5f0ac53c37772",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [
+    "women"
+  ],
+  "stage": "approved",
+  "publishedAt": "2026-12-16T03:13:00Z",
+  "updatedAt": "2026-12-16T05:59:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1330136-camara-aprova-punicao-para-quem-induzir-ao-suicidio-mulher-em-situacao-de-violencia-domestica",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-16T03:13:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Câmara aprova punição para quem induzir ao suicídio mulher em situação de violência doméstica",
+      "description": "A Câmara dos Deputados aprovou projeto que cria novo tipo penal para quem induz mulheres em violência doméstica ao suicídio, com penas de 1 a 8 anos.",
+      "short": "A Câmara aprovou projeto que cria novo tipo penal para quem induz mulheres em violência doméstica ao suicídio, com penas de 1 a 8 anos.",
+      "reviewedAt": "2026-12-16T05:59:18Z"
+    }
+  }
+}

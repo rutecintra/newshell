@@ -1,0 +1,40 @@
+{
+  "id": "q-6402dc579e6063a3",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-16T04:30:33Z",
+  "updatedAt": "2026-12-16T05:59:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "g1 Alagoas",
+      "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-sao-miguel-dos-milagres-al-sol-com-algumas-nuvens-nao-chove.ghtml",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-16T04:30:33Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Previsão do tempo hoje para São Miguel dos Milagres (AL): Sol com algumas nuvens; não chove",
+      "description": "A previsão do tempo para São Miguel dos Milagres indica sol com algumas nuvens, temperaturas entre 24°C e 31°C, sem chuvas previstas.",
+      "short": "Previsão do tempo hoje em São Miguel dos Milagres: sol com algumas nuvens, 31°C máximo, 24°C mínimo.",
+      "reviewedAt": "2026-12-16T05:59:18Z"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "q-e8f95ecd4b24059c",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics",
+    "education"
+  ],
+  "subtopics": [],
+  "stage": "approved",
+  "publishedAt": "2026-12-16T02:50:00Z",
+  "updatedAt": "2026-12-16T05:59:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1330124-deputados-aprovam-regime-de-urgencia-para-criacao-de-programa-de-incentivo-a-leitura-na-primeira-infancia",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-16T02:50:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Deputados aprovam regime de urgência para criação de programa de incentivo à leitura na primeira infância",
+      "description": "A Câmara aprovou o regime de urgência para o PL 6569/25, que cria o Programa Nacional de Incentivo à Leitura na Primeira Infância – \"Ler desde o Berço\".",
+      "short": "A Câmara aprovou o regime de urgência para o PL 6569/25, que cria o Programa Nacional de Incentivo à Leitura na Primeira Infância – \"Ler desde o Berço\".",
+      "reviewedAt": "2026-12-16T05:59:18Z"
+    }
+  }
+}

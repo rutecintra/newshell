@@ -1,0 +1,40 @@
+{
+  "id": "q-9465344930cebddd",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-16T04:30:34Z",
+  "updatedAt": "2026-12-16T05:59:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "g1 Alagoas",
+      "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-vicosa-al-sol-com-algumas-nuvens-nao-chove.ghtml",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-16T04:30:34Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Previsão do tempo em Viçosa (AL) para hoje",
+      "description": "Sol com algumas nuvens, temperatura máxima de 34°C e mínima de 22°C. Não há previsão de chuva.",
+      "short": "A previsão do tempo em Viçosa (AL) para hoje traz sol com algumas nuvens, máxima de 34°C e mínima de 22°C. Não há chuva prevista.",
+      "reviewedAt": "2026-12-16T05:59:18Z"
+    }
+  }
+}

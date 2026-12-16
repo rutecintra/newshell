@@ -1,0 +1,40 @@
+{
+  "id": "q-2bd3a883f3cea7b6",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "TL"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-15T12:00:00Z",
+  "updatedAt": "2026-12-16T05:59:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "ONU News",
+      "url": "https://news.un.org/feed/view/pt/story/2026/12/1855170",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-15T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "FAO alerta sobre crise hídrica em Timor-Leste causada pelo El Niño",
+      "description": "A seca severa ameaça safras de milho e arroz, forçando famílias a percorrerem 3 km por água potável.",
+      "short": "FAO alerta sobre crise hídrica em Timor-Leste causada pelo El Niño",
+      "reviewedAt": "2026-12-16T05:59:18Z"
+    }
+  }
+}

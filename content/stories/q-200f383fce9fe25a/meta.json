@@ -1,0 +1,40 @@
+{
+  "id": "q-200f383fce9fe25a",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "approved",
+  "publishedAt": "2026-12-16T02:27:26Z",
+  "updatedAt": "2026-12-16T05:59:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Senado",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/15/senado-autoriza-emprestimo-de-us-278-milhoes-para-o-ministerio-da-fazenda",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-16T02:27:26Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Senado autoriza empréstimo de US$ 278 milhões para o Ministério da Fazenda",
+      "description": "O Senado aprovou a autorização de crédito externo de US$ 278 milhões ao Ministério da Fazenda, para financiar o Programa de Modernização da Gestão Fiscal.",
+      "short": "O Senado aprovou a autorização de US$ 278 milhões ao Ministério da Fazenda para modernizar a gestão fiscal.",
+      "reviewedAt": "2026-12-16T05:59:18Z"
+    }
+  }
+}

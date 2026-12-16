@@ -1,0 +1,40 @@
+{
+  "id": "q-4591e88310743a2b",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-16T03:43:03Z",
+  "updatedAt": "2026-12-16T05:59:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "BBC News Brasil",
+      "url": "https://www.bbc.com/portuguese/articles/c8zx9lpwzzyeo?at_campaign=rss&at_medium=RSS",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-16T03:43:03Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Morte por mpox em São Paulo e Rio de Janeiro sinaliza alerta de saúde pública",
+      "description": "Dois estados registram mortes por mpox, com 2.692 casos no país, enquanto a vacinação permanece restrita a grupos prioritários.",
+      "short": "A Secretaria de Estado da Saúde de São Paulo confirmou a primeira morte por mpox no Estado em 2026, seguida de outra no Rio de Janeiro. O Brasil registrou 2.692 casos este ano, com vacinação limitada a grupos prioritários.",
+      "reviewedAt": "2026-12-16T05:59:18Z"
+    }
+  }
+}

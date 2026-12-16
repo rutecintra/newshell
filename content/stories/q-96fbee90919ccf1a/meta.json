@@ -1,0 +1,42 @@
+{
+  "id": "q-96fbee90919ccf1a",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [
+    "women"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-14T12:00:00Z",
+  "updatedAt": "2026-12-16T05:59:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "ONU News",
+      "url": "https://news.un.org/feed/view/pt/story/2026/12/1855160",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-14T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Brasil mostra como prevenir a violência contra mulheres e meninas",
+      "description": "O Banco Mundial destaca São Paulo como exemplo de prevenção, com o metrô adotando canal de denúncia de assédio sexual e escolas trabalhando na mudança de mentalidades.",
+      "short": "A Câmara aprovou o projeto que cria um canal de denúncia de assédio sexual no metrô de São Paulo, mostrando como o Brasil pode prevenir a violência contra mulheres e meninas.",
+      "reviewedAt": "2026-12-16T05:59:18Z"
+    }
+  }
+}

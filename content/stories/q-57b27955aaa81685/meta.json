@@ -1,0 +1,40 @@
+{
+  "id": "q-57b27955aaa81685",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-16T04:31:00Z",
+  "updatedAt": "2026-12-16T05:59:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "g1 Alagoas",
+      "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-sao-jose-da-tapera-al-sol-com-algumas-nuvens-ao-longo-do-dia-noite-de-ceu-limpo.ghtml",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-16T04:31:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Previsão do tempo para São José da Tapera (AL)",
+      "description": "Dia de sol com algumas nuvens e noite de céu limpo, com máxima de 37°C e mínima de 23°C.",
+      "short": "Previsão do tempo para São José da Tapera: sol e céu limpo.",
+      "reviewedAt": "2026-12-16T05:59:18Z"
+    }
+  }
+}

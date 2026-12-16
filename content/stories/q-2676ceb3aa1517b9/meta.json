@@ -1,0 +1,40 @@
+{
+  "id": "q-2676ceb3aa1517b9",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "approved",
+  "publishedAt": "2026-12-16T02:43:14Z",
+  "updatedAt": "2026-12-16T05:59:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "BBC News Brasil",
+      "url": "https://www.bbc.com/portuguese/articles/c9kgmj5473dxo?at_campaign=rss&at_medium=RSS",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-16T02:43:14Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "STF mantém Lei da Dosimetria, que pode reduzir pena de Bolsonaro",
+      "description": "O Supremo Tribunal Federal confirmou a constitucionalidade da Lei da Dosimetria, permitindo a redução das penas de Bolsonaro e de 454 condenados pelo 8 de janeiro.",
+      "short": "STF mantém Lei da Dosimetria, que pode reduzir pena de Bolsonaro",
+      "reviewedAt": "2026-12-16T05:59:18Z"
+    }
+  }
+}

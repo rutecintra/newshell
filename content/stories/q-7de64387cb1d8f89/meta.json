@@ -1,0 +1,40 @@
+{
+  "id": "q-7de64387cb1d8f89",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "approved",
+  "publishedAt": "2026-12-16T02:41:27Z",
+  "updatedAt": "2026-12-16T05:59:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Senado",
+      "url": "https://www12.senado.leg.br/noticias/audios/2026/12/aprovada-punicao-para-discriminacao-bancaria-a-pessoas-politicamente-expostas",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-16T02:41:27Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Aprovada punição para discriminação bancária a pessoas politicamente expostas",
+      "description": "O Senado aprovou PL 2.720/2023, que pune bancos que negam contas a pessoas politicamente expostas, com multa diária de R$10 mil.",
+      "short": "O Senado aprovou PL 2.720/2023, punindo bancos que negam contas a pessoas politicamente expostas com multa diária de R$10 mil.",
+      "reviewedAt": "2026-12-16T05:59:18Z"
+    }
+  }
+}

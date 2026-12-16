@@ -1,0 +1,40 @@
+{
+  "id": "q-aba13ce604bad875",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-16T04:30:24Z",
+  "updatedAt": "2026-12-16T05:59:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "g1 Alagoas",
+      "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-sao-jose-da-laje-al-sol-com-algumas-nuvens-nao-chove.ghtml",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-16T04:30:24Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Previsão do tempo hoje para São José da Laje (AL): Sol com algumas nuvens; não chove",
+      "description": "Previsão do tempo para São José da Laje em 16 de dezembro de 2026: sol com algumas nuvens, máxima 33°C e mínima 21°C.",
+      "short": "Previsão do tempo hoje em São José da Laje: sol com algumas nuvens, máxima 33°C e mínima 21°C. Não chove.",
+      "reviewedAt": "2026-12-16T05:59:18Z"
+    }
+  }
+}

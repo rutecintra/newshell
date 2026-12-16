@@ -1,0 +1,40 @@
+{
+  "id": "q-a6131c9ae7c77aa3",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "approved",
+  "publishedAt": "2026-12-16T02:35:00Z",
+  "updatedAt": "2026-12-16T05:59:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1330121-camara-aprova-inclusao-de-escolas-comunitarias-entre-beneficiarias-do-programa-nacional-de-alimentacao-escolar",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-16T02:35:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Câmara aprova inclusão de escolas comunitárias entre beneficiárias do Programa Nacional de Alimentação Escolar",
+      "description": "A Câmara dos Deputados aprovou projeto que inclui escolas comunitárias no Pnae, permitindo repasses diretos de recursos e fortalecendo a oferta educacional.",
+      "short": "A Câmara aprovou projeto que inclui escolas comunitárias no Programa Nacional de Alimentação Escolar, permitindo repasses diretos de recursos e fortalecendo a oferta educacional.",
+      "reviewedAt": "2026-12-16T05:59:18Z"
+    }
+  }
+}

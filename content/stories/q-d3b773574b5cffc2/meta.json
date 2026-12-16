@@ -1,0 +1,40 @@
+{
+  "id": "q-d3b773574b5cffc2",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-16T02:31:24Z",
+  "updatedAt": "2026-12-16T05:59:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Senado",
+      "url": "https://www12.senado.leg.br/noticias/videos/2026/12/pec-do-fim-da-reeleicao-pode-ser-votada-ainda-nesta-semana-pelo-plenario",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-16T02:31:24Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "PEC 12/2022 pode ser votada ainda nesta semana pelo Plenário",
+      "description": "A proposta de emenda à Constituição que põe fim à reeleição para cargos do Executivo pode ser votada ainda nesta semana pelo Plenário do Senado.",
+      "short": "A PEC 12/2022, que extingue a reeleição para cargos do Executivo, pode ser votada ainda nesta semana pelo Plenário do Senado.",
+      "reviewedAt": "2026-12-16T05:59:18Z"
+    }
+  }
+}

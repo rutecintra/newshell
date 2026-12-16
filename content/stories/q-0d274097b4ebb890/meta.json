@@ -1,0 +1,43 @@
+{
+  "id": "q-0d274097b4ebb890",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics",
+    "social-rights"
+  ],
+  "subtopics": [
+    "women"
+  ],
+  "stage": "approved",
+  "publishedAt": "2026-12-16T02:35:25Z",
+  "updatedAt": "2026-12-16T05:59:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Senado",
+      "url": "https://www12.senado.leg.br/noticias/audios/2026/12/aprovados-beneficios-tributarios-para-copa-feminina-de-futebol",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-16T02:35:25Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Aprovados benefícios tributários para Copa Feminina de Futebol",
+      "description": "O Senado aprovou projeto que concede benefícios tributários para a Copa do Mundo Feminina de Futebol em 2027, no Brasil.",
+      "short": "O Senado aprovou o PL 5.742/2026, que concede benefícios tributários para a Copa do Mundo Feminina de Futebol em 2027, no Brasil.",
+      "reviewedAt": "2026-12-16T05:59:18Z"
+    }
+  }
+}

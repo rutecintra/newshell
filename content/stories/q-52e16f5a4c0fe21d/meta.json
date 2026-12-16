@@ -1,0 +1,40 @@
+{
+  "id": "q-52e16f5a4c0fe21d",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-16T04:30:46Z",
+  "updatedAt": "2026-12-16T05:59:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "g1 Alagoas",
+      "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-teotonio-vilela-al-sol-com-algumas-nuvens-nao-chove.ghtml",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-16T04:30:46Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Previsão do tempo em Teotônio Vilela: sol e temperaturas moderadas",
+      "description": "A previsão do dia 16 de dezembro em Teotônio Vilela (AL) indica sol com algumas nuvens e temperaturas entre 23°C e 34°C.",
+      "short": "A previsão do tempo em Teotônio Vilela (AL) para hoje é sol com algumas nuvens, sem chuva, com máximas de 34°C e mínimas de 23°C.",
+      "reviewedAt": "2026-12-16T05:59:18Z"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "q-ecd51cf9f78732cf",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [
+    "racial-equality"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-15T12:00:00Z",
+  "updatedAt": "2026-12-16T05:59:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "ONU News",
+      "url": "https://news.un.org/feed/view/pt/story/2026/12/1855166",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-15T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Sesc-DF propõe ampliar cultura no Brasil e no exterior",
+      "description": "O Sesc-DF planeja lançar livro e construir complexo cultural para 2028, buscando descentralizar e incluir culturas africana, europeia e indígena.",
+      "short": "Sesc-DF anuncia livro e complexo cultural para 2028, visando descentralizar e incluir culturas africana, europeia e indígena.",
+      "reviewedAt": "2026-12-16T05:59:18Z"
+    }
+  }
+}

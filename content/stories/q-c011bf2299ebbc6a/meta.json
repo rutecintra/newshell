@@ -1,0 +1,42 @@
+{
+  "id": "q-c011bf2299ebbc6a",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [
+    "women"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-15T12:00:00Z",
+  "updatedAt": "2026-12-16T05:59:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "ONU News",
+      "url": "https://news.un.org/feed/view/pt/story/2026/12/1855149",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-15T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Exposição na ONU mostra roupas de mulheres assassinadas por parceiros",
+      "description": "A exposição \"Ela se Foi\" na sede da ONU usa roupas de vítimas de violência de gênero para chamar atenção ao problema e mobilizar a sociedade.",
+      "short": "A exposição \"Ela se Foi\" na ONU usa roupas de mulheres assassinadas por parceiros para chamar atenção à violência de gênero e mobilizar a sociedade.",
+      "reviewedAt": "2026-12-16T05:59:18Z"
+    }
+  }
+}

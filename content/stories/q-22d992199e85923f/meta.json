@@ -1,0 +1,40 @@
+{
+  "id": "q-22d992199e85923f",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-16T04:30:46Z",
+  "updatedAt": "2026-12-16T05:59:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "g1 Alagoas",
+      "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-satuba-al-sol-com-algumas-nuvens-nao-chove.ghtml",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-16T04:30:46Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Previsão do tempo em Satuba (AL) para 16/12/2026",
+      "description": "Dia de sol com algumas nuvens em Satuba, Alagoas, sem chuva prevista.",
+      "short": "A previsão do tempo em Satuba (AL) para hoje é sol com algumas nuvens, sem chuva. Máximas de 33°C e mínimas de 24°C.",
+      "reviewedAt": "2026-12-16T05:59:18Z"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "q-a859c3e84e6ba438",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-16T02:23:00Z",
+  "updatedAt": "2026-12-16T05:59:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1330109-camara-aprova-projeto-que-preve-medidas-de-prevencao-da-depressao-e-do-suicidio-de-pessoas-com-tea",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-16T02:23:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Câmara aprova projeto que prevê medidas de prevenção da depressão e do suicídio de pessoas com TEA",
+      "description": "A Câmara dos Deputados aprovou um projeto de lei que inclui a prevenção da depressão, automutilação e suicídio entre as diretrizes da Política Nacional de Proteção dos Direitos da Pessoa com Transtorno do Espectro Autista.",
+      "short": "A Câmara aprovou projeto que prevê medidas de prevenção da depressão e do suicídio de pessoas com TEA.",
+      "reviewedAt": "2026-12-16T05:59:18Z"
+    }
+  }
+}

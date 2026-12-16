@@ -1,0 +1,40 @@
+{
+  "id": "q-30cafd699213e616",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-16T04:30:47Z",
+  "updatedAt": "2026-12-16T05:59:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "g1 Alagoas",
+      "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-santana-do-mundau-al-sol-com-algumas-nuvens-nao-chove.ghtml",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-16T04:30:47Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Previsão do tempo em Santana do Mundaú: sol e poucas nuvens",
+      "description": "Dia 16 de dezembro de 2026: sol com algumas nuvens, temperatura máxima de 33°C e mínima de 21°C.",
+      "short": "A previsão do tempo em Santana do Mundaú (AL) para hoje, 16/12/2026, traz sol com algumas nuvens e temperaturas entre 21°C e 33°C.",
+      "reviewedAt": "2026-12-16T05:59:18Z"
+    }
+  }
+}

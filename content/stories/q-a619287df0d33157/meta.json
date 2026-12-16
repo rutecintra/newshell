@@ -1,0 +1,40 @@
+{
+  "id": "q-a619287df0d33157",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-14T12:00:00Z",
+  "updatedAt": "2026-12-16T05:59:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "ONU News",
+      "url": "https://news.un.org/feed/view/pt/story/2026/12/1855155",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-14T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Turismo internacional cresceu 1,3% nos primeiros nove meses de 2026",
+      "description": "Segundo o Barômetro Mundial do Turismo da ONU, o setor teve alta global, com exceção do Oriente Médio, e os maiores aumentos foram em El Salvador, Butão e Palau.",
+      "short": "Turismo internacional cresceu 1,3% nos primeiros nove meses de 2026, com destaque para El Salvador, Butão e Palau.",
+      "reviewedAt": "2026-12-16T05:59:18Z"
+    }
+  }
+}

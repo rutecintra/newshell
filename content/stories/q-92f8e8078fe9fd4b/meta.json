@@ -1,0 +1,46 @@
+{
+  "id": "q-92f8e8078fe9fd4b",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "BR",
+    "EC",
+    "CR",
+    "HT"
+  ],
+  "topics": [
+    "social-rights",
+    "education"
+  ],
+  "subtopics": [
+    "women"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-15T12:00:00Z",
+  "updatedAt": "2026-12-16T05:59:18Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "ONU News",
+      "url": "https://news.un.org/feed/view/pt/story/2026/12/1855167",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-15T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Violência armada na América Latina causa mais de 2.000 assassinatos de crianças e adolescentes em 2025",
+      "description": "Relatório da UNICEF mostra que a taxa de homicídios de menores na região ultrapassa três vezes a média mundial, com 2.079 mortes no Brasil e aumentos alarmantes em países vizinhos.",
+      "short": "A violência armada na América Latina matou 2.079 crianças e adolescentes em 2025, mais de três vezes a média mundial. O relatório da UNICEF alerta para a necessidade urgente de proteger a infância.",
+      "reviewedAt": "2026-12-16T05:59:18Z"
+    }
+  }
+}
