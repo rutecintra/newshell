@@ -1,0 +1,40 @@
+{
+  "id": "q-be74fb184318f930",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-17T15:50:00Z",
+  "updatedAt": "2026-12-17T17:56:55Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1330978-comissao-aprova-criacao-de-fundo-para-financiar-atividades-da-policia-rodoviaria-federal",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-17T15:50:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Comissão aprova criação de fundo para financiar atividades da Polícia Rodoviária Federal",
+      "description": "A Câmara aprova o Fundo FUNPRF para financiar ações da PRF, mas o projeto ainda aguarda análise de outras comissões e votação no Plenário.",
+      "short": "A Comissão de Finanças e Tributação aprovou a criação do FUNPRF, um fundo para financiar as atividades da Polícia Rodoviária Federal, mas o projeto ainda precisa ser analisado por outras comissões e votado no Plenário.",
+      "reviewedAt": "2026-12-17T17:56:55Z"
+    }
+  }
+}

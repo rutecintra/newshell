@@ -1,0 +1,40 @@
+{
+  "id": "q-0d03464ce84ba851",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-17T13:33:16Z",
+  "updatedAt": "2026-12-17T17:56:55Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1781367/sao-paulo-tem-mais-de-21-mil-pessoas-desalojadas-pelas-chuvas",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-17T13:33:16Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "São Paulo tem mais de 2,1 mil pessoas desalojadas pelas chuvas",
+      "description": "Mais de 2,1 mil moradores de São Paulo foram forçados a deixar suas casas devido às fortes chuvas, com 80+ em abrigos públicos.",
+      "short": "São Paulo tem mais de 2,1 mil pessoas desalojadas pelas chuvas, com 80+ em abrigos públicos.",
+      "reviewedAt": "2026-12-17T17:56:55Z"
+    }
+  }
+}

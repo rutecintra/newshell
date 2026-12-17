@@ -1,0 +1,40 @@
+{
+  "id": "q-bcf2d73b47840f52",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "approved",
+  "publishedAt": "2026-12-17T13:09:41Z",
+  "updatedAt": "2026-12-17T17:56:55Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "g1 Alagoas",
+      "url": "https://g1.globo.com/al/alagoas/noticia/2026/12/17/prefeitura-proibe-circulacao-e-aluguel-de-motos-e-patinetes-eletricos-na-rua-aberta-da-ponta-verde-em-maceio.ghtml",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-17T13:09:41Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Prefeitura de Maceió proíbe circulação de motos e patinetes elétricos na Rua Aberta da Ponta Verde",
+      "description": "A Prefeitura de Maceió proibiu a circulação e locação de veículos elétricos na Rua Aberta, em Maceió, para proteger frequentadores do espaço de lazer.",
+      "short": "A Prefeitura de Maceió proibiu a circulação e locação de motos elétricas e patinetes na Rua Aberta da Ponta Verde, em Maceió, para proteger frequentadores do espaço de lazer.",
+      "reviewedAt": "2026-12-17T17:56:55Z"
+    }
+  }
+}

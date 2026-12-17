@@ -1,0 +1,40 @@
+{
+  "id": "q-ec85bf9d7db13333",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-17T14:05:39Z",
+  "updatedAt": "2026-12-17T17:56:55Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1781376/idoso-e-preso-apos-matar-homem-em-situacao-de-rua-que-vomitou-ao-lado-dele-diz-policia",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-17T14:05:39Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Idoso é preso após matar homem em situação de rua em Formosa",
+      "description": "Um idoso de 63 anos foi preso depois de matar um homem de 35 anos em situação de rua em Formosa, Entorno do DF, após uma discussão que culminou em violência com faca.",
+      "short": "Um idoso de 63 anos foi preso depois de matar um homem de 35 anos em situação de rua em Formosa, Entorno do DF, após uma discussão que culminou em violência com faca.",
+      "reviewedAt": "2026-12-17T17:56:55Z"
+    }
+  }
+}

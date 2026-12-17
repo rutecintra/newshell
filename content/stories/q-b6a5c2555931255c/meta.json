@@ -1,0 +1,40 @@
+{
+  "id": "q-b6a5c2555931255c",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "introduced",
+  "publishedAt": "2026-12-17T13:27:17Z",
+  "updatedAt": "2026-12-17T17:56:55Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1781364/lula-confirma-marcio-elias-rosa-para-o-comando-do-ministerio-da-defesa",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-17T13:27:17Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Lula confirma Márcio Elias Rosa para o comando do Ministério da Defesa",
+      "description": "O presidente Lula nomeou o atual ministro do Desenvolvimento, Indústria, Comércio e Serviços, Márcio Elias Rosa, para comandar o Ministério da Defesa a partir de janeiro de 2027.",
+      "short": "Lula nomeou Márcio Elias Rosa para comandar o Ministério da Defesa a partir de janeiro de 2027.",
+      "reviewedAt": "2026-12-17T17:56:55Z"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "q-b2823b25c4c123f2",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "US",
+    "DE"
+  ],
+  "topics": [
+    "politics",
+    "education"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-17T15:29:00Z",
+  "updatedAt": "2026-12-17T17:56:55Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "DW Brasil",
+      "url": "https://www.dw.com/pt-br/como-o-populismo-de-trump-e-da-afd-ameaça-a-ciência/a-80224240?maca=bra-rss-br-all-1030-xml-mrss",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-17T15:29:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Governos populistas ameaçam a ciência nos EUA e na Alemanha",
+      "description": "O governo dos EUA, sob Trump, e o partido alemão AfD atacam a liberdade acadêmica e programas de inclusão, gerando controvérsia internacional.",
+      "short": "O governo dos EUA, sob Trump, e o partido alemão AfD atacam a liberdade acadêmica e programas de inclusão, gerando controvérsia internacional.",
+      "reviewedAt": "2026-12-17T17:56:55Z"
+    }
+  }
+}

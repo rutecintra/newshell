@@ -1,0 +1,42 @@
+{
+  "id": "q-9ee29990bbff9700",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [
+    "women"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-17T13:25:22Z",
+  "updatedAt": "2026-12-17T17:56:55Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Gazeta de Alagoas",
+      "url": "https://www.gazetaweb.com/noticias/mundo/mulher-e-contida-apos-se-desesperar-durante-enterro-de-jovem-na-republica-dominicana-965925",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-17T13:25:22Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Mulher é contida após se desesperar durante enterro de jovem na República Dominicana",
+      "description": "Em San Francisco de Macorís, uma mulher ficou em estado de choque e socou o caixão de Armando García, sendo contida pelos presentes.",
+      "short": "Em San Francisco de Macorís, uma mulher ficou em estado de choque e socou o caixão de Armando García, sendo contida pelos presentes.",
+      "reviewedAt": "2026-12-17T17:56:55Z"
+    }
+  }
+}

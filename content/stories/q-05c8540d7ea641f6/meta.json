@@ -1,0 +1,40 @@
+{
+  "id": "q-05c8540d7ea641f6",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-17T13:18:14Z",
+  "updatedAt": "2026-12-17T17:56:55Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1781362/dono-da-ferrari-de-r-65-milhoes-e-fundador-de-empresa-de-calcados",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-17T13:18:14Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Ferrari F80 de R$ 65 milhões pertence a empresário gaúcho fundador de gigante de calçados",
+      "description": "A Ferrari F80, o carro mais caro do Brasil, foi comprada pelo empresário Alexandre Grendene, dono da Grendene, em Porto Alegre.",
+      "short": "A Ferrari F80 de R$ 65 milhões foi comprada pelo empresário Alexandre Grendene, dono da Grendene, em Porto Alegre.",
+      "reviewedAt": "2026-12-17T17:56:55Z"
+    }
+  }
+}

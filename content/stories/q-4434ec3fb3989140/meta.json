@@ -1,0 +1,42 @@
+{
+  "id": "q-4434ec3fb3989140",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [
+    "disability"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-17T13:11:13Z",
+  "updatedAt": "2026-12-17T17:56:55Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1781359/fisiculturista-gorila-albino-morre-aos-28-anos-apos-avc",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-17T13:11:13Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Fisiculturista Gorila Albino morre aos 28 anos após AVC",
+      "description": "O atleta Josué Fabiano, conhecido como Gorila Albino, faleceu após sofrer AVC, deixando legado no fisiculturismo em cadeira de rodas.",
+      "short": "O fisiculturista Josué Fabiano, Gorila Albino, morreu aos 28 anos após AVC.",
+      "reviewedAt": "2026-12-17T17:56:55Z"
+    }
+  }
+}

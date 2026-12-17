@@ -1,0 +1,40 @@
+{
+  "id": "q-311b59a9752b5703",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-16T12:00:00Z",
+  "updatedAt": "2026-12-17T17:56:55Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "ONU News",
+      "url": "https://news.un.org/feed/view/pt/story/2026/12/1855181",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-16T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Investimento em saúde nos países ricos é 300 vezes maior que nos de renda baixa",
+      "description": "Relatório da OMS mostra disparidade de gastos em saúde entre países de alta e baixa renda, destacando impacto da dívida pública e a necessidade de escolhas políticas prioritárias.",
+      "short": "Países de alta renda gastam 300 vezes mais em saúde por pessoa que nações de baixa renda, segundo a OMS, colocando em risco a meta de Cobertura Universal de Saúde.",
+      "reviewedAt": "2026-12-17T17:56:55Z"
+    }
+  }
+}

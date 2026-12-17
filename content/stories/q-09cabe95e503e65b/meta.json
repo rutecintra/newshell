@@ -1,0 +1,40 @@
+{
+  "id": "q-09cabe95e503e65b",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-17T14:13:00Z",
+  "updatedAt": "2026-12-17T17:56:55Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pgr-tem-15-dias-para-dar-parecer-sobre-julgamento-de-ministros-do-stf",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-17T14:13:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "PGR tem 15 dias para dar parecer sobre julgamento de ministros do STF",
+      "description": "A Procuradoria-Geral da República deve opinar em 15 dias sobre o julgamento de pedidos de investigação contra ministros do STF, decisão ainda em discussão.",
+      "short": "A Procuradoria-Geral da República tem 15 dias para opinar sobre o julgamento de pedidos de investigação contra ministros do STF, decisão ainda em discussão.",
+      "reviewedAt": "2026-12-17T17:56:55Z"
+    }
+  }
+}

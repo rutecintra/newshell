@@ -1,0 +1,40 @@
+{
+  "id": "q-87fa3834e8eb7552",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-17T15:34:00Z",
+  "updatedAt": "2026-12-17T17:56:55Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1330916-comissao-aprova-pena-mais-severa-para-quem-oferece-drogas-a-pessoas-em-situacao-de-rua",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-17T15:34:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Comissão aprova pena mais severa para quem oferece drogas a pessoas em situação de rua",
+      "description": "A CCJ da Câmara aprova aumento de pena para tráfico de drogas destinado a pessoas em situação de rua, ainda aguardando votação no plenário.",
+      "short": "A CCJ aprovou aumentar a pena de 1/3 a 1/2 para quem vende drogas a pessoas em situação de rua, mas o projeto ainda precisa ser votado no plenário.",
+      "reviewedAt": "2026-12-17T17:56:55Z"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "q-f416cbee8002ac79",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "approved",
+  "publishedAt": "2026-12-17T14:34:00Z",
+  "updatedAt": "2026-12-17T17:56:55Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1329589-lei-da-nome-de-raul-randon-a-trecho-da-br-116-entre-rio-grande-do-sul-e-santa-catarina",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-17T14:34:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Lei dá nome de Raul Randon a trecho da BR-116 entre Rio Grande do Sul e Santa Catarina",
+      "description": "A Câmara aprovou a lei que nomeia parte da BR‑116 em homenagem ao empresário Raul Randon, reconhecendo sua contribuição para a região.",
+      "short": "A Câmara aprovou a lei que nomeia trecho da BR‑116 em homenagem ao empresário Raul Randon, reconhecendo sua contribuição para a região.",
+      "reviewedAt": "2026-12-17T17:56:55Z"
+    }
+  }
+}

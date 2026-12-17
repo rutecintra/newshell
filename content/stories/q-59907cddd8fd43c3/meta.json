@@ -1,0 +1,40 @@
+{
+  "id": "q-59907cddd8fd43c3",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-17T15:51:00Z",
+  "updatedAt": "2026-12-17T17:56:55Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plano-para-brb-preve-repasse-de-divida-de-r-24-bi-ao-distrito-federal",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-17T15:51:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Plano para BRB prevê repasse de dívida de R$ 24 bi ao Distrito Federal",
+      "description": "O ministro da Fazenda propõe separar R$ 24 bilhões de obrigações do Banco de Brasília e transferi‑las ao Governo do Distrito Federal, sem federalização do banco.",
+      "short": "O ministro da Fazenda propôs separar R$ 24 bilhões de obrigações do Banco de Brasília e transferi‑las ao Governo do Distrito Federal, sem federalização do banco.",
+      "reviewedAt": "2026-12-17T17:56:55Z"
+    }
+  }
+}

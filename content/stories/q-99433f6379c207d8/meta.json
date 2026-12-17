@@ -1,0 +1,42 @@
+{
+  "id": "q-99433f6379c207d8",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [
+    "women"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-17T16:06:00Z",
+  "updatedAt": "2026-12-17T17:56:55Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1331035-comissao-aprova-inclusao-de-novos-dados-no-relatorio-anual-socioeconomico-da-mulher",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-17T16:06:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Comissão aprova inclusão de novos dados no Relatório Anual Socioeconômico da Mulher",
+      "description": "A Câmara aprova projeto que acrescenta dados sobre mulheres com deficiência e vítimas de violência que têm dependentes menores no Raseam.",
+      "short": "A Comissão de Defesa dos Direitos da Mulher aprovou o PL 1314/26, que acrescenta dados sobre mulheres com deficiência e vítimas de violência que têm dependentes menores no Relatório Anual Socioeconômico da Mulher.",
+      "reviewedAt": "2026-12-17T17:56:55Z"
+    }
+  }
+}

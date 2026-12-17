@@ -1,0 +1,40 @@
+{
+  "id": "q-5d703bfd6b51414a",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "introduced",
+  "publishedAt": "2026-12-17T14:15:00Z",
+  "updatedAt": "2026-12-17T17:56:55Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-anuncia-marcio-fernando-elias-rosa-para-ministro-da-defesa",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-17T14:15:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Governo anuncia Márcio Fernando Elias Rosa para ministro da Defesa",
+      "description": "O presidente Lula nomeou o atual ministro do MDIC, Márcio Fernando Elias Rosa, para comandar o Ministério da Defesa a partir de janeiro de 2027.",
+      "short": "O presidente Lula nomeou Márcio Fernando Elias Rosa, atual ministro do MDIC, para assumir o Ministério da Defesa em janeiro de 2027.",
+      "reviewedAt": "2026-12-17T17:56:55Z"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "q-ef9c4224bdda18ba",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "approved",
+  "publishedAt": "2026-12-17T14:27:00Z",
+  "updatedAt": "2026-12-17T17:56:55Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/tse-aprova-registro-de-federacao-partidaria-formada-por-psb-e-pdt",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-17T14:27:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "TSE aprova registro de federação partidária formada por PSB e PDT",
+      "description": "O Tribunal Superior Eleitoral autorizou a fusão de PSB e PDT em uma federação, criando uma bancada única de 21 deputados e 5 senadores.",
+      "short": "TSE aprovou a fusão de PSB e PDT em uma federação, criando uma bancada única de 21 deputados e 5 senadores.",
+      "reviewedAt": "2026-12-17T17:56:55Z"
+    }
+  }
+}

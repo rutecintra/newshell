@@ -1,0 +1,40 @@
+{
+  "id": "q-ec3a5b6e63257296",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-16T12:00:00Z",
+  "updatedAt": "2026-12-17T17:56:55Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "ONU News",
+      "url": "https://news.un.org/feed/view/pt/story/2026/12/1855193",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-16T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Guterres faz última entrevista, alerta para cenário multipolar e avanço da IA",
+      "description": "O secretário‑geral da ONU, António Guterres, em Nova Iorque, conclui sua última coletiva de imprensa, destacando a ascensão das corporações e da inteligência artificial como novos centros de poder.",
+      "short": "Guterres conclui sua última coletiva de imprensa em Nova Iorque, alertando que o poder está migrando das mãos de governos e pessoas para corporações e máquinas, e que a IA avança sem regras suficientes.",
+      "reviewedAt": "2026-12-17T17:56:55Z"
+    }
+  }
+}

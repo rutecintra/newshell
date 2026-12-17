@@ -1,0 +1,40 @@
+{
+  "id": "q-23668ce9bc6eb492",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-16T12:00:00Z",
+  "updatedAt": "2026-12-17T17:56:55Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "ONU News",
+      "url": "https://news.un.org/feed/view/pt/story/2026/12/1855186",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-16T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Violência no Sudão força fuga de mais de 130 mil crianças no Nilo Azul",
+      "description": "Mais de 130 mil crianças foram forçadas a fugir do Sudão devido a bombardeios e falta de serviços básicos, enquanto agências da ONU continuam a prestar assistência médica e nutricional.",
+      "short": "A violência no Sudão forçou a fuga de mais de 130 mil crianças do Nilo Azul, enquanto a ONU continua a prestar assistência médica e nutricional.",
+      "reviewedAt": "2026-12-17T17:56:55Z"
+    }
+  }
+}

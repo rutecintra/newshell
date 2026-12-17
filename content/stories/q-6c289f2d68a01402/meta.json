@@ -1,0 +1,40 @@
+{
+  "id": "q-6c289f2d68a01402",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-17T15:45:00Z",
+  "updatedAt": "2026-12-17T17:56:55Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1330987-comissao-aprova-projeto-que-corrige-redacao-de-regra-sobre-venda-de-bens-entre-parentes",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-17T15:45:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Comissão aprova projeto que corrige redação de regra sobre venda de bens entre parentes",
+      "description": "A Câmara aprova PL que ajusta o Código Civil sobre venda de bens entre parentes, podendo seguir ao Senado.",
+      "short": "A Comissão de Constituição e Justiça e de Cidadania aprovou o PL 3437/26, que corrige a redação do artigo 496 do Código Civil sobre venda de bens entre parentes.",
+      "reviewedAt": "2026-12-17T17:56:55Z"
+    }
+  }
+}

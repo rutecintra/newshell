@@ -1,0 +1,40 @@
+{
+  "id": "q-f28f8ef25f40598a",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-17T13:38:40Z",
+  "updatedAt": "2026-12-17T17:56:55Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1781370/copes-apreende-cocaina-maconha-e-comprimidos-de-ecstasy-durante-abordagem-a-onibus",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-17T13:38:40Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "COPES apreende cocaína, maconha e comprimidos de ecstasy durante abordagem a ônibus",
+      "description": "Polícia Militar de Alagoas apreende drogas e materiais relacionados em Delmiro Gouveia.",
+      "short": "COPES apreende cocaína, maconha e comprimidos de ecstasy durante abordagem a ônibus em Delmiro Gouveia.",
+      "reviewedAt": "2026-12-17T17:56:55Z"
+    }
+  }
+}

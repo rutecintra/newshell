@@ -1,0 +1,40 @@
+{
+  "id": "q-bd13fc955729e2e6",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-17T13:19:14Z",
+  "updatedAt": "2026-12-17T17:56:55Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Gazeta de Alagoas",
+      "url": "https://www.gazetaweb.com/noticias/esportes/vasco-tem-interesse-no-atacante-matheus-goncalves-ex-flamengo-965923",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-17T13:19:14Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Vasco tem interesse no atacante Matheus Gonçalves, ex-Flamengo",
+      "description": "O clube carioca busca reforçar o ataque com o jovem atacante Matheus Gonçalves, que atualmente joga no Al-Ahli, na Arábia Saudita.",
+      "short": "Vasco tem interesse no atacante Matheus Gonçalves, ex-Flamengo, que joga no Al-Ahli, na Arábia Saudita.",
+      "reviewedAt": "2026-12-17T17:56:55Z"
+    }
+  }
+}

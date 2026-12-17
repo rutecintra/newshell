@@ -1,0 +1,40 @@
+{
+  "id": "q-8610e83667e5c7fa",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "HT"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-16T12:00:00Z",
+  "updatedAt": "2026-12-17T17:56:55Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "ONU News",
+      "url": "https://news.un.org/feed/view/pt/story/2026/12/1855185",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-16T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Conselho de Segurança analisa sanções aos que financiam gangues no Haiti",
+      "description": "O Conselho de Segurança da ONU está avaliando novas sanções contra indivíduos e entidades que financiam gangues no Haiti, após a ofensiva em Carrefour que deixou 297 mortos e 16 mil deslocados.",
+      "short": "O Conselho de Segurança da ONU analisa novas sanções contra quem financia gangues no Haiti, após a ofensiva em Carrefour que deixou 297 mortos e 16 mil deslocados.",
+      "reviewedAt": "2026-12-17T17:56:55Z"
+    }
+  }
+}

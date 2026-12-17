@@ -1,0 +1,40 @@
+{
+  "id": "q-11246b50099aae43",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-17T14:44:00Z",
+  "updatedAt": "2026-12-17T17:56:55Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/policia-de-sao-paulo-faz-operacoes-contra-lavagem-de-dinheiro",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-17T14:44:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Polícia de São Paulo faz operações contra lavagem de dinheiro",
+      "description": "Operações da Polícia Civil paulista visam desviar R$ 8 milhões e fraudes em licitações de medicamentos.",
+      "short": "A Polícia Civil paulista realizou duas operações contra lavagem de dinheiro, visando R$ 8 milhões desviados e fraudes em licitações de medicamentos.",
+      "reviewedAt": "2026-12-17T17:56:55Z"
+    }
+  }
+}
