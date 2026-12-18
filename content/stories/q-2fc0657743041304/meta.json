@@ -1,0 +1,40 @@
+{
+  "id": "q-2fc0657743041304",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-18T11:53:52Z",
+  "updatedAt": "2026-12-18T17:44:29Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1781569/estrela-de-velozes-e-furiosos-posa-nua-enrolada-em-cobra-em-meio-a-rumores-de-crise-no-casamento",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-18T11:53:52Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Elsa Pataky posa nua enrolada em cobra para capa da Harper’s Bazaar",
+      "description": "A atriz espanhola Elsa Pataky aparece nua enrolada em uma cobra na capa da edição espanhola da Harper’s Bazaar, enquanto rumores de crise no casamento com Chris Hemsworth circulam.",
+      "short": "Elsa Pataky posa nua enrolada em cobra na capa da Harper’s Bazaar, enquanto rumores de crise no casamento com Chris Hemsworth circulam.",
+      "reviewedAt": "2026-12-18T17:44:29Z"
+    }
+  }
+}

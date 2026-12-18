@@ -1,0 +1,41 @@
+{
+  "id": "q-78ae6d09b7835600",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics",
+    "education"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-18T11:53:30Z",
+  "updatedAt": "2026-12-18T17:44:29Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Senado",
+      "url": "https://www12.senado.leg.br/noticias/videos/2026/12/alunos-e-professores-que-participaram-da-oficina-legislativa-sao-premiados",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-18T11:53:30Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Alunos e professores do DF premiados pelo Senado após vencerem Oficina Legislativa",
+      "description": "Professores e estudantes do Distrito Federal foram premiados pelo Senado por vencerem a Oficina Legislativa do programa E-Cidadania, destacando a prática de elaboração de leis.",
+      "short": "O Senado premiou professores e estudantes do DF que venceram a Oficina Legislativa do programa E-Cidadania, reconhecendo sua prática na elaboração de leis.",
+      "reviewedAt": "2026-12-18T17:44:29Z"
+    }
+  }
+}

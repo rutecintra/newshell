@@ -1,0 +1,42 @@
+{
+  "id": "q-00e8aedc8f6ac1b0",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [
+    "disability"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-18T12:32:00Z",
+  "updatedAt": "2026-12-18T17:44:29Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/noticias/1331375-comissao-de-constituicao-e-justica-aprova-mudancas-em-regras-sobre-testemunhas-interdicao-e-cobranca-de-dividas",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-18T12:32:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "CCJ aprova mudanças em regras sobre testemunhas, interdição e cobrança de dívidas",
+      "description": "A Comissão de Constituição e Justiça da Câmara dos Deputados aprovou alterações no Código de Processo Civil e outras leis, ampliando direitos de pessoas com deficiência e ajustando regras de cobrança de dívidas.",
+      "short": "A CCJ aprovou mudanças no CPC que ampliam direitos de pessoas com deficiência e alteram regras de cobrança de dívidas, podendo seguir ao Senado.",
+      "reviewedAt": "2026-12-18T17:44:29Z"
+    }
+  }
+}

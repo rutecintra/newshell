@@ -1,0 +1,42 @@
+{
+  "id": "q-2b91946dd2a6d41d",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "politics",
+    "education",
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-18T11:35:08Z",
+  "updatedAt": "2026-12-18T17:44:29Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Senado",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/18/serie-orcamento-facil-retorna-com-video-que-explica-creditos-adicionais",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-18T11:35:08Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Série 'Orçamento Fácil' lança vídeo sobre créditos adicionais",
+      "description": "A Agência Senado apresenta novo vídeo explicando os três tipos de créditos adicionais no orçamento federal.",
+      "short": "A Agência Senado lançou um vídeo da série Orçamento Fácil explicando os créditos adicionais que permitem ao Executivo ajustar o orçamento. O conteúdo detalha os tipos suplementar, especial e extraordinário, e destaca a importância da cidadania na compreensão do orçamento.",
+      "reviewedAt": "2026-12-18T17:44:29Z"
+    }
+  }
+}

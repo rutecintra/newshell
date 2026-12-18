@@ -1,0 +1,40 @@
+{
+  "id": "q-2443254a74138a35",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "AL"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "in-force",
+  "publishedAt": "2026-12-18T11:57:35Z",
+  "updatedAt": "2026-12-18T17:44:29Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "g1 Alagoas",
+      "url": "https://g1.globo.com/al/alagoas/noticia/2026/12/18/governador-vice-senadores-e-deputados-eleitos-em-alagoas-sao-diplomados.ghtml",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-18T11:57:35Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Governador, vice, senadores e deputados eleitos em Alagoas são diplomados",
+      "description": "O TRE-AL diplomou o governador João Henrique Caldas, a vice-governadora Célia Rocha, senadores e deputados estaduais e federais em Maceió.",
+      "short": "O TRE-AL diplomou o governador João Henrique Caldas, a vice-governadora Célia Rocha, senadores e deputados estaduais e federais em Maceió.",
+      "reviewedAt": "2026-12-18T17:44:29Z"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "q-f922ecacb2e6219e",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-17T12:00:00Z",
+  "updatedAt": "2026-12-18T17:44:29Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "ONU News",
+      "url": "https://news.un.org/feed/view/pt/story/2026/12/1855191",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-17T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Convenção da Europa adota diretrizes para reduzir poluição do ar por transporte",
+      "description": "A Convenção da UNECE atualiza recomendações para diminuir emissões de veículos, máquinas e aeronaves, visando melhorar a qualidade do ar e a saúde pública.",
+      "short": "A Convenção da UNECE em Genebra aprovou diretrizes revisadas para reduzir emissões de veículos, máquinas e aeronaves, buscando melhorar a qualidade do ar e proteger a saúde pública.",
+      "reviewedAt": "2026-12-18T17:44:29Z"
+    }
+  }
+}

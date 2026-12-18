@@ -1,0 +1,40 @@
+{
+  "id": "q-cbca702e9f608b0e",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-18T12:03:05Z",
+  "updatedAt": "2026-12-18T17:44:29Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "BBC News Brasil",
+      "url": "https://www.bbc.com/portuguese/articles/ckeq447389weo?at_campaign=rss&at_medium=RSS",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-18T12:03:05Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Deltan Dallagnol será senador? Entenda o vaivém de decisões na Justiça",
+      "description": "A diplomação de Deltan Dallagnol foi suspensa e restabelecida por decisões do TSE e STF, enquanto o caso de inelegibilidade permanece em análise.",
+      "short": "A diplomação de Deltan Dallagnol foi suspensa e restabelecida por decisões do TSE e STF, enquanto o caso de inelegibilidade permanece em análise.",
+      "reviewedAt": "2026-12-18T17:44:29Z"
+    }
+  }
+}

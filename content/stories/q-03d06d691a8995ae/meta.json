@@ -1,0 +1,40 @@
+{
+  "id": "q-03d06d691a8995ae",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-18T10:27:11Z",
+  "updatedAt": "2026-12-18T17:44:29Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1781549/jovem-de-19-anos-e-presa-com-156-pedras-de-crack-dinheiro-e-balanca",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-18T10:27:11Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Jovem de 19 anos é presa com 156 pedras de crack, dinheiro e balança",
+      "description": "Polícia militar apreende drogas e dinheiro de jovem em Arapiraca, Alagoas.",
+      "short": "Polícia militar prendeu uma jovem de 19 anos em Arapiraca, Alagoas, com 156 pedras de crack, dinheiro e uma balança de precisão.",
+      "reviewedAt": "2026-12-18T17:44:29Z"
+    }
+  }
+}

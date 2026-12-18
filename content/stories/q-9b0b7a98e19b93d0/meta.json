@@ -1,0 +1,40 @@
+{
+  "id": "q-9b0b7a98e19b93d0",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-18T12:24:26Z",
+  "updatedAt": "2026-12-18T17:44:29Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1781581/trabalhadores-sao-resgatados-em-situacao-analoga-a-escraviao-em-cidades-de-al-e-pe",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-18T12:24:26Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Trabalhadores são resgatados em situação análoga à escravidão em cidades de AL e PE",
+      "description": "Nove trabalhadores foram libertados de condições análogas à escravidão em Xexéu, Pernambuco, e Campestre, Alagoas, após fiscalização conjunta da PRF, MTE e MPT.",
+      "short": "Nove trabalhadores foram libertados de condições análogas à escravidão em Xexéu, Pernambuco, e Campestre, Alagoas, após fiscalização conjunta da PRF, MTE e MPT.",
+      "reviewedAt": "2026-12-18T17:44:29Z"
+    }
+  }
+}

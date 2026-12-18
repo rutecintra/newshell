@@ -1,0 +1,40 @@
+{
+  "id": "q-4a3c6894f754537d",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "approved",
+  "publishedAt": "2026-12-18T11:48:00Z",
+  "updatedAt": "2026-12-18T17:44:29Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/procon-rj-encontra-irregularidades-na-venda-de-bacalhau",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-18T11:48:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Procon-RJ encontra irregularidades na venda de bacalhau",
+      "description": "O Procon-RJ fiscalizou o Mercado Municipal de Benfica e autuou sete estabelecimentos por vender bacalhau e outros peixes com validade vencida e por enganar consumidores com nomes falsos.",
+      "short": "Procon-RJ fiscalizou o Mercado Municipal de Benfica e autuou sete estabelecimentos por vender bacalhau e outros peixes com validade vencida e por enganar consumidores com nomes falsos.",
+      "reviewedAt": "2026-12-18T17:44:29Z"
+    }
+  }
+}

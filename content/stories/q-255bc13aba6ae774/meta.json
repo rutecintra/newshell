@@ -1,0 +1,40 @@
+{
+  "id": "q-255bc13aba6ae774",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-18T11:25:23Z",
+  "updatedAt": "2026-12-18T17:44:29Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "BBC News Brasil",
+      "url": "https://www.bbc.com/portuguese/articles/cv0l33dzx4p9o?at_campaign=rss&at_medium=RSS",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-18T11:25:23Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Oposição a Trump após veto a documentos do caso Epstein é prévia do que ele enfrentará no Congresso",
+      "description": "O presidente Trump teve seu veto a documentos de Jeffrey Epstein revogado pela Câmara e pelo Senado, mostrando a hostilidade do Congresso que pode afetar suas políticas futuras.",
+      "short": "A Câmara e o Senado revogaram o veto de Trump a documentos de Jeffrey Epstein, sinalizando a hostilidade que o presidente enfrentará no Congresso.",
+      "reviewedAt": "2026-12-18T17:44:29Z"
+    }
+  }
+}

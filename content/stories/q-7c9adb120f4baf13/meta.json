@@ -1,0 +1,40 @@
+{
+  "id": "q-7c9adb120f4baf13",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "approved",
+  "publishedAt": "2026-12-18T12:06:18Z",
+  "updatedAt": "2026-12-18T17:44:29Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Senado",
+      "url": "https://www12.senado.leg.br/noticias/videos/2026/12/congresso-derruba-vetos-sobre-reajuste-de-servidores-e-lei-do-primeiro-emprego",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-18T12:06:18Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Congresso derruba vetos sobre reajustes de servidores e Lei do Primeiro Emprego",
+      "description": "O Congresso Nacional removeu 17 vetos, incluindo reajustes de servidores e incentivos ao primeiro emprego, e aprovou créditos e comissões permanentes.",
+      "short": "A Câmara derrubou 17 vetos, incluindo reajustes de servidores e a Lei do Primeiro Emprego, e aprovou créditos e comissões permanentes.",
+      "reviewedAt": "2026-12-18T17:44:29Z"
+    }
+  }
+}

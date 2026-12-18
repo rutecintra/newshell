@@ -1,0 +1,40 @@
+{
+  "id": "q-9e5dd174ad748d8d",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-18T11:20:00Z",
+  "updatedAt": "2026-12-18T17:44:29Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/pai-e-dois-filhos-morrem-em-desabamento-de-casa-em-sao-paulo",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-18T11:20:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Desabamento de casa em São Paulo causa três mortes",
+      "description": "Um desabamento na zona leste de São Paulo matou um policial militar e seus dois filhos, deixando duas pessoas feridas.",
+      "short": "Desabamento de casa em São Paulo matou um policial militar e seus dois filhos, de 3 e 5 anos. Dois moradores ficaram feridos e foram levados ao Hospital Santa Marcelina.",
+      "reviewedAt": "2026-12-18T17:44:29Z"
+    }
+  }
+}

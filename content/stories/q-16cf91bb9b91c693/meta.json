@@ -1,0 +1,40 @@
+{
+  "id": "q-16cf91bb9b91c693",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-18T11:31:31Z",
+  "updatedAt": "2026-12-18T17:44:29Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1781566/policial-militar-e-dois-filhos-de-3-e-5-anos-morrem-apos-desabamento-de-sobrado",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-18T11:31:31Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Policial militar e dois filhos morrem após desabamento de sobrado em São Paulo",
+      "description": "Um cabo da Polícia Militar e seus filhos de 3 e 5 anos morreram quando o sobrado onde moravam desabou no Itaim Paulista, na madrugada de 18 de dezembro de 2026.",
+      "short": "Um cabo da Polícia Militar e seus filhos de 3 e 5 anos morreram quando o sobrado onde moravam desabou no Itaim Paulista, na madrugada de 18 de dezembro de 2026.",
+      "reviewedAt": "2026-12-18T17:44:29Z"
+    }
+  }
+}

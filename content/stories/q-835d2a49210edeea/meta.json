@@ -1,0 +1,40 @@
+{
+  "id": "q-835d2a49210edeea",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-18T12:04:50Z",
+  "updatedAt": "2026-12-18T17:44:29Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1781578/giro-das-tradicoes-encerra-o-ano-com-especial-de-natal-no-theatro-homerinho",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-18T12:04:50Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Giro das Tradições encerra o ano com especial de Natal no Theatro Homerinho",
+      "description": "O Grupo Parafolclórico Flor da Serra apresenta um pastoril natalino no Theatro Homerinho, em Maceió, com entrada gratuita.",
+      "short": "A última edição do Giro das Tradições será um especial de Natal com o Grupo Parafolclórico Flor da Serra, de Chã Preta, no Theatro Homerinho, em Maceió, com entrada gratuita.",
+      "reviewedAt": "2026-12-18T17:44:29Z"
+    }
+  }
+}

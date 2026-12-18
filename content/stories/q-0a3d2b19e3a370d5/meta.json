@@ -1,0 +1,40 @@
+{
+  "id": "q-0a3d2b19e3a370d5",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-17T12:00:00Z",
+  "updatedAt": "2026-12-18T17:44:29Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "ONU News",
+      "url": "https://news.un.org/feed/view/pt/story/2026/12/1855198",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-17T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Deepfakes: quando provar a verdade se torna mais difícil",
+      "description": "Especialistas da ONU discutem como a IA dificulta a verificação da realidade, com foco em casos de abuso infantil e manipulação de identidade.",
+      "short": "A ONU reuniu especialistas para debater como a IA está tornando mais difícil provar o que é real, com foco em casos de deepfakes que afetam crianças e a confiança em documentos.",
+      "reviewedAt": "2026-12-18T17:44:29Z"
+    }
+  }
+}

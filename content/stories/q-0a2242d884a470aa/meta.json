@@ -1,0 +1,44 @@
+{
+  "id": "q-0a2242d884a470aa",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics",
+    "social-rights"
+  ],
+  "subtopics": [
+    "racial-equality",
+    "women"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-17T12:00:00Z",
+  "updatedAt": "2026-12-18T17:44:29Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "ONU News",
+      "url": "https://news.un.org/feed/view/pt/story/2026/12/1855200",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-17T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Relatora da ONU destaca desigualdades estruturais como obstáculo à erradicação da pobreza no Brasil",
+      "description": "Elena Díaz Galán conclui visita de nove dias ao Brasil, apontando que mais de 52 milhões vivem em pobreza e 9,8 milhões em extrema pobreza, exigindo ações contra discriminação e desigualdade de acesso a serviços.",
+      "short": "A relatora da ONU conclui que mais de 52 milhões de brasileiros vivem em pobreza e 9,8 milhões em extrema pobreza, exigindo ações contra discriminação e desigualdade de acesso a serviços.",
+      "reviewedAt": "2026-12-18T17:44:29Z"
+    }
+  }
+}

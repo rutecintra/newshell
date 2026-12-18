@@ -1,0 +1,42 @@
+{
+  "id": "q-ba89d982347022fa",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [
+    "women"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-18T12:19:52Z",
+  "updatedAt": "2026-12-18T17:44:29Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "BBC News Brasil",
+      "url": "https://www.bbc.com/portuguese/articles/ckx2qzw4eg7zo?at_campaign=rss&at_medium=RSS",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-18T12:19:52Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Cecília Meireles rejeita o termo ‘poetisa’",
+      "description": "A escritora Cecília Meireles criticou o uso de ‘poetisa’, defendendo que ‘poeta’ deve ser neutro e igualitário.",
+      "short": "Cecília Meireles rejeitou o termo ‘poetisa’, dizendo que ele era depreciativo e reforçava a ideia de que a poesia feminina era menos séria do que a masculina.",
+      "reviewedAt": "2026-12-18T17:44:29Z"
+    }
+  }
+}

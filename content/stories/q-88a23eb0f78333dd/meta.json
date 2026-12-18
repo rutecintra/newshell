@@ -1,0 +1,40 @@
+{
+  "id": "q-88a23eb0f78333dd",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-18T10:22:58Z",
+  "updatedAt": "2026-12-18T17:44:29Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1781546/jovem-ateia-fogo-a-propria-casa-e-e-preso-em-flagrante-em-arapiraca",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-18T10:22:58Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Jovem ateia fogo à própria casa e é preso em flagrante em Arapiraca",
+      "description": "Um homem de 23 anos incendiou sua residência em Arapiraca, Alagoas, e foi detido no local.",
+      "short": "Um homem de 23 anos incendiou sua própria casa em Arapiraca e foi preso em flagrante.",
+      "reviewedAt": "2026-12-18T17:44:29Z"
+    }
+  }
+}

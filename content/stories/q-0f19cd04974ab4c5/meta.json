@@ -1,0 +1,40 @@
+{
+  "id": "q-0f19cd04974ab4c5",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "MZ"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-17T12:00:00Z",
+  "updatedAt": "2026-12-18T17:44:29Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "ONU News",
+      "url": "https://news.un.org/feed/view/pt/story/2026/12/1855196",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-17T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Pequenos agricultores de Moçambique já sentem efeitos de um forte El Niño",
+      "description": "O fenômeno climático El Niño está atrasando o plantio e exigindo adaptações, enquanto o Ifad apoia a resiliência dos agricultores.",
+      "short": "Pequenos agricultores de Moçambique já sentem efeitos de um forte El Niño, atrasando o plantio e exigindo adaptações.",
+      "reviewedAt": "2026-12-18T17:44:29Z"
+    }
+  }
+}

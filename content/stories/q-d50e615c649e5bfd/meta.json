@@ -1,0 +1,40 @@
+{
+  "id": "q-d50e615c649e5bfd",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "ES"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-18T11:54:53Z",
+  "updatedAt": "2026-12-18T17:44:29Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "BBC News Brasil",
+      "url": "https://www.bbc.com/portuguese/articles/cqj9mmk4pvggo?at_campaign=rss&at_medium=RSS",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-18T11:54:53Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Transplante de pulmão de 8 cm salva bebê espanhola",
+      "description": "Um transplante de pulmão de 8 cm, proveniente de um bebê de 3 dias, salvou a vida de Julieta, de 5 meses, em Madri.",
+      "short": "A pequena Julieta, de 5 meses, recebeu um transplante de pulmão de apenas 8 cm, proveniente de um bebê de 3 dias, e agora respira sozinha.",
+      "reviewedAt": "2026-12-18T17:44:29Z"
+    }
+  }
+}

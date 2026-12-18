@@ -1,0 +1,40 @@
+{
+  "id": "q-ae38f965eaccc1f0",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "approved",
+  "publishedAt": "2026-12-18T11:33:46Z",
+  "updatedAt": "2026-12-18T17:44:29Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Senado",
+      "url": "https://www12.senado.leg.br/noticias/videos/2026/12/orcamento-de-2027-confira-os-principais-pontos",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-18T11:33:46Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Orçamento 2027 aprovado pelo Congresso Nacional",
+      "description": "O Congresso Nacional aprovou o Plano Plurianual 24/2026, que inclui R$ 2,2 trilhões para refinanciamento da dívida pública, R$ 69 bilhões para emendas parlamentares e R$ 283 bilhões para saúde.",
+      "short": "O Congresso Nacional aprovou o Orçamento 2027, com R$ 2,2 trilhões para refinanciamento da dívida, R$ 69 bilhões para emendas parlamentares e R$ 283 bilhões para saúde.",
+      "reviewedAt": "2026-12-18T17:44:29Z"
+    }
+  }
+}

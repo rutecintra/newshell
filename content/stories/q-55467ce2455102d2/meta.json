@@ -1,0 +1,40 @@
+{
+  "id": "q-55467ce2455102d2",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-18T12:42:34Z",
+  "updatedAt": "2026-12-18T17:44:29Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1781589/real-madrid-considera-fala-de-endrick-sobre-saida-como-um-erro-de-juvenil",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-18T12:42:34Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Real Madrid considera fala de Endrick sobre saída como um “erro de juvenil”",
+      "description": "Diretoria do Real Madrid avalia declarações de Endrick sobre deixar o clube, classificando como erro juvenil.",
+      "short": "A diretoria do Real Madrid considerou a declaração de Endrick sobre sair do clube um “erro de juvenil”.",
+      "reviewedAt": "2026-12-18T17:44:29Z"
+    }
+  }
+}

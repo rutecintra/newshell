@@ -1,0 +1,40 @@
+{
+  "id": "q-ceb613302bc6f024",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-18T10:30:07Z",
+  "updatedAt": "2026-12-18T17:44:29Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "g1 Alagoas",
+      "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-sao-sebastiao-al-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-18T10:30:07Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Nenhum evento político, educacional ou de direitos sociais mencionado na previsão do tempo",
+      "description": "A previsão do tempo para São Sebastião (AL) não traz informações sobre decisões ou mudanças em políticas públicas, educação ou direitos sociais.",
+      "short": "Nenhum evento político, educacional ou de direitos sociais mencionado na previsão do tempo.",
+      "reviewedAt": "2026-12-18T17:44:29Z"
+    }
+  }
+}

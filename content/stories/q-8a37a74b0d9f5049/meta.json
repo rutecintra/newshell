@@ -1,0 +1,40 @@
+{
+  "id": "q-8a37a74b0d9f5049",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-18T12:19:00Z",
+  "updatedAt": "2026-12-18T17:44:29Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "DW Brasil",
+      "url": "https://www.dw.com/pt-br/alemanha-obriga-serviços-de-streaming-a-investir-em-produções-locais/a-80261680?maca=bra-rss-br-all-1030-xml-mrss",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-18T12:19:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Alemanha obriga serviços de streaming a investir em produções locais",
+      "description": "Plataformas como Netflix, Disney+ e Amazon Prime Video devem destinar 8% de suas receitas na Alemanha para produções cinematográficas e televisivas locais, com 70% em alemão.",
+      "short": "A Câmara aprova lei que obriga Netflix, Disney+ e Amazon Prime Video a investir 8% de suas receitas na Alemanha em produções locais, 70% em alemão.",
+      "reviewedAt": "2026-12-18T17:44:29Z"
+    }
+  }
+}

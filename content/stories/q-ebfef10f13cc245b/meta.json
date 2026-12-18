@@ -1,0 +1,42 @@
+{
+  "id": "q-ebfef10f13cc245b",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics",
+    "education",
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-18T12:40:14Z",
+  "updatedAt": "2026-12-18T17:44:29Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1781586/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-18T12:40:14Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões",
+      "description": "O Congresso Nacional aprovou o Projeto de Lei Orçamentária Anual de 2027, que prevê R$ 7,5 trilhões em despesas, incluindo R$ 214 bilhões para educação e R$ 283 bilhões para saúde. O texto será enviado ao presidente para sanção.",
+      "short": "A Câmara aprovou o orçamento de 2027, com R$ 7,5 trilhões em despesas, R$ 214 bilhões para educação e R$ 283 bilhões para saúde. O projeto vai para sanção presidencial.",
+      "reviewedAt": "2026-12-18T17:44:29Z"
+    }
+  }
+}
