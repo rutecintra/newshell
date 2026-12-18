@@ -1,5 +1,950 @@
 [
   {
+    "id": "d02e3b9d05ab5eab",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão de Constituição e Justiça aprova criação da Central do Jovem Trabalhador Inovador",
+    "summary": "O texto pode seguir para a análise do Senado, salvo se houver recurso para votação no Plenário da Câmara",
+    "url": "https://www.camara.leg.br/noticias/1331591-comissao-de-constituicao-e-justica-aprova-criacao-da-central-do-jovem-trabalhador-inovador",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-18T18:03:00Z",
+    "collectedAt": "2026-12-18T18:08:29Z"
+  },
+  {
+    "id": "6d3cda355052c58b",
+    "sourceId": "dw-brasil",
+    "outlet": "DW Brasil",
+    "title": "Alemanha amplia poderes de agências de espionagem",
+    "summary": "Medidas representam ruptura em relação aos limites rigorosos que a Alemanha Ocidental impôs aos poderes dos serviços secretos após a Segunda Guerra, mantidos após a reunificação da Alemanha Oriental e Ocidental, em 1990.",
+    "url": "https://www.dw.com/pt-br/alemanha-amplia-poderes-de-agências-de-espionagem/a-80264450?maca=bra-rss-br-all-1030-xml-mrss",
+    "language": "pt-br",
+    "coverage": [
+      "brazil",
+      "world"
+    ],
+    "publishedAt": "2026-12-18T17:41:00Z",
+    "collectedAt": "2026-12-18T18:08:32Z"
+  },
+  {
+    "id": "cfd97e5ed2e4b518",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova criação de programa de parentalidade consciente para pais em processo de divórcio",
+    "summary": "Texto segue em análise na Câmara dos Deputado",
+    "url": "https://www.camara.leg.br/noticias/1331540-comissao-aprova-criacao-de-programa-de-parentalidade-consciente-para-pais-em-processo-de-divorcio",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-18T17:25:00Z",
+    "collectedAt": "2026-12-18T18:08:29Z"
+  },
+  {
+    "id": "2f689ec607684643",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Ex-presidente José Sarney é transferido para hospital em São Paulo",
+    "summary": "O ex-presidente José Sarney, de 96 anos, foi transferido de São Luís, no Maranhão, para São Paulo. Ele chegou à meia-noite desta sexta-feira (18) ao Hospital Sírio-Libanês, na capital paulista, onde seguirá tratando um quadro de pneumonia e insuficiência cardíaca. Sarney foi int…",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ex-presidente-jose-sarney-e-transferido-para-hospital-em-sao-paulo",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-18T17:24:00Z",
+    "collectedAt": "2026-12-18T18:08:28Z"
+  },
+  {
+    "id": "44cb0d8b78fa91e0",
+    "sourceId": "dw-brasil",
+    "outlet": "DW Brasil",
+    "title": "Os cartões de Natal macabros da era vitoriana",
+    "summary": "Imagens de animais mortos ou de cenas de assassinatos acompanhadas de votos de boas festas eram uma tradição que evidenciava o humor negro do Reino Unido do século 19.",
+    "url": "https://www.dw.com/pt-br/os-cartões-de-natal-macabros-da-era-vitoriana/a-80263662?maca=bra-rss-br-all-1030-xml-mrss",
+    "language": "pt-br",
+    "coverage": [
+      "brazil",
+      "world"
+    ],
+    "publishedAt": "2026-12-18T17:09:00Z",
+    "collectedAt": "2026-12-18T18:08:32Z"
+  },
+  {
+    "id": "9e3ddbd5f73e09de",
+    "sourceId": "agencia-senado",
+    "outlet": "Agência Senado",
+    "title": "Áudio: Projeto facilita reconhecimento de diplomas de mestrado e doutorado do exterior",
+    "summary": "A Comissão de Educação do Senado (CE) aprovou nesta quarta-feira (16) um projeto de lei que simplifica o processo de reconhecimento, no Brasil, de diplomas de mestrado e doutorado obtidos em instituições de excelência no exterior. O projeto (PL 6.156/2026) segue para análise na…",
+    "url": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-facilita-reconhecimento-de-diplomas-de-mestrado-e-doutorado-do-exterior",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-18T17:02:09Z",
+    "collectedAt": "2026-12-18T18:08:31Z"
+  },
+  {
+    "id": "8a1b9a06201f9389",
+    "sourceId": "alagoas-24-horas",
+    "outlet": "Alagoas 24 Horas",
+    "title": "Casal atua para normalizar abastecimento em Palmeira e Quebrangulo nesta sexta-feira (18)",
+    "summary": "A Companhia de Saneamento de Alagoas (Casal) efetua, nesta sexta-feira (18), manutenções emergenciais nos sistemas de abastecimento Carangueja, que atende Palmeira dos Índios, e Caçamba, responsável pelo fornecimento de água a Quebrangulo. Para a execução dos serviços, foi neces…",
+    "url": "https://www.alagoas24horas.com.br/1781621/casal-atua-para-normalizar-abastecimento-em-palmeira-e-quebrangulo-nesta-sexta-feira-18",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-18T17:00:04Z",
+    "collectedAt": "2026-12-18T18:08:34Z"
+  },
+  {
+    "id": "ef9f2ab7b4ad1132",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Caso Master: Mendonça determina o bloqueio de bens de Ibaneis e Rueda",
+    "summary": "O ministro André Mendonça, relator do caso Master no Supremo Tribunal Federal (STF), determinou o bloqueio de bens do ex-governador do Distrito Federal Ibaneis Rocha, bem como do presidente do partido União Brasil, Antônio Rueda. Os dois estão na mira da Polícia Federal (PF), qu…",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-mendonca-determina-o-bloqueio-de-bens-de-ibaneis-e-rueda",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-18T17:00:00Z",
+    "collectedAt": "2026-12-18T18:08:28Z"
+  },
+  {
+    "id": "7a584ff75b8b2c16",
+    "sourceId": "agencia-senado",
+    "outlet": "Agência Senado",
+    "title": "Vídeo: Senado Aprova: Desenrola para MEIs",
+    "summary": "O Senado aprovou nesta semana a medida provisória que criou a terceira fase do programa Desenrola, que permite a compra de dívidas pelo governo federal para renegociação dos valores (MP 1.393/2026). Desta vez, os microempreendedores individuais (MEIs) também poderão participar —…",
+    "url": "https://www12.senado.leg.br/noticias/videos/2026/12/senado-aprova-desenrola-para-meis",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-18T16:56:27Z",
+    "collectedAt": "2026-12-18T18:08:31Z"
+  },
+  {
+    "id": "848d907e1b719072",
+    "sourceId": "dw-brasil",
+    "outlet": "DW Brasil",
+    "title": "Economia do Irã encolhe quase 11% com guerra e bloqueio dos EUA",
+    "summary": "Segundo dados oficiais, queda semestralfoi puxada pelo recuo de 31,2% na extração de petróleo e gás natural. Inflação anual se aproxima de 86%, e país enfrenta crise energética.",
+    "url": "https://www.dw.com/pt-br/economia-do-irã-encolhe-quase-11-com-guerra-e-bloqueio-dos-eua/a-80263673?maca=bra-rss-br-all-1030-xml-mrss",
+    "language": "pt-br",
+    "coverage": [
+      "brazil",
+      "world"
+    ],
+    "publishedAt": "2026-12-18T16:41:00Z",
+    "collectedAt": "2026-12-18T18:08:32Z"
+  },
+  {
+    "id": "1d6cf6bedb188ab2",
+    "sourceId": "agencia-senado",
+    "outlet": "Agência Senado",
+    "title": "Áudio: Projeto reconhece Festa do Bom Jesus dos Navegantes como manifestação da cultural nacional",
+    "summary": "A Comissão de Educação e Cultura do Senado (CE) aprovou neste mês o projeto de lei que reconhece a Romaria e Festa do Bom Jesus dos Navegantes, que acontece em janeiro, como manifestação cultural nacional. O projeto (PL 5.070/2026) segue para análise na Câmara dos Deputados. Ouç…",
+    "url": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-reconhece-festa-do-bom-jesus-dos-navegantes-como-manifestacao-da-cultural-nacional",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-18T16:36:54Z",
+    "collectedAt": "2026-12-18T18:08:31Z"
+  },
+  {
+    "id": "ae5728cdef71048b",
+    "sourceId": "agencia-senado",
+    "outlet": "Agência Senado",
+    "title": "Áudio: Penas para crimes envolvendo falsa doença podem ter penas aumentadas",
+    "summary": "A Comissão de Segurança Pública aprovou nesta terça-feira (15) o projeto de lei que aumenta penas para roubo, lesão corporal grave decorrente do roubo, latrocínio e estelionato praticado com simulação de deficiência ou doença grave. O PL 1426/2025, que seguiu para a Comissão de…",
+    "url": "https://www12.senado.leg.br/noticias/audios/2026/12/penas-para-crimes-envolvendo-falsa-doenca-podem-ter-penas-aumentadas",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-18T16:29:05Z",
+    "collectedAt": "2026-12-18T18:08:31Z"
+  },
+  {
+    "id": "9cfcd3c1af7d3a8b",
+    "sourceId": "dw-brasil",
+    "outlet": "DW Brasil",
+    "title": "Japão anuncia maior programa de expansão militar do pós-guerra",
+    "summary": "Nova estratégia de segurança, com investimentos em armamentos, drones e até em submarinos de propulsão nuclear, é divulgada em meio a tensões crescentes com a China e a Coreia do Norte.",
+    "url": "https://www.dw.com/pt-br/japão-anuncia-maior-programa-de-expansão-militar-do-pós-guerra/a-80262690?maca=bra-rss-br-all-1030-xml-mrss",
+    "language": "pt-br",
+    "coverage": [
+      "brazil",
+      "world"
+    ],
+    "publishedAt": "2026-12-18T16:28:00Z",
+    "collectedAt": "2026-12-18T18:08:32Z"
+  },
+  {
+    "id": "65557ce69112e97f",
+    "sourceId": "agencia-senado",
+    "outlet": "Agência Senado",
+    "title": "Uso de carros voadores no transporte urbano avança no Senado",
+    "summary": "A Comissão de Infraestrutura (CI) aprovou na quarta-feira (16) substitutivo (texto alternativo) à proposta que estabelece normas para o uso de aeronaves elétricas de decolagem e pouso vertical no transporte urbano. O objetivo é ampliar as alternativas de deslocamento da populaçã…",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/12/18/uso-de-carros-voadores-no-transporte-urbano-avanca-no-senado",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-18T16:21:20Z",
+    "collectedAt": "2026-12-18T18:08:31Z"
+  },
+  {
+    "id": "e35e2ea64f030ea2",
+    "sourceId": "agencia-senado",
+    "outlet": "Agência Senado",
+    "title": "Áudio: Comissão recomenda medidas sobre desaparecimento de crianças no Maranhão",
+    "summary": "A Comissão de Direitos Humanos (CDH) aprovou relatório da senadora Damares Alves (Republicanos-DF) sobre o desaparecimento de Ágatha Isabelly Reis Lago e Allan Michael Reis Lago, em Bacabal (MA) em janeiro deste ano. Resultado de diligência realizada em novembro de 2026, o docum…",
+    "url": "https://www12.senado.leg.br/noticias/audios/2026/12/comissao-recomenda-medidas-sobre-desaparecimento-de-criancas-no-maranhao",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-18T16:20:46Z",
+    "collectedAt": "2026-12-18T18:08:31Z"
+  },
+  {
+    "id": "266a149c5a5b2ee5",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão de Constituição e Justiça aprova proibição gradual do uso de amálgama na odontologia",
+    "summary": "Projeto poderá seguir para o Senado, a menos que haja recurso para ser votado pelo Plenário da Câmara",
+    "url": "https://www.camara.leg.br/noticias/1331453-comissao-de-constituicao-e-justica-aprova-proibicao-gradual-do-uso-de-amalgama-na-odontologia",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-18T16:17:00Z",
+    "collectedAt": "2026-12-18T18:08:29Z"
+  },
+  {
+    "id": "0a658e890b2fe14b",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão aprova projeto que regulamenta a profissão de ecólogo",
+    "summary": "A proposta poderá seguir para análise do Senado, a menos que haja recurso para votação do Plenário da Câmara",
+    "url": "https://www.camara.leg.br/noticias/1331479-comissao-aprova-projeto-que-regulamenta-a-profissao-de-ecologo",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-18T16:14:00Z",
+    "collectedAt": "2026-12-18T18:08:29Z"
+  },
+  {
+    "id": "9454dacbdd0f5ae2",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão de Constituição e Justiça aprova distinção entre câmbio manual e automático na CNH",
+    "summary": "Projeto poderá seguir para o Senado, a menos que haja recurso para ser votado pelo Plenário da Câmara",
+    "url": "https://www.camara.leg.br/noticias/1331448-comissao-de-constituicao-e-justica-aprova-distincao-entre-cambio-manual-e-automatico-na-cnh",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-18T16:13:00Z",
+    "collectedAt": "2026-12-18T18:08:29Z"
+  },
+  {
+    "id": "628968a46440157f",
+    "sourceId": "g1-alagoas",
+    "outlet": "g1 Alagoas",
+    "title": "VÍDEOS: AB 2 de quinta-feira, 17 de dezembro de 2026",
+    "summary": "",
+    "url": "https://g1.globo.com/al/alagoas/edicao/2026/12/18/videos-ab-2-de-quinta-feira-17-de-dezembro-de-2026.ghtml",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-18T16:09:39Z",
+    "collectedAt": "2026-12-18T18:08:34Z"
+  },
+  {
+    "id": "6def77f5a0639c27",
+    "sourceId": "agencia-senado",
+    "outlet": "Agência Senado",
+    "title": "Áudio: Relatório aponta caminhos para viabilizar memorial dos Lanceiros Negros",
+    "summary": "A Comissão de Direitos Humanos (CDH) aprovou relatório do senador Paulo Paim (PT-RS) com sugestões para viabilizar o Memorial dos Lanceiros Negros, em Pinheiro Machado (RS). Paim destinou emenda de R$ 1 milhão para a construção do acesso ao local. O documento também recomenda am…",
+    "url": "https://www12.senado.leg.br/noticias/audios/2026/12/relatorio-aponta-caminhos-para-viabilizar-memorial-dos-lanceiros-negros",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-18T16:08:59Z",
+    "collectedAt": "2026-12-18T18:08:31Z"
+  },
+  {
+    "id": "ee6e8eddf3f34d55",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Moraes reduz mais 30 penas de condenados por atos golpistas de 8/1",
+    "summary": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), despachou nesta sexta-feira (18) a revisão das penas de mais 30 condenados pelos atos golpistas de 8 de janeiro de 2023, quando apoiadores do ex-presidente Jair Bolsonaro invadiram e depredaram as sedes dos Três…",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-reduz-mais-30-penas-de-condenados-por-atos-golpistas-de-81",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-18T16:05:00Z",
+    "collectedAt": "2026-12-18T18:08:28Z"
+  },
+  {
+    "id": "5d7d77b095421a1b",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Fachin envia proposta de novo código de conduta a ministros do STF",
+    "summary": "Ao encerrar o ano no Poder Judiciário, o presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, anunciou nesta sexta-feira (18) ter enviado aos pares uma proposta para o primeiro código de conduta para ministros da Corte. A minuta foi preparada pela ministra Cármen…",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-envia-proposta-de-novo-codigo-de-conduta-ministros-do-stf",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-18T15:59:00Z",
+    "collectedAt": "2026-12-18T18:08:28Z"
+  },
+  {
+    "id": "f1f128f2d57e1fe2",
+    "sourceId": "agencia-senado",
+    "outlet": "Agência Senado",
+    "title": "Áudio: Lei aumenta pena para tráfico de animais silvestres",
+    "summary": "A lei que endurece as penas para o tráfico de animais silvestres e outros crimes ambientais foi sancionada com veto parcial. A Lei 15.587, de 2026, define como crime vender, transportar, guardar ou comercializar animais sem autorização. A pena geral passa a ser de dois a cinco a…",
+    "url": "https://www12.senado.leg.br/noticias/audios/2026/12/lei-aumenta-pena-para-trafico-de-animais-silvestres",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-18T15:44:04Z",
+    "collectedAt": "2026-12-18T18:08:31Z"
+  },
+  {
+    "id": "9640a07986c32574",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Salário mínimo deve chegar a R$ 1.743 em 2027",
+    "summary": "O salário mínimo de 2027 deve ficar em R$ 1.743, considerando as regras de reajuste usadas para o piso brasileiro. A projeção leva em conta o Índice Nacional de Preços ao Consumidor (INPC) acumulado de 12 meses até novembro (4,89%) , divulgado na semana passada pelo Instituto Br…",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-minimo-deve-chegar-r-1743-em-2027",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-18T15:43:00Z",
+    "collectedAt": "2026-12-18T18:08:28Z"
+  },
+  {
+    "id": "94b873df3fed3dd4",
+    "sourceId": "agencia-senado",
+    "outlet": "Agência Senado",
+    "title": "Izalci faz balanço do mandato e ressalta PEC da autonomia do DF",
+    "summary": "Em pronunciamento no Plenário nesta sexta-feira (18), o senador Izalci Lucas (PL-DF) fez um balanço de sua atuação no Senado e informou que foi autor ou coautor de 365 projetos, além de ter relatado 197 matérias. Uma das principais conquistas do mandato, Izalci apontou a aprovaç…",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/12/18/izalci-faz-balanco-do-mandato-e-ressalta-pec-da-autonomia-do-df",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-18T15:42:08Z",
+    "collectedAt": "2026-12-18T18:08:31Z"
+  },
+  {
+    "id": "ea218527f15365b2",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Governo entrega 2.254 moradias em dez cidades de oito estados",
+    "summary": "O governo federal vai entregar, ao longo desta sexta-feira (18), as chaves de 2.254 novas unidades habitacionais a beneficiários dos programas Minha Casa, Minha Vida e Periferia Viva. A cerimônia principal contará com as participações do presidente da República, Luiz Inácio Lula…",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-entrega-2254-moradias-em-dez-cidades-de-oito-estados",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-18T15:41:00Z",
+    "collectedAt": "2026-12-18T18:08:28Z"
+  },
+  {
+    "id": "e11d69d36b7e4bff",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "Jovem de 20 anos morre atingido por disparo acidental em confraternização após colega levar arma",
+    "summary": "Um momento que deveria ser de felicidade se transformou em tragédia nas primeiras horas desta quinta-feira (17), em Caxias do Sul. Presente em uma confraternização de trabalho na Serra Gaúcha, Diógenes Venson Vieira Andrade, de 20 anos, foi atingido por um disparo de arma de fog…",
+    "url": "https://www.gazetaweb.com/noticias/brasil/jovem-de-20-anos-morre-atingido-por-disparo-acidental-em-confraternizacao-apos-colega-levar-arma-966205",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-18T14:56:23Z",
+    "collectedAt": "2026-12-18T18:08:34Z"
+  },
+  {
+    "id": "dc7f364ef2739711",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro",
+    "summary": "A arrecadação federal somou R$ 253,923 bilhões em novembro, com crescimento real de 6,84% em relação ao mesmo mês de 2025, descontada a inflação. O resultado é o maior registrado para meses de novembro desde o início da série histórica, em 1995, segundo dados divulgados nesta se…",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-18T14:52:00Z",
+    "collectedAt": "2026-12-18T18:08:28Z"
+  },
+  {
+    "id": "f8bf8b197ae3f42d",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "Caixa muda data e horário da Mega da Virada; entenda o motivo",
+    "summary": "A Caixa fará o sorteio da Mega da Virada 2026 às 11h de 1º de janeiro de 2027, em vez do tradicional horário de 31 de dezembro. O concurso 3100 terá prêmio estimado em R$ 1 bilhão e ocorrerá no Espaço da Sorte, na avenida Paulista, em São Paulo.O banco informou que alterou o cal…",
+    "url": "https://www.gazetaweb.com/noticias/brasil/caixa-muda-data-e-horario-da-mega-da-virada-entenda-o-motivo-966204",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-18T14:50:52Z",
+    "collectedAt": "2026-12-18T18:08:34Z"
+  },
+  {
+    "id": "c55488d22090ff54",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "Professor é condenado a 32 anos por estupro de aluna em Murici; mãe recebe pena de 13 anos",
+    "summary": "Um professor de educação física da rede pública municipal de Murici foi condenado a 32 anos de prisão por estupro de vulnerável e armazenamento de material de abuso sexual envolvendo crianças e adolescentes. A mãe da vítima também foi condenada a 13 anos, dois meses e 12 dias de…",
+    "url": "https://www.gazetaweb.com/noticias/justica/professor-e-condenado-a-32-anos-por-estupro-de-aluna-em-murici-mae-recebe-pena-de-13-anos-966203",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-18T14:49:44Z",
+    "collectedAt": "2026-12-18T18:08:34Z"
+  },
+  {
+    "id": "b8a2edec70f9ef84",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Seminário debate políticas públicas para pessoas com deficiência",
+    "summary": "",
+    "url": "https://www.camara.leg.br/noticias/1331371-seminario-debate-politicas-publicas-para-pessoas-com-deficiencia",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-18T14:49:00Z",
+    "collectedAt": "2026-12-18T18:08:29Z"
+  },
+  {
+    "id": "1a2d04c6edf79d17",
+    "sourceId": "bbc-brasil",
+    "outlet": "BBC News Brasil",
+    "title": "O que fazer se seus dados vazaram em ataque hacker a empresas online",
+    "summary": "À medida que mais empresas são vítimas de vazamentos de dados, veja o que você pode fazer para se proteger.",
+    "url": "https://www.bbc.com/portuguese/articles/cm5y110zqzzxo?at_campaign=rss&at_medium=RSS",
+    "language": "pt-br",
+    "coverage": [
+      "brazil",
+      "world"
+    ],
+    "publishedAt": "2026-12-18T14:48:33Z",
+    "collectedAt": "2026-12-18T18:08:32Z"
+  },
+  {
+    "id": "e0c41997b4d77675",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "TV Gazeta: veja a íntegra do GE Alagoas desta sexta-feira - 18/12/26",
+    "summary": "",
+    "url": "https://www.gazetaweb.com/noticias/tv-gazeta/tv-gazeta-veja-a-integra-do-ge-alagoas-desta-sexta-feira---181226-966202",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-18T14:47:47Z",
+    "collectedAt": "2026-12-18T18:08:34Z"
+  },
+  {
+    "id": "4c45992ed6e98d9b",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "TV Gazeta: veja a íntegra do AL 1 desta sexta - 18/12/26",
+    "summary": "GazetaWeb.com",
+    "url": "https://www.gazetaweb.com/noticias/tv-gazeta/tv-gazeta-veja-a-integra-do-al-1-desta-sexta---181226-966201",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-18T14:44:24Z",
+    "collectedAt": "2026-12-18T18:08:34Z"
+  },
+  {
+    "id": "293d395a5a34b170",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "Milei faz suposta crítica indireta a Lula durante evento empresarial",
+    "summary": "O presidente da Argentina, Javier Milei, fez uma suposta crítica ao presidente Luiz Inácio Lula da Silva (PT) durante discurso no America Business Forum.Isso acontece em meio à crise diplomática entre os dois países, gerada pelas contínuas críticas e xingamentos de Milei ao peti…",
+    "url": "https://www.gazetaweb.com/noticias/brasil/milei-faz-suposta-critica-indireta-a-lula-durante-evento-empresarial-966200",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-18T14:42:41Z",
+    "collectedAt": "2026-12-18T18:08:34Z"
+  },
+  {
+    "id": "686248430f6067cd",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "Demon Slayer ganhará jogo mobile gratuito com batalhas multiplayer",
+    "summary": "Os fãs de Demon Slayer finalmente poderão levar as batalhas do anime para a tela do celular. A Aniplex anunciou Demon Slayer: Kimetsu no Yaiba – Mobile: Kengeki, primeiro jogo original da franquia desenvolvido para dispositivos móveis.O RPG de ação em 3D será gratuito, com compr…",
+    "url": "https://www.gazetaweb.com/noticias/tecnologia-e-games/demon-slayer-ganhara-jogo-mobile-gratuito-com-batalhas-multiplayer-966199",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-18T14:38:22Z",
+    "collectedAt": "2026-12-18T18:08:34Z"
+  },
+  {
+    "id": "431daf30488e33ba",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "Cela de Deolane Bezerra pega fogo e advogada pede explicações",
+    "summary": "A cela da advogada Deolane Bezerra na Penitenciária Feminina de Tupi Paulista (SP) pegou fogo na noite desta quinta-feira (19/12). Deolane está presa preventivamente desde 21 de maio de 2026, em decorrência de investigações sobre suposto envolvimento dela com o Primeiro Comando…",
+    "url": "https://www.gazetaweb.com/noticias/diversao-variedades/cela-de-deolane-bezerra-pega-fogo-e-advogada-pede-explicacoes-966198",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-18T14:35:31Z",
+    "collectedAt": "2026-12-18T18:08:34Z"
+  },
+  {
+    "id": "fae0ae83cd14034c",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "PGL Lean Araújo nomeia 14 aprovados em concurso público e reforça equipes para ampliar atendimento à sociedade",
+    "summary": "O fortalecimento da estrutura de pessoal do Ministério Público do Estado de Alagoas (MPAL) avança com a nomeação de 14 novos servidores aprovados no concurso público realizado pela instituição em 2026, ocorrida durante a inauguração do novo prédio das Promotorias de Justiça de S…",
+    "url": "https://www.gazetaweb.com/alagoas/pgl-lean-araujo-nomeia-14-aprovados-em-concurso-publico-e-reforca-equipes-para-ampliar-atendimento-a-sociedade-966197",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-18T14:31:37Z",
+    "collectedAt": "2026-12-18T18:08:34Z"
+  },
+  {
+    "id": "dbc7b7f8f6c266d9",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Lei institucionaliza Força Nacional do SUS",
+    "summary": "A norma detalha as atribuições da FN-SUS, amplia as possibilidades de composição das equipes e dá respaldo legal à estrutura",
+    "url": "https://www.camara.leg.br/noticias/1331405-lei-institucionaliza-forca-nacional-do-sus",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-18T14:25:00Z",
+    "collectedAt": "2026-12-18T18:08:29Z"
+  },
+  {
+    "id": "616f6dafa0c3a17f",
+    "sourceId": "dw-brasil",
+    "outlet": "DW Brasil",
+    "title": "Governadores da Alemanha abrem caminho para avaliar proibição da AfD",
+    "summary": "Câmara alta do Parlamento pede ao governo federal a criação de uma comissão para avaliar banimento da AfD ou exclusão do partido de ultradireita de mecanismos de financiamento público.",
+    "url": "https://www.dw.com/pt-br/governadores-da-alemanha-abrem-caminho-para-avaliar-proibição-da-afd/a-80262720?maca=bra-rss-br-all-1030-xml-mrss",
+    "language": "pt-br",
+    "coverage": [
+      "brazil",
+      "world"
+    ],
+    "publishedAt": "2026-12-18T14:23:00Z",
+    "collectedAt": "2026-12-18T18:08:32Z"
+  },
+  {
+    "id": "4e87644c9d55f392",
+    "sourceId": "agencia-senado",
+    "outlet": "Agência Senado",
+    "title": "CI aprova regras para reaproveitar plataformas de petróleo",
+    "summary": "A Comissão de Infraestrutura (CI) aprovou na quarta-feira (16) proposta do senador Davi Alcolumbre (União-AP), presidente do Senado, que obriga empresas de petróleo e gás natural a avaliar alternativas de reaproveitamento de plataformas e outras instalações no planejamento da de…",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/12/18/ci-aprova-regras-para-reaproveitar-plataformas-de-petroleo",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-18T14:21:28Z",
+    "collectedAt": "2026-12-18T18:08:31Z"
+  },
+  {
+    "id": "ba65a7a117217f45",
+    "sourceId": "alagoas-24-horas",
+    "outlet": "Alagoas 24 Horas",
+    "title": "Grupo encapuzado invade casa e executa homem após ele negar ser o alvo",
+    "summary": "Um homem foi morto a tiros após ter a casa invadida por um grupo de seis a sete homens encapuzados, na madrugada desta sexta-feira (18), no bairro Benedito Bentes, em Maceió. Segundo uma testemunha, os criminosos procuravam por outra pessoa e executaram a vítima mesmo depois de…",
+    "url": "https://www.alagoas24horas.com.br/1781617/grupo-encapuzado-invade-casa-e-executa-homem-apos-ele-negar-ser-o-alvo",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-18T14:19:57Z",
+    "collectedAt": "2026-12-18T18:08:34Z"
+  },
+  {
+    "id": "fa3b3a4d12f23581",
+    "sourceId": "agencia-senado",
+    "outlet": "Agência Senado",
+    "title": "Áudio: Aprovado acompanhamento infantil até cinco anos para identificar autismo",
+    "summary": "O Senado aprovou na quarta-feira (16) projeto que institui a vigilância contínua e sistemática do desenvolvimento infantil no Sistema Único de Saúde (SUS) para identificar precocemente o Transtorno do Espectro Autista (TEA) e outros transtornos do neurodesenvolvimento. De acordo…",
+    "url": "https://www12.senado.leg.br/noticias/audios/2026/12/aprovado-acompanhamento-infantil-ate-cinco-anos-para-identificar-autismo",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-18T14:15:25Z",
+    "collectedAt": "2026-12-18T18:08:31Z"
+  },
+  {
+    "id": "205011a0077b94ed",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "Metrópoles Esportes transmitirá Campeonato Alagoano 2027 com exclusividade",
+    "summary": "CRB é o atual pentacampeão alagoano. Lucas Auditore O Metrópoles Esportes já é a nova casa do futebol brasileiro. Em 2026, o canal do YouTube focado em esportes do Grupo Metrópoles exibiu diversos campeonatos em vários esportes. E em 2027 não será diferente.Após negociação com a…",
+    "url": "https://www.gazetaweb.com/noticias/esportes/alagoano/metropoles-esportes-transmitira-campeonato-alagoano-2027-com-exclusividade-966196",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-18T14:11:25Z",
+    "collectedAt": "2026-12-18T18:08:34Z"
+  },
+  {
+    "id": "7989d63978ffc795",
+    "sourceId": "alagoas-24-horas",
+    "outlet": "Alagoas 24 Horas",
+    "title": "Idosa é encontrada morta dentro de casa; perícia identifica lesão íntima",
+    "summary": "Uma mulher de 64 anos foi encontrada morta em uma residência no conjunto Cucaú 2, em Rio Largo, na Região Metropolitana de Maceió, na noite desta quinta-feira (17). O caso está sob investigação e deverá esclarecer as circunstâncias da morte. ACOMPANHE O ALAGOAS 24 HORAS NO INSTA…",
+    "url": "https://www.alagoas24horas.com.br/1781615/idosa-e-encontrada-morta-dentro-de-casa-pericia-identifica-lesao-intima",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-18T14:11:17Z",
+    "collectedAt": "2026-12-18T18:08:34Z"
+  },
+  {
+    "id": "0027ba6c9a4ad3c1",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "TJ de Alagoas encerra ano judiciário com sessão extraordinária do Pleno",
+    "summary": "O presidente do Tribunal de Justiça de Alagoas (TJAL), Fábio Bittencourt, conduziu, nesta sexta (18), a última sessão do Pleno de 2026, realizada em caráter extraordinário. Ao avaliar a gestão, o desembargador destacou o sentimento de \"dever cumprido\".\"O Poder Judiciário deu dem…",
+    "url": "https://www.gazetaweb.com/alagoas/tj-de-alagoas-encerra-ano-judiciario-com-sessao-extraordinaria-do-pleno-966195",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-18T14:07:15Z",
+    "collectedAt": "2026-12-18T18:08:34Z"
+  },
+  {
+    "id": "4f9f8335216bc636",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "FIEA reacende memória afetiva de Maceió com o Natal de Luz na Casa da Indústria",
+    "summary": "A Federação das Indústrias do Estado de Alagoas (FIEA) retomou a tradicional iluminação do Natal de Luz na fachada da sua sede, a Casa da Indústria Napoleão Barbosa, no bairro do Farol. Localizado na avenida Fernandes Lima, principal corredor viário de Maceió, o edifício volta a…",
+    "url": "https://www.gazetaweb.com/noticias/maceio/fiea-reacende-memoria-afetiva-de-maceio-com-o-natal-de-luz-na-casa-da-industria-966194",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-18T14:04:27Z",
+    "collectedAt": "2026-12-18T18:08:34Z"
+  },
+  {
+    "id": "dfc852a39c262f42",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Mais Médicos abre 800 vagas em 588 cidades; bolsa é R$ 14,1 mil",
+    "summary": "O programa Mais Médicos, criado pelo governo para aumentar a presença de profissionais de medicina em áreas mais remotas e desassistidas do país, abriu seleção para 791 vagas em 588 municípios, de 26 estados. A bolsa formação recebida pelos médicos é R$ 14,1 mil bruta . A seleçã…",
+    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mais-medicos-abre-800-vagas-em-588-cidades-bolsa-e-r-141-mil",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-18T13:58:00Z",
+    "collectedAt": "2026-12-18T18:08:28Z"
+  },
+  {
+    "id": "da9ce3d659c9736d",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "Maíra Cardi transforma mansão de R$ 45 milhões em cenário natalino luxuoso",
+    "summary": "Depois de passar um período longe das redes sociais, Maíra Cardi voltou a compartilhar momentos de sua rotina neste final de ano. Em clima de Natal, a influenciadora mostrou os detalhes da decoração de sua mansão em Porto Feliz, no interior de São Paulo, e chamou a atenção pelo…",
+    "url": "https://www.gazetaweb.com/noticias/diversao-variedades/maira-cardi-transforma-mansao-de-r-45-milhoes-em-cenario-natalino-luxuoso-966193",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-18T13:52:50Z",
+    "collectedAt": "2026-12-18T18:08:34Z"
+  },
+  {
+    "id": "dc2aad34832f4064",
+    "sourceId": "alagoas-24-horas",
+    "outlet": "Alagoas 24 Horas",
+    "title": "Influenciador ‘Tempestade’ é encontrado morto em hotel à margem de rodovia",
+    "summary": "O influenciador Matheus Ângelo Gambini Mendes, de 27 anos, conhecido como “Tempestade”, foi encontrado morto em um quarto de hotel de Londrina, no Norte do Paraná. O local fica à margem da PR-445. A Polícia Militar (PM-PR) foi acionada no hotel depois que uma camareira ouviu um…",
+    "url": "https://www.alagoas24horas.com.br/1781612/influenciador-tempestade-e-encontrado-morto-em-hotel-a-margem-de-rodovia",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-18T13:52:26Z",
+    "collectedAt": "2026-12-18T18:08:34Z"
+  },
+  {
+    "id": "8b000509692630fd",
+    "sourceId": "agencia-senado",
+    "outlet": "Agência Senado",
+    "title": "Lei cria Força Nacional do SUS e estabelece regras para atuação em emergências",
+    "summary": "A Força Nacional do Sistema Único de Saúde (FN-SUS), responsável pelo atendimento a situações de emergência em saúde pública, como epidemias, desastres, acidentes com múltiplas vítimas e desassistência, passa a ter respaldo legal. O programa de cooperação busca apoiar estados e…",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/12/18/lei-cria-forca-nacional-do-sus-e-estabelece-regras-para-atuacao-em-emergencias",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-18T13:49:12Z",
+    "collectedAt": "2026-12-18T18:08:31Z"
+  },
+  {
+    "id": "afbbb54890869ff6",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "Bella Longuinho exibe marquinha de biquíni de fita e se compara a Virginia",
+    "summary": "Bella Longuinho, de 24 anos, chamou a atenção nas redes sociais ao mostrar o resultado de uma sessão de bronzeamento artificial. A influenciadora publicou uma foto diante do espelho e aproveitou para fazer uma brincadeira envolvendo Virginia Fonseca.No registro, Bella aparece us…",
+    "url": "https://www.gazetaweb.com/noticias/diversao-variedades/bella-longuinho-exibe-marquinha-de-biquini-de-fita-e-se-compara-a-virginia-966192",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-18T13:48:36Z",
+    "collectedAt": "2026-12-18T18:08:34Z"
+  },
+  {
+    "id": "5740312d73e3a17e",
+    "sourceId": "g1-alagoas",
+    "outlet": "g1 Alagoas",
+    "title": "PRF resgata 19 trabalhadores em condições análogas à escravidão em Alagoas e Pernambuco",
+    "summary": "PRF resgatou trabalhadores em situação análoga à escravidão no interior de AL e PE Divulgação/PRF A Polícia Rodoviária Federal (PRF) resgatou, na terça-feira (15), 19 trabalhadores em condições análogas a escravidão em Xexéu (PE) e Campestre (AL). 📱Participe do canal do g1 Alago…",
+    "url": "https://g1.globo.com/al/alagoas/noticia/2026/12/18/prf-resgata-19-trabalhadores-em-condicoes-analogas-a-escravidao-em-alagoas-e-pernambuco.ghtml",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-18T13:47:32Z",
+    "collectedAt": "2026-12-18T18:08:34Z"
+  },
+  {
+    "id": "a3c4ea3e84c30a35",
+    "sourceId": "alagoas-24-horas",
+    "outlet": "Alagoas 24 Horas",
+    "title": "PRF prende foragido da justiça e recupera veículo com sinais de adulteração",
+    "summary": "A Polícia Rodoviária Federal prendeu, nesta quinta-feira (17), um foragido da justiça e recuperou um veículo com sinais de adulteração no estado de Alagoas. A primeira ocorrência foi registrada por volta 11h, no município de Pilar, quando a equipe da PRF abordou uma motocicleta,…",
+    "url": "https://www.alagoas24horas.com.br/1781609/prf-prende-foragido-da-justica-e-recupera-veiculo-com-sinais-de-adulteracao",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-18T13:45:41Z",
+    "collectedAt": "2026-12-18T18:08:34Z"
+  },
+  {
+    "id": "fcddbe8e96d5728e",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "Juliette recebe elogios ao publicar registro de biquíni nas Maldivas",
+    "summary": "Em lua de mel com Kaique Cerveny nas Maldivas, Juliette publicou nesta sexta-feira (18) um vídeo de biquíni em uma praia do destino. A campeã do BBB 21 viu a postagem render muitos elogios dos seguidores em poucos minutos, segundo a Quem.Chuva de elogios“Sereia” foi a palavra qu…",
+    "url": "https://www.gazetaweb.com/noticias/diversao-variedades/juliette-recebe-elogios-ao-publicar-registro-de-biquini-nas-maldivas-966191",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-18T13:44:12Z",
+    "collectedAt": "2026-12-18T18:08:34Z"
+  },
+  {
+    "id": "e5a2433ac058d94b",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "PF prende Leonardo Valverde, apontado como elo entre Ibaneis e Vorcaro",
+    "summary": "A Polícia Federal (PF) prendeu, na noite de quinta-feira (17), em Brasília, o empresário Leonardo Valverde, apontado como elo entre Daniel Vorcaro, ex-dono do Banco Master, e Ibaneis Rocha, ex-governador do Distrito Federal. Valverde se entregou à PF por volta das 22h30, após re…",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-pf-prende-empresario-ligado-ibaneis-e-vorcaro",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-18T13:41:00Z",
+    "collectedAt": "2026-12-18T18:08:28Z"
+  },
+  {
+    "id": "ec24ca81bf22b4d0",
+    "sourceId": "alagoas-24-horas",
+    "outlet": "Alagoas 24 Horas",
+    "title": "PC prende sete investigados por esquema de procurações falsificadas",
+    "summary": "A Polícia Civil de Alagoas (PCAL) coordenou, nessa sexta-feira (18), a segunda fase da Operação Praedatorius Patronum, que investiga um esquema de compra e venda de procurações em lote, com assinaturas falsificadas, utilizadas para ajuizar ações judiciais em série contra institu…",
+    "url": "https://www.alagoas24horas.com.br/1781605/pc-prende-sete-investigados-por-esquema-de-procuracoes-falsificadas",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-18T13:35:42Z",
+    "collectedAt": "2026-12-18T18:08:34Z"
+  },
+  {
+    "id": "f9c314561aabed43",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "Futebol abre calendário dos Jogos Olímpicos de Los Angeles 2028",
+    "summary": "Estádio Rose Bowl será uma das sedes do futebol nas Olimpíadas de Los Angeles 2028 (Foto: Reprodução/Fifa). Os Jogos Olímpicos de Los Angeles 2028 terão o futebol masculino como responsável por abrir a programação esportiva do evento. A primeira partida da competição está marcad…",
+    "url": "https://www.gazetaweb.com/noticias/esportes/olimpiadas/futebol-abre-calendario-dos-jogos-olimpicos-de-los-angeles-2028-966190",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-18T13:33:00Z",
+    "collectedAt": "2026-12-18T18:08:34Z"
+  },
+  {
+    "id": "d0105aedabe3e6a1",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "Vasco define prioridades na janela e mapeia novos nomes; confira",
+    "summary": "Felipe e Pedrinho, diretor técnico e presidente do Vasco (Foto: Leandro Amorim/Vasco). Acertado com três reforços, o Vasco segue ativo no mercado de transferências e já mapeia novos nomes para suprir as principais carências do elenco. Entre as prioridades da diretoria estão a co…",
+    "url": "https://www.gazetaweb.com/noticias/esportes/nacional/vasco-define-prioridades-na-janela-e-mapeia-novos-nomes-confira-966189",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-18T13:29:28Z",
+    "collectedAt": "2026-12-18T18:08:34Z"
+  },
+  {
+    "id": "c4efca7f72fcc98c",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Contas externas têm déficit de US$ 4,4 bilhões em novembro",
+    "summary": "As contas externas brasileiras registraram déficit de US$ 4,4 bilhões em novembro de 2026, acima dos US$ 3,4 bilhões observados no mesmo mês do ano passado. Os dados foram divulgados nesta sexta-feira (18) pelo Banco Central (BC). As exportações de bens cresceram 24,3% na compar…",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/contas-externas-tem-deficit-de-us-44-bilhoes-em-novembro",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-18T13:27:00Z",
+    "collectedAt": "2026-12-18T18:08:28Z"
+  },
+  {
+    "id": "424c9b295f86b474",
+    "sourceId": "alagoas-24-horas",
+    "outlet": "Alagoas 24 Horas",
+    "title": "Prefeitura de Coruripe anuncia concurso com quase 300 vagas; Veja salários e cargos",
+    "summary": "O prefeito Marcelo Beltrão anunciou, nesta sexta-feira (18), a realização de um novo concurso público no município, com previsão de 289 vagas. A lei que cria novos cargos e amplia o número de vagas foi sancionada pelo gestor e publicada no Diário Oficial desta quinta-feira (17).…",
+    "url": "https://www.alagoas24horas.com.br/1781602/prefeitura-de-coruripe-anuncia-concurso-com-quase-300-vagas-veja-salarios-e-cargos",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-18T13:23:22Z",
+    "collectedAt": "2026-12-18T18:08:34Z"
+  },
+  {
+    "id": "d76f2efd48ff05c2",
+    "sourceId": "alagoas-24-horas",
+    "outlet": "Alagoas 24 Horas",
+    "title": "Rei Pelé tem rampas interditadas e PGE cobra solução de problemas estruturais",
+    "summary": "O acesso às Rampas 02 e 03 do Estádio Rei Pelé, em Maceió, deverá ser bloqueado imediatamente. A determinação consta em despacho da Procuradoria-Geral do Estado (PGE), publicado no Diário Oficial de Alagoas, que também estabelece a manutenção do isolamento de três alojamentos do…",
+    "url": "https://www.alagoas24horas.com.br/1781599/rei-pele-tem-rampas-interditadas-e-pge-cobra-solucao-de-problemas-estruturais",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-18T13:15:28Z",
+    "collectedAt": "2026-12-18T18:08:34Z"
+  },
+  {
+    "id": "dd49e625360f985e",
+    "sourceId": "dw-brasil",
+    "outlet": "DW Brasil",
+    "title": "Ucrânia lança novo ataque contra ponte da Crimeia, diz Rússia",
+    "summary": "Kremlin disse que ataque com drones interrompeu temporariamente o tráfego ferroviário na estrutura que liga a península anexada ao território russo. No mês passado, outro ataque destruiu via rodoviária da ponte.",
+    "url": "https://www.dw.com/pt-br/ucrânia-lança-novo-ataque-contra-ponte-da-crimeia-diz-rússia/a-80261874?maca=bra-rss-br-all-1030-xml-mrss",
+    "language": "pt-br",
+    "coverage": [
+      "brazil",
+      "world"
+    ],
+    "publishedAt": "2026-12-18T13:08:00Z",
+    "collectedAt": "2026-12-18T18:08:32Z"
+  },
+  {
+    "id": "7ed9657345d2849b",
+    "sourceId": "camara-noticias",
+    "outlet": "Câmara dos Deputados",
+    "title": "Comissão debate aplicação da Convenção de Haia em casos de violência doméstica",
+    "summary": "Convenção foi criada para combater sequestro internacional de crianças",
+    "url": "https://www.camara.leg.br/noticias/1331368-comissao-debate-aplicacao-da-convencao-de-haia-em-casos-de-violencia-domestica",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-18T13:00:00Z",
+    "collectedAt": "2026-12-18T18:08:29Z"
+  },
+  {
+    "id": "06ac562af8115f83",
+    "sourceId": "alagoas-24-horas",
+    "outlet": "Alagoas 24 Horas",
+    "title": "Polícia prende suspeito de participação no assassinato de jovem encontrada em Maceió",
+    "summary": "A Polícia Militar um homem, identificado apenas como ‘Mauricinho’ que pode ter participação no assassinato da jovem encontrada na tarde desta quinta, 17, em um terreno baldio no Cleto Marques Luz. A vítima foi identificada extraoficialmente como Isadora Rodrigues de Araújo, natu…",
+    "url": "https://www.alagoas24horas.com.br/1781595/policia-prende-suspeito-de-participacao-no-assassinato-de-jovem-encontrada-em-maceio",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-18T12:56:21Z",
+    "collectedAt": "2026-12-18T18:08:34Z"
+  },
+  {
+    "id": "6d52cef2a0371abe",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "Vai chover em Maceió? Confira a previsão do tempo para o fim de semana",
+    "summary": "Previsão para este fim de semana em AL indica variação de nebulosidade e possibilidade de chuvas leves. A previsão do tempo para este fim de semana em Alagoas indica variação de nebulosidade e possibilidade de chuvas leves e passageiras em Maceió e em áreas do litoral e da Zona…",
+    "url": "https://www.gazetaweb.com/alagoas/vai-chover-em-maceio-confira-a-previsao-do-tempo-para-o-fim-de-semana-966188",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-18T12:53:24Z",
+    "collectedAt": "2026-12-18T18:08:34Z"
+  },
+  {
+    "id": "379e31b0874db165",
+    "sourceId": "alagoas-24-horas",
+    "outlet": "Alagoas 24 Horas",
+    "title": "Após frustração com Flamengo, André Jardine é anunciado por time da MLS",
+    "summary": "O técnico André Jardine, campeão olímpico com a Seleção Brasileira em Tóquio 2020, foi anunciado nesta quinta-feira (17) como novo comandante do Orlando City, da Major League Soccer (MLS), dos Estados Unidos. O treinador brasileiro, que era o plano A do Flamengo para substituir…",
+    "url": "https://www.alagoas24horas.com.br/1781592/apos-frustracao-com-flamengo-andre-jardine-e-anunciado-por-time-da-mls",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-18T12:46:33Z",
+    "collectedAt": "2026-12-18T18:08:34Z"
+  },
+  {
     "id": "55467ce2455102d2",
     "sourceId": "alagoas-24-horas",
     "outlet": "Alagoas 24 Horas",
@@ -11,7 +956,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T12:42:34Z",
-    "collectedAt": "2026-12-18T12:48:21Z"
+    "collectedAt": "2026-12-18T18:08:34Z"
   },
   {
     "id": "ebfef10f13cc245b",
@@ -25,7 +970,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T12:40:14Z",
-    "collectedAt": "2026-12-18T12:48:21Z"
+    "collectedAt": "2026-12-18T18:08:34Z"
   },
   {
     "id": "4a975c7307219e2a",
@@ -39,7 +984,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T12:33:33Z",
-    "collectedAt": "2026-12-18T12:48:21Z"
+    "collectedAt": "2026-12-18T18:08:34Z"
   },
   {
     "id": "00e8aedc8f6ac1b0",
@@ -53,13 +998,41 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T12:32:00Z",
-    "collectedAt": "2026-12-18T12:48:17Z"
+    "collectedAt": "2026-12-18T18:08:29Z"
+  },
+  {
+    "id": "2f2cd03307c28458",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "O futebol alagoano não começou com a gente",
+    "summary": "João José e Waldemir Rodrigues: duas referências da crônica esportiva que ajudaram a escrever a história do futebol alagoano e a construir a memória afetiva de gerações.. Marlon Araújo Jorginho Siri queria saber em qual posição jogaria. O técnico Hélio Miranda, já a caminho do g…",
+    "url": "https://www.gazetaweb.com/blogs/blog-do-marlon/o-futebol-alagoano-nao-comecou-com-a-gente-966149",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-18T12:30:11Z",
+    "collectedAt": "2026-12-18T18:08:34Z"
+  },
+  {
+    "id": "fe3c5de6a75f77b5",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "Satélites detectam novas manchas de óleo em praias do Nordeste",
+    "summary": "— Foto: Reprodução/X Satélites utilizados pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama) identificaram duas manchas de óleo no mar, nas proximidades do litoral sul da Paraíba. As imagens fazem parte do monitoramento realizado pelo órgão par…",
+    "url": "https://www.gazetaweb.com/noticias/brasil/satelites-detectam-novas-manchas-de-oleo-em-praias-do-nordeste-966187",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-18T12:27:16Z",
+    "collectedAt": "2026-12-18T18:08:34Z"
   },
   {
     "id": "9b0b7a98e19b93d0",
     "sourceId": "alagoas-24-horas",
     "outlet": "Alagoas 24 Horas",
-    "title": "Trabalhadores são resgatados em situação análoga à escravião em cidades de AL e PE",
+    "title": "Trabalhadores são resgatados em situação análoga à escravidão em cidades de AL e PE",
     "summary": "Dezenove trabalhadores foram resgatados de condições análogas à escravidão durante uma fiscalização realizada na terça-feira (15) em áreas rurais de Xexéu, em Pernambuco, e Campestre, em Alagoas. As vítimas trabalhavam no corte de cana-de-açúcar e estavam submetidas a jornadas e…",
     "url": "https://www.alagoas24horas.com.br/1781581/trabalhadores-sao-resgatados-em-situacao-analoga-a-escraviao-em-cidades-de-al-e-pe",
     "language": "pt-br",
@@ -67,13 +1040,13 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T12:24:26Z",
-    "collectedAt": "2026-12-18T12:48:21Z"
+    "collectedAt": "2026-12-18T18:08:34Z"
   },
   {
     "id": "4bd09c123f075041",
     "sourceId": "agencia-senado",
     "outlet": "Agência Senado",
-    "title": "Vídeo: Ao vivo: CDH debate regras da Anvisa para emagrecedores manipulados – 18/12/26",
+    "title": "Vídeo: CDH debate regras da Anvisa para emagrecedores manipulados – 18/12/26",
     "summary": "",
     "url": "https://www12.senado.leg.br/noticias/videos/2026/12/ao-vivo-cdh-debate-regras-da-anvisa-para-emagrecedores-manipulados-2013-18-12-26",
     "language": "pt-br",
@@ -81,7 +1054,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T12:24:11Z",
-    "collectedAt": "2026-12-18T12:48:18Z"
+    "collectedAt": "2026-12-18T18:08:31Z"
   },
   {
     "id": "ba89d982347022fa",
@@ -96,7 +1069,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T12:19:52Z",
-    "collectedAt": "2026-12-18T12:48:19Z"
+    "collectedAt": "2026-12-18T18:08:32Z"
   },
   {
     "id": "b7b51a133cdde589",
@@ -110,7 +1083,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T12:19:00Z",
-    "collectedAt": "2026-12-18T12:48:17Z"
+    "collectedAt": "2026-12-18T18:08:29Z"
   },
   {
     "id": "8a37a74b0d9f5049",
@@ -125,7 +1098,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T12:19:00Z",
-    "collectedAt": "2026-12-18T12:48:19Z"
+    "collectedAt": "2026-12-18T18:08:32Z"
   },
   {
     "id": "7c9adb120f4baf13",
@@ -139,7 +1112,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T12:06:18Z",
-    "collectedAt": "2026-12-18T12:48:18Z"
+    "collectedAt": "2026-12-18T18:08:31Z"
   },
   {
     "id": "835d2a49210edeea",
@@ -153,7 +1126,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T12:04:50Z",
-    "collectedAt": "2026-12-18T12:48:21Z"
+    "collectedAt": "2026-12-18T18:08:34Z"
   },
   {
     "id": "cbca702e9f608b0e",
@@ -168,7 +1141,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T12:03:05Z",
-    "collectedAt": "2026-12-18T12:48:19Z"
+    "collectedAt": "2026-12-18T18:08:32Z"
   },
   {
     "id": "759def1a96b6fe5e",
@@ -182,7 +1155,63 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T12:02:06Z",
-    "collectedAt": "2026-12-18T12:48:21Z"
+    "collectedAt": "2026-12-18T18:08:34Z"
+  },
+  {
+    "id": "3af9c508290be6ac",
+    "sourceId": "un-news",
+    "outlet": "ONU News",
+    "title": "RD Congo: Ataques em hospitais fazem ebola se espalhar ainda mais",
+    "summary": "Atuação de grupos armados gera medo aos moradores e aos profissionais de saúde; pacientes e pessoas com suspeita de infecção fogem em busca de segurança, mas levam consigo a doença, dificultando ações de controle e rastreamento; violência impede congoleses de chegar a unidades d…",
+    "url": "https://news.un.org/feed/view/pt/story/2026/12/1855209",
+    "language": "pt-br",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-18T12:00:00Z",
+    "collectedAt": "2026-12-18T18:08:29Z"
+  },
+  {
+    "id": "19acb837009de415",
+    "sourceId": "un-news",
+    "outlet": "ONU News",
+    "title": "Índia precisa efetivar direitos de pessoas com deficiência, diz relatora da ONU",
+    "summary": "Recomendações da especialista independente sobre o tema incluem dados confiáveis, autonomia e independência, emprego em áreas como IA e foco em mulheres e meninas; relatora especial da ONU defende ainda o reforço de direitos do grupo.",
+    "url": "https://news.un.org/feed/view/pt/story/2026/12/1855175",
+    "language": "pt-br",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-18T12:00:00Z",
+    "collectedAt": "2026-12-18T18:08:29Z"
+  },
+  {
+    "id": "c2c08dc1bf1ae4f9",
+    "sourceId": "un-news",
+    "outlet": "ONU News",
+    "title": "ONU: Tráfico de drogas ameaça paz na África Ocidental e corrói instituições",
+    "summary": "Enviado especial das Nações Unidas na região e no Sahel diz que com avanço, as transações deixaram de ser apenas uma questão de trânsito internacional para se tornar uma ameaça direta à estabilidade política, saúde pública e segurança regional.",
+    "url": "https://news.un.org/feed/view/pt/story/2026/12/1855163",
+    "language": "pt-br",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-18T12:00:00Z",
+    "collectedAt": "2026-12-18T18:08:29Z"
+  },
+  {
+    "id": "a5b3f753602284bd",
+    "sourceId": "un-news",
+    "outlet": "ONU News",
+    "title": "Em Dia Internacional, ONU diz que migração bem gerida é força para o bem",
+    "summary": "São 168 milhões de trabalhadores vivendo fora de seus países de origem em movimento que impulsiona desenvolvimento de diversas formas; para secretário-geral, migração traz prosperidade e faz parte de mundo interconectado; remessas impactam 1 bilhão de pessoas.",
+    "url": "https://news.un.org/feed/view/pt/story/2026/12/1855204",
+    "language": "pt-br",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-18T12:00:00Z",
+    "collectedAt": "2026-12-18T18:08:29Z"
   },
   {
     "id": "2443254a74138a35",
@@ -196,7 +1225,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T11:57:35Z",
-    "collectedAt": "2026-12-18T12:48:20Z"
+    "collectedAt": "2026-12-18T18:08:34Z"
   },
   {
     "id": "d50e615c649e5bfd",
@@ -211,7 +1240,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T11:54:53Z",
-    "collectedAt": "2026-12-18T12:48:19Z"
+    "collectedAt": "2026-12-18T18:08:32Z"
   },
   {
     "id": "2fc0657743041304",
@@ -225,7 +1254,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T11:53:52Z",
-    "collectedAt": "2026-12-18T12:48:21Z"
+    "collectedAt": "2026-12-18T18:08:34Z"
   },
   {
     "id": "78ae6d09b7835600",
@@ -239,7 +1268,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T11:53:30Z",
-    "collectedAt": "2026-12-18T12:48:18Z"
+    "collectedAt": "2026-12-18T18:08:31Z"
   },
   {
     "id": "4a3c6894f754537d",
@@ -295,7 +1324,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T11:31:31Z",
-    "collectedAt": "2026-12-18T12:48:21Z"
+    "collectedAt": "2026-12-18T18:08:34Z"
   },
   {
     "id": "255bc13aba6ae774",
@@ -310,7 +1339,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T11:25:23Z",
-    "collectedAt": "2026-12-18T12:48:19Z"
+    "collectedAt": "2026-12-18T18:08:32Z"
   },
   {
     "id": "9e5dd174ad748d8d",
@@ -338,7 +1367,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T11:10:34Z",
-    "collectedAt": "2026-12-18T12:48:21Z"
+    "collectedAt": "2026-12-18T18:08:34Z"
   },
   {
     "id": "2ab66a16e70c658b",
@@ -353,7 +1382,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T11:09:06Z",
-    "collectedAt": "2026-12-18T12:48:19Z"
+    "collectedAt": "2026-12-18T18:08:32Z"
   },
   {
     "id": "f5cb26c5ab6d35bf",
@@ -368,7 +1397,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T11:04:00Z",
-    "collectedAt": "2026-12-18T12:48:19Z"
+    "collectedAt": "2026-12-18T18:08:32Z"
   },
   {
     "id": "c00f190f12859961",
@@ -382,21 +1411,21 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T10:59:10Z",
-    "collectedAt": "2026-12-18T12:48:21Z"
+    "collectedAt": "2026-12-18T18:08:34Z"
   },
   {
     "id": "ceb613302bc6f024",
     "sourceId": "g1-alagoas",
     "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para São Sebastião (AL): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-    "summary": "Previsão do tempo hoje em São Sebastião g1 A previsão do tempo para esta sexta-feira (18) para São Sebastião (AL) é de sol com muitas nuvens e períodos de céu nublado. Noite com pancadas de chuva. As máximas são de 35°C e as mínimas de 24°C. Clique aqui para ver a previsão em to…",
+    "title": "Previsão do tempo hoje para São Sebastião (AL): Sol com algumas nuvens; não chove",
+    "summary": "Previsão do tempo hoje em São Sebastião g1 A previsão do tempo para esta sexta-feira (18) para São Sebastião (AL) é de sol com algumas nuvens. Não chove. As máximas são de 35°C e as mínimas de 25°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com algum…",
     "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-sao-sebastiao-al-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
     "language": "pt-br",
     "coverage": [
       "alagoas"
     ],
     "publishedAt": "2026-12-18T10:30:07Z",
-    "collectedAt": "2026-12-18T12:48:20Z"
+    "collectedAt": "2026-12-18T18:08:34Z"
   },
   {
     "id": "3b75e4d22a399b6f",
@@ -481,7 +1510,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T10:13:00Z",
-    "collectedAt": "2026-12-18T12:48:19Z"
+    "collectedAt": "2026-12-18T18:08:32Z"
   },
   {
     "id": "b60210cedaabaa2f",
@@ -496,7 +1525,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T10:11:00Z",
-    "collectedAt": "2026-12-18T12:48:19Z"
+    "collectedAt": "2026-12-18T18:08:32Z"
   },
   {
     "id": "2fe6f417e23fa4ef",
@@ -609,7 +1638,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T09:55:00Z",
-    "collectedAt": "2026-12-18T12:48:19Z"
+    "collectedAt": "2026-12-18T18:08:32Z"
   },
   {
     "id": "1eefac01fe5f0b9c",
@@ -806,7 +1835,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T08:26:39Z",
-    "collectedAt": "2026-12-18T12:48:19Z"
+    "collectedAt": "2026-12-18T18:08:32Z"
   },
   {
     "id": "778c4c99ebf43b32",
@@ -904,133 +1933,133 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T04:29:44Z",
-    "collectedAt": "2026-12-18T12:48:20Z"
+    "collectedAt": "2026-12-18T18:08:34Z"
   },
   {
     "id": "2636b2f7261f4ce6",
     "sourceId": "g1-alagoas",
     "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para São Miguel dos Campos (AL): Sol com muitas nuvens e pancadas de chuva à tarde; muitas nuvens à noite, sem chuva",
-    "summary": "Previsão do tempo hoje em São Miguel dos Campos g1 A previsão do tempo para esta sexta-feira (18) para São Miguel dos Campos (AL) é de sol com muitas nuvens e pancadas de chuva à tarde. Muitas nuvens à noite, sem chuva. As máximas são de 32°C e as mínimas de 25°C. Clique aqui pa…",
+    "title": "Previsão do tempo hoje para São Miguel dos Campos (AL): Sol com muitas nuvens de manhã e pancadas de chuva à tarde; à noite, a chuva para",
+    "summary": "Previsão do tempo hoje em São Miguel dos Campos g1 A previsão do tempo para esta sexta-feira (18) para São Miguel dos Campos (AL) é de sol com muitas nuvens de manhã e pancadas de chuva à tarde. À noite, a chuva para. As máximas são de 33°C e as mínimas de 25°C. Clique aqui para…",
     "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-sao-miguel-dos-campos-al-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-muitas-nuvens-a-noite-sem-chuva.ghtml",
     "language": "pt-br",
     "coverage": [
       "alagoas"
     ],
     "publishedAt": "2026-12-18T04:29:38Z",
-    "collectedAt": "2026-12-18T12:48:20Z"
+    "collectedAt": "2026-12-18T18:08:34Z"
   },
   {
     "id": "613f7dc0def1b8bc",
     "sourceId": "g1-alagoas",
     "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para Teotônio Vilela (AL): Sol com muitas nuvens e pancadas de chuva à tarde; muitas nuvens à noite, sem chuva",
-    "summary": "Previsão do tempo hoje em Teotônio Vilela g1 A previsão do tempo para esta sexta-feira (18) para Teotônio Vilela (AL) é de sol com muitas nuvens e pancadas de chuva à tarde. Muitas nuvens à noite, sem chuva. As máximas são de 34°C e as mínimas de 25°C. Clique aqui para ver a pre…",
+    "title": "Previsão do tempo hoje para Teotônio Vilela (AL): Sol com algumas nuvens; não chove",
+    "summary": "Previsão do tempo hoje em Teotônio Vilela g1 A previsão do tempo para esta sexta-feira (18) para Teotônio Vilela (AL) é de sol com algumas nuvens. Não chove. As máximas são de 34°C e as mínimas de 25°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com a…",
     "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-teotonio-vilela-al-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-muitas-nuvens-a-noite-sem-chuva.ghtml",
     "language": "pt-br",
     "coverage": [
       "alagoas"
     ],
     "publishedAt": "2026-12-18T04:29:37Z",
-    "collectedAt": "2026-12-18T12:48:20Z"
+    "collectedAt": "2026-12-18T18:08:34Z"
   },
   {
     "id": "578d72c159fb082c",
     "sourceId": "g1-alagoas",
     "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para Santana do Ipanema (AL): Sol com algumas nuvens; não chove",
-    "summary": "Previsão do tempo hoje em Santana do Ipanema g1 A previsão do tempo para esta sexta-feira (18) para Santana do Ipanema (AL) é de sol com algumas nuvens. Não chove. As máximas são de 38°C e as mínimas de 24°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol…",
+    "title": "Previsão do tempo hoje para Santana do Ipanema (AL): Dia de sol com aumento de nuvens a partir da tarde; não chove",
+    "summary": "Previsão do tempo hoje em Santana do Ipanema g1 A previsão do tempo para esta sexta-feira (18) para Santana do Ipanema (AL) é de dia de sol com aumento de nuvens a partir da tarde. Não chove. As máximas são de 38°C e as mínimas de 24°C. Clique aqui para ver a previsão em todo o…",
     "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-santana-do-ipanema-al-sol-com-algumas-nuvens-nao-chove.ghtml",
     "language": "pt-br",
     "coverage": [
       "alagoas"
     ],
     "publishedAt": "2026-12-18T04:29:37Z",
-    "collectedAt": "2026-12-18T12:48:20Z"
+    "collectedAt": "2026-12-18T18:08:34Z"
   },
   {
     "id": "43b535d9705daa66",
     "sourceId": "g1-alagoas",
     "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para Palmeira dos Índios (AL): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva",
-    "summary": "Previsão do tempo hoje em Palmeira dos Índios g1 A previsão do tempo para esta sexta-feira (18) para Palmeira dos Índios (AL) é de sol e muitas nuvens à tarde. À noite ocorrem pancadas de chuva. As máximas são de 35°C e as mínimas de 24°C. Clique aqui para ver a previsão em todo…",
+    "title": "Previsão do tempo hoje para Palmeira dos Índios (AL): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
+    "summary": "Previsão do tempo hoje em Palmeira dos Índios g1 A previsão do tempo para esta sexta-feira (18) para Palmeira dos Índios (AL) é de sol com aumento de nuvens ao longo do dia. À noite ocorrem pancadas de chuva. As máximas são de 35°C e as mínimas de 24°C. Clique aqui para ver a pr…",
     "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-palmeira-dos-indios-al-sol-e-muitas-nuvens-a-tarde-a-noite-ocorrem-pancadas-de-chuva.ghtml",
     "language": "pt-br",
     "coverage": [
       "alagoas"
     ],
     "publishedAt": "2026-12-18T04:29:36Z",
-    "collectedAt": "2026-12-18T12:48:20Z"
+    "collectedAt": "2026-12-18T18:08:34Z"
   },
   {
     "id": "1f4f206ca05a85db",
     "sourceId": "g1-alagoas",
     "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para Roteiro (AL): Sol com muitas nuvens e pancadas de chuva à tarde; muitas nuvens à noite, sem chuva",
-    "summary": "Previsão do tempo hoje em Roteiro g1 A previsão do tempo para esta sexta-feira (18) para Roteiro (AL) é de sol com muitas nuvens e pancadas de chuva à tarde. Muitas nuvens à noite, sem chuva. As máximas são de 32°C e as mínimas de 25°C. Clique aqui para ver a previsão em todo o…",
+    "title": "Previsão do tempo hoje para Roteiro (AL): Sol com muitas nuvens de manhã e pancadas de chuva à tarde; à noite, a chuva para",
+    "summary": "Previsão do tempo hoje em Roteiro g1 A previsão do tempo para esta sexta-feira (18) para Roteiro (AL) é de sol com muitas nuvens de manhã e pancadas de chuva à tarde. À noite, a chuva para. As máximas são de 32°C e as mínimas de 25°C. Clique aqui para ver a previsão em todo o Br…",
     "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-roteiro-al-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-muitas-nuvens-a-noite-sem-chuva.ghtml",
     "language": "pt-br",
     "coverage": [
       "alagoas"
     ],
     "publishedAt": "2026-12-18T04:29:36Z",
-    "collectedAt": "2026-12-18T12:48:20Z"
+    "collectedAt": "2026-12-18T18:08:34Z"
   },
   {
     "id": "62a1f36539a989af",
     "sourceId": "g1-alagoas",
     "outlet": "g1 Alagoas",
     "title": "Previsão do tempo hoje para União dos Palmares (AL): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
-    "summary": "Previsão do tempo hoje em União dos Palmares g1 A previsão do tempo para esta sexta-feira (18) para União dos Palmares (AL) é de sol com muitas nuvens. Pancadas de chuva à tarde e à noite. As máximas são de 32°C e as mínimas de 24°C. Clique aqui para ver a previsão em todo o Bra…",
+    "summary": "Previsão do tempo hoje em União dos Palmares g1 A previsão do tempo para esta sexta-feira (18) para União dos Palmares (AL) é de sol com muitas nuvens. Pancadas de chuva à tarde e à noite. As máximas são de 33°C e as mínimas de 24°C. Clique aqui para ver a previsão em todo o Bra…",
     "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-uniao-dos-palmares-al-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
     "language": "pt-br",
     "coverage": [
       "alagoas"
     ],
     "publishedAt": "2026-12-18T04:29:36Z",
-    "collectedAt": "2026-12-18T12:48:20Z"
+    "collectedAt": "2026-12-18T18:08:34Z"
   },
   {
     "id": "f2e11988b7c7920c",
     "sourceId": "g1-alagoas",
     "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para Piaçabuçu (AL): Sol com algumas nuvens e chuva passageira; à noite, muitas nuvens mas com tempo firme",
-    "summary": "Previsão do tempo hoje em Piaçabuçu g1 A previsão do tempo para esta sexta-feira (18) para Piaçabuçu (AL) é de sol com algumas nuvens e chuva passageira. À noite, muitas nuvens mas com tempo firme. As máximas são de 33°C e as mínimas de 26°C. Clique aqui para ver a previsão em t…",
+    "title": "Previsão do tempo hoje para Piaçabuçu (AL): Sol com algumas nuvens e chuva passageira durante o dia; à noite o tempo fica firme",
+    "summary": "Previsão do tempo hoje em Piaçabuçu g1 A previsão do tempo para esta sexta-feira (18) para Piaçabuçu (AL) é de sol com algumas nuvens e chuva passageira durante o dia. À noite o tempo fica firme. As máximas são de 31°C e as mínimas de 26°C. Clique aqui para ver a previsão em tod…",
     "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-piacabucu-al-sol-com-algumas-nuvens-e-chuva-passageira-a-noite-muitas-nuvens-mas-com-tempo-firme.ghtml",
     "language": "pt-br",
     "coverage": [
       "alagoas"
     ],
     "publishedAt": "2026-12-18T04:29:34Z",
-    "collectedAt": "2026-12-18T12:48:20Z"
+    "collectedAt": "2026-12-18T18:08:34Z"
   },
   {
     "id": "1519748fdce014ea",
     "sourceId": "g1-alagoas",
     "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para São Luís do Quitunde (AL): Sol com muitas nuvens e pancadas de chuva à tarde; muitas nuvens à noite, sem chuva",
-    "summary": "Previsão do tempo hoje em São Luís do Quitunde g1 A previsão do tempo para esta sexta-feira (18) para São Luís do Quitunde (AL) é de sol com muitas nuvens e pancadas de chuva à tarde. Muitas nuvens à noite, sem chuva. As máximas são de 31°C e as mínimas de 25°C. Clique aqui para…",
+    "title": "Previsão do tempo hoje para São Luís do Quitunde (AL): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+    "summary": "Previsão do tempo hoje em São Luís do Quitunde g1 A previsão do tempo para esta sexta-feira (18) para São Luís do Quitunde (AL) é de sol com muitas nuvens. Pancadas de chuva à tarde e à noite. As máximas são de 31°C e as mínimas de 25°C. Clique aqui para ver a previsão em todo o…",
     "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-sao-luis-do-quitunde-al-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-muitas-nuvens-a-noite-sem-chuva.ghtml",
     "language": "pt-br",
     "coverage": [
       "alagoas"
     ],
     "publishedAt": "2026-12-18T04:29:33Z",
-    "collectedAt": "2026-12-18T12:48:20Z"
+    "collectedAt": "2026-12-18T18:08:34Z"
   },
   {
     "id": "26bff87d679d5396",
     "sourceId": "g1-alagoas",
     "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para São Miguel dos Milagres (AL): Sol com muitas nuvens e pancadas de chuva à tarde; muitas nuvens à noite, sem chuva",
-    "summary": "Previsão do tempo hoje em São Miguel dos Milagres g1 A previsão do tempo para esta sexta-feira (18) para São Miguel dos Milagres (AL) é de sol com muitas nuvens e pancadas de chuva à tarde. Muitas nuvens à noite, sem chuva. As máximas são de 31°C e as mínimas de 25°C. Clique aqu…",
+    "title": "Previsão do tempo hoje para São Miguel dos Milagres (AL): Sol com algumas nuvens e chuva passageira; à noite, muitas nuvens mas com tempo firme",
+    "summary": "Previsão do tempo hoje em São Miguel dos Milagres g1 A previsão do tempo para esta sexta-feira (18) para São Miguel dos Milagres (AL) é de sol com algumas nuvens e chuva passageira. À noite, muitas nuvens mas com tempo firme. As máximas são de 31°C e as mínimas de 25°C. Clique a…",
     "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-sao-miguel-dos-milagres-al-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-muitas-nuvens-a-noite-sem-chuva.ghtml",
     "language": "pt-br",
     "coverage": [
       "alagoas"
     ],
     "publishedAt": "2026-12-18T04:29:32Z",
-    "collectedAt": "2026-12-18T12:48:20Z"
+    "collectedAt": "2026-12-18T18:08:34Z"
   },
   {
     "id": "ccecc43c8c92f11a",
@@ -1044,7 +2073,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T04:29:32Z",
-    "collectedAt": "2026-12-18T12:48:20Z"
+    "collectedAt": "2026-12-18T18:08:34Z"
   },
   {
     "id": "a91221204a98600b",
@@ -1058,63 +2087,63 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T04:29:32Z",
-    "collectedAt": "2026-12-18T12:48:20Z"
+    "collectedAt": "2026-12-18T18:08:34Z"
   },
   {
     "id": "5176d240e89452e7",
     "sourceId": "g1-alagoas",
     "outlet": "g1 Alagoas",
     "title": "Previsão do tempo hoje para Olho D'Água do Casado (AL): Sol com algumas nuvens; não chove",
-    "summary": "Previsão do tempo hoje em Olho D'Água do Casado g1 A previsão do tempo para esta sexta-feira (18) para Olho D'Água do Casado (AL) é de sol com algumas nuvens. Não chove. As máximas são de 38°C e as mínimas de 25°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manh…",
+    "summary": "Previsão do tempo hoje em Olho D'Água do Casado g1 A previsão do tempo para esta sexta-feira (18) para Olho D'Água do Casado (AL) é de sol com algumas nuvens. Não chove. As máximas são de 39°C e as mínimas de 25°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manh…",
     "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-olho-d-agua-do-casado-al-sol-com-algumas-nuvens-nao-chove.ghtml",
     "language": "pt-br",
     "coverage": [
       "alagoas"
     ],
     "publishedAt": "2026-12-18T04:29:32Z",
-    "collectedAt": "2026-12-18T12:48:20Z"
+    "collectedAt": "2026-12-18T18:08:34Z"
   },
   {
     "id": "46beca61a9c2ff7b",
     "sourceId": "g1-alagoas",
     "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para Viçosa (AL): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
-    "summary": "Previsão do tempo hoje em Viçosa g1 A previsão do tempo para esta sexta-feira (18) para Viçosa (AL) é de sol com muitas nuvens. Pancadas de chuva à tarde e à noite. As máximas são de 33°C e as mínimas de 24°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, so…",
+    "title": "Previsão do tempo hoje para Viçosa (AL): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens",
+    "summary": "Previsão do tempo hoje em Viçosa g1 A previsão do tempo para esta sexta-feira (18) para Viçosa (AL) é de sol com muitas nuvens durante o dia e períodos de céu nublado. Noite com poucas nuvens. As máximas são de 33°C e as mínimas de 24°C. Clique aqui para ver a previsão em todo o…",
     "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-vicosa-al-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
     "language": "pt-br",
     "coverage": [
       "alagoas"
     ],
     "publishedAt": "2026-12-18T04:29:31Z",
-    "collectedAt": "2026-12-18T12:48:20Z"
+    "collectedAt": "2026-12-18T18:08:34Z"
   },
   {
     "id": "9e6fe33d309b5236",
     "sourceId": "g1-alagoas",
     "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para Traipu (AL): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
-    "summary": "Previsão do tempo hoje em Traipu g1 A previsão do tempo para esta sexta-feira (18) para Traipu (AL) é de sol com aumento de nuvens ao longo do dia. À noite ocorrem pancadas de chuva. As máximas são de 37°C e as mínimas de 25°C. Clique aqui para ver a previsão em todo o Brasil. D…",
+    "title": "Previsão do tempo hoje para Traipu (AL): Sol com algumas nuvens; não chove",
+    "summary": "Previsão do tempo hoje em Traipu g1 A previsão do tempo para esta sexta-feira (18) para Traipu (AL) é de sol com algumas nuvens. Não chove. As máximas são de 38°C e as mínimas de 25°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com algumas nuvens. No…",
     "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-traipu-al-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml",
     "language": "pt-br",
     "coverage": [
       "alagoas"
     ],
     "publishedAt": "2026-12-18T04:29:29Z",
-    "collectedAt": "2026-12-18T12:48:20Z"
+    "collectedAt": "2026-12-18T18:08:34Z"
   },
   {
     "id": "0c8a925f55fc4a42",
     "sourceId": "g1-alagoas",
     "outlet": "g1 Alagoas",
     "title": "Previsão do tempo hoje para Taquarana (AL): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
-    "summary": "Previsão do tempo hoje em Taquarana g1 A previsão do tempo para esta sexta-feira (18) para Taquarana (AL) é de sol e aumento de nuvens de manhã. Pancadas de chuva à tarde e à noite. As máximas são de 34°C e as mínimas de 24°C. Clique aqui para ver a previsão em todo o Brasil. Du…",
+    "summary": "Previsão do tempo hoje em Taquarana g1 A previsão do tempo para esta sexta-feira (18) para Taquarana (AL) é de sol e aumento de nuvens de manhã. Pancadas de chuva à tarde e à noite. As máximas são de 35°C e as mínimas de 24°C. Clique aqui para ver a previsão em todo o Brasil. Du…",
     "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-taquarana-al-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
     "language": "pt-br",
     "coverage": [
       "alagoas"
     ],
     "publishedAt": "2026-12-18T04:29:28Z",
-    "collectedAt": "2026-12-18T12:48:20Z"
+    "collectedAt": "2026-12-18T18:08:34Z"
   },
   {
     "id": "411c4f0cfe08e656",
@@ -1128,91 +2157,91 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T04:29:27Z",
-    "collectedAt": "2026-12-18T12:48:20Z"
+    "collectedAt": "2026-12-18T18:08:34Z"
   },
   {
     "id": "cb181fc801ebf9ed",
     "sourceId": "g1-alagoas",
     "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para São José da Tapera (AL): Sol com algumas nuvens; não chove",
-    "summary": "Previsão do tempo hoje em São José da Tapera g1 A previsão do tempo para esta sexta-feira (18) para São José da Tapera (AL) é de sol com algumas nuvens. Não chove. As máximas são de 38°C e as mínimas de 25°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol…",
+    "title": "Previsão do tempo hoje para São José da Tapera (AL): Dia de sol com aumento de nuvens a partir da tarde; não chove",
+    "summary": "Previsão do tempo hoje em São José da Tapera g1 A previsão do tempo para esta sexta-feira (18) para São José da Tapera (AL) é de dia de sol com aumento de nuvens a partir da tarde. Não chove. As máximas são de 39°C e as mínimas de 25°C. Clique aqui para ver a previsão em todo o…",
     "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-sao-jose-da-tapera-al-sol-com-algumas-nuvens-nao-chove.ghtml",
     "language": "pt-br",
     "coverage": [
       "alagoas"
     ],
     "publishedAt": "2026-12-18T04:29:24Z",
-    "collectedAt": "2026-12-18T12:48:20Z"
+    "collectedAt": "2026-12-18T18:08:34Z"
   },
   {
     "id": "ccf4edd97ab9a6d5",
     "sourceId": "g1-alagoas",
     "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para Poço das Trincheiras (AL): Sol com algumas nuvens; não chove",
-    "summary": "Previsão do tempo hoje em Poço das Trincheiras g1 A previsão do tempo para esta sexta-feira (18) para Poço das Trincheiras (AL) é de sol com algumas nuvens. Não chove. As máximas são de 37°C e as mínimas de 24°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã,…",
+    "title": "Previsão do tempo hoje para Poço das Trincheiras (AL): Dia de sol com aumento de nuvens a partir da tarde; não chove",
+    "summary": "Previsão do tempo hoje em Poço das Trincheiras g1 A previsão do tempo para esta sexta-feira (18) para Poço das Trincheiras (AL) é de dia de sol com aumento de nuvens a partir da tarde. Não chove. As máximas são de 37°C e as mínimas de 24°C. Clique aqui para ver a previsão em tod…",
     "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-poco-das-trincheiras-al-sol-com-algumas-nuvens-nao-chove.ghtml",
     "language": "pt-br",
     "coverage": [
       "alagoas"
     ],
     "publishedAt": "2026-12-18T04:29:23Z",
-    "collectedAt": "2026-12-18T12:48:20Z"
+    "collectedAt": "2026-12-18T18:08:34Z"
   },
   {
     "id": "bfab1747a2159c74",
     "sourceId": "g1-alagoas",
     "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para Tanque D'Arca (AL): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
-    "summary": "Previsão do tempo hoje em Tanque D'Arca g1 A previsão do tempo para esta sexta-feira (18) para Tanque D'Arca (AL) é de sol com muitas nuvens. Pancadas de chuva à tarde e à noite. As máximas são de 34°C e as mínimas de 24°C. Clique aqui para ver a previsão em todo o Brasil. Duran…",
+    "title": "Previsão do tempo hoje para Tanque D'Arca (AL): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
+    "summary": "Previsão do tempo hoje em Tanque D'Arca g1 A previsão do tempo para esta sexta-feira (18) para Tanque D'Arca (AL) é de sol e aumento de nuvens de manhã. Pancadas de chuva à tarde e à noite. As máximas são de 34°C e as mínimas de 24°C. Clique aqui para ver a previsão em todo o Br…",
     "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-tanque-d-arca-al-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
     "language": "pt-br",
     "coverage": [
       "alagoas"
     ],
     "publishedAt": "2026-12-18T04:29:22Z",
-    "collectedAt": "2026-12-18T12:48:20Z"
+    "collectedAt": "2026-12-18T18:08:34Z"
   },
   {
     "id": "559f7fb3c091d1f8",
     "sourceId": "g1-alagoas",
     "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para Paripueira (AL): Sol com muitas nuvens e pancadas de chuva à tarde; muitas nuvens à noite, sem chuva",
-    "summary": "Previsão do tempo hoje em Paripueira g1 A previsão do tempo para esta sexta-feira (18) para Paripueira (AL) é de sol com muitas nuvens e pancadas de chuva à tarde. Muitas nuvens à noite, sem chuva. As máximas são de 30°C e as mínimas de 27°C. Clique aqui para ver a previsão em t…",
+    "title": "Previsão do tempo hoje para Paripueira (AL): Sol com algumas nuvens e chuva passageira durante o dia; à noite o tempo fica firme",
+    "summary": "Previsão do tempo hoje em Paripueira g1 A previsão do tempo para esta sexta-feira (18) para Paripueira (AL) é de sol com algumas nuvens e chuva passageira durante o dia. À noite o tempo fica firme. As máximas são de 30°C e as mínimas de 27°C. Clique aqui para ver a previsão em t…",
     "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-paripueira-al-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-muitas-nuvens-a-noite-sem-chuva.ghtml",
     "language": "pt-br",
     "coverage": [
       "alagoas"
     ],
     "publishedAt": "2026-12-18T04:29:22Z",
-    "collectedAt": "2026-12-18T12:48:20Z"
+    "collectedAt": "2026-12-18T18:08:34Z"
   },
   {
     "id": "af8479c8b812147a",
     "sourceId": "g1-alagoas",
     "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para Olho D'Água das Flores (AL): Sol com algumas nuvens; não chove",
-    "summary": "Previsão do tempo hoje em Olho D'Água das Flores g1 A previsão do tempo para esta sexta-feira (18) para Olho D'Água das Flores (AL) é de sol com algumas nuvens. Não chove. As máximas são de 38°C e as mínimas de 24°C. Clique aqui para ver a previsão em todo o Brasil. Durante a ma…",
+    "title": "Previsão do tempo hoje para Olho D'Água das Flores (AL): Dia de sol com aumento de nuvens a partir da tarde; não chove",
+    "summary": "Previsão do tempo hoje em Olho D'Água das Flores g1 A previsão do tempo para esta sexta-feira (18) para Olho D'Água das Flores (AL) é de dia de sol com aumento de nuvens a partir da tarde. Não chove. As máximas são de 38°C e as mínimas de 24°C. Clique aqui para ver a previsão em…",
     "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-olho-d-agua-das-flores-al-sol-com-algumas-nuvens-nao-chove.ghtml",
     "language": "pt-br",
     "coverage": [
       "alagoas"
     ],
     "publishedAt": "2026-12-18T04:29:22Z",
-    "collectedAt": "2026-12-18T12:48:20Z"
+    "collectedAt": "2026-12-18T18:08:34Z"
   },
   {
     "id": "968d9211b4365533",
     "sourceId": "g1-alagoas",
     "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para Porto Calvo (AL): Sol com muitas nuvens e pancadas de chuva à tarde; muitas nuvens à noite, sem chuva",
-    "summary": "Previsão do tempo hoje em Porto Calvo g1 A previsão do tempo para esta sexta-feira (18) para Porto Calvo (AL) é de sol com muitas nuvens e pancadas de chuva à tarde. Muitas nuvens à noite, sem chuva. As máximas são de 32°C e as mínimas de 25°C. Clique aqui para ver a previsão em…",
+    "title": "Previsão do tempo hoje para Porto Calvo (AL): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+    "summary": "Previsão do tempo hoje em Porto Calvo g1 A previsão do tempo para esta sexta-feira (18) para Porto Calvo (AL) é de sol com muitas nuvens. Pancadas de chuva à tarde e à noite. As máximas são de 32°C e as mínimas de 25°C. Clique aqui para ver a previsão em todo o Brasil. Durante a…",
     "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-porto-calvo-al-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-muitas-nuvens-a-noite-sem-chuva.ghtml",
     "language": "pt-br",
     "coverage": [
       "alagoas"
     ],
     "publishedAt": "2026-12-18T04:29:21Z",
-    "collectedAt": "2026-12-18T12:48:20Z"
+    "collectedAt": "2026-12-18T18:08:34Z"
   },
   {
     "id": "d545188b3fb400d8",
@@ -1226,35 +2255,35 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T04:29:18Z",
-    "collectedAt": "2026-12-18T12:48:20Z"
+    "collectedAt": "2026-12-18T18:08:34Z"
   },
   {
     "id": "e8c8127d6c0d6066",
     "sourceId": "g1-alagoas",
     "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para Porto Real do Colégio (AL): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
-    "summary": "Previsão do tempo hoje em Porto Real do Colégio g1 A previsão do tempo para esta sexta-feira (18) para Porto Real do Colégio (AL) é de sol e muitas nuvens à tarde. À noite o céu ainda fica com muita nebulosidade, mas não chove. As máximas são de 36°C e as mínimas de 25°C. Clique…",
+    "title": "Previsão do tempo hoje para Porto Real do Colégio (AL): Sol com algumas nuvens; não chove",
+    "summary": "Previsão do tempo hoje em Porto Real do Colégio g1 A previsão do tempo para esta sexta-feira (18) para Porto Real do Colégio (AL) é de sol com algumas nuvens. Não chove. As máximas são de 36°C e as mínimas de 26°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manh…",
     "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-porto-real-do-colegio-al-sol-e-muitas-nuvens-a-tarde-a-noite-o-ceu-ainda-fica-com-muita-nebulosidade-mas-nao-chove.ghtml",
     "language": "pt-br",
     "coverage": [
       "alagoas"
     ],
     "publishedAt": "2026-12-18T04:29:17Z",
-    "collectedAt": "2026-12-18T12:48:20Z"
+    "collectedAt": "2026-12-18T18:08:34Z"
   },
   {
     "id": "04f242ebb4ed40bc",
     "sourceId": "g1-alagoas",
     "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para Pindoba (AL): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
-    "summary": "Previsão do tempo hoje em Pindoba g1 A previsão do tempo para esta sexta-feira (18) para Pindoba (AL) é de sol com muitas nuvens. Pancadas de chuva à tarde e à noite. As máximas são de 33°C e as mínimas de 23°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã,…",
+    "title": "Previsão do tempo hoje para Pindoba (AL): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+    "summary": "Previsão do tempo hoje em Pindoba g1 A previsão do tempo para esta sexta-feira (18) para Pindoba (AL) é de sol com muitas nuvens e períodos de céu nublado. Noite com pancadas de chuva. As máximas são de 34°C e as mínimas de 24°C. Clique aqui para ver a previsão em todo o Brasil.…",
     "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-pindoba-al-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
     "language": "pt-br",
     "coverage": [
       "alagoas"
     ],
     "publishedAt": "2026-12-18T04:29:16Z",
-    "collectedAt": "2026-12-18T12:48:20Z"
+    "collectedAt": "2026-12-18T18:08:34Z"
   },
   {
     "id": "ff072dca904ee009",
@@ -1352,7 +2381,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T02:18:00Z",
-    "collectedAt": "2026-12-18T12:48:17Z"
+    "collectedAt": "2026-12-18T18:08:29Z"
   },
   {
     "id": "cc5008681587945c",
@@ -1464,7 +2493,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T00:54:00Z",
-    "collectedAt": "2026-12-18T12:48:17Z"
+    "collectedAt": "2026-12-18T18:08:29Z"
   },
   {
     "id": "d6c96ea3e7c91f3b",
@@ -1562,7 +2591,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T00:15:00Z",
-    "collectedAt": "2026-12-18T12:48:17Z"
+    "collectedAt": "2026-12-18T18:08:29Z"
   },
   {
     "id": "df190cc2ca85c4f9",
@@ -1618,7 +2647,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T00:05:17Z",
-    "collectedAt": "2026-12-18T12:48:23Z"
+    "collectedAt": "2026-12-18T18:08:36Z"
   },
   {
     "id": "a4193dd8ccc44153",
@@ -1689,7 +2718,7 @@
       "world"
     ],
     "publishedAt": "2026-12-17T23:37:09Z",
-    "collectedAt": "2026-12-18T12:48:19Z"
+    "collectedAt": "2026-12-18T18:08:32Z"
   },
   {
     "id": "2178557cce7f0b47",
@@ -1801,13 +2830,13 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-17T23:20:00Z",
-    "collectedAt": "2026-12-18T12:48:23Z"
+    "collectedAt": "2026-12-18T18:08:36Z"
   },
   {
     "id": "2f09bd0cda9fa99e",
     "sourceId": "ale-alagoas",
     "outlet": "Assembleia Legislativa de Alagoas",
-    "title": "Parlamentares que irão compôr a 21ª Legistura são diplomados",
+    "title": "Parlamentares que irão compôr a 21ª Legislatura são diplomados",
     "summary": "",
     "url": "https://www.al.al.leg.br/comunicacao/noticias/parlamentares-eleitos-sao-diplomados-para-compor-a-assembleia-legislativa-a-partir-de-fevereiro",
     "language": "pt-br",
@@ -1815,7 +2844,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-17T23:20:00Z",
-    "collectedAt": "2026-12-18T12:48:23Z"
+    "collectedAt": "2026-12-18T18:08:36Z"
   },
   {
     "id": "3896a54a7d452da0",
@@ -2040,7 +3069,7 @@
       "world"
     ],
     "publishedAt": "2026-12-17T21:57:20Z",
-    "collectedAt": "2026-12-18T12:48:19Z"
+    "collectedAt": "2026-12-18T18:08:32Z"
   },
   {
     "id": "696622b3a1b20b11",
@@ -2363,7 +3392,7 @@
       "world"
     ],
     "publishedAt": "2026-12-17T20:51:00Z",
-    "collectedAt": "2026-12-18T12:48:19Z"
+    "collectedAt": "2026-12-18T18:08:32Z"
   },
   {
     "id": "1945cf3fdb010572",
@@ -2391,7 +3420,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-17T20:44:00Z",
-    "collectedAt": "2026-12-18T12:48:17Z"
+    "collectedAt": "2026-12-18T18:08:29Z"
   },
   {
     "id": "0973f20673a01945",
@@ -2406,7 +3435,7 @@
       "world"
     ],
     "publishedAt": "2026-12-17T20:43:26Z",
-    "collectedAt": "2026-12-18T12:48:19Z"
+    "collectedAt": "2026-12-18T18:08:32Z"
   },
   {
     "id": "8c1d5629586715a2",
@@ -2435,7 +3464,7 @@
       "world"
     ],
     "publishedAt": "2026-12-17T20:41:00Z",
-    "collectedAt": "2026-12-18T12:48:19Z"
+    "collectedAt": "2026-12-18T18:08:32Z"
   },
   {
     "id": "12a2e23ad548e6be",
@@ -2478,7 +3507,7 @@
       "world"
     ],
     "publishedAt": "2026-12-17T20:15:53Z",
-    "collectedAt": "2026-12-18T12:48:19Z"
+    "collectedAt": "2026-12-18T18:08:32Z"
   },
   {
     "id": "2ca4067be00de4d5",
@@ -2493,7 +3522,7 @@
       "world"
     ],
     "publishedAt": "2026-12-17T20:15:00Z",
-    "collectedAt": "2026-12-18T12:48:19Z"
+    "collectedAt": "2026-12-18T18:08:32Z"
   },
   {
     "id": "184a54b4d7030b79",
@@ -2619,7 +3648,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-17T19:47:00Z",
-    "collectedAt": "2026-12-18T12:48:17Z"
+    "collectedAt": "2026-12-18T18:08:29Z"
   },
   {
     "id": "7744cf3e54aef00f",
@@ -2647,7 +3676,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-17T19:46:00Z",
-    "collectedAt": "2026-12-18T12:48:17Z"
+    "collectedAt": "2026-12-18T18:08:29Z"
   },
   {
     "id": "be9daa8fef1711ab",
@@ -2689,7 +3718,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-17T19:39:00Z",
-    "collectedAt": "2026-12-18T12:48:17Z"
+    "collectedAt": "2026-12-18T18:08:29Z"
   },
   {
     "id": "237c720714246e97",
@@ -2759,7 +3788,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-17T19:29:00Z",
-    "collectedAt": "2026-12-18T12:48:17Z"
+    "collectedAt": "2026-12-18T18:08:29Z"
   },
   {
     "id": "1ff4316e43c12c48",
@@ -2773,7 +3802,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-17T19:25:00Z",
-    "collectedAt": "2026-12-18T12:48:17Z"
+    "collectedAt": "2026-12-18T18:08:29Z"
   },
   {
     "id": "753f0a85fbb3d1cc",
@@ -2931,7 +3960,7 @@
       "world"
     ],
     "publishedAt": "2026-12-17T19:01:00Z",
-    "collectedAt": "2026-12-18T12:48:19Z"
+    "collectedAt": "2026-12-18T18:08:32Z"
   },
   {
     "id": "eb5fdf41870ea792",
@@ -3058,7 +4087,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-17T18:36:00Z",
-    "collectedAt": "2026-12-18T12:48:17Z"
+    "collectedAt": "2026-12-18T18:08:29Z"
   },
   {
     "id": "6178b6244130e6c2",
@@ -3368,7 +4397,7 @@
       "world"
     ],
     "publishedAt": "2026-12-17T17:23:00Z",
-    "collectedAt": "2026-12-18T12:48:19Z"
+    "collectedAt": "2026-12-18T18:08:32Z"
   },
   {
     "id": "a15af9ac6092b6f7",
@@ -3650,7 +4679,7 @@
       "world"
     ],
     "publishedAt": "2026-12-17T16:42:16Z",
-    "collectedAt": "2026-12-18T12:48:19Z"
+    "collectedAt": "2026-12-18T18:08:32Z"
   },
   {
     "id": "e36dfaade777c60f",
@@ -3833,7 +4862,7 @@
       "world"
     ],
     "publishedAt": "2026-12-17T15:29:00Z",
-    "collectedAt": "2026-12-18T12:48:19Z"
+    "collectedAt": "2026-12-18T18:08:32Z"
   },
   {
     "id": "d06228f9e2b53ecb",
@@ -3875,7 +4904,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-17T15:05:55Z",
-    "collectedAt": "2026-12-18T12:48:23Z"
+    "collectedAt": "2026-12-18T18:08:36Z"
   },
   {
     "id": "e7623ae5004ef028",
@@ -3890,7 +4919,7 @@
       "world"
     ],
     "publishedAt": "2026-12-17T15:03:00Z",
-    "collectedAt": "2026-12-18T12:48:19Z"
+    "collectedAt": "2026-12-18T18:08:32Z"
   },
   {
     "id": "34e3dce2f0c27850",
@@ -3904,7 +4933,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-17T14:57:40Z",
-    "collectedAt": "2026-12-18T12:48:23Z"
+    "collectedAt": "2026-12-18T18:08:36Z"
   },
   {
     "id": "11246b50099aae43",
@@ -3960,7 +4989,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-17T14:28:10Z",
-    "collectedAt": "2026-12-18T12:48:23Z"
+    "collectedAt": "2026-12-18T18:08:36Z"
   },
   {
     "id": "ef9c4224bdda18ba",
@@ -4507,7 +5536,7 @@
       "world"
     ],
     "publishedAt": "2026-12-17T12:00:00Z",
-    "collectedAt": "2026-12-18T12:48:17Z"
+    "collectedAt": "2026-12-18T18:08:29Z"
   },
   {
     "id": "0f19cd04974ab4c5",
@@ -4521,7 +5550,7 @@
       "world"
     ],
     "publishedAt": "2026-12-17T12:00:00Z",
-    "collectedAt": "2026-12-18T12:48:17Z"
+    "collectedAt": "2026-12-18T18:08:29Z"
   },
   {
     "id": "0a3d2b19e3a370d5",
@@ -4535,7 +5564,7 @@
       "world"
     ],
     "publishedAt": "2026-12-17T12:00:00Z",
-    "collectedAt": "2026-12-18T12:48:17Z"
+    "collectedAt": "2026-12-18T18:08:29Z"
   },
   {
     "id": "f922ecacb2e6219e",
@@ -4549,7 +5578,21 @@
       "world"
     ],
     "publishedAt": "2026-12-17T12:00:00Z",
-    "collectedAt": "2026-12-18T12:48:17Z"
+    "collectedAt": "2026-12-18T18:08:29Z"
+  },
+  {
+    "id": "af44230ac66de74b",
+    "sourceId": "un-news",
+    "outlet": "ONU News",
+    "title": "Com 1 milhão de civis sob cerco no Iêmen, ONU fala em catástrofe humanitária",
+    "summary": "População da cidade de Taiz está retida em zona de guerra e isolada de suprimentos essenciais; tráfego de caminhões caiu 80% e custo da cesta básica subiu 75%; chefe de Direitos Humanos pediu reabertura de rotas e entrada de ajuda humanitária.",
+    "url": "https://news.un.org/feed/view/pt/story/2026/12/1855203",
+    "language": "pt-br",
+    "coverage": [
+      "world"
+    ],
+    "publishedAt": "2026-12-17T12:00:00Z",
+    "collectedAt": "2026-12-18T18:08:29Z"
   },
   {
     "id": "b570febc3b366345",
@@ -4564,7 +5607,7 @@
       "world"
     ],
     "publishedAt": "2026-12-17T11:59:00Z",
-    "collectedAt": "2026-12-18T12:48:19Z"
+    "collectedAt": "2026-12-18T18:08:32Z"
   },
   {
     "id": "790cf0c4bf912ead",
@@ -4579,7 +5622,7 @@
       "world"
     ],
     "publishedAt": "2026-12-17T11:57:01Z",
-    "collectedAt": "2026-12-18T12:48:19Z"
+    "collectedAt": "2026-12-18T18:08:32Z"
   },
   {
     "id": "a5a9385dc03f3fc9",
@@ -4594,1047 +5637,5 @@
     ],
     "publishedAt": "2026-12-17T11:55:53Z",
     "collectedAt": "2026-12-17T16:38:35Z"
-  },
-  {
-    "id": "92e97df6474ace05",
-    "sourceId": "alagoas-24-horas",
-    "outlet": "Alagoas 24 Horas",
-    "title": "MP Eleitoral ajuíza investigação sobre possível uso eleitoral de R$ 150,5 mi destinados à ALE",
-    "summary": "O presidente da Assembleia Legislativa de Alagoas (ALE/AL), deputado estadual Marcelo Victor, e o ex-governador Paulo Dantas, atualmente conselheiro do Tribunal de Contas do Estado (TCE/AL), podem ficar inelegíveis por oito anos. O Ministério Público Eleitoral (MPE) ajuizou uma…",
-    "url": "https://www.alagoas24horas.com.br/1781309/mp-eleitoral-ajuiza-investigacao-sobre-possivel-uso-eleitoral-de-r-1505-milhoes-destinados-a-ale-de-alagoas",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T11:46:30Z",
-    "collectedAt": "2026-12-17T16:38:36Z"
-  },
-  {
-    "id": "578ec23cf4b9d4c8",
-    "sourceId": "gazetaweb",
-    "outlet": "Gazeta de Alagoas",
-    "title": "José Sarney volta a ser internado em hospital de São Luís",
-    "summary": "Foto: Pedro Ladeira O ex-presidente José Sarney, de 96 anos, voltou a ser internado hoje no UDI Hospital, em São Luís, no Maranhão.A assessoria do político maranhense informou, em nota, que ele foi hospitalizado para \"dar continuidade à investigação e ao tratamento de uma possív…",
-    "url": "https://www.gazetaweb.com/noticias/brasil/jose-sarney-volta-a-ser-internado-em-hospital-de-sao-luis-965917",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T11:42:17Z",
-    "collectedAt": "2026-12-17T16:38:35Z"
-  },
-  {
-    "id": "3fc832851fcc52a1",
-    "sourceId": "alagoas-24-horas",
-    "outlet": "Alagoas 24 Horas",
-    "title": "SSP apreende drogas, dinheiro e prende seis suspeitos de integrar organizações criminosas",
-    "summary": "A Secretaria de Estado da Segurança Pública de Alagoas (SSP/AL) deflagrou, na manhã desta quinta-feira (17), a Operação Alagoas Segura, com o objetivo de desarticular uma organização criminosa ligada à facção Comando Vermelho, investigada pelo envolvimento com o tráfico de droga…",
-    "url": "https://www.alagoas24horas.com.br/1781322/ssp-apreende-drogas-dinheiro-e-prende-seis-suspeitos-de-integrar-organizacoes-criminosas",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T11:40:26Z",
-    "collectedAt": "2026-12-17T16:38:36Z"
-  },
-  {
-    "id": "282e6852ead26048",
-    "sourceId": "gazetaweb",
-    "outlet": "Gazeta de Alagoas",
-    "title": "Como desativar o Muse, a inteligência artificial do WhatsApp?",
-    "summary": "Foto: Reprodução/Meta Você já deve ter notado o ícone do Muse, nova IA (Inteligência Artificial) da Meta, no seu WhatsApp. Ele chegou no Brasil em 3 de dezembro, para maiores de 18 anos.O Muse começou a aparecer na tela do WhatsApp dos usuários de forma nativa, sem que fosse nec…",
-    "url": "https://www.gazetaweb.com/noticias/tecnologia-e-games/como-desativar-o-muse-a-inteligencia-artificial-do-whatsapp-965916",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T11:28:52Z",
-    "collectedAt": "2026-12-17T16:38:35Z"
-  },
-  {
-    "id": "82266a8e2de49352",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Ocupação Luiz Gonzaga é aberta ao público nesta quinta-feira em SP",
-    "summary": "A Ocupação Luiz Gonzaga está aberta à visitação a partir desta quinta-feira (17), no Itaú Cultural, localizado na capital paulista. O público terá acesso a fotografias, documentos, discos de 78 rotações, LPs, indumentárias, registros de imprensa e conteúdos audiovisuais relacion…",
-    "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ocupacao-luiz-gonzaga-e-aberta-ao-publico-nesta-quinta-feira-em-sp",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-17T11:28:00Z",
-    "collectedAt": "2026-12-17T16:37:27Z"
-  },
-  {
-    "id": "6c61860084aa9a67",
-    "sourceId": "alagoas-24-horas",
-    "outlet": "Alagoas 24 Horas",
-    "title": "Adolescente de 16 anos é apreendido com frascos de lança-perfume e cocaína",
-    "summary": "Um adolescente de 16 anos foi apreendido na noite desta quarta-feira (16), após ser flagrado conduzindo uma motocicleta de forma perigosa e transportando drogas no bairro Alto do Cruzeiro, em Arapiraca, no Agreste de Alagoas. Segundo informações da Polícia Militar, uma guarnição…",
-    "url": "https://www.alagoas24horas.com.br/1781319/adolescente-de-16-anos-e-apreendido-com-frascos-de-lanca-perfume-e-cocaina",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T11:27:59Z",
-    "collectedAt": "2026-12-17T16:38:36Z"
-  },
-  {
-    "id": "6e49445f8494ce66",
-    "sourceId": "alagoas-24-horas",
-    "outlet": "Alagoas 24 Horas",
-    "title": "Maceió proíbe circulação de motos elétricas na Rua Aberta da orla de Ponta Verde",
-    "summary": "A circulação de motos elétricas, patinetes, bicicletas elétricas e outros equipamentos de mobilidade autopropelidos está proibida na área da Rua Aberta, na orla de Ponta Verde, em Maceió, durante o horário de funcionamento do espaço. A determinação foi publicada nesta quinta-fei…",
-    "url": "https://www.alagoas24horas.com.br/1781316/maceio-proibe-circulacao-de-motos-eletricas-na-rua-aberta-da-orla-de-ponta-verde",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T11:24:27Z",
-    "collectedAt": "2026-12-17T16:38:36Z"
-  },
-  {
-    "id": "28979d180fde0b96",
-    "sourceId": "dw-brasil",
-    "outlet": "DW Brasil",
-    "title": "Menos açúcar na infância, menor risco de desenvolver câncer no futuro",
-    "summary": "Pesquisadores analisaram efeitos do racionamento de açúcar no Reino Unido na 2° Guerra e descobriram que a alimentação nos primeiros 1.000 dias de vida pode influenciar a saúde até 50 anos depois.",
-    "url": "https://www.dw.com/pt-br/menos-açúcar-na-infância-menor-risco-de-desenvolver-câncer-no-futuro/a-80241009?maca=bra-rss-br-all-1030-xml-mrss",
-    "language": "pt-br",
-    "coverage": [
-      "brazil",
-      "world"
-    ],
-    "publishedAt": "2026-12-17T11:21:00Z",
-    "collectedAt": "2026-12-18T12:48:19Z"
-  },
-  {
-    "id": "b6d38322073c1ebf",
-    "sourceId": "gazetaweb",
-    "outlet": "Gazeta de Alagoas",
-    "title": "Lula confirma Márcio Elias Rosa para o comando do Ministério da Defesa",
-    "summary": "Reprodução: Canal Gov O presidente Luiz Inácio Lula da Silva (PT) confirmou nesta quinta-feira (17) a escolha do atual ministro do Desenvolvimento, Indústria, Comércio e Serviços, Márcio Elias Rosa, para comandar o Ministério da Defesa. Ele assumirá a nova função a partir de jan…",
-    "url": "https://www.gazetaweb.com/noticias/brasil/lula-confirma-marcio-elias-rosa-para-o-comando-do-ministerio-da-defesa-965915",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T10:54:19Z",
-    "collectedAt": "2026-12-17T16:38:35Z"
-  },
-  {
-    "id": "b13e8703cd0976ec",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Congresso pode votar Orçamento de 2027 e vetos presidenciais nesta quinta-feira",
-    "summary": "",
-    "url": "https://www.camara.leg.br/noticias/1330191-congresso-pode-votar-orcamento-de-2027-e-vetos-presidenciais-nesta-quinta-feira",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-17T10:54:00Z",
-    "collectedAt": "2026-12-17T20:48:55Z"
-  },
-  {
-    "id": "578c6ebb0f491d1e",
-    "sourceId": "dw-brasil",
-    "outlet": "DW Brasil",
-    "title": "Trump veta lei que ampliaria divulgação dos arquivos de Epstein",
-    "summary": "Minutos antes do prazo, presidente dos EUA gera indignação ao barrar lei aprovada com amplo apoio no Congresso, alegando que \"prejudicaria vítimas e testemunhas\". Parlamentares já preparam derrubada do veto.",
-    "url": "https://www.dw.com/pt-br/trump-veta-lei-que-ampliaria-divulgação-dos-arquivos-de-epstein/a-80250446?maca=bra-rss-br-all-1030-xml-mrss",
-    "language": "pt-br",
-    "coverage": [
-      "brazil",
-      "world"
-    ],
-    "publishedAt": "2026-12-17T10:54:00Z",
-    "collectedAt": "2026-12-18T05:56:55Z"
-  },
-  {
-    "id": "6ce33f7d44bbe60f",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão debate perseguição a ativistas pró-Palestina; participe",
-    "summary": "A audiência pública será interativa; envie suas perguntas",
-    "url": "https://www.camara.leg.br/noticias/1323179-comissao-debate-perseguicao-a-ativistas-pro-palestina-participe",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-17T10:53:00Z",
-    "collectedAt": "2026-12-17T16:37:28Z"
-  },
-  {
-    "id": "73e578c76bf5ccbb",
-    "sourceId": "gazetaweb",
-    "outlet": "Gazeta de Alagoas",
-    "title": "Alex Poatan escolhe dois alvos no UFC em busca do cinturão",
-    "summary": "Poatan na mira de Tom Aspinall, o campeão peso-pesado do UFC. (Foto: Reprodução Instagram Alex Poatan) Alex Poatan não esconde o que deseja para seu futuro no UFC: conquistar o cinturão dos pesos pesados. Depois de ganhar força na divisão com o nocaute sobre Sergei Pavlovich no…",
-    "url": "https://www.gazetaweb.com/noticias/esportes/internacional/alex-poatan-escolhe-dois-alvos-no-ufc-em-busca-do-cinturao-965914",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T10:45:30Z",
-    "collectedAt": "2026-12-17T16:38:35Z"
-  },
-  {
-    "id": "2cb153e97b36ec2b",
-    "sourceId": "gazetaweb",
-    "outlet": "Gazeta de Alagoas",
-    "title": "Alagoana que sobreviveu a acidente com 4 mortos comemora avanço na recuperação",
-    "summary": "A única sobrevivente do acidente que deixou quatro pessoas mortas em Ipojuca, no litoral sul de Pernambuco, comemorou os avanços na recuperação após semanas de tratamento. Nessa quarta-feira (16), a alagoana Natália Lins Peixoto Recco, de 29 anos, compartilhou - nas redes sociai…",
-    "url": "https://www.gazetaweb.com/noticias/geral/alagoana-que-sobreviveu-a-acidente-com-4-mortos-comemora-avanco-na-recuperacao-965913",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T10:43:53Z",
-    "collectedAt": "2026-12-17T16:38:35Z"
-  },
-  {
-    "id": "5ea51d7c1a3f52cd",
-    "sourceId": "gazetaweb",
-    "outlet": "Gazeta de Alagoas",
-    "title": "Por que Doutor Destino é considerado o maior vilão das HQs Marvel?",
-    "summary": "Reprodução/Marvel Studios Com a chegada de 'Vingadores: Doutor Destino' aos cinemas, um dos personagens mais importantes dos quadrinhos da Marvel finalmente ganha o protagonismo que os fãs esperam há décadas. Interpretado por Robert Downey Jr., Victor von Doom é muito mais do qu…",
-    "url": "https://www.gazetaweb.com/noticias/diversao-variedades/cinema/por-que-doutor-destino-e-considerado-o-maior-vilao-das-hqs-marvel-965912",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T10:34:05Z",
-    "collectedAt": "2026-12-17T16:38:35Z"
-  },
-  {
-    "id": "f4207a103d92868b",
-    "sourceId": "bbc-brasil",
-    "outlet": "BBC News Brasil",
-    "title": "A filha de Kim Jong-un será a próxima líder da Coreia do Norte?",
-    "summary": "De acordo com a agência de espionagem da Coreia do Sul, Kim Ju-ae foi escolhida pelo pai para ser a sua sucessora.",
-    "url": "https://www.bbc.com/portuguese/watch/cv62pp4prj40o?at_campaign=rss&at_medium=RSS",
-    "language": "pt-br",
-    "coverage": [
-      "brazil",
-      "world"
-    ],
-    "publishedAt": "2026-12-17T10:18:21Z",
-    "collectedAt": "2026-12-18T12:48:19Z"
-  },
-  {
-    "id": "8ed49b1e7dfa8bae",
-    "sourceId": "bbc-brasil",
-    "outlet": "BBC News Brasil",
-    "title": "Por que Londres conseguiu limpar seu maior rio e São Paulo ainda não fez isso com o Tietê",
-    "summary": "Londres levou mais de um século para trazer o Tâmisa de volta à vida. São Paulo tenta despoluir o Tietê há mais de 30 anos, com bilhões investidos, e o rio segue impróprio em vários trechos.",
-    "url": "https://www.bbc.com/portuguese/articles/cqrmyr32w2p3o?at_campaign=rss&at_medium=RSS",
-    "language": "pt-br",
-    "coverage": [
-      "brazil",
-      "world"
-    ],
-    "publishedAt": "2026-12-17T10:15:27Z",
-    "collectedAt": "2026-12-18T12:48:19Z"
-  },
-  {
-    "id": "39bb76cd397485a5",
-    "sourceId": "gazetaweb",
-    "outlet": "Gazeta de Alagoas",
-    "title": "Acidente entre moto e ônibus deixa uma pessoa morta no Pontal da Barra",
-    "summary": "— Foto: Reprodução/TV Gazeta Uma pessoa morreu após um ônibus que estava a serviço da Braskem bater em uma moto, na Avenida Assis Chateaubriand, no bairro Pontal da Barra, na manhã desta quinta-feira (17).Segundo informações coletadas com o motorista, o ônibus estava entrando na…",
-    "url": "https://www.gazetaweb.com/noticias/maceio/acidente-entre-moto-e-onibus-deixa-uma-pessoa-morta-no-pontal-da-barra-965910",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T10:09:51Z",
-    "collectedAt": "2026-12-17T16:38:35Z"
-  },
-  {
-    "id": "a8e6039140005977",
-    "sourceId": "gazetaweb",
-    "outlet": "Gazeta de Alagoas",
-    "title": "Jair Ventura prevê reformulação de até 80% no elenco do Internacional",
-    "summary": "Jair Ventura comandou o Vitória na última temporada. (Foto: Robson Mafra / AGIF / Folhapress) Anunciado na terça-feira (15) como novo técnico do Internacional, Jair Ventura desembarcou em Porto Alegre na noite de quarta (16) e já deu o tom de 2027. Em sua primeira manifestação p…",
-    "url": "https://www.gazetaweb.com/noticias/esportes/nacional/jair-ventura-preve-reformulacao-de-ate-80-no-elenco-do-internacional-965909",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T10:04:02Z",
-    "collectedAt": "2026-12-17T16:38:35Z"
-  },
-  {
-    "id": "fa74d77f1a314409",
-    "sourceId": "gazetaweb",
-    "outlet": "Gazeta de Alagoas",
-    "title": "Arsal reabre prazo de defesa da Veleiro em processo que pode cassar atividade",
-    "summary": "Arsal reabre prazo de defesa da Veleiro em processo que pode cassar autorização para operar linhas. Divulgação A Agência Reguladora de Serviços Públicos do Estado de Alagoas (Arsal) reabriu o prazo de defesa da Auto Viação Veleiro no processo administrativo que pode resultar na…",
-    "url": "https://www.gazetaweb.com/noticias/interior/arsal-reabre-prazo-de-defesa-da-veleiro-em-processo-que-pode-cassar-atividade-965908",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T10:01:21Z",
-    "collectedAt": "2026-12-17T16:38:35Z"
-  },
-  {
-    "id": "e85ae4aa7f4ef937",
-    "sourceId": "gazetaweb",
-    "outlet": "Gazeta de Alagoas",
-    "title": "Protesto por falta de água causa congestionamento no Jacintinho",
-    "summary": "Um protesto realizado por moradores devido à falta de água provoca transtornos no trânsito do bairro do Jacintinho, em Maceió, na manhã desta quinta-feira (17). A manifestação ocorre na região da Feirinha, onde moradores colocaram entulhos e atearam fogo em materiais para impedi…",
-    "url": "https://www.gazetaweb.com/noticias/maceio/protesto-por-falta-de-agua-causa-congestionamento-no-jacintinho-965907",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T09:58:55Z",
-    "collectedAt": "2026-12-17T16:38:35Z"
-  },
-  {
-    "id": "929fa815586961d8",
-    "sourceId": "gazetaweb",
-    "outlet": "Gazeta de Alagoas",
-    "title": "Polícia mira tráfico de drogas em duas cidades de AL e prende suspeito reincidente",
-    "summary": "A Polícia Civil de Alagoas (PCAL) deflagrou, nesta quinta-feira (17), a Operação Trincheira, para combater o tráfico de drogas em Santana do Ipanema e Poço das Trincheiras, municípios do Sertão alagoano. A ação resultou na prisão de um suspeito que já havia sido detido anteriorm…",
-    "url": "https://www.gazetaweb.com/noticias/policia/policia-mira-trafico-de-drogas-em-duas-cidades-de-al-e-prende-suspeito-reincidente-965906",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T09:57:11Z",
-    "collectedAt": "2026-12-17T16:38:35Z"
-  },
-  {
-    "id": "19e448719ba67c26",
-    "sourceId": "gazetaweb",
-    "outlet": "Gazeta de Alagoas",
-    "title": "Richarlison se manifesta após interesse do Vasco",
-    "summary": "Richarlison, comemorando gol pelo Tottenham na Premier League. (Foto: Ben Stansall/AFP) Richarlison voltou a se manifestar nas redes sociais, nesta quarta-feira (16), após uma informação divulgada pelo jornalista Bruno Andrade, da ESPN, sobre o interesse do atacante na negociaçã…",
-    "url": "https://www.gazetaweb.com/noticias/esportes/nacional/richarlison-se-manifesta-apos-interesse-do-vasco-965905",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T09:56:30Z",
-    "collectedAt": "2026-12-17T16:38:35Z"
-  },
-  {
-    "id": "0b7fc6dfddddda97",
-    "sourceId": "alagoas-24-horas",
-    "outlet": "Alagoas 24 Horas",
-    "title": "Marina Ruy Barbosa nega envolvimento amoroso com André Janones",
-    "summary": "A atriz Marina Ruy Barbosa negou os rumores de um possível envolvimento amoroso com o deputado federal André Janones (Rede-MG), após o parlamentar afirmar, em entrevista ao videocast “Conversa vai, conversa vem”, que estaria “conhecendo melhor” a artista. Em publicação nas redes…",
-    "url": "https://www.alagoas24horas.com.br/1781261/marina-ruy-barbosa-nega-envolvimento-amoroso-com-andre-janones",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T09:55:06Z",
-    "collectedAt": "2026-12-17T10:04:53Z"
-  },
-  {
-    "id": "0f52838701305805",
-    "sourceId": "alagoas-24-horas",
-    "outlet": "Alagoas 24 Horas",
-    "title": "Filha de Angelina Jolie e Brad Pitt surpreende em 1º pronunciamento público",
-    "summary": "Shiloh, filha de Angelina Jolie e Brad Pitt, fez seu primeiro apelo público para deixar um recado bem claro: ela não quer ser uma pessoa famosa. Nesta quarta-feira (16), a jovem de 20 anos se pronunciou em um longo texto publicado em seu perfil recém-criado no Instagram. Segundo…",
-    "url": "https://www.alagoas24horas.com.br/1781258/filha-de-angelina-jolie-e-brad-pitt-surpreende-em-1o-pronunciamento-publico",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T09:50:39Z",
-    "collectedAt": "2026-12-17T10:04:53Z"
-  },
-  {
-    "id": "59af3519d73d5df5",
-    "sourceId": "gazetaweb",
-    "outlet": "Gazeta de Alagoas",
-    "title": "Motos, bicicletas e patinetes elétricos estão proibidos de circular na área da Rua Fechada",
-    "summary": "Motos, bicicletas e patinetes elétricos estão proibidos de circular na área da Rua Fechada. Arquivo O Diário Oficial do Município (DOM) publicou, nesta quinta-feira (17), detalhes sobre a proibição da circulação de motocicletas, bicicletas, patinetes e outros veículos de propuls…",
-    "url": "https://www.gazetaweb.com/noticias/maceio/motos-bicicletas-e-patinetes-eletricos-estao-proibidos-de-circular-na-area-da-rua-fechada-965903",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T09:36:19Z",
-    "collectedAt": "2026-12-17T16:38:35Z"
-  },
-  {
-    "id": "374d0c789f9187d9",
-    "sourceId": "dw-brasil",
-    "outlet": "DW Brasil",
-    "title": "Trump está prestes a promover uma mudança de regime em Cuba?",
-    "summary": "Imprensa americana diz que EUA estariam pressionando liderança cubana a seguir para o exílio e paralelamente planejando operação militar nos moldes da que derrubou Nicolás Maduro.",
-    "url": "https://www.dw.com/pt-br/trump-está-prestes-a-promover-uma-mudança-de-regime-em-cuba/a-80239524?maca=bra-rss-br-all-1030-xml-mrss",
-    "language": "pt-br",
-    "coverage": [
-      "brazil",
-      "world"
-    ],
-    "publishedAt": "2026-12-17T09:36:00Z",
-    "collectedAt": "2026-12-18T05:56:55Z"
-  },
-  {
-    "id": "9200b2c67a9f3f98",
-    "sourceId": "gazetaweb",
-    "outlet": "Gazeta de Alagoas",
-    "title": "TV Gazeta: veja a íntegra do Bom dia Alagoas desta quinta-feira 17/12",
-    "summary": "As primeiras informações e imagens do dia, da capital e do interior, você vê no Bom Dia Alagoas. Assista à íntegra do Bom Dia desta quinta-feira - 17/12.",
-    "url": "https://www.gazetaweb.com/noticias/tv-gazeta/tv-gazeta-veja-a-integra-do-bom-dia-alagoas-desta-quinta-feira-1712-965900",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T09:30:58Z",
-    "collectedAt": "2026-12-17T16:38:35Z"
-  },
-  {
-    "id": "cec4ee5be908f747",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "Piscinas naturais e água cristalina: como é a praia em Milagres onde condomínio de luxo tenta restringir acesso",
-    "summary": "Como é a praia em Milagres onde condomínio de luxo tenta restringir acesso Com piscinas naturais, águas cristalinas, areia fina e coqueirais, a Praia do Toque, em São Miguel dos Milagres, no Litoral Norte de Alagoas, é alvo de uma ação do Ministério Público Federal (MPF) após em…",
-    "url": "https://g1.globo.com/al/alagoas/noticia/2026/12/17/piscinas-naturais-e-agua-cristalina-como-e-a-praia-em-milagres-onde-condominio-de-luxo-tenta-restringir-acesso.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T09:00:00Z",
-    "collectedAt": "2026-12-18T00:37:13Z"
-  },
-  {
-    "id": "e95a222635474506",
-    "sourceId": "bbc-brasil",
-    "outlet": "BBC News Brasil",
-    "title": "As meninas no Paraná que pararam de andar por doença raríssima — e melhoraram tomando vitaminas",
-    "summary": "As irmãs receberam diagnósticos iniciais que não identificaram a doença genética. Enquanto a mais nova se recuperou completamente após o tratamento, a mais velha convive com sequelas neurológicas. Entenda a condição e como as vitaminas podem ajudar.",
-    "url": "https://www.bbc.com/portuguese/articles/cwm2m35qeerpo?at_campaign=rss&at_medium=RSS",
-    "language": "pt-br",
-    "coverage": [
-      "brazil",
-      "world"
-    ],
-    "publishedAt": "2026-12-17T08:50:33Z",
-    "collectedAt": "2026-12-18T12:48:19Z"
-  },
-  {
-    "id": "d8822fec7555918e",
-    "sourceId": "gazetaweb",
-    "outlet": "Gazeta de Alagoas",
-    "title": "Ameaças, perseguição e intimidação: homem é preso após aterrorizar ex em Alagoas",
-    "summary": "A Polícia Civil de Alagoas (PC/AL) cumpriu um mandado de prisão preventiva contra um homem de 31 anos investigado pelos crimes de perseguição (stalking) e ameaça contra a ex-companheira, no contexto da Lei Maria da Penha. A prisão foi realizada pelo 17º Distrito Policial de Mare…",
-    "url": "https://www.gazetaweb.com/noticias/policia/ameacas-perseguicao-e-intimidacao-homem-e-preso-apos-aterrorizar-ex-em-alagoas-965885",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T06:52:24Z",
-    "collectedAt": "2026-12-17T10:04:52Z"
-  },
-  {
-    "id": "6ee2a7702a903f1b",
-    "sourceId": "gazetaweb",
-    "outlet": "Gazeta de Alagoas",
-    "title": "Operação contra crimes sexuais de crianças e adolescentes prende suspeitos em Alagoas",
-    "summary": "A Polícia Civil de Alagoas (PCAL) deflagrou, nas primeiras horas desta quinta-feira (17), a Operação Anjo Guardião, com o objetivo de combater crimes cibernéticos e crimes contra a dignidade sexual de crianças e adolescentes. Até o momento, nove suspeitos foram presos durante a…",
-    "url": "https://www.gazetaweb.com/noticias/policia/operacao-contra-crimes-sexuais-de-criancas-e-adolescentes-prende-suspeitos-em-alagoas-965884",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T06:42:23Z",
-    "collectedAt": "2026-12-17T10:04:52Z"
-  },
-  {
-    "id": "6e0e0038c81842de",
-    "sourceId": "gazetaweb",
-    "outlet": "Gazeta de Alagoas",
-    "title": "Real Ávila x Real Madrid: onde assistir ao vivo e escalações pela Copa do Rei",
-    "summary": "(foto: Divulgação/Real Madrid) Real Ávila e Real Madrid se enfrentam nesta quinta-feira (17/12), no Estádio Municipal Adolfo Suárez, em Ávila, na Espanha, pela segunda rodada da Copa do Rei. A bola rola às 17h (de Brasília) – a partida terá como árbitro principal Manuel Jesús Or…",
-    "url": "https://www.gazetaweb.com/noticias/esportes/internacional/real-avila-x-real-madrid-onde-assistir-ao-vivo-e-escalacoes-pela-copa-do-rei-965698",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T06:00:00Z",
-    "collectedAt": "2026-12-17T10:04:52Z"
-  },
-  {
-    "id": "a0734dc79108dba4",
-    "sourceId": "gazetaweb",
-    "outlet": "Gazeta de Alagoas",
-    "title": "Transmissão ao vivo: onde assistir Denver Nuggets x Atlanta Hawks hoje",
-    "summary": "Mark Blinch/National Basketball Association via Getty Images Horário do jogo e onde assistir23h: Denver Nuggets x Atlanta Hawks - Prime Video",
-    "url": "https://www.gazetaweb.com/noticias/esportes/internacional/transmissao-ao-vivo-onde-assistir-denver-nuggets-x-atlanta-hawks-hoje-965696",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T06:00:00Z",
-    "collectedAt": "2026-12-17T10:04:52Z"
-  },
-  {
-    "id": "c41fca0865f450e0",
-    "sourceId": "gazetaweb",
-    "outlet": "Gazeta de Alagoas",
-    "title": "NFL: Veja onde assistir ao Thursday Night Football hoje",
-    "summary": "Keenan Allen | IMAGN IMAGES via Reuters Connect A partir das 22h15 desta quinta-feira (17), San Francisco 49ers e Los Angeles Chargers se enfrentam pelo Thursday Night Football da Semana 15 da NFL. A partida contará com transmissão em português do SporTV 2 e da GeTV.",
-    "url": "https://www.gazetaweb.com/noticias/esportes/internacional/nfl-veja-onde-assistir-ao-thursday-night-football-hoje-965694",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T06:00:00Z",
-    "collectedAt": "2026-12-17T10:04:52Z"
-  },
-  {
-    "id": "32f776f17e00dc89",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Deputados aprovam texto-base de projeto que regulamenta registro digital de direitos sobre imóveis",
-    "summary": "",
-    "url": "https://www.camara.leg.br/noticias/1330871-deputados-aprovam-texto-base-de-projeto-que-regulamenta-registro-digital-de-direitos-sobre-imoveis",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-17T05:33:00Z",
-    "collectedAt": "2026-12-17T16:37:28Z"
-  },
-  {
-    "id": "4fdb44366c4b50b5",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Câmara aprova projeto que cria a Política Nacional de Tecnologia Social",
-    "summary": "Proposta será enviada ao Senado",
-    "url": "https://www.camara.leg.br/noticias/1330863-camara-aprova-projeto-que-cria-a-politica-nacional-de-tecnologia-social",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-17T04:52:00Z",
-    "collectedAt": "2026-12-17T16:37:28Z"
-  },
-  {
-    "id": "2c3b6bec0a6f4338",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Câmara aprova aumento de pena para quem praticar roubo usando capacete ou máscara",
-    "summary": "Proposta será enviada ao Senado",
-    "url": "https://www.camara.leg.br/noticias/1330857-camara-aprova-aumento-de-pena-para-quem-praticar-roubo-usando-capacete-ou-mascara",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-17T04:44:00Z",
-    "collectedAt": "2026-12-17T16:37:28Z"
-  },
-  {
-    "id": "fa09cc4b673ae412",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Câmara aprova MP do Desenrola Brasil 3.0; texto segue para sanção presidencial",
-    "summary": "Deputados rejeitaram alterações feitas pelos senadores",
-    "url": "https://www.camara.leg.br/noticias/1330842-camara-aprova-mp-do-desenrola-brasil-3-0-texto-segue-para-sancao-presidencial",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-17T04:32:00Z",
-    "collectedAt": "2026-12-17T16:37:28Z"
-  },
-  {
-    "id": "0dfc84a9a636a946",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para Poço das Trincheiras (AL): Sol com aumento de nuvens à tarde; muitas nuvens à noite, mas não chove",
-    "summary": "Previsão do tempo hoje em Poço das Trincheiras g1 A previsão do tempo para esta quinta-feira (17) para Poço das Trincheiras (AL) é de sol com aumento de nuvens à tarde. Muitas nuvens à noite, mas não chove. As máximas são de 38°C e as mínimas de 23°C. Clique aqui para ver a prev…",
-    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-poco-das-trincheiras-al-dia-de-sol-com-aumento-de-nuvens-a-partir-da-tarde-nao-chove.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T04:31:10Z",
-    "collectedAt": "2026-12-18T00:37:13Z"
-  },
-  {
-    "id": "aeec6a2a94fa16a3",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para Traipu (AL): Sol com algumas nuvens; não chove",
-    "summary": "Previsão do tempo hoje em Traipu g1 A previsão do tempo para esta quinta-feira (17) para Traipu (AL) é de sol com algumas nuvens. Não chove. As máximas são de 39°C e as mínimas de 24°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com algumas nuvens. No…",
-    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-traipu-al-sol-com-algumas-nuvens-nao-chove.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T04:31:00Z",
-    "collectedAt": "2026-12-18T00:37:13Z"
-  },
-  {
-    "id": "0709557aaf26b6a1",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para Tanque D'Arca (AL): Sol com algumas nuvens; não chove",
-    "summary": "Previsão do tempo hoje em Tanque D'Arca g1 A previsão do tempo para esta quinta-feira (17) para Tanque D'Arca (AL) é de sol com algumas nuvens. Não chove. As máximas são de 36°C e as mínimas de 23°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com algu…",
-    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-tanque-d-arca-al-sol-com-algumas-nuvens-nao-chove.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T04:30:50Z",
-    "collectedAt": "2026-12-18T00:37:13Z"
-  },
-  {
-    "id": "28c1af1d390dffd7",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para São Brás (AL): Sol com algumas nuvens; não chove",
-    "summary": "Previsão do tempo hoje em São Brás g1 A previsão do tempo para esta quinta-feira (17) para São Brás (AL) é de sol com algumas nuvens. Não chove. As máximas são de 38°C e as mínimas de 24°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com algumas nuvens…",
-    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-sao-bras-al-sol-com-algumas-nuvens-nao-chove.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T04:30:48Z",
-    "collectedAt": "2026-12-18T00:37:13Z"
-  },
-  {
-    "id": "328b9fb7369a87a7",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para Porto de Pedras (AL): Sol com algumas nuvens; não chove",
-    "summary": "Previsão do tempo hoje em Porto de Pedras g1 A previsão do tempo para esta quinta-feira (17) para Porto de Pedras (AL) é de sol com algumas nuvens. Não chove. As máximas são de 29°C e as mínimas de 26°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com…",
-    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-porto-de-pedras-al-sol-com-algumas-nuvens-nao-chove.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T04:30:47Z",
-    "collectedAt": "2026-12-18T00:37:13Z"
-  },
-  {
-    "id": "f94b07968afbbcc3",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para Senador Rui Palmeira (AL): Sol o dia todo sem nuvens no céu, com aumento de nebulosidade à noite; não chove",
-    "summary": "Previsão do tempo hoje em Senador Rui Palmeira g1 A previsão do tempo para esta quinta-feira (17) para Senador Rui Palmeira (AL) é de sol o dia todo sem nuvens no céu, com aumento de nebulosidade à noite. Não chove. As máximas são de 38°C e as mínimas de 23°C. Clique aqui para v…",
-    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-senador-rui-palmeira-al-sol-o-dia-todo-sem-nuvens-no-ceu-com-aumento-de-nebulosidade-a-noite-nao-chove.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T04:30:46Z",
-    "collectedAt": "2026-12-18T00:37:13Z"
-  },
-  {
-    "id": "e3e188fedaeb7020",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para Satuba (AL): Céu nublado com possibilidade de garoa o dia todo; à noite as nuvens diminuem devagar",
-    "summary": "Previsão do tempo hoje em Satuba g1 A previsão do tempo para esta quinta-feira (17) para Satuba (AL) é de céu nublado com possibilidade de garoa o dia todo. À noite as nuvens diminuem devagar. As máximas são de 33°C e as mínimas de 24°C. Clique aqui para ver a previsão em todo o…",
-    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-satuba-al-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T04:30:45Z",
-    "collectedAt": "2026-12-18T00:37:13Z"
-  },
-  {
-    "id": "5aad9c723d87c1fb",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para Santa Luzia do Norte (AL): Céu nublado com possibilidade de garoa o dia todo; à noite as nuvens diminuem devagar",
-    "summary": "Previsão do tempo hoje em Santa Luzia do Norte g1 A previsão do tempo para esta quinta-feira (17) para Santa Luzia do Norte (AL) é de céu nublado com possibilidade de garoa o dia todo. À noite as nuvens diminuem devagar. As máximas são de 33°C e as mínimas de 24°C. Clique aqui p…",
-    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-santa-luzia-do-norte-al-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T04:30:43Z",
-    "collectedAt": "2026-12-18T00:37:13Z"
-  },
-  {
-    "id": "0b6fa5cd16505273",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para União dos Palmares (AL): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
-    "summary": "Previsão do tempo hoje em União dos Palmares g1 A previsão do tempo para esta quinta-feira (17) para União dos Palmares (AL) é de sol com aumento de nuvens ao longo do dia. À noite ocorrem pancadas de chuva. As máximas são de 35°C e as mínimas de 24°C. Clique aqui para ver a pre…",
-    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-uniao-dos-palmares-al-sol-com-algumas-nuvens-nao-chove.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T04:30:42Z",
-    "collectedAt": "2026-12-18T00:37:13Z"
-  },
-  {
-    "id": "acaf2afb1f73bc82",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para Teotônio Vilela (AL): Sol com algumas nuvens; não chove",
-    "summary": "Previsão do tempo hoje em Teotônio Vilela g1 A previsão do tempo para esta quinta-feira (17) para Teotônio Vilela (AL) é de sol com algumas nuvens. Não chove. As máximas são de 36°C e as mínimas de 24°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com…",
-    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-teotonio-vilela-al-sol-com-algumas-nuvens-nao-chove.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T04:30:42Z",
-    "collectedAt": "2026-12-18T00:37:13Z"
-  },
-  {
-    "id": "79ddcaac539e45d5",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para Porto Real do Colégio (AL): Sol com algumas nuvens; não chove",
-    "summary": "Previsão do tempo hoje em Porto Real do Colégio g1 A previsão do tempo para esta quinta-feira (17) para Porto Real do Colégio (AL) é de sol com algumas nuvens. Não chove. As máximas são de 38°C e as mínimas de 25°C. Clique aqui para ver a previsão em todo o Brasil. Durante a man…",
-    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-porto-real-do-colegio-al-sol-com-algumas-nuvens-nao-chove.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T04:30:41Z",
-    "collectedAt": "2026-12-18T00:37:13Z"
-  },
-  {
-    "id": "fcc8d0493a3374b7",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para São Miguel dos Campos (AL): Sol com algumas nuvens; não chove",
-    "summary": "Previsão do tempo hoje em São Miguel dos Campos g1 A previsão do tempo para esta quinta-feira (17) para São Miguel dos Campos (AL) é de sol com algumas nuvens. Não chove. As máximas são de 33°C e as mínimas de 24°C. Clique aqui para ver a previsão em todo o Brasil. Durante a man…",
-    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-sao-miguel-dos-campos-al-sol-com-algumas-nuvens-nao-chove.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T04:30:41Z",
-    "collectedAt": "2026-12-18T00:37:13Z"
-  },
-  {
-    "id": "8c0021ab0f0f4502",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para Viçosa (AL): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
-    "summary": "Previsão do tempo hoje em Viçosa g1 A previsão do tempo para esta quinta-feira (17) para Viçosa (AL) é de sol com aumento de nuvens ao longo do dia. À noite ocorrem pancadas de chuva. As máximas são de 36°C e as mínimas de 23°C. Clique aqui para ver a previsão em todo o Brasil.…",
-    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-vicosa-al-sol-com-algumas-nuvens-nao-chove.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T04:30:41Z",
-    "collectedAt": "2026-12-18T00:37:13Z"
-  },
-  {
-    "id": "68deda1a2b0327fe",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para São Miguel dos Milagres (AL): Dia de sol, com muitas nuvens à tarde; à noite a nebulosidade diminui",
-    "summary": "Previsão do tempo hoje em São Miguel dos Milagres g1 A previsão do tempo para esta quinta-feira (17) para São Miguel dos Milagres (AL) é de dia de sol, com muitas nuvens à tarde. À noite a nebulosidade diminui. As máximas são de 32°C e as mínimas de 25°C. Clique aqui para ver a…",
-    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-sao-miguel-dos-milagres-al-sol-com-algumas-nuvens-nao-chove.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T04:30:41Z",
-    "collectedAt": "2026-12-18T00:37:13Z"
-  },
-  {
-    "id": "898053b348a31330",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para São Luís do Quitunde (AL): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde, à noite o tempo fica aberto",
-    "summary": "Previsão do tempo hoje em São Luís do Quitunde g1 A previsão do tempo para esta quinta-feira (17) para São Luís do Quitunde (AL) é de sol e aumento de nuvens de manhã. Pancadas de chuva à tarde. À noite o tempo fica aberto. As máximas são de 32°C e as mínimas de 25°C. Clique aqu…",
-    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-sao-luis-do-quitunde-al-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-com-poucas-nuvens.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T04:30:40Z",
-    "collectedAt": "2026-12-18T00:37:13Z"
-  },
-  {
-    "id": "cedabcfecf9073ba",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para Penedo (AL): Sol com algumas nuvens; não chove",
-    "summary": "Previsão do tempo hoje em Penedo g1 A previsão do tempo para esta quinta-feira (17) para Penedo (AL) é de sol com algumas nuvens. Não chove. As máximas são de 35°C e as mínimas de 25°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com algumas nuvens. No…",
-    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-penedo-al-sol-com-algumas-nuvens-nao-chove.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T04:30:39Z",
-    "collectedAt": "2026-12-18T00:37:13Z"
-  },
-  {
-    "id": "98a289e0decc881b",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para Palmeira dos Índios (AL): Sol com algumas nuvens; não chove",
-    "summary": "Previsão do tempo hoje em Palmeira dos Índios g1 A previsão do tempo para esta quinta-feira (17) para Palmeira dos Índios (AL) é de sol com algumas nuvens. Não chove. As máximas são de 37°C e as mínimas de 23°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã,…",
-    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-palmeira-dos-indios-al-sol-com-algumas-nuvens-nao-chove.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T04:30:37Z",
-    "collectedAt": "2026-12-18T00:37:13Z"
-  },
-  {
-    "id": "ba51140ab5d8304f",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para Taquarana (AL): Sol com algumas nuvens; não chove",
-    "summary": "Previsão do tempo hoje em Taquarana g1 A previsão do tempo para esta quinta-feira (17) para Taquarana (AL) é de sol com algumas nuvens. Não chove. As máximas são de 37°C e as mínimas de 23°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com algumas nuve…",
-    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-taquarana-al-sol-com-algumas-nuvens-nao-chove.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T04:30:33Z",
-    "collectedAt": "2026-12-18T00:37:13Z"
-  },
-  {
-    "id": "9fdfd39d2e905109",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para São José da Tapera (AL): Sol o dia todo sem nuvens no céu, com aumento de nebulosidade à noite; não chove",
-    "summary": "Previsão do tempo hoje em São José da Tapera g1 A previsão do tempo para esta quinta-feira (17) para São José da Tapera (AL) é de sol o dia todo sem nuvens no céu, com aumento de nebulosidade à noite. Não chove. As máximas são de 38°C e as mínimas de 24°C. Clique aqui para ver a…",
-    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-sao-jose-da-tapera-al-sol-o-dia-todo-sem-nuvens-no-ceu-com-aumento-de-nebulosidade-a-noite-nao-chove.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T04:30:32Z",
-    "collectedAt": "2026-12-18T00:37:13Z"
-  },
-  {
-    "id": "7aec4f83ee1642a2",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para São José da Laje (AL): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
-    "summary": "Previsão do tempo hoje em São José da Laje g1 A previsão do tempo para esta quinta-feira (17) para São José da Laje (AL) é de sol com aumento de nuvens ao longo do dia. À noite ocorrem pancadas de chuva. As máximas são de 34°C e as mínimas de 23°C. Clique aqui para ver a previsã…",
-    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-sao-jose-da-laje-al-sol-com-algumas-nuvens-nao-chove.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T04:30:32Z",
-    "collectedAt": "2026-12-18T00:37:13Z"
-  },
-  {
-    "id": "0212631fa68029ca",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para Santana do Mundaú (AL): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
-    "summary": "Previsão do tempo hoje em Santana do Mundaú g1 A previsão do tempo para esta quinta-feira (17) para Santana do Mundaú (AL) é de sol com aumento de nuvens ao longo do dia. À noite ocorrem pancadas de chuva. As máximas são de 35°C e as mínimas de 23°C. Clique aqui para ver a previ…",
-    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-santana-do-mundau-al-sol-com-algumas-nuvens-nao-chove.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T04:30:27Z",
-    "collectedAt": "2026-12-18T00:37:13Z"
-  },
-  {
-    "id": "8cd51cb151298444",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para Santana do Ipanema (AL): Dia de sol com aumento de nuvens a partir da tarde; não chove",
-    "summary": "Previsão do tempo hoje em Santana do Ipanema g1 A previsão do tempo para esta quinta-feira (17) para Santana do Ipanema (AL) é de dia de sol com aumento de nuvens a partir da tarde. Não chove. As máximas são de 38°C e as mínimas de 23°C. Clique aqui para ver a previsão em todo o…",
-    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-santana-do-ipanema-al-dia-de-sol-com-aumento-de-nuvens-a-partir-da-tarde-nao-chove.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T04:30:27Z",
-    "collectedAt": "2026-12-17T16:38:35Z"
-  },
-  {
-    "id": "d5c6837fd9310671",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para Olho D'Água Grande (AL): Sol com algumas nuvens; não chove",
-    "summary": "Previsão do tempo hoje em Olho D'Água Grande g1 A previsão do tempo para esta quinta-feira (17) para Olho D'Água Grande (AL) é de sol com algumas nuvens. Não chove. As máximas são de 38°C e as mínimas de 24°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, so…",
-    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-olho-d-agua-grande-al-sol-com-algumas-nuvens-nao-chove.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T04:30:20Z",
-    "collectedAt": "2026-12-17T16:38:35Z"
-  },
-  {
-    "id": "2308dc65235557bb",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para Porto Calvo (AL): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
-    "summary": "Previsão do tempo hoje em Porto Calvo g1 A previsão do tempo para esta quinta-feira (17) para Porto Calvo (AL) é de sol e muitas nuvens à tarde. À noite o céu ainda fica com muita nebulosidade, mas não chove. As máximas são de 33°C e as mínimas de 25°C. Clique aqui para ver a pr…",
-    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-porto-calvo-al-sol-com-algumas-nuvens-nao-chove.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T04:30:18Z",
-    "collectedAt": "2026-12-17T16:38:35Z"
-  },
-  {
-    "id": "3a09b2e625d2c616",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para Ouro Branco (AL): Dia de sol com aumento de nuvens a partir da tarde; não chove",
-    "summary": "Previsão do tempo hoje em Ouro Branco g1 A previsão do tempo para esta quinta-feira (17) para Ouro Branco (AL) é de dia de sol com aumento de nuvens a partir da tarde. Não chove. As máximas são de 38°C e as mínimas de 24°C. Clique aqui para ver a previsão em todo o Brasil. Duran…",
-    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-ouro-branco-al-dia-de-sol-com-aumento-de-nuvens-a-partir-da-tarde-nao-chove.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T04:30:17Z",
-    "collectedAt": "2026-12-17T16:38:35Z"
-  },
-  {
-    "id": "1b271b66cadeaa1b",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para São Sebastião (AL): Sol com algumas nuvens; não chove",
-    "summary": "Previsão do tempo hoje em São Sebastião g1 A previsão do tempo para esta quinta-feira (17) para São Sebastião (AL) é de sol com algumas nuvens. Não chove. As máximas são de 37°C e as mínimas de 24°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com algu…",
-    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-sao-sebastiao-al-sol-com-algumas-nuvens-nao-chove.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T04:30:17Z",
-    "collectedAt": "2026-12-17T10:04:52Z"
-  },
-  {
-    "id": "aab8363a2a915ae9",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para Marechal Deodoro (AL): Sol com algumas nuvens; não chove",
-    "summary": "Previsão do tempo hoje em Marechal Deodoro g1 A previsão do tempo para esta quinta-feira (17) para Marechal Deodoro (AL) é de sol com algumas nuvens. Não chove. As máximas são de 33°C e as mínimas de 25°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol co…",
-    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-marechal-deodoro-al-sol-com-algumas-nuvens-nao-chove.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T04:30:15Z",
-    "collectedAt": "2026-12-17T10:04:52Z"
-  },
-  {
-    "id": "45ccf498ee562e63",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para Monteirópolis (AL): Dia de sol com aumento de nuvens a partir da tarde; não chove",
-    "summary": "Previsão do tempo hoje em Monteirópolis g1 A previsão do tempo para esta quinta-feira (17) para Monteirópolis (AL) é de dia de sol com aumento de nuvens a partir da tarde. Não chove. As máximas são de 39°C e as mínimas de 23°C. Clique aqui para ver a previsão em todo o Brasil. D…",
-    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-monteiropolis-al-dia-de-sol-com-aumento-de-nuvens-a-partir-da-tarde-nao-chove.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T04:30:15Z",
-    "collectedAt": "2026-12-17T10:04:52Z"
-  },
-  {
-    "id": "bc69e4a03ccef569",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "Previsão do tempo hoje para Quebrangulo (AL): Sol com algumas nuvens; não chove",
-    "summary": "Previsão do tempo hoje em Quebrangulo g1 A previsão do tempo para esta quinta-feira (17) para Quebrangulo (AL) é de sol com algumas nuvens. Não chove. As máximas são de 36°C e as mínimas de 22°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com algumas…",
-    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-quebrangulo-al-sol-com-algumas-nuvens-nao-chove.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T04:30:14Z",
-    "collectedAt": "2026-12-17T10:04:52Z"
-  },
-  {
-    "id": "34fd59dd3b538744",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Câmara aprova projeto que permite circulação de tratores em acostamento; texto segue para sanção",
-    "summary": "Deputados rejeitaram emendas do Senado ao projeto",
-    "url": "https://www.camara.leg.br/noticias/1330807-camara-aprova-projeto-que-permite-circulacao-de-tratores-em-acostamento-texto-segue-para-sancao",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-17T04:25:00Z",
-    "collectedAt": "2026-12-17T16:37:28Z"
-  },
-  {
-    "id": "50f28221f2e1233e",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Câmara aprova projeto que regulamenta a profissão de brigadista florestal",
-    "summary": "Proposta garante aos brigadistas seguro de vida e acidentes pessoais; texto será enviado ao Senado",
-    "url": "https://www.camara.leg.br/noticias/1330829-camara-aprova-projeto-que-regulamenta-a-profissao-de-brigadista-florestal",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-17T04:19:00Z",
-    "collectedAt": "2026-12-17T16:37:28Z"
-  },
-  {
-    "id": "9a02e9d4972be210",
-    "sourceId": "agencia-senado",
-    "outlet": "Agência Senado",
-    "title": "Senado define integrantes da Comissão Representativa do Congresso",
-    "summary": "O Senado elegeu, na madrugada desta quinta-feira (17), os senadores da Comissão Representativa do Congresso Nacional para o período de 23 de dezembro de 2026 a 1º de fevereiro de 2027. Formada por senadores e deputados, a comissão representativa é o colegiado temporário que resp…",
-    "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/senado-define-integrantes-da-comissao-representativa-do-congresso",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-17T04:11:42Z",
-    "collectedAt": "2026-12-17T10:04:49Z"
-  },
-  {
-    "id": "f70be7445be1214a",
-    "sourceId": "agencia-senado",
-    "outlet": "Agência Senado",
-    "title": "Senado aprova reajuste para funções de confiança do TCU",
-    "summary": "O Senado aprovou, no início da madrugada desta quinta-feira (17), o projeto de lei que reajusta em até 40% os valores pagos pelo exercício de funções de confiança no Tribunal de Contas da União (TCU). O texto segue para a sanção da Presidência da República. O projeto (PL 5.808/2…",
-    "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/senado-aprova-reajuste-para-funcoes-de-confianca-do-tcu",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-17T04:04:37Z",
-    "collectedAt": "2026-12-17T10:04:49Z"
-  },
-  {
-    "id": "c11a63315bdb97e3",
-    "sourceId": "agencia-senado",
-    "outlet": "Agência Senado",
-    "title": "Áudio: Aprovada regulamentação de corretoras de ativos virtuais",
-    "summary": "Segue para sanção presidencial um projeto de lei que regulamenta as atividades das corretoras de ativos financeiros virtuais, como as criptomoedas. O objetivo do PL 4.932/2023 é coibir fraudes e lavagem de dinheiro no setor. Aprovada pelo Senado nesta quarta (16), a proposta sur…",
-    "url": "https://www12.senado.leg.br/noticias/audios/2026/12/aprovada-regulamentacao-de-corretoras-de-ativos-virtuais",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-17T03:58:55Z",
-    "collectedAt": "2026-12-17T10:04:49Z"
-  },
-  {
-    "id": "b6339a53aea1e4b0",
-    "sourceId": "agencia-senado",
-    "outlet": "Agência Senado",
-    "title": "Senado aprova regulamentação da Rede Nacional de Dados em Saúde",
-    "summary": "O Plenário do Senado aprovou projeto que institui em lei a Rede Nacional de Dados em Saúde (RNDS), estrutura que permite o intercâmbio de informações entre serviços públicos e privados de saúde de todo o país. A rede também dá suporte às plataformas do SUS Digital. Atualmente, s…",
-    "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/senado-aprova-regulamentacao-da-rede-nacional-de-dados-em-saude",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-17T03:54:54Z",
-    "collectedAt": "2026-12-17T10:04:49Z"
   }
 ]
