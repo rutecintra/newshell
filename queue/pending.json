@@ -1,5 +1,439 @@
 [
   {
+    "id": "240347b84c254866",
+    "sourceId": "g1-alagoas",
+    "outlet": "g1 Alagoas",
+    "title": "Previsão do tempo hoje para Pilar (AL): Dia de sol, com muitas nuvens à tarde; à noite a nebulosidade diminui",
+    "summary": "Previsão do tempo hoje em Pilar g1 A previsão do tempo para este sábado (19) para Pilar (AL) é de dia de sol, com muitas nuvens à tarde. À noite a nebulosidade diminui. As máximas são de 32°C e as mínimas de 24°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã…",
+    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-pilar-al-dia-de-sol-com-muitas-nuvens-a-tarde-a-noite-a-nebulosidade-diminui.ghtml",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-19T04:31:15Z",
+    "collectedAt": "2026-12-19T06:59:33Z"
+  },
+  {
+    "id": "0f5544fa889f4a85",
+    "sourceId": "g1-alagoas",
+    "outlet": "g1 Alagoas",
+    "title": "Previsão do tempo hoje para União dos Palmares (AL): Sol com algumas nuvens; não chove",
+    "summary": "Previsão do tempo hoje em União dos Palmares g1 A previsão do tempo para este sábado (19) para União dos Palmares (AL) é de sol com algumas nuvens. Não chove. As máximas são de 33°C e as mínimas de 23°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com…",
+    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-uniao-dos-palmares-al-sol-com-algumas-nuvens-nao-chove.ghtml",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-19T04:31:03Z",
+    "collectedAt": "2026-12-19T06:59:33Z"
+  },
+  {
+    "id": "632e598420ea6a4e",
+    "sourceId": "g1-alagoas",
+    "outlet": "g1 Alagoas",
+    "title": "Previsão do tempo hoje para Traipu (AL): Sol com algumas nuvens; não chove",
+    "summary": "Previsão do tempo hoje em Traipu g1 A previsão do tempo para este sábado (19) para Traipu (AL) é de sol com algumas nuvens. Não chove. As máximas são de 36°C e as mínimas de 25°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com algumas nuvens. No perío…",
+    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-traipu-al-sol-com-algumas-nuvens-nao-chove.ghtml",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-19T04:30:56Z",
+    "collectedAt": "2026-12-19T06:59:33Z"
+  },
+  {
+    "id": "c6a522f9a83346f8",
+    "sourceId": "g1-alagoas",
+    "outlet": "g1 Alagoas",
+    "title": "Previsão do tempo hoje para São Luís do Quitunde (AL): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme",
+    "summary": "Previsão do tempo hoje em São Luís do Quitunde g1 A previsão do tempo para este sábado (19) para São Luís do Quitunde (AL) é de sol, com pancadas de chuva de manhã e muitas nuvens à tarde. À noite, tempo firme. As máximas são de 31°C e as mínimas de 25°C. Clique aqui para ver a…",
+    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-sao-luis-do-quitunde-al-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-19T04:30:55Z",
+    "collectedAt": "2026-12-19T06:59:33Z"
+  },
+  {
+    "id": "4263801e6840a8d7",
+    "sourceId": "g1-alagoas",
+    "outlet": "g1 Alagoas",
+    "title": "Previsão do tempo hoje para Taquarana (AL): Sol com algumas nuvens; não chove",
+    "summary": "Previsão do tempo hoje em Taquarana g1 A previsão do tempo para este sábado (19) para Taquarana (AL) é de sol com algumas nuvens. Não chove. As máximas são de 33°C e as mínimas de 23°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com algumas nuvens. No…",
+    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-taquarana-al-sol-com-algumas-nuvens-nao-chove.ghtml",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-19T04:30:54Z",
+    "collectedAt": "2026-12-19T06:59:33Z"
+  },
+  {
+    "id": "26d40310d3475782",
+    "sourceId": "g1-alagoas",
+    "outlet": "g1 Alagoas",
+    "title": "Previsão do tempo hoje para Tanque D'Arca (AL): Sol com algumas nuvens; não chove",
+    "summary": "Previsão do tempo hoje em Tanque D'Arca g1 A previsão do tempo para este sábado (19) para Tanque D'Arca (AL) é de sol com algumas nuvens. Não chove. As máximas são de 33°C e as mínimas de 23°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com algumas nu…",
+    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-tanque-d-arca-al-sol-com-algumas-nuvens-nao-chove.ghtml",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-19T04:30:53Z",
+    "collectedAt": "2026-12-19T06:59:33Z"
+  },
+  {
+    "id": "3ef1f60c9e155d82",
+    "sourceId": "g1-alagoas",
+    "outlet": "g1 Alagoas",
+    "title": "Previsão do tempo hoje para São Brás (AL): Sol com algumas nuvens; não chove",
+    "summary": "Previsão do tempo hoje em São Brás g1 A previsão do tempo para este sábado (19) para São Brás (AL) é de sol com algumas nuvens. Não chove. As máximas são de 36°C e as mínimas de 25°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com algumas nuvens. No p…",
+    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-sao-bras-al-sol-com-algumas-nuvens-nao-chove.ghtml",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-19T04:30:53Z",
+    "collectedAt": "2026-12-19T06:59:33Z"
+  },
+  {
+    "id": "097e31b27cfa14e2",
+    "sourceId": "g1-alagoas",
+    "outlet": "g1 Alagoas",
+    "title": "Previsão do tempo hoje para São José da Laje (AL): Sol com algumas nuvens; não chove",
+    "summary": "Previsão do tempo hoje em São José da Laje g1 A previsão do tempo para este sábado (19) para São José da Laje (AL) é de sol com algumas nuvens. Não chove. As máximas são de 32°C e as mínimas de 22°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com algu…",
+    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-sao-jose-da-laje-al-sol-com-algumas-nuvens-nao-chove.ghtml",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-19T04:30:53Z",
+    "collectedAt": "2026-12-19T06:59:33Z"
+  },
+  {
+    "id": "63847a41c6e6be45",
+    "sourceId": "g1-alagoas",
+    "outlet": "g1 Alagoas",
+    "title": "Previsão do tempo hoje para Pindoba (AL): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
+    "summary": "Previsão do tempo hoje em Pindoba g1 A previsão do tempo para este sábado (19) para Pindoba (AL) é de dia de sol com algumas nuvens e névoa ao amanhecer. Noite com poucas nuvens. As máximas são de 32°C e as mínimas de 23°C. Clique aqui para ver a previsão em todo o Brasil. Duran…",
+    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-pindoba-al-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-com-poucas-nuvens.ghtml",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-19T04:30:53Z",
+    "collectedAt": "2026-12-19T06:59:33Z"
+  },
+  {
+    "id": "15c9200e6bb750ca",
+    "sourceId": "g1-alagoas",
+    "outlet": "g1 Alagoas",
+    "title": "Previsão do tempo hoje para Viçosa (AL): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
+    "summary": "Previsão do tempo hoje em Viçosa g1 A previsão do tempo para este sábado (19) para Viçosa (AL) é de dia de sol com algumas nuvens e névoa ao amanhecer. Noite com poucas nuvens. As máximas são de 32°C e as mínimas de 23°C. Clique aqui para ver a previsão em todo o Brasil. Durante…",
+    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-vicosa-al-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-com-poucas-nuvens.ghtml",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-19T04:30:51Z",
+    "collectedAt": "2026-12-19T06:59:33Z"
+  },
+  {
+    "id": "7f10afa668daec5b",
+    "sourceId": "g1-alagoas",
+    "outlet": "g1 Alagoas",
+    "title": "Previsão do tempo hoje para Satuba (AL): Sol com algumas nuvens e chuva passageira; à noite, muitas nuvens mas com tempo firme",
+    "summary": "Previsão do tempo hoje em Satuba g1 A previsão do tempo para este sábado (19) para Satuba (AL) é de sol com algumas nuvens e chuva passageira. À noite, muitas nuvens mas com tempo firme. As máximas são de 32°C e as mínimas de 25°C. Clique aqui para ver a previsão em todo o Brasi…",
+    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-satuba-al-sol-com-algumas-nuvens-e-chuva-passageira-a-noite-muitas-nuvens-mas-com-tempo-firme.ghtml",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-19T04:30:51Z",
+    "collectedAt": "2026-12-19T06:59:33Z"
+  },
+  {
+    "id": "cdeac293b8c4dc4b",
+    "sourceId": "g1-alagoas",
+    "outlet": "g1 Alagoas",
+    "title": "Previsão do tempo hoje para Teotônio Vilela (AL): Sol com algumas nuvens; não chove",
+    "summary": "Previsão do tempo hoje em Teotônio Vilela g1 A previsão do tempo para este sábado (19) para Teotônio Vilela (AL) é de sol com algumas nuvens. Não chove. As máximas são de 33°C e as mínimas de 24°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com alguma…",
+    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-teotonio-vilela-al-sol-com-algumas-nuvens-nao-chove.ghtml",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-19T04:30:51Z",
+    "collectedAt": "2026-12-19T06:59:33Z"
+  },
+  {
+    "id": "364865e860b71a8a",
+    "sourceId": "g1-alagoas",
+    "outlet": "g1 Alagoas",
+    "title": "Previsão do tempo hoje para Senador Rui Palmeira (AL): Sol com algumas nuvens; não chove",
+    "summary": "Previsão do tempo hoje em Senador Rui Palmeira g1 A previsão do tempo para este sábado (19) para Senador Rui Palmeira (AL) é de sol com algumas nuvens. Não chove. As máximas são de 37°C e as mínimas de 24°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol…",
+    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-senador-rui-palmeira-al-sol-com-algumas-nuvens-nao-chove.ghtml",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-19T04:30:50Z",
+    "collectedAt": "2026-12-19T06:59:33Z"
+  },
+  {
+    "id": "c55faf7bdf5f8515",
+    "sourceId": "g1-alagoas",
+    "outlet": "g1 Alagoas",
+    "title": "Previsão do tempo hoje para Olivença (AL): Sol com algumas nuvens; não chove",
+    "summary": "Previsão do tempo hoje em Olivença g1 A previsão do tempo para este sábado (19) para Olivença (AL) é de sol com algumas nuvens. Não chove. As máximas são de 37°C e as mínimas de 24°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com algumas nuvens. No p…",
+    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-olivenca-al-sol-com-algumas-nuvens-nao-chove.ghtml",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-19T04:30:47Z",
+    "collectedAt": "2026-12-19T06:59:33Z"
+  },
+  {
+    "id": "36db218f87f9f495",
+    "sourceId": "g1-alagoas",
+    "outlet": "g1 Alagoas",
+    "title": "Previsão do tempo hoje para Santana do Mundaú (AL): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
+    "summary": "Previsão do tempo hoje em Santana do Mundaú g1 A previsão do tempo para este sábado (19) para Santana do Mundaú (AL) é de dia de sol com algumas nuvens e névoa ao amanhecer. Noite com poucas nuvens. As máximas são de 33°C e as mínimas de 23°C. Clique aqui para ver a previsão em…",
+    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-santana-do-mundau-al-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-com-poucas-nuvens.ghtml",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-19T04:30:44Z",
+    "collectedAt": "2026-12-19T06:59:33Z"
+  },
+  {
+    "id": "bbd5dd351fb02ca5",
+    "sourceId": "g1-alagoas",
+    "outlet": "g1 Alagoas",
+    "title": "Previsão do tempo hoje para São Sebastião (AL): Sol com algumas nuvens; não chove",
+    "summary": "Previsão do tempo hoje em São Sebastião g1 A previsão do tempo para este sábado (19) para São Sebastião (AL) é de sol com algumas nuvens. Não chove. As máximas são de 33°C e as mínimas de 24°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com algumas nu…",
+    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-sao-sebastiao-al-sol-com-algumas-nuvens-nao-chove.ghtml",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-19T04:30:42Z",
+    "collectedAt": "2026-12-19T06:59:33Z"
+  },
+  {
+    "id": "fe908ae406fe1fbc",
+    "sourceId": "g1-alagoas",
+    "outlet": "g1 Alagoas",
+    "title": "Previsão do tempo hoje para São José da Tapera (AL): Sol com algumas nuvens; não chove",
+    "summary": "Previsão do tempo hoje em São José da Tapera g1 A previsão do tempo para este sábado (19) para São José da Tapera (AL) é de sol com algumas nuvens. Não chove. As máximas são de 38°C e as mínimas de 24°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com…",
+    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-sao-jose-da-tapera-al-sol-com-algumas-nuvens-nao-chove.ghtml",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-19T04:30:39Z",
+    "collectedAt": "2026-12-19T06:59:33Z"
+  },
+  {
+    "id": "4198fb0e48b8c5db",
+    "sourceId": "g1-alagoas",
+    "outlet": "g1 Alagoas",
+    "title": "Previsão do tempo hoje para Roteiro (AL): Dia de sol, com muitas nuvens à tarde; à noite a nebulosidade diminui",
+    "summary": "Previsão do tempo hoje em Roteiro g1 A previsão do tempo para este sábado (19) para Roteiro (AL) é de dia de sol, com muitas nuvens à tarde. À noite a nebulosidade diminui. As máximas são de 32°C e as mínimas de 25°C. Clique aqui para ver a previsão em todo o Brasil. Durante a m…",
+    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-roteiro-al-dia-de-sol-com-muitas-nuvens-a-tarde-a-noite-a-nebulosidade-diminui.ghtml",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-19T04:30:38Z",
+    "collectedAt": "2026-12-19T06:59:33Z"
+  },
+  {
+    "id": "a706a2b484b9f4b2",
+    "sourceId": "g1-alagoas",
+    "outlet": "g1 Alagoas",
+    "title": "Previsão do tempo hoje para São Miguel dos Campos (AL): Dia de sol, com muitas nuvens à tarde; à noite a nebulosidade diminui",
+    "summary": "Previsão do tempo hoje em São Miguel dos Campos g1 A previsão do tempo para este sábado (19) para São Miguel dos Campos (AL) é de dia de sol, com muitas nuvens à tarde. À noite a nebulosidade diminui. As máximas são de 32°C e as mínimas de 25°C. Clique aqui para ver a previsão e…",
+    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-sao-miguel-dos-campos-al-dia-de-sol-com-muitas-nuvens-a-tarde-a-noite-a-nebulosidade-diminui.ghtml",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-19T04:30:33Z",
+    "collectedAt": "2026-12-19T06:59:33Z"
+  },
+  {
+    "id": "d8bdccc92e08fb73",
+    "sourceId": "g1-alagoas",
+    "outlet": "g1 Alagoas",
+    "title": "Previsão do tempo hoje para Porto de Pedras (AL): Sol com algumas nuvens e chuva passageira durante o dia; à noite o tempo fica firme",
+    "summary": "Previsão do tempo hoje em Porto de Pedras g1 A previsão do tempo para este sábado (19) para Porto de Pedras (AL) é de sol com algumas nuvens e chuva passageira durante o dia. À noite o tempo fica firme. As máximas são de 29°C e as mínimas de 27°C. Clique aqui para ver a previsão…",
+    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-porto-de-pedras-al-sol-com-algumas-nuvens-e-chuva-passageira-durante-o-dia-a-noite-o-tempo-fica-firme.ghtml",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-19T04:30:23Z",
+    "collectedAt": "2026-12-19T06:59:33Z"
+  },
+  {
+    "id": "d3d0456327eb123c",
+    "sourceId": "g1-alagoas",
+    "outlet": "g1 Alagoas",
+    "title": "Previsão do tempo hoje para São Miguel dos Milagres (AL): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme",
+    "summary": "Previsão do tempo hoje em São Miguel dos Milagres g1 A previsão do tempo para este sábado (19) para São Miguel dos Milagres (AL) é de sol, com pancadas de chuva de manhã e muitas nuvens à tarde. À noite, tempo firme. As máximas são de 31°C e as mínimas de 25°C. Clique aqui para…",
+    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-sao-miguel-dos-milagres-al-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-19T04:30:22Z",
+    "collectedAt": "2026-12-19T06:59:33Z"
+  },
+  {
+    "id": "b888c1300a440c31",
+    "sourceId": "g1-alagoas",
+    "outlet": "g1 Alagoas",
+    "title": "Previsão do tempo hoje para Santana do Ipanema (AL): Sol com algumas nuvens; não chove",
+    "summary": "Previsão do tempo hoje em Santana do Ipanema g1 A previsão do tempo para este sábado (19) para Santana do Ipanema (AL) é de sol com algumas nuvens. Não chove. As máximas são de 37°C e as mínimas de 24°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com…",
+    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-santana-do-ipanema-al-sol-com-algumas-nuvens-nao-chove.ghtml",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-19T04:30:21Z",
+    "collectedAt": "2026-12-19T06:59:33Z"
+  },
+  {
+    "id": "62c154557d18ab6a",
+    "sourceId": "g1-alagoas",
+    "outlet": "g1 Alagoas",
+    "title": "Previsão do tempo hoje para Poço das Trincheiras (AL): Sol com algumas nuvens; não chove",
+    "summary": "Previsão do tempo hoje em Poço das Trincheiras g1 A previsão do tempo para este sábado (19) para Poço das Trincheiras (AL) é de sol com algumas nuvens. Não chove. As máximas são de 36°C e as mínimas de 23°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol…",
+    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-poco-das-trincheiras-al-sol-com-algumas-nuvens-nao-chove.ghtml",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-19T04:30:20Z",
+    "collectedAt": "2026-12-19T06:59:33Z"
+  },
+  {
+    "id": "8f5487e54dcb655b",
+    "sourceId": "g1-alagoas",
+    "outlet": "g1 Alagoas",
+    "title": "Previsão do tempo hoje para Santa Luzia do Norte (AL): Sol com algumas nuvens e chuva passageira; à noite, muitas nuvens mas com tempo firme",
+    "summary": "Previsão do tempo hoje em Santa Luzia do Norte g1 A previsão do tempo para este sábado (19) para Santa Luzia do Norte (AL) é de sol com algumas nuvens e chuva passageira. À noite, muitas nuvens mas com tempo firme. As máximas são de 32°C e as mínimas de 25°C. Clique aqui para ve…",
+    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-santa-luzia-do-norte-al-sol-com-algumas-nuvens-e-chuva-passageira-a-noite-muitas-nuvens-mas-com-tempo-firme.ghtml",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-19T04:30:20Z",
+    "collectedAt": "2026-12-19T06:59:33Z"
+  },
+  {
+    "id": "2e5d92ce822a1a5b",
+    "sourceId": "g1-alagoas",
+    "outlet": "g1 Alagoas",
+    "title": "Previsão do tempo hoje para Paripueira (AL): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+    "summary": "Previsão do tempo hoje em Paripueira g1 A previsão do tempo para este sábado (19) para Paripueira (AL) é de sol com muitas nuvens. Pancadas de chuva à tarde e à noite. As máximas são de 30°C e as mínimas de 26°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã,…",
+    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-paripueira-al-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-19T04:30:20Z",
+    "collectedAt": "2026-12-19T06:59:33Z"
+  },
+  {
+    "id": "20c12da266e4ca3d",
+    "sourceId": "g1-alagoas",
+    "outlet": "g1 Alagoas",
+    "title": "Previsão do tempo hoje para Pariconha (AL): Sol com algumas nuvens; não chove",
+    "summary": "Previsão do tempo hoje em Pariconha g1 A previsão do tempo para este sábado (19) para Pariconha (AL) é de sol com algumas nuvens. Não chove. As máximas são de 36°C e as mínimas de 24°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com algumas nuvens. No…",
+    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-pariconha-al-sol-com-algumas-nuvens-nao-chove.ghtml",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-19T04:30:20Z",
+    "collectedAt": "2026-12-19T06:59:33Z"
+  },
+  {
+    "id": "50144503b6d94291",
+    "sourceId": "g1-alagoas",
+    "outlet": "g1 Alagoas",
+    "title": "Previsão do tempo hoje para Rio Largo (AL): Dia de sol, com muitas nuvens à tarde; à noite a nebulosidade diminui",
+    "summary": "Previsão do tempo hoje em Rio Largo g1 A previsão do tempo para este sábado (19) para Rio Largo (AL) é de dia de sol, com muitas nuvens à tarde. À noite a nebulosidade diminui. As máximas são de 32°C e as mínimas de 24°C. Clique aqui para ver a previsão em todo o Brasil. Durante…",
+    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-rio-largo-al-dia-de-sol-com-muitas-nuvens-a-tarde-a-noite-a-nebulosidade-diminui.ghtml",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-19T04:30:20Z",
+    "collectedAt": "2026-12-19T06:59:33Z"
+  },
+  {
+    "id": "72a0da1f2718f87d",
+    "sourceId": "g1-alagoas",
+    "outlet": "g1 Alagoas",
+    "title": "Previsão do tempo hoje para Quebrangulo (AL): Sol com algumas nuvens; não chove",
+    "summary": "Previsão do tempo hoje em Quebrangulo g1 A previsão do tempo para este sábado (19) para Quebrangulo (AL) é de sol com algumas nuvens. Não chove. As máximas são de 33°C e as mínimas de 22°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com algumas nuvens…",
+    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-quebrangulo-al-sol-com-algumas-nuvens-nao-chove.ghtml",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-19T04:30:19Z",
+    "collectedAt": "2026-12-19T06:59:33Z"
+  },
+  {
+    "id": "8c717aa191ebc885",
+    "sourceId": "g1-alagoas",
+    "outlet": "g1 Alagoas",
+    "title": "Previsão do tempo hoje para Paulo Jacinto (AL): Sol com algumas nuvens; não chove",
+    "summary": "Previsão do tempo hoje em Paulo Jacinto g1 A previsão do tempo para este sábado (19) para Paulo Jacinto (AL) é de sol com algumas nuvens. Não chove. As máximas são de 33°C e as mínimas de 23°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com algumas nu…",
+    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-paulo-jacinto-al-sol-com-algumas-nuvens-nao-chove.ghtml",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-19T04:30:17Z",
+    "collectedAt": "2026-12-19T06:59:33Z"
+  },
+  {
+    "id": "4f6b02135a7ecd2c",
+    "sourceId": "g1-alagoas",
+    "outlet": "g1 Alagoas",
+    "title": "Previsão do tempo hoje para Penedo (AL): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
+    "summary": "Previsão do tempo hoje em Penedo g1 A previsão do tempo para este sábado (19) para Penedo (AL) é de dia de sol com algumas nuvens e névoa ao amanhecer. Noite com poucas nuvens. As máximas são de 33°C e as mínimas de 25°C. Clique aqui para ver a previsão em todo o Brasil. Durante…",
+    "url": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-penedo-al-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-com-poucas-nuvens.ghtml",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-19T04:30:17Z",
+    "collectedAt": "2026-12-19T06:59:33Z"
+  },
+  {
+    "id": "db68d02af331106a",
+    "sourceId": "agencia-brasil",
+    "outlet": "Agência Brasil",
+    "title": "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares",
+    "summary": "O presidente Luiz Inácio Lula da Silva criticou na noite desta sexta-feira (18) o orçamento para 2027, aprovado ontem (17) pelo Congresso Nacional, que prevê verbas de R$ 68,7 bilhões destinadas aos próprios parlamentares. Desse total, R$ 57,4 bilhões são de emendas individuais…",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares",
+    "language": "pt-br",
+    "coverage": [
+      "brazil"
+    ],
+    "publishedAt": "2026-12-19T01:59:00Z",
+    "collectedAt": "2026-12-19T06:59:24Z"
+  },
+  {
     "id": "ec670a0f1574df23",
     "sourceId": "agencia-brasil",
     "outlet": "Agência Brasil",
@@ -11,7 +445,35 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T23:42:00Z",
-    "collectedAt": "2026-12-19T01:19:34Z"
+    "collectedAt": "2026-12-19T06:59:24Z"
+  },
+  {
+    "id": "09b5a319252103a5",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "Ministro aposentado do TCU é preso por perseguir médica após treta com cães",
+    "summary": "Ministro aposentado do Tribunal de Contas da União (TCU) André Luís de Carvalho. Divulgação/COFFITO O ministro aposentado do Tribunal de Contas da União (TCU) André Luís de Carvalho foi preso nesta sexta-feira (18), acusado de perseguir e ameaçar uma médica após uma discussão so…",
+    "url": "https://www.gazetaweb.com/noticias/brasil/ministro-aposentado-do-tcu-e-preso-por-perseguir-medica-apos-treta-com-caes-966292",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-18T23:35:32Z",
+    "collectedAt": "2026-12-19T06:59:33Z"
+  },
+  {
+    "id": "5594ed20cdf40a82",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "Boulos justifica ida para o PT como “amadurecimento político”",
+    "summary": "Boulos fala sobre ida para o PT. Ricardo Stuckert / PR O ministro Secretaria-Geral da Presidência da República, Guilherme Boulos (PT), declarou nesta sexta-feira (18/12) durante o evento de filiação ao Partido dos Trabalhadores que a migração partidária é fruto de um “amadurecim…",
+    "url": "https://www.gazetaweb.com/noticias/politica/boulos-justifica-ida-para-o-pt-como-amadurecimento-politico-966291",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-18T23:30:49Z",
+    "collectedAt": "2026-12-19T06:59:33Z"
   },
   {
     "id": "99e15ff2ead12c10",
@@ -25,7 +487,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T23:23:00Z",
-    "collectedAt": "2026-12-19T01:19:34Z"
+    "collectedAt": "2026-12-19T06:59:24Z"
   },
   {
     "id": "2857a7b62fd21041",
@@ -67,7 +529,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T23:14:00Z",
-    "collectedAt": "2026-12-19T01:19:34Z"
+    "collectedAt": "2026-12-19T06:59:24Z"
   },
   {
     "id": "c6c4bd6fdd5db2d1",
@@ -95,7 +557,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T22:57:00Z",
-    "collectedAt": "2026-12-19T01:19:34Z"
+    "collectedAt": "2026-12-19T06:59:24Z"
   },
   {
     "id": "396fa1ff6b42e441",
@@ -137,7 +599,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T22:46:00Z",
-    "collectedAt": "2026-12-19T01:19:34Z"
+    "collectedAt": "2026-12-19T06:59:24Z"
   },
   {
     "id": "fe4500436eafd0ff",
@@ -152,7 +614,21 @@
       "world"
     ],
     "publishedAt": "2026-12-18T22:43:00Z",
-    "collectedAt": "2026-12-19T01:19:41Z"
+    "collectedAt": "2026-12-19T06:59:29Z"
+  },
+  {
+    "id": "f6e1645091877289",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "Catadora cobra Lula após promessa: \"Em 2005, o senhor falou a mesma coisa\"",
+    "summary": "Ao participar da 13° edição da ExpoCatadores, na região da Vila Guilherme, zona norte de São Paulo, nesta sexta-feira (18/12), o presidente Luiz Inácio Lula da Silva (PT) foi cobrado por uma catadora que estava no palco ao prometer uma prótese dentária para ela. “Então, meu amor…",
+    "url": "https://www.gazetaweb.com/noticias/politica/catadora-cobra-lula-apos-promessa-em-2005-o-senhor-falou-a-mesma-coisa-966290",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-18T22:31:12Z",
+    "collectedAt": "2026-12-19T06:59:33Z"
   },
   {
     "id": "1e8dbac09ff0c21a",
@@ -166,7 +642,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T22:20:00Z",
-    "collectedAt": "2026-12-19T01:19:34Z"
+    "collectedAt": "2026-12-19T06:59:24Z"
   },
   {
     "id": "fd213aa681f434ea",
@@ -180,7 +656,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T22:12:00Z",
-    "collectedAt": "2026-12-19T01:19:34Z"
+    "collectedAt": "2026-12-19T06:59:24Z"
   },
   {
     "id": "06ef592e7544e129",
@@ -194,7 +670,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T22:04:00Z",
-    "collectedAt": "2026-12-19T01:19:34Z"
+    "collectedAt": "2026-12-19T06:59:24Z"
   },
   {
     "id": "2520b42fb39ebca9",
@@ -209,7 +685,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T21:49:26Z",
-    "collectedAt": "2026-12-19T01:19:40Z"
+    "collectedAt": "2026-12-19T06:59:29Z"
   },
   {
     "id": "2bbd34c112a89125",
@@ -223,7 +699,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T21:48:13Z",
-    "collectedAt": "2026-12-19T01:19:43Z"
+    "collectedAt": "2026-12-19T06:59:33Z"
   },
   {
     "id": "520e028f0211d81e",
@@ -237,7 +713,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T21:43:00Z",
-    "collectedAt": "2026-12-19T01:19:37Z"
+    "collectedAt": "2026-12-19T06:59:25Z"
   },
   {
     "id": "d0f2e58c2d50a875",
@@ -251,7 +727,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T21:43:00Z",
-    "collectedAt": "2026-12-19T01:19:34Z"
+    "collectedAt": "2026-12-19T06:59:24Z"
   },
   {
     "id": "507e08b327ac7ba3",
@@ -280,7 +756,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T21:37:00Z",
-    "collectedAt": "2026-12-19T01:19:41Z"
+    "collectedAt": "2026-12-19T06:59:29Z"
   },
   {
     "id": "c45d10af4c1684a5",
@@ -295,7 +771,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T21:22:00Z",
-    "collectedAt": "2026-12-19T01:19:41Z"
+    "collectedAt": "2026-12-19T06:59:29Z"
   },
   {
     "id": "59d2a3b027192671",
@@ -310,7 +786,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T21:21:00Z",
-    "collectedAt": "2026-12-19T01:19:41Z"
+    "collectedAt": "2026-12-19T06:59:29Z"
   },
   {
     "id": "6fd6cb91abaa339f",
@@ -338,7 +814,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T21:15:02Z",
-    "collectedAt": "2026-12-19T01:19:43Z"
+    "collectedAt": "2026-12-19T06:59:33Z"
   },
   {
     "id": "13e4c52dfd5c42a1",
@@ -353,7 +829,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T21:13:00Z",
-    "collectedAt": "2026-12-19T01:19:41Z"
+    "collectedAt": "2026-12-19T06:59:29Z"
   },
   {
     "id": "9bc5ee6724adfea9",
@@ -367,7 +843,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T21:06:15Z",
-    "collectedAt": "2026-12-19T01:19:43Z"
+    "collectedAt": "2026-12-19T06:59:33Z"
   },
   {
     "id": "ccd0395b8e252505",
@@ -395,7 +871,21 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T21:02:51Z",
-    "collectedAt": "2026-12-19T01:19:44Z"
+    "collectedAt": "2026-12-19T06:59:34Z"
+  },
+  {
+    "id": "aa966b0a6789ee6f",
+    "sourceId": "gazetaweb",
+    "outlet": "Gazeta de Alagoas",
+    "title": "Desembargador afastado recebeu R$720,8 mil",
+    "summary": "Desembargador Magid Nauef Láuar, do Tribunal de Justiça de Minas Gerais | Foto: Juarez Rodrigues / TJMG Afastado desde fevereiro deste ano do Tribunal de Justiça de Minas Gerais (TJ-MG), o desembargador Magid Nauef Láuar recebeu, desde então, R$720.898,94 líquido no contracheque…",
+    "url": "https://www.gazetaweb.com/blogs/claudiohumberto/desembargador-afastado-recebeu-r7208-mil-966293",
+    "language": "pt-br",
+    "coverage": [
+      "alagoas"
+    ],
+    "publishedAt": "2026-12-18T21:00:16Z",
+    "collectedAt": "2026-12-19T06:59:33Z"
   },
   {
     "id": "258f046b1325fed5",
@@ -409,7 +899,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T21:00:01Z",
-    "collectedAt": "2026-12-19T01:19:43Z"
+    "collectedAt": "2026-12-19T06:59:33Z"
   },
   {
     "id": "ff3d2fe2c794306a",
@@ -423,7 +913,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T20:55:32Z",
-    "collectedAt": "2026-12-19T01:19:44Z"
+    "collectedAt": "2026-12-19T06:59:34Z"
   },
   {
     "id": "cb3b5ab68fe5055f",
@@ -438,7 +928,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T20:55:00Z",
-    "collectedAt": "2026-12-19T01:19:41Z"
+    "collectedAt": "2026-12-19T06:59:29Z"
   },
   {
     "id": "b8229f65ec80f451",
@@ -452,7 +942,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T20:52:43Z",
-    "collectedAt": "2026-12-19T01:19:44Z"
+    "collectedAt": "2026-12-19T06:59:34Z"
   },
   {
     "id": "3c62dcdcedbd3123",
@@ -466,7 +956,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T20:49:03Z",
-    "collectedAt": "2026-12-19T01:19:44Z"
+    "collectedAt": "2026-12-19T06:59:34Z"
   },
   {
     "id": "466a223035b4dbd5",
@@ -480,7 +970,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T20:46:15Z",
-    "collectedAt": "2026-12-19T01:19:44Z"
+    "collectedAt": "2026-12-19T06:59:34Z"
   },
   {
     "id": "134722d46b177f61",
@@ -494,7 +984,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T20:43:19Z",
-    "collectedAt": "2026-12-19T01:19:44Z"
+    "collectedAt": "2026-12-19T06:59:34Z"
   },
   {
     "id": "fb9c183221229900",
@@ -508,7 +998,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T20:40:10Z",
-    "collectedAt": "2026-12-19T01:19:44Z"
+    "collectedAt": "2026-12-19T06:59:34Z"
   },
   {
     "id": "418cae30bab7ed23",
@@ -522,7 +1012,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T20:34:11Z",
-    "collectedAt": "2026-12-19T01:19:43Z"
+    "collectedAt": "2026-12-19T06:59:33Z"
   },
   {
     "id": "846d01ee1cd5b576",
@@ -536,7 +1026,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T20:30:10Z",
-    "collectedAt": "2026-12-19T01:19:43Z"
+    "collectedAt": "2026-12-19T06:59:33Z"
   },
   {
     "id": "5faa5df74bda925c",
@@ -550,7 +1040,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T20:29:08Z",
-    "collectedAt": "2026-12-19T01:19:44Z"
+    "collectedAt": "2026-12-19T06:59:34Z"
   },
   {
     "id": "190c81cfd000c483",
@@ -564,7 +1054,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T20:27:34Z",
-    "collectedAt": "2026-12-19T01:19:38Z"
+    "collectedAt": "2026-12-19T06:59:28Z"
   },
   {
     "id": "e84e8b24e0b96f77",
@@ -579,7 +1069,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T20:25:00Z",
-    "collectedAt": "2026-12-19T01:19:41Z"
+    "collectedAt": "2026-12-19T06:59:29Z"
   },
   {
     "id": "d02e3b9d05ab5eab",
@@ -593,7 +1083,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T20:23:00Z",
-    "collectedAt": "2026-12-19T01:19:37Z"
+    "collectedAt": "2026-12-19T06:59:25Z"
   },
   {
     "id": "8b599844a4119c9f",
@@ -608,7 +1098,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T20:20:10Z",
-    "collectedAt": "2026-12-19T01:19:40Z"
+    "collectedAt": "2026-12-19T06:59:29Z"
   },
   {
     "id": "18e4945e85e662da",
@@ -622,7 +1112,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T20:13:11Z",
-    "collectedAt": "2026-12-19T01:19:44Z"
+    "collectedAt": "2026-12-19T06:59:34Z"
   },
   {
     "id": "365004a8fd6fc7ca",
@@ -636,7 +1126,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T20:10:01Z",
-    "collectedAt": "2026-12-19T01:19:43Z"
+    "collectedAt": "2026-12-19T06:59:33Z"
   },
   {
     "id": "ad36db37c4f591e3",
@@ -650,7 +1140,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T20:07:07Z",
-    "collectedAt": "2026-12-19T01:19:38Z"
+    "collectedAt": "2026-12-19T06:59:28Z"
   },
   {
     "id": "039f7571e7965058",
@@ -678,7 +1168,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T20:01:37Z",
-    "collectedAt": "2026-12-19T01:19:44Z"
+    "collectedAt": "2026-12-19T06:59:34Z"
   },
   {
     "id": "eb73a14e9cfad46e",
@@ -692,7 +1182,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T19:58:33Z",
-    "collectedAt": "2026-12-19T01:19:38Z"
+    "collectedAt": "2026-12-19T06:59:28Z"
   },
   {
     "id": "02892c04502913a3",
@@ -706,7 +1196,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T19:57:08Z",
-    "collectedAt": "2026-12-19T01:19:44Z"
+    "collectedAt": "2026-12-19T06:59:34Z"
   },
   {
     "id": "eebaaf0c1ab5e3d5",
@@ -721,7 +1211,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T19:56:16Z",
-    "collectedAt": "2026-12-19T01:19:40Z"
+    "collectedAt": "2026-12-19T06:59:29Z"
   },
   {
     "id": "a6feb575db113620",
@@ -735,7 +1225,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T19:55:12Z",
-    "collectedAt": "2026-12-19T01:19:44Z"
+    "collectedAt": "2026-12-19T06:59:34Z"
   },
   {
     "id": "915a1c965ed8ea3b",
@@ -749,7 +1239,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T19:52:34Z",
-    "collectedAt": "2026-12-19T01:19:43Z"
+    "collectedAt": "2026-12-19T06:59:33Z"
   },
   {
     "id": "ad9699e804888369",
@@ -763,7 +1253,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T19:50:35Z",
-    "collectedAt": "2026-12-19T01:19:44Z"
+    "collectedAt": "2026-12-19T06:59:34Z"
   },
   {
     "id": "3f43ff69d624722b",
@@ -777,7 +1267,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T19:48:31Z",
-    "collectedAt": "2026-12-19T01:19:44Z"
+    "collectedAt": "2026-12-19T06:59:34Z"
   },
   {
     "id": "2ac5edf3513e7041",
@@ -805,7 +1295,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T19:43:27Z",
-    "collectedAt": "2026-12-19T01:19:38Z"
+    "collectedAt": "2026-12-19T06:59:28Z"
   },
   {
     "id": "0ff504fd44c49a24",
@@ -820,7 +1310,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T19:41:21Z",
-    "collectedAt": "2026-12-19T01:19:40Z"
+    "collectedAt": "2026-12-19T06:59:29Z"
   },
   {
     "id": "d2fac4130f3697e4",
@@ -835,7 +1325,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T19:35:58Z",
-    "collectedAt": "2026-12-19T01:19:40Z"
+    "collectedAt": "2026-12-19T06:59:29Z"
   },
   {
     "id": "45c4b7dff3d82d98",
@@ -849,7 +1339,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T19:30:46Z",
-    "collectedAt": "2026-12-19T01:19:44Z"
+    "collectedAt": "2026-12-19T06:59:34Z"
   },
   {
     "id": "796f1ec13524dd52",
@@ -863,7 +1353,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T19:25:00Z",
-    "collectedAt": "2026-12-19T01:19:37Z"
+    "collectedAt": "2026-12-19T06:59:25Z"
   },
   {
     "id": "8c76a062e9adc596",
@@ -877,7 +1367,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T19:18:50Z",
-    "collectedAt": "2026-12-19T01:19:44Z"
+    "collectedAt": "2026-12-19T06:59:34Z"
   },
   {
     "id": "9528577b493307a7",
@@ -892,7 +1382,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T19:17:47Z",
-    "collectedAt": "2026-12-19T01:19:40Z"
+    "collectedAt": "2026-12-19T06:59:29Z"
   },
   {
     "id": "6485829c2cd344c1",
@@ -906,7 +1396,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T19:16:22Z",
-    "collectedAt": "2026-12-19T01:19:43Z"
+    "collectedAt": "2026-12-19T06:59:33Z"
   },
   {
     "id": "f12baec12dff792b",
@@ -920,7 +1410,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T19:15:52Z",
-    "collectedAt": "2026-12-19T01:19:38Z"
+    "collectedAt": "2026-12-19T06:59:28Z"
   },
   {
     "id": "3b55d173a9539ebe",
@@ -934,7 +1424,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T19:12:28Z",
-    "collectedAt": "2026-12-19T01:19:43Z"
+    "collectedAt": "2026-12-19T06:59:33Z"
   },
   {
     "id": "30a53bc50cd3cfc1",
@@ -948,7 +1438,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T19:11:38Z",
-    "collectedAt": "2026-12-19T01:19:43Z"
+    "collectedAt": "2026-12-19T06:59:33Z"
   },
   {
     "id": "30c155e17a20f2a2",
@@ -976,7 +1466,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T19:07:11Z",
-    "collectedAt": "2026-12-19T01:19:44Z"
+    "collectedAt": "2026-12-19T06:59:34Z"
   },
   {
     "id": "bd8d59990bffcef7",
@@ -1004,7 +1494,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T19:05:00Z",
-    "collectedAt": "2026-12-19T01:19:43Z"
+    "collectedAt": "2026-12-19T06:59:33Z"
   },
   {
     "id": "d8e3015fe4d68d6c",
@@ -1018,7 +1508,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T19:04:55Z",
-    "collectedAt": "2026-12-19T01:19:43Z"
+    "collectedAt": "2026-12-19T06:59:33Z"
   },
   {
     "id": "0c798d2a62932007",
@@ -1046,7 +1536,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T19:01:55Z",
-    "collectedAt": "2026-12-19T01:19:44Z"
+    "collectedAt": "2026-12-19T06:59:34Z"
   },
   {
     "id": "c0645a3395906758",
@@ -1060,7 +1550,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T18:58:34Z",
-    "collectedAt": "2026-12-19T01:19:44Z"
+    "collectedAt": "2026-12-19T06:59:34Z"
   },
   {
     "id": "eda30da0599242f4",
@@ -1074,7 +1564,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T18:54:47Z",
-    "collectedAt": "2026-12-19T01:19:44Z"
+    "collectedAt": "2026-12-19T06:59:34Z"
   },
   {
     "id": "9b0645799af40ed3",
@@ -1088,7 +1578,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T18:49:39Z",
-    "collectedAt": "2026-12-19T01:19:43Z"
+    "collectedAt": "2026-12-19T06:59:33Z"
   },
   {
     "id": "af8b5cb716be4102",
@@ -1102,7 +1592,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T18:48:49Z",
-    "collectedAt": "2026-12-19T01:19:43Z"
+    "collectedAt": "2026-12-19T06:59:33Z"
   },
   {
     "id": "e26bcc503344c411",
@@ -1116,7 +1606,7 @@
       "alagoas"
     ],
     "publishedAt": "2026-12-18T18:44:21Z",
-    "collectedAt": "2026-12-19T01:19:43Z"
+    "collectedAt": "2026-12-19T06:59:33Z"
   },
   {
     "id": "9d914bcbe5460400",
@@ -1201,7 +1691,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T18:39:14Z",
-    "collectedAt": "2026-12-19T01:19:40Z"
+    "collectedAt": "2026-12-19T06:59:29Z"
   },
   {
     "id": "6f203204eb043e29",
@@ -1216,7 +1706,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T18:39:00Z",
-    "collectedAt": "2026-12-19T01:19:41Z"
+    "collectedAt": "2026-12-19T06:59:29Z"
   },
   {
     "id": "2b396268eba72192",
@@ -1258,7 +1748,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T18:30:00Z",
-    "collectedAt": "2026-12-19T01:19:37Z"
+    "collectedAt": "2026-12-19T06:59:25Z"
   },
   {
     "id": "f055b6b194957f8d",
@@ -1287,7 +1777,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T18:23:00Z",
-    "collectedAt": "2026-12-19T01:19:41Z"
+    "collectedAt": "2026-12-19T06:59:29Z"
   },
   {
     "id": "da7e1a15b66e8f85",
@@ -1344,7 +1834,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T17:41:00Z",
-    "collectedAt": "2026-12-19T01:19:41Z"
+    "collectedAt": "2026-12-19T06:59:29Z"
   },
   {
     "id": "eaee71395f2796ec",
@@ -1386,7 +1876,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T17:25:00Z",
-    "collectedAt": "2026-12-19T01:19:37Z"
+    "collectedAt": "2026-12-19T06:59:25Z"
   },
   {
     "id": "2f689ec607684643",
@@ -1443,7 +1933,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T17:09:00Z",
-    "collectedAt": "2026-12-19T01:19:41Z"
+    "collectedAt": "2026-12-19T06:59:29Z"
   },
   {
     "id": "bb8e64323fcadd2f",
@@ -1485,7 +1975,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T17:02:09Z",
-    "collectedAt": "2026-12-19T01:19:38Z"
+    "collectedAt": "2026-12-19T06:59:28Z"
   },
   {
     "id": "8a1b9a06201f9389",
@@ -1527,7 +2017,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T16:56:27Z",
-    "collectedAt": "2026-12-19T01:19:38Z"
+    "collectedAt": "2026-12-19T06:59:28Z"
   },
   {
     "id": "5b38624b1a7ed459",
@@ -1612,7 +2102,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T16:41:00Z",
-    "collectedAt": "2026-12-19T01:19:41Z"
+    "collectedAt": "2026-12-19T06:59:29Z"
   },
   {
     "id": "1d6cf6bedb188ab2",
@@ -1626,7 +2116,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T16:36:54Z",
-    "collectedAt": "2026-12-19T01:19:38Z"
+    "collectedAt": "2026-12-19T06:59:28Z"
   },
   {
     "id": "ae5728cdef71048b",
@@ -1640,7 +2130,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T16:29:05Z",
-    "collectedAt": "2026-12-19T01:19:38Z"
+    "collectedAt": "2026-12-19T06:59:28Z"
   },
   {
     "id": "9cfcd3c1af7d3a8b",
@@ -1655,7 +2145,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T16:28:00Z",
-    "collectedAt": "2026-12-19T01:19:41Z"
+    "collectedAt": "2026-12-19T06:59:29Z"
   },
   {
     "id": "65557ce69112e97f",
@@ -1669,7 +2159,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T16:21:20Z",
-    "collectedAt": "2026-12-19T01:19:38Z"
+    "collectedAt": "2026-12-19T06:59:28Z"
   },
   {
     "id": "e35e2ea64f030ea2",
@@ -1683,7 +2173,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T16:20:46Z",
-    "collectedAt": "2026-12-19T01:19:38Z"
+    "collectedAt": "2026-12-19T06:59:28Z"
   },
   {
     "id": "266a149c5a5b2ee5",
@@ -1697,7 +2187,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T16:17:00Z",
-    "collectedAt": "2026-12-19T01:19:37Z"
+    "collectedAt": "2026-12-19T06:59:25Z"
   },
   {
     "id": "0a658e890b2fe14b",
@@ -1711,7 +2201,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T16:14:00Z",
-    "collectedAt": "2026-12-19T01:19:37Z"
+    "collectedAt": "2026-12-19T06:59:25Z"
   },
   {
     "id": "628968a46440157f",
@@ -1739,7 +2229,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T16:08:59Z",
-    "collectedAt": "2026-12-19T01:19:38Z"
+    "collectedAt": "2026-12-19T06:59:28Z"
   },
   {
     "id": "ee6e8eddf3f34d55",
@@ -1781,7 +2271,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T15:44:04Z",
-    "collectedAt": "2026-12-19T01:19:38Z"
+    "collectedAt": "2026-12-19T06:59:28Z"
   },
   {
     "id": "9640a07986c32574",
@@ -1809,7 +2299,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T15:42:08Z",
-    "collectedAt": "2026-12-19T01:19:38Z"
+    "collectedAt": "2026-12-19T06:59:28Z"
   },
   {
     "id": "ea218527f15365b2",
@@ -1837,7 +2327,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T15:13:00Z",
-    "collectedAt": "2026-12-19T01:19:37Z"
+    "collectedAt": "2026-12-19T06:59:25Z"
   },
   {
     "id": "e11d69d36b7e4bff",
@@ -1907,7 +2397,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T14:49:00Z",
-    "collectedAt": "2026-12-19T01:19:37Z"
+    "collectedAt": "2026-12-19T06:59:25Z"
   },
   {
     "id": "1a2d04c6edf79d17",
@@ -2020,7 +2510,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T14:25:00Z",
-    "collectedAt": "2026-12-19T01:19:37Z"
+    "collectedAt": "2026-12-19T06:59:25Z"
   },
   {
     "id": "616f6dafa0c3a17f",
@@ -2035,7 +2525,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T14:23:00Z",
-    "collectedAt": "2026-12-19T01:19:41Z"
+    "collectedAt": "2026-12-19T06:59:29Z"
   },
   {
     "id": "4e87644c9d55f392",
@@ -2049,7 +2539,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T14:21:28Z",
-    "collectedAt": "2026-12-19T01:19:38Z"
+    "collectedAt": "2026-12-19T06:59:28Z"
   },
   {
     "id": "ba65a7a117217f45",
@@ -2358,7 +2848,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T13:08:00Z",
-    "collectedAt": "2026-12-19T01:19:41Z"
+    "collectedAt": "2026-12-19T06:59:29Z"
   },
   {
     "id": "7ed9657345d2849b",
@@ -2372,7 +2862,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T13:00:00Z",
-    "collectedAt": "2026-12-19T01:19:37Z"
+    "collectedAt": "2026-12-19T06:59:25Z"
   },
   {
     "id": "06ac562af8115f83",
@@ -2470,7 +2960,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T12:32:00Z",
-    "collectedAt": "2026-12-19T01:19:37Z"
+    "collectedAt": "2026-12-19T06:59:25Z"
   },
   {
     "id": "2f2cd03307c28458",
@@ -2541,7 +3031,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T12:19:52Z",
-    "collectedAt": "2026-12-19T01:19:40Z"
+    "collectedAt": "2026-12-19T06:59:29Z"
   },
   {
     "id": "b7b51a133cdde589",
@@ -2555,7 +3045,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T12:19:00Z",
-    "collectedAt": "2026-12-19T01:19:37Z"
+    "collectedAt": "2026-12-19T06:59:25Z"
   },
   {
     "id": "8a37a74b0d9f5049",
@@ -2570,7 +3060,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T12:19:00Z",
-    "collectedAt": "2026-12-19T01:19:41Z"
+    "collectedAt": "2026-12-19T06:59:29Z"
   },
   {
     "id": "7c9adb120f4baf13",
@@ -2613,7 +3103,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T12:03:05Z",
-    "collectedAt": "2026-12-19T01:19:40Z"
+    "collectedAt": "2026-12-19T06:59:29Z"
   },
   {
     "id": "759def1a96b6fe5e",
@@ -2641,7 +3131,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T12:00:00Z",
-    "collectedAt": "2026-12-19T01:19:37Z"
+    "collectedAt": "2026-12-19T06:59:25Z"
   },
   {
     "id": "19acb837009de415",
@@ -2655,7 +3145,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T12:00:00Z",
-    "collectedAt": "2026-12-19T01:19:37Z"
+    "collectedAt": "2026-12-19T06:59:25Z"
   },
   {
     "id": "c2c08dc1bf1ae4f9",
@@ -2669,7 +3159,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T12:00:00Z",
-    "collectedAt": "2026-12-19T01:19:37Z"
+    "collectedAt": "2026-12-19T06:59:25Z"
   },
   {
     "id": "a5b3f753602284bd",
@@ -2683,7 +3173,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T12:00:00Z",
-    "collectedAt": "2026-12-19T01:19:37Z"
+    "collectedAt": "2026-12-19T06:59:25Z"
   },
   {
     "id": "2443254a74138a35",
@@ -2712,7 +3202,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T11:54:53Z",
-    "collectedAt": "2026-12-19T01:19:40Z"
+    "collectedAt": "2026-12-19T06:59:29Z"
   },
   {
     "id": "2fc0657743041304",
@@ -2811,7 +3301,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T11:25:23Z",
-    "collectedAt": "2026-12-19T01:19:40Z"
+    "collectedAt": "2026-12-19T06:59:29Z"
   },
   {
     "id": "9e5dd174ad748d8d",
@@ -2854,7 +3344,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T11:09:06Z",
-    "collectedAt": "2026-12-19T01:19:40Z"
+    "collectedAt": "2026-12-19T06:59:29Z"
   },
   {
     "id": "f5cb26c5ab6d35bf",
@@ -2869,7 +3359,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T11:04:00Z",
-    "collectedAt": "2026-12-19T01:19:41Z"
+    "collectedAt": "2026-12-19T06:59:29Z"
   },
   {
     "id": "c00f190f12859961",
@@ -2982,7 +3472,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T10:13:00Z",
-    "collectedAt": "2026-12-19T01:19:41Z"
+    "collectedAt": "2026-12-19T06:59:29Z"
   },
   {
     "id": "b60210cedaabaa2f",
@@ -2997,7 +3487,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T10:11:00Z",
-    "collectedAt": "2026-12-19T01:19:41Z"
+    "collectedAt": "2026-12-19T06:59:29Z"
   },
   {
     "id": "2fe6f417e23fa4ef",
@@ -3110,7 +3600,7 @@
       "world"
     ],
     "publishedAt": "2026-12-18T09:55:00Z",
-    "collectedAt": "2026-12-19T01:19:41Z"
+    "collectedAt": "2026-12-19T06:59:29Z"
   },
   {
     "id": "1eefac01fe5f0b9c",
@@ -3838,7 +4328,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T02:18:00Z",
-    "collectedAt": "2026-12-19T01:19:37Z"
+    "collectedAt": "2026-12-19T06:59:25Z"
   },
   {
     "id": "cc5008681587945c",
@@ -3950,7 +4440,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T00:54:00Z",
-    "collectedAt": "2026-12-19T01:19:37Z"
+    "collectedAt": "2026-12-19T06:59:25Z"
   },
   {
     "id": "d6c96ea3e7c91f3b",
@@ -4048,7 +4538,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-18T00:15:00Z",
-    "collectedAt": "2026-12-19T01:19:37Z"
+    "collectedAt": "2026-12-19T06:59:25Z"
   },
   {
     "id": "df190cc2ca85c4f9",
@@ -4175,7 +4665,7 @@
       "world"
     ],
     "publishedAt": "2026-12-17T23:37:09Z",
-    "collectedAt": "2026-12-19T01:19:40Z"
+    "collectedAt": "2026-12-19T06:59:29Z"
   },
   {
     "id": "2178557cce7f0b47",
@@ -4526,7 +5016,7 @@
       "world"
     ],
     "publishedAt": "2026-12-17T21:57:20Z",
-    "collectedAt": "2026-12-19T01:19:40Z"
+    "collectedAt": "2026-12-19T06:59:29Z"
   },
   {
     "id": "696622b3a1b20b11",
@@ -4877,7 +5367,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-17T20:44:00Z",
-    "collectedAt": "2026-12-19T01:19:37Z"
+    "collectedAt": "2026-12-19T06:59:25Z"
   },
   {
     "id": "0973f20673a01945",
@@ -4892,7 +5382,7 @@
       "world"
     ],
     "publishedAt": "2026-12-17T20:43:26Z",
-    "collectedAt": "2026-12-19T01:19:40Z"
+    "collectedAt": "2026-12-19T06:59:29Z"
   },
   {
     "id": "8c1d5629586715a2",
@@ -4921,7 +5411,7 @@
       "world"
     ],
     "publishedAt": "2026-12-17T20:41:00Z",
-    "collectedAt": "2026-12-19T01:19:41Z"
+    "collectedAt": "2026-12-19T06:59:29Z"
   },
   {
     "id": "12a2e23ad548e6be",
@@ -4979,7 +5469,7 @@
       "world"
     ],
     "publishedAt": "2026-12-17T20:15:00Z",
-    "collectedAt": "2026-12-19T01:19:41Z"
+    "collectedAt": "2026-12-19T06:59:29Z"
   },
   {
     "id": "184a54b4d7030b79",
@@ -5105,7 +5595,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-17T19:47:00Z",
-    "collectedAt": "2026-12-19T01:19:37Z"
+    "collectedAt": "2026-12-19T06:59:25Z"
   },
   {
     "id": "7744cf3e54aef00f",
@@ -5133,7 +5623,7 @@
       "brazil"
     ],
     "publishedAt": "2026-12-17T19:46:00Z",
-    "collectedAt": "2026-12-19T01:19:37Z"
+    "collectedAt": "2026-12-19T06:59:25Z"
   },
   {
     "id": "be9daa8fef1711ab",
@@ -5148,501 +5638,5 @@
     ],
     "publishedAt": "2026-12-17T19:45:59Z",
     "collectedAt": "2026-12-18T00:37:13Z"
-  },
-  {
-    "id": "2609bf69d7f798d0",
-    "sourceId": "agencia-senado",
-    "outlet": "Agência Senado",
-    "title": "Vídeo: Ao vivo: Congresso Nacional analisa Orçamento e vetos presidenciais – 17/12/26",
-    "summary": "",
-    "url": "https://www12.senado.leg.br/noticias/videos/2026/12/ao-vivo-congresso-nacional-analisa-orcamento-e-vetos-presidenciais-2013-17-12-26",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-17T19:40:07Z",
-    "collectedAt": "2026-12-17T20:48:57Z"
-  },
-  {
-    "id": "a5d497cec1d75073",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão aprova projeto que cria Marco da Economia Digital no Brasil",
-    "summary": "Proposta segue em análise na Câmara",
-    "url": "https://www.camara.leg.br/noticias/1330924-comissao-aprova-projeto-que-cria-marco-da-economia-digital-no-brasil",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-17T19:39:00Z",
-    "collectedAt": "2026-12-19T01:19:37Z"
-  },
-  {
-    "id": "237c720714246e97",
-    "sourceId": "alagoas-24-horas",
-    "outlet": "Alagoas 24 Horas",
-    "title": "TJAL anula audiência de custódia feita sem advogado em São José da Tapera",
-    "summary": "O desembargador Tutmés Airan, do Tribunal de Justiça de Alagoas (TJAL), determinou nesta semana a realização de uma nova audiência de custódia em até 48 horas para um homem preso em São José da Tapera, após a Defensoria Pública de Alagoas (DPAL) obter uma decisão monocrática fav…",
-    "url": "https://www.alagoas24horas.com.br/1781421/tjal-anula-audiencia-de-custodia-feita-sem-advogado-em-sao-jose-da-tapera",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T19:36:05Z",
-    "collectedAt": "2026-12-17T20:49:00Z"
-  },
-  {
-    "id": "3547ca51ec331f8a",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "Prefeitura de Maceió antecipa 13º salário e pagamento de dezembro; veja datas",
-    "summary": "Pagamento antecipado Marcello Casal Jr. A Prefeitura de Maceió anunciou a antecipação do pagamento do 13º salário dos servidores municipais para esta sexta-feira (18). Já o salário de dezembro será depositado na próxima quarta-feira (23), antes do Natal. 📱Participe do canal do g…",
-    "url": "https://g1.globo.com/al/alagoas/noticia/2026/12/17/prefeitura-de-maceio-antecipa-13o-salario-e-pagamento-de-dezembro-veja-datas.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T19:35:48Z",
-    "collectedAt": "2026-12-18T00:37:13Z"
-  },
-  {
-    "id": "8d3b0a2e74188b45",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Saúde distribuirá 25 mil doses da vacina contra mpox a partir de sexta",
-    "summary": "O Ministério da Saúde vai distribuir mais 25 mil doses da vacina contra a mpox. Em um primeiro momento, serão encaminhadas 13.120 doses para 18 estados, a partir desta sexta-feira (18). As doses serão distribuídas de acordo com o número de casos confirmados em cada unidade da Fe…",
-    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-distribuira-25-mil-doses-da-vacina-contra-mpox-partir-de-sexta",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-17T19:30:00Z",
-    "collectedAt": "2026-12-17T20:48:54Z"
-  },
-  {
-    "id": "202511efcc431be1",
-    "sourceId": "alagoas-24-horas",
-    "outlet": "Alagoas 24 Horas",
-    "title": "Polícia Civil confirma legítima defesa de PM em morte de homem que o atacou com faca",
-    "summary": "A Polícia Civil de Alagoas (PCAL) concluiu, em relatório preliminar de investigação, que o policial militar que atirou e matou William Silva Ramos, de 32 anos, na tarde de quarta-feira (16), na localidade Cafurna, em Palmeira dos Índios, agiu em legítima defesa. Lembre: Homem at…",
-    "url": "https://www.alagoas24horas.com.br/1781419/policia-civil-confirma-legitima-defesa-de-pm-em-morte-de-homem-que-o-atacou-com-faca",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T19:29:52Z",
-    "collectedAt": "2026-12-18T05:56:58Z"
-  },
-  {
-    "id": "cec2168e031ecb96",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Nova maquete do Congresso substitui a que foi quebrada no 8 de janeiro na Câmara",
-    "summary": "Também foi inaugurada a exposição Monumentais, sobre a construção de Brasília",
-    "url": "https://www.camara.leg.br/noticias/1331108-nova-maquete-do-congresso-substitui-a-que-foi-quebrada-no-8-de-janeiro-na-camara",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-17T19:29:00Z",
-    "collectedAt": "2026-12-18T18:08:29Z"
-  },
-  {
-    "id": "1ff4316e43c12c48",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão aprova acesso gratuito de entregadores de aplicativos a agua potável e sanitários",
-    "summary": "O projeto de lei poderá seguir para o Senado Federal",
-    "url": "https://www.camara.leg.br/noticias/1331051-comissao-aprova-acesso-gratuito-de-entregadores-de-aplicativos-a-agua-potavel-e-sanitarios",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-17T19:25:00Z",
-    "collectedAt": "2026-12-18T18:08:29Z"
-  },
-  {
-    "id": "753f0a85fbb3d1cc",
-    "sourceId": "gazetaweb",
-    "outlet": "Gazeta de Alagoas",
-    "title": "Ministro do TSE suspende diplomação de Deltan e impede posse no Senado",
-    "summary": "VINÍCIUS SCHMIDT/METRÓPOLES @vinicius.foto O ministro Floriano de Azevedo Marques, do Tribunal Superior Eleitoral (TSE), suspendeu, na noite desta quinta-feira (17/12), os efeitos da diplomação do senador eleito Deltan Dallagnol (Novo-PR) e de seus suplentes.A decisão impede a p…",
-    "url": "https://www.gazetaweb.com/noticias/politica/ministro-do-tse-suspende-diplomacao-de-deltan-e-impede-posse-no-senado-966018",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T19:23:26Z",
-    "collectedAt": "2026-12-18T05:56:57Z"
-  },
-  {
-    "id": "b76e2ef282803cf1",
-    "sourceId": "dw-brasil",
-    "outlet": "DW Brasil",
-    "title": "Câmara dos EUA derruba veto de Trump à abertura de arquivos Epstein",
-    "summary": "Resultado é lido como sinal da influência reduzida do republicano em Washington.",
-    "url": "https://www.dw.com/pt-br/câmara-dos-eua-derruba-veto-de-trump-à-abertura-de-arquivos-epstein/a-80259746?maca=bra-rss-br-all-1030-xml-mrss",
-    "language": "pt-br",
-    "coverage": [
-      "brazil",
-      "world"
-    ],
-    "publishedAt": "2026-12-17T19:23:00Z",
-    "collectedAt": "2026-12-17T20:48:58Z"
-  },
-  {
-    "id": "54a8ab1fd761e282",
-    "sourceId": "dw-brasil",
-    "outlet": "DW Brasil",
-    "title": "Congresso dos EUA derruba veto de Trump à abertura de arquivos Epstein",
-    "summary": "Resultado é lido como sinal da influência reduzida do republicano em Washington.",
-    "url": "https://www.dw.com/pt-br/congresso-dos-eua-derruba-veto-de-trump-à-abertura-de-arquivos-epstein/a-80259746?maca=bra-rss-br-all-1030-xml-mrss",
-    "language": "pt-br",
-    "coverage": [
-      "brazil",
-      "world"
-    ],
-    "publishedAt": "2026-12-17T19:23:00Z",
-    "collectedAt": "2026-12-18T12:48:19Z"
-  },
-  {
-    "id": "a8d1b8d700067169",
-    "sourceId": "g1-alagoas",
-    "outlet": "g1 Alagoas",
-    "title": "Réveillon 2027 em Alagoas: veja festas gratuitas e pagas para celebrar a virada",
-    "summary": "Réveillon 2027 em Alagoas: veja festas gratuitas e pagas para celebrar a virada Alagoas terá festas públicas e privadas para celebrar a chegada de 2027. A programação reúne shows de artistas nacionais e locais, queima de fogos e eventos com serviços de open bar e open food na ca…",
-    "url": "https://g1.globo.com/al/alagoas/noticia/2026/12/17/reveillon-2027-em-alagoas-veja-festas-gratuitas-e-pagas-para-celebrar-a-virada.ghtml",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T19:18:41Z",
-    "collectedAt": "2026-12-18T00:37:13Z"
-  },
-  {
-    "id": "3097653d89e7f886",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "CMO aprova Orçamento de 2027; texto será votado ainda hoje no plenário",
-    "summary": "A Comissão Mista de Orçamento do Congresso Nacional (CMO) aprovou nesta quinta-feira (17) o relatório do Orçamento de 2027 (PLN 24/26), que prevê despesas de R$ 7,5 trilhões. O relatório final foi aprovado no começo da tarde e deve ser votado ainda hoje pelo Congresso Nacional.…",
-    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/cmo-aprova-orcamento-de-2027-texto-sera-votado-ainda-hoje-no-plenario",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-17T19:18:00Z",
-    "collectedAt": "2026-12-17T20:48:54Z"
-  },
-  {
-    "id": "eac7b72e9335ece5",
-    "sourceId": "agencia-senado",
-    "outlet": "Agência Senado",
-    "title": "Áudio: Subcomissão vai acompanhar ações do governo sobre pessoas desaparecidas",
-    "summary": "A Comissão de Direitos Humanos do Senado (CDH) terá uma subcomissão para acompanhar as políticas públicas relativas à busca de pessoas desaparecidas no país. O requerimento de criação da subcomissão (REQ 146/2026 - CDH) foi aprovado pela CDH na semana passada. Ouça o áudio.",
-    "url": "https://www12.senado.leg.br/noticias/audios/2026/12/subcomissao-vai-acompanhar-acoes-do-governo-sobre-pessoas-desaparecidas",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-17T19:16:51Z",
-    "collectedAt": "2026-12-17T20:48:57Z"
-  },
-  {
-    "id": "4b9de6bae91757a0",
-    "sourceId": "alagoas-24-horas",
-    "outlet": "Alagoas 24 Horas",
-    "title": "Mulher é encontrada morta com tiros na cabeça em ‘Ilha’ na parte alta de Maceió",
-    "summary": "Uma mulher foi encontrada morta na tarde desta quinta-feira, 17, em um terreno baldio, na rua Vasconcelos Duarte, região conhecida como “Ilha”, no conjunto Cleto Marques Luz, Tabuleiro do Martins, em Maceió, mobilizando equipes da Delegacia de Homicídios da Polícia Civil para in…",
-    "url": "https://www.alagoas24horas.com.br/1781413/mulher-e-encontrada-morta-em-regiao-conhecida-como-ilha-na-parte-alta-de-maceio",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T19:14:12Z",
-    "collectedAt": "2026-12-18T05:56:58Z"
-  },
-  {
-    "id": "444020bf9bea0732",
-    "sourceId": "agencia-senado",
-    "outlet": "Agência Senado",
-    "title": "Áudio: Audiência de custódia por vídeo pode ganhar novas regras",
-    "summary": "A Comissão de Segurança Pública (CSP) aprovou nesta terça-feira (15) projeto que aprimora as regras para as audiências de custódia por videoconferência (PL 321/2023). Como leis recentes já estabeleceram a modalidade virtual no Código de Processo Penal, o texto aprovado incorpora…",
-    "url": "https://www12.senado.leg.br/noticias/audios/2026/12/audiencia-de-custodia-por-video-pode-ganhar-novas-regras",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-17T19:07:12Z",
-    "collectedAt": "2026-12-17T20:48:57Z"
-  },
-  {
-    "id": "8e1fb2506035c55b",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Fazenda defende limitar verbas indenizatórias a 20% acima do teto",
-    "summary": "O ministro da Fazenda, Dario Durigan, propôs estabelecer um limite adicional de 20% sobre o teto constitucional para restringir os pagamentos de verbas indenizatórias a servidores públicos e autoridades dos Três Poderes. Chamada por ele de “regra de segunda ordem”, a medida busc…",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fazenda-defende-limitar-verbas-indenizatorias-20-acima-do-teto",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-17T19:07:00Z",
-    "collectedAt": "2026-12-17T20:48:54Z"
-  },
-  {
-    "id": "ac759ab9c579f7c8",
-    "sourceId": "dw-brasil",
-    "outlet": "DW Brasil",
-    "title": "Quem será o novo secretário-geral da ONU?",
-    "summary": "A poucos dias do fim do mandato de António Guterres, ONU enfrenta impasse inédito na escolha de seu próximo líder. Disputa entre potências com direito a veto ameaça deixar organização sem comando.",
-    "url": "https://www.dw.com/pt-br/quem-será-o-novo-secretário-geral-da-onu/a-80259263?maca=bra-rss-br-all-1030-xml-mrss",
-    "language": "pt-br",
-    "coverage": [
-      "brazil",
-      "world"
-    ],
-    "publishedAt": "2026-12-17T19:01:00Z",
-    "collectedAt": "2026-12-18T05:56:55Z"
-  },
-  {
-    "id": "33c3b6a1d2ee25b2",
-    "sourceId": "dw-brasil",
-    "outlet": "DW Brasil",
-    "title": "O impasse que dificulta a escolha do próximo secretário-geral da ONU",
-    "summary": "A poucos dias do fim do mandato de António Guterres, ONU enfrenta impasse inédito na escolha de seu próximo líder. Disputa entre potências com direito a veto ameaça deixar organização sem comando.",
-    "url": "https://www.dw.com/pt-br/o-impasse-que-dificulta-a-escolha-do-próximo-secretário-geral-da-onu/a-80259263?maca=bra-rss-br-all-1030-xml-mrss",
-    "language": "pt-br",
-    "coverage": [
-      "brazil",
-      "world"
-    ],
-    "publishedAt": "2026-12-17T19:01:00Z",
-    "collectedAt": "2026-12-19T01:19:41Z"
-  },
-  {
-    "id": "eb5fdf41870ea792",
-    "sourceId": "gazetaweb",
-    "outlet": "Gazeta de Alagoas",
-    "title": "JHC quebra silêncio sobre secretariado e revela quando anunciará primeiros nomes",
-    "summary": "O governador eleito de Alagoas, JHC (PSDB), afirmou, na tarde desta quinta-feira (17), que os primeiros nomes do seu secretariado serão anunciados nos próximos dias. Em entrevista à Gazeta, o tucano confirmou que já iniciou a composição do primeiro escalão e descartou a divulgaç…",
-    "url": "https://www.gazetaweb.com/noticias/politica/jhc-quebra-silencio-sobre-secretariado-e-revela-quando-anunciara-primeiros-nomes-966015",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T18:58:43Z",
-    "collectedAt": "2026-12-18T05:56:57Z"
-  },
-  {
-    "id": "dde9fc26da6d1e9f",
-    "sourceId": "gazetaweb",
-    "outlet": "Gazeta de Alagoas",
-    "title": "\"Ninguém me tira de Brasília\", afirma Marina JHC após receber diploma de senadora",
-    "summary": "A senadora eleita Marina Candia (PSDB), conhecida como Marina JHC, descartou, na tarde desta quinta-feira (17), a possibilidade de se afastar do Senado Federal para assumir uma secretaria e afirmou que permanecerá em Brasília para exercer o mandato conquistado nas eleições de ou…",
-    "url": "https://www.gazetaweb.com/noticias/politica/ninguem-me-tira-de-brasilia-afirma-marina-jhc-apos-receber-diploma-de-senadora-966014",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T18:53:56Z",
-    "collectedAt": "2026-12-18T05:56:57Z"
-  },
-  {
-    "id": "3b65778dfa36787a",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Dois terços dos resíduos plásticos coletados deixam de ser reciclados",
-    "summary": "A cada três quilos de resíduos plásticos que chegam à triagem para comercialização e reciclagem, apenas um quilo chega a ser reaproveitado. Outros dois quilos são descartados e vão parar em aterros sanitários e lixões. A constatação está no estudo A Conta Não Fecha: um retrato d…",
-    "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/dois-tercos-dos-residuos-plasticos-coletados-deixam-de-ser-reciclados",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-17T18:53:00Z",
-    "collectedAt": "2026-12-17T20:48:54Z"
-  },
-  {
-    "id": "3dcf80280646cf04",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Governo institucionaliza Força Nacional do SUS e premia cientistas",
-    "summary": "O presidente Luiz Inácio Lula da Silva sancionou, nesta quinta-feira (17), a lei que incorpora oficialmente a Força Nacional do SUS ao Sistema Único de Saúde. A iniciativa dá mais segurança jurídica ao programa de resposta a emergências sanitárias e desastres criado em 2011, por…",
-    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-institucionaliza-forca-nacional-do-sus-e-premia-cientistas",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-17T18:50:00Z",
-    "collectedAt": "2026-12-17T20:48:54Z"
-  },
-  {
-    "id": "0a756858df5439e5",
-    "sourceId": "alagoas-24-horas",
-    "outlet": "Alagoas 24 Horas",
-    "title": "CRB realiza reforma no campo 2 do CT Ninho do Galo",
-    "summary": "O Clube de Regatas Brasil está aproveitando o período de pré-temporada para realizar uma reforma estrutural no campo 2 do CT Ninho do Galo. A intervenção contempla a retirada da grama antiga, substituição do substrato, correção do nivelamento do terreno e melhorias nos sistemas…",
-    "url": "https://www.alagoas24horas.com.br/1781410/crb-realiza-reforma-no-campo-2-do-ct-ninho-do-galo",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T18:48:37Z",
-    "collectedAt": "2026-12-17T20:49:00Z"
-  },
-  {
-    "id": "4591e88310743a2b",
-    "sourceId": "bbc-brasil",
-    "outlet": "BBC News Brasil",
-    "title": "Nova morte ligada à mpox: o que se sabe sobre o surto no Brasil e quem pode se vacinar",
-    "summary": "Ministério da Saúde confirmou quatro mortes; número de casos dobrou neste ano, mas ainda é inferior ao de 2022, quando ocorreu o último grande surto.",
-    "url": "https://www.bbc.com/portuguese/articles/c8zx9lpwzzyeo?at_campaign=rss&at_medium=RSS",
-    "language": "pt-br",
-    "coverage": [
-      "brazil",
-      "world"
-    ],
-    "publishedAt": "2026-12-17T18:48:01Z",
-    "collectedAt": "2026-12-18T05:56:54Z"
-  },
-  {
-    "id": "f35313b148fc57d3",
-    "sourceId": "gazetaweb",
-    "outlet": "Gazeta de Alagoas",
-    "title": "Veja na íntegra o discurso de JHC durante diplomação como governador eleito de Alagoas",
-    "summary": "O governador eleito de Alagoas, JHC (PSDB), discursou nesta quinta-feira (17), durante a diplomação dos eleitos, e afirmou que pretende fazer uma gestão próxima da população, ampliar os serviços de saúde e investigar a aplicação dos recursos públicos. A solenidade foi realizada…",
-    "url": "https://www.gazetaweb.com/noticias/politica/veja-na-integra-o-discurso-de-jhc-durante-diplomacao-como-governador-eleito-de-alagoas-966013",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T18:45:48Z",
-    "collectedAt": "2026-12-18T05:56:57Z"
-  },
-  {
-    "id": "fa9c45c49cb263a3",
-    "sourceId": "alagoas-24-horas",
-    "outlet": "Alagoas 24 Horas",
-    "title": "Prefeitura de Maceió paga 13º nesta sexta (18) e salário de dezembro no dia 23",
-    "summary": "A Prefeitura de Maceió vai antecipar o pagamento do 13º salário dos servidores efetivos, comissionados, aposentados, pensionistas e estagiários do município para esta sexta-feira (18). O salário de dezembro será pago no dia 23 de dezembro. Para os servidores efetivos, o 13º salá…",
-    "url": "https://www.alagoas24horas.com.br/1781407/prefeitura-de-maceio-paga-13o-nesta-sexta-18-e-salario-de-dezembro-no-dia-23",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T18:38:47Z",
-    "collectedAt": "2026-12-17T20:49:00Z"
-  },
-  {
-    "id": "e78896b2aad53ede",
-    "sourceId": "camara-noticias",
-    "outlet": "Câmara dos Deputados",
-    "title": "Comissão Mista de Orçamento aprova Lei Orçamentária de 2027; texto será votado agora pelo Plenário do Congresso Nacional",
-    "summary": "Proposta prevê despesas de R$ 7,5 trilhões e salário-mínimo de R$ 1.741",
-    "url": "https://www.camara.leg.br/noticias/1331116-comissao-mista-de-orcamento-aprova-lei-orcamentaria-de-2027-texto-sera-votado-agora-pelo-plenario-do-congresso-nacional",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-17T18:36:00Z",
-    "collectedAt": "2026-12-18T18:08:29Z"
-  },
-  {
-    "id": "6178b6244130e6c2",
-    "sourceId": "gazetaweb",
-    "outlet": "Gazeta de Alagoas",
-    "title": "JHC promete gestão nas ruas, ampliação da saúde e investimentos no interior de Alagoas",
-    "summary": "O governador eleito de Alagoas, JHC (PSDB), prometeu, na tarde desta quinta-feira (17), fazer uma gestão próxima da população, ampliar a oferta de serviços de saúde e levar ao interior do Estado programas implantados durante sua passagem pela Prefeitura de Maceió. Ao apresentar…",
-    "url": "https://www.gazetaweb.com/noticias/politica/jhc-promete-gestao-nas-ruas-ampliacao-da-saude-e-investimentos-no-interior-de-alagoas-966011",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T18:21:28Z",
-    "collectedAt": "2026-12-18T00:37:13Z"
-  },
-  {
-    "id": "d1e318d8e39602fc",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Programa Caminhos da Reportagem vence prêmio de TVs latinoamericanas",
-    "summary": "O programa Caminhos da Reportagem , da TV Brasil , venceu na noite de terça-feira (15) o Prêmio TAL 2026, na categoria Conteúdo com perspectiva de Gênero e Diversidade. O programa vencedor foi A Nova Roupa do Machismo , veiculado em março de 2026, e que já foi destaque em outras…",
-    "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/programa-caminhos-da-reportagem-vence-premio-de-tvs-latinoamericanas",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-17T18:20:00Z",
-    "collectedAt": "2026-12-17T20:48:54Z"
-  },
-  {
-    "id": "9d2bffe625d78030",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "Ministro da Fazenda prevê déficit de até R$ 60 bi nas contas de 2026",
-    "summary": "Influenciadas pelos gastos com a guerra no Oriente Médio, as contas do governo federal devem encerrar 2026 com déficit primário de R$ 50 bilhões a R$ 60 bilhões, disse nesta quinta-feira (17) o ministro da Fazenda, Dario Durigan. A quantia equivale a 0,4% do Produto Interno Brut…",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ministro-da-fazenda-preve-deficit-de-ate-r-60-bi-nas-contas-de-2026",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-17T18:17:00Z",
-    "collectedAt": "2026-12-17T20:48:54Z"
-  },
-  {
-    "id": "f13c5c5e6cd7b76a",
-    "sourceId": "alagoas-24-horas",
-    "outlet": "Alagoas 24 Horas",
-    "title": "Maceió lidera vendas de férias de verão no Brasil e avança no ranking do Réveillon e Natal",
-    "summary": "Maceió lidera o ranking nacional de vendas das operadoras de turismo para as férias de dezembro e janeiro e ocupa o segundo lugar para o Natal e o Réveillon na alta temporada 2026/2027, de acordo com o Boletim Braztoa 2026 divulgado nesta quinta-feira (17). O resultado é impulsi…",
-    "url": "https://www.alagoas24horas.com.br/1781404/maceio-lidera-vendas-de-ferias-de-verao-no-brasil-e-avanca-no-ranking-do-reveillon-e-natal",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T18:13:17Z",
-    "collectedAt": "2026-12-17T20:49:00Z"
-  },
-  {
-    "id": "648ed93d7f624d5c",
-    "sourceId": "dw-brasil",
-    "outlet": "DW Brasil",
-    "title": "Ataque russo a museu ucraniano destrói navios de guerra do século 18",
-    "summary": "Embarcações recuperadas do rio Dnipro após décadas de trabalho foram destruídas. Documentação digital é agora o principal registro das peças históricas. Funcionários relatam que o edifício foi um \"alvo deliberado\".",
-    "url": "https://www.dw.com/pt-br/ataque-russo-a-museu-ucraniano-destrói-navios-de-guerra-do-século-18/a-80256777?maca=bra-rss-br-all-1030-xml-mrss",
-    "language": "pt-br",
-    "coverage": [
-      "brazil",
-      "world"
-    ],
-    "publishedAt": "2026-12-17T18:11:00Z",
-    "collectedAt": "2026-12-18T12:48:19Z"
-  },
-  {
-    "id": "f709af7e4a91f8f6",
-    "sourceId": "gazetaweb",
-    "outlet": "Gazeta de Alagoas",
-    "title": "\"Não vou governar dentro do palácio\", afirma JHC durante diplomação em Alagoas",
-    "summary": "O governador eleito de Alagoas, JHC (PSDB), afirmou, na tarde desta quinta-feira (17), que pretende exercer o mandato próximo à população e fora dos gabinetes do Palácio República dos Palmares. A declaração foi feita durante a solenidade de diplomação dos eleitos, no Centro Univ…",
-    "url": "https://www.gazetaweb.com/noticias/politica/nao-vou-governar-dentro-do-palacio-afirma-jhc-durante-diplomacao-em-alagoas-966010",
-    "language": "pt-br",
-    "coverage": [
-      "alagoas"
-    ],
-    "publishedAt": "2026-12-17T18:10:31Z",
-    "collectedAt": "2026-12-18T00:37:13Z"
-  },
-  {
-    "id": "f8cdd670c078455f",
-    "sourceId": "agencia-brasil",
-    "outlet": "Agência Brasil",
-    "title": "STM mantém penas de militares por furto de armas do Exército em SP",
-    "summary": "O Superior Tribunal Militar (STM) decidiu manter a maior parte das condenações impostas a militares e civis envolvidos no desvio de 22 armas do Arsenal de Guerra de Barueri, na Grande São Paulo. Os crimes ocorreram em 7 de setembro de 2023, feriado da Independência do Brasil, qu…",
-    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stm-mantem-penas-de-militares-por-furto-de-armas-do-exercito-em-sp",
-    "language": "pt-br",
-    "coverage": [
-      "brazil"
-    ],
-    "publishedAt": "2026-12-17T18:09:00Z",
-    "collectedAt": "2026-12-17T20:48:54Z"
   }
 ]

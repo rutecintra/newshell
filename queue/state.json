@@ -1,64 +1,64 @@
 {
   "feeds": {
     "agencia-brasil": {
-      "etag": "\"1797640413-1\"",
-      "lastModified": "Sat, 19 Dec 2026 00:33:33 GMT",
+      "etag": "\"1797654690-1\"",
+      "lastModified": "Sat, 19 Dec 2026 04:31:30 GMT",
       "lastError": null,
-      "lastSuccessAt": "2026-12-19T01:19:34Z"
+      "lastSuccessAt": "2026-12-19T06:59:24Z"
     },
     "camara-noticias": {
       "etag": null,
       "lastModified": null,
       "lastError": null,
-      "lastSuccessAt": "2026-12-19T01:19:37Z"
+      "lastSuccessAt": "2026-12-19T06:59:25Z"
     },
     "un-news": {
       "etag": null,
       "lastModified": null,
       "lastError": null,
-      "lastSuccessAt": "2026-12-19T01:19:37Z"
+      "lastSuccessAt": "2026-12-19T06:59:25Z"
     },
     "agencia-senado": {
       "etag": null,
       "lastModified": null,
       "lastError": null,
-      "lastSuccessAt": "2026-12-19T01:19:38Z"
+      "lastSuccessAt": "2026-12-19T06:59:28Z"
     },
     "agencia-gov": {
       "etag": null,
       "lastModified": null,
       "lastError": null,
-      "lastSuccessAt": "2026-12-19T01:19:40Z"
+      "lastSuccessAt": "2026-12-19T06:59:28Z"
     },
     "bbc-brasil": {
       "etag": null,
       "lastModified": null,
       "lastError": null,
-      "lastSuccessAt": "2026-12-19T01:19:40Z"
+      "lastSuccessAt": "2026-12-19T06:59:29Z"
     },
     "dw-brasil": {
       "etag": null,
       "lastModified": null,
       "lastError": null,
-      "lastSuccessAt": "2026-12-19T01:19:41Z"
+      "lastSuccessAt": "2026-12-19T06:59:29Z"
     },
     "g1-alagoas": {
       "etag": null,
       "lastModified": null,
       "lastError": null,
-      "lastSuccessAt": "2026-12-19T01:19:42Z"
+      "lastSuccessAt": "2026-12-19T06:59:33Z"
     },
     "gazetaweb": {
       "etag": null,
       "lastModified": null,
       "lastError": null,
-      "lastSuccessAt": "2026-12-19T01:19:43Z"
+      "lastSuccessAt": "2026-12-19T06:59:33Z"
     },
     "alagoas-24-horas": {
       "etag": "\"c14c3598e41383da880aac2509892aff\"",
       "lastModified": "Fri, 18 Dec 2026 21:13:40 GMT",
       "lastError": null,
-      "lastSuccessAt": "2026-12-19T01:19:44Z"
+      "lastSuccessAt": "2026-12-19T06:59:34Z"
     },
     "ale-alagoas": {
       "etag": "\"||422681|pt-br|1|Sunburst Theme\"",
