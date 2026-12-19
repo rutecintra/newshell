@@ -1,0 +1,40 @@
+{
+  "id": "q-aabbda0cd808e8df",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "US"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-19T11:55:57Z",
+  "updatedAt": "2026-12-19T17:10:10Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "BBC News Brasil",
+      "url": "https://www.bbc.com/portuguese/articles/cm79227x9018o?at_campaign=rss&at_medium=RSS",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-19T11:55:57Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Duas amigas criam marca de picles que já vale US$ 8 milhões",
+      "description": "Leah Marcus e Yasaman Bakhtiar lançaram a Good Girl Snacks, que vende Hot Girl Pickles nos EUA e já atingiu avaliação de US$ 8,5 milhões.",
+      "short": "Leah Marcus e Yasaman Bakhtiar criaram a Good Girl Snacks, que vende Hot Girl Pickles nos EUA e já vale US$ 8,5 milhões.",
+      "reviewedAt": "2026-12-19T17:10:10Z"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "q-a3e2a05df9e3981e",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-19T10:40:03Z",
+  "updatedAt": "2026-12-19T17:10:10Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "BBC News Brasil",
+      "url": "https://www.bbc.com/portuguese/articles/ck9q8p49zlwxo?at_campaign=rss&at_medium=RSS",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-19T10:40:03Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Fabrício Carpinejar fala sobre nostalgia, vício em celular e cuidado com idosos",
+      "description": "Escritor brasileiro discute como a tecnologia afeta o afeto e a memória, e a falta de preparo do país para cuidar de idosos.",
+      "short": "Fabrício Carpinejar disse que hoje a maioria das pessoas está mais casada com o celular do que com o outro, e que sente mais a perda dele do que o fim do relacionamento. Ele também falou sobre a falta de preparo do Brasil para cuidar de idosos e sobre o uso da IA.",
+      "reviewedAt": "2026-12-19T17:10:10Z"
+    }
+  }
+}

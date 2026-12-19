@@ -1,0 +1,40 @@
+{
+  "id": "q-7dea9e913b8c02df",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-19T12:04:00Z",
+  "updatedAt": "2026-12-19T17:10:10Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/especial-da-tv-brasil-celebra-leny-andrade-no-programa-cena-music",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-19T12:04:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "TV Brasil apresenta especial em homenagem a Leny Andrade",
+      "description": "Especial da TV Brasil celebra a carreira da cantora Leny Andrade com performances de amigos e artistas contemporâneos.",
+      "short": "TV Brasil apresenta especial em homenagem a Leny Andrade, com performances de amigos e artistas contemporâneos, no programa Cena Musical.",
+      "reviewedAt": "2026-12-19T17:10:10Z"
+    }
+  }
+}

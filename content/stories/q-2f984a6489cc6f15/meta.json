@@ -1,0 +1,40 @@
+{
+  "id": "q-2f984a6489cc6f15",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-19T11:36:18Z",
+  "updatedAt": "2026-12-19T17:10:10Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1781727/adolescentes-poderao-dirigir-aos-16-anos-veja-o-que-falta-para-virar-lei",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-19T11:36:18Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Câmara aprova projeto que permite dirigir aos 16 anos",
+      "description": "A Câmara dos Deputados aprovou projeto que autoriza adolescentes de 16 e 17 anos a dirigir com Permissão para Dirigir, mas a lei ainda não está em vigor e precisa de nova votação no Senado.",
+      "short": "A Câmara aprovou projeto que permite que adolescentes de 16 e 17 anos dirijam carros antes de obter a CNH definitiva. A medida ainda não está em vigor e precisa de nova votação no Senado.",
+      "reviewedAt": "2026-12-19T17:10:10Z"
+    }
+  }
+}

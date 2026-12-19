@@ -1,0 +1,42 @@
+{
+  "id": "q-19acb837009de415",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "IN"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [
+    "disability"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-18T12:00:00Z",
+  "updatedAt": "2026-12-19T17:10:10Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "ONU News",
+      "url": "https://news.un.org/feed/view/pt/story/2026/12/1855175",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-18T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Índia precisa efetivar direitos de pessoas com deficiência, diz relatora da ONU",
+      "description": "A relatora especial da ONU Heba Hagrass recomenda que a Índia fortaleça a implementação de sua Lei de 2016, com foco em dados, autonomia e inclusão no trabalho, especialmente para mulheres e meninas.",
+      "short": "A relatora especial da ONU Heba Hagrass disse que a Índia precisa efetivar direitos de pessoas com deficiência, reforçando dados confiáveis, autonomia e inclusão no trabalho, com foco em mulheres e meninas.",
+      "reviewedAt": "2026-12-19T17:10:10Z"
+    }
+  }
+}

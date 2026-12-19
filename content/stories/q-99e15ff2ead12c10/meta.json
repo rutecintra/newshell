@@ -1,0 +1,41 @@
+{
+  "id": "q-99e15ff2ead12c10",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights",
+    "education"
+  ],
+  "subtopics": [],
+  "stage": "introduced",
+  "publishedAt": "2026-12-18T23:23:00Z",
+  "updatedAt": "2026-12-19T17:10:10Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-lanca-projeto-para-ampliar-cidadania-digital-em-favelas",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-18T23:23:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Governo lança projeto para ampliar cidadania digital em favelas",
+      "description": "O Ministério da Gestão e da Inovação em Serviços Públicos (MGI) iniciou o Favelab Gov, um projeto piloto de 12 meses em Fortaleza que envolve moradores, a UFC e a Cufa na criação de serviços públicos digitais.",
+      "short": "Governo lança projeto para ampliar cidadania digital em favelas",
+      "reviewedAt": "2026-12-19T17:10:10Z"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "q-d44588112ee9eae4",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "education",
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-19T11:09:00Z",
+  "updatedAt": "2026-12-19T17:10:10Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/transposicao-do-velho-chico-agiu-como-seguro-durante-seca-diz-estudo",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-19T11:09:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Transposição do Velho Chico agiu como seguro durante seca, diz estudo",
+      "description": "Estudo mostra que a transposição do Rio São Francisco reduziu evasão escolar, internações infantis e perdas agrícolas em municípios beneficiados durante períodos de seca.",
+      "short": "A transposição do Velho Chico funcionou como seguro durante a seca, reduzindo evasão escolar e internações infantis nos municípios beneficiados.",
+      "reviewedAt": "2026-12-19T17:10:10Z"
+    }
+  }
+}

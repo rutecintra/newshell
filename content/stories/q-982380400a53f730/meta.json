@@ -1,0 +1,40 @@
+{
+  "id": "q-982380400a53f730",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-19T11:42:55Z",
+  "updatedAt": "2026-12-19T17:10:10Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1781730/deolane-bezerra-e-levada-a-pronto-socorro-apos-ventilador-pegar-fogo-na-penitenciaria",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-19T11:42:55Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Ventilador de prisão de Tupi Paulista pega fogo, influenciadora Deolane Bezerra é levada ao hospital",
+      "description": "Um ventilador incendiou na penitenciária de Tupi Paulista, levando a influenciadora e advogada Deolane Bezerra ao pronto‑socorro. O caso ainda está em investigação.",
+      "short": "Ventilador de prisão de Tupi Paulista pega fogo, influenciadora Deolane Bezerra é levada ao hospital",
+      "reviewedAt": "2026-12-19T17:10:10Z"
+    }
+  }
+}

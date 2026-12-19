@@ -1,0 +1,40 @@
+{
+  "id": "q-d4165db888991f50",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-19T11:15:17Z",
+  "updatedAt": "2026-12-19T17:10:10Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1781723/botafogo-pede-autorizacao-a-justica-para-vender-23-jogadores-do-elenco-e-define-lista-com-nomes-e-valores",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-19T11:15:17Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Botafogo pede autorização à Justiça para vender 23 jogadores",
+      "description": "O clube solicita permissão judicial para negociar a venda de 23 atletas durante o recesso forense, visando reduzir custos e captar recursos.",
+      "short": "Botafogo pede autorização à Justiça para vender 23 jogadores do elenco e definir valores mínimos para cada transferência.",
+      "reviewedAt": "2026-12-19T17:10:10Z"
+    }
+  }
+}

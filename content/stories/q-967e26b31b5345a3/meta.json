@@ -1,0 +1,40 @@
+{
+  "id": "q-967e26b31b5345a3",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-19T11:47:31Z",
+  "updatedAt": "2026-12-19T17:10:10Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1781733/ar-condicionado-da-para-instalar-sem-quebrar-a-parede",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-19T11:47:31Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Instalação de ar-condicionado split requer profissional",
+      "description": "Para garantir eficiência e garantia, a instalação de ar-condicionado split deve ser feita por profissional credenciado.",
+      "short": "Instalar ar-condicionado split sem quebrar a parede? É preciso contratar profissional para avaliação térmica, instalação e garantia estendida.",
+      "reviewedAt": "2026-12-19T17:10:10Z"
+    }
+  }
+}

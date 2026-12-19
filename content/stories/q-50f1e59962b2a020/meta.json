@@ -1,0 +1,40 @@
+{
+  "id": "q-50f1e59962b2a020",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-19T09:54:07Z",
+  "updatedAt": "2026-12-19T17:10:10Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Gazeta de Alagoas",
+      "url": "https://www.gazetaweb.com/noticias/policia/homem-de-55-anos-e-assassinado-a-tiros-na-zona-rural-de-igreja-nova-966423",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-19T09:54:07Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Homem de 55 anos é assassinado a tiros na zona rural de Igreja Nova",
+      "description": "Um homem foi encontrado morto com cerca de 10 disparos de arma de fogo na zona rural de Igreja Nova, Alagoas, e a investigação continua.",
+      "short": "Um homem de 55 anos foi encontrado morto com cerca de 10 disparos de arma de fogo na zona rural de Igreja Nova, Alagoas.",
+      "reviewedAt": "2026-12-19T17:10:10Z"
+    }
+  }
+}

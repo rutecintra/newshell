@@ -1,0 +1,41 @@
+{
+  "id": "q-6420f1feb1b5af87",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "US"
+  ],
+  "topics": [
+    "politics",
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "introduced",
+  "publishedAt": "2026-12-19T11:37:00Z",
+  "updatedAt": "2026-12-19T17:10:10Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "DW Brasil",
+      "url": "https://www.dw.com/pt-br/governo-trump-quer-deportar-mais-de-4-mil-refugiados-somalianos/a-80266025?maca=bra-rss-br-all-1030-xml-mrss",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-19T11:37:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Governo Trump quer deportar mais de 4 mil refugiados somalianos",
+      "description": "O Departamento de Estado dos EUA anunciou que mais de 4.440 cidadãos somalianos que entraram como refugiados, mas não obtiveram residência permanente, poderão ser deportados.",
+      "short": "O Departamento de Estado dos EUA anunciou que mais de 4.440 cidadãos somalianos que entraram como refugiados, mas não obtiveram residência permanente, poderão ser deportados.",
+      "reviewedAt": "2026-12-19T17:10:10Z"
+    }
+  }
+}

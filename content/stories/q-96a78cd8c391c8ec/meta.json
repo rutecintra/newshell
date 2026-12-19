@@ -1,0 +1,40 @@
+{
+  "id": "q-96a78cd8c391c8ec",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-19T11:04:05Z",
+  "updatedAt": "2026-12-19T17:10:10Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1781719/arvore-de-natal-de-justin-bieber-desnutrida-se-torna-assunto-entre-fas-que-questionam-ta-duro",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-19T11:04:05Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Justin Bieber posta foto de árvore de Natal ‘desnutrida’ e fãs questionam se ele está passando necessidade",
+      "description": "O cantor compartilhou no Instagram uma árvore de Natal com poucos galhos e poucos enfeites, gerando comentários de fãs que questionam se ele está em dificuldades.",
+      "short": "Justin Bieber posta foto de árvore de Natal ‘desnutrida’ no Instagram, gerando comentários de fãs que questionam se ele está passando necessidade.",
+      "reviewedAt": "2026-12-19T17:10:10Z"
+    }
+  }
+}

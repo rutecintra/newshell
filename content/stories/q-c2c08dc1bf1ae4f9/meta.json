@@ -1,0 +1,41 @@
+{
+  "id": "q-c2c08dc1bf1ae4f9",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "politics",
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-18T12:00:00Z",
+  "updatedAt": "2026-12-19T17:10:10Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "ONU News",
+      "url": "https://news.un.org/feed/view/pt/story/2026/12/1855163",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-18T12:00:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "ONU alerta que tráfico de drogas ameaça paz na África Ocidental",
+      "description": "O enviado especial da ONU destaca que o narcotráfico está corroendo instituições e alimentando violência no Sahel, exigindo respostas coordenadas.",
+      "short": "A ONU alerta que o tráfico de drogas na África Ocidental ameaça a paz e corroe instituições, exigindo respostas coordenadas.",
+      "reviewedAt": "2026-12-19T17:10:10Z"
+    }
+  }
+}

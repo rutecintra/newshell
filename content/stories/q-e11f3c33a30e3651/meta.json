@@ -1,0 +1,43 @@
+{
+  "id": "q-e11f3c33a30e3651",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "politics",
+    "social-rights"
+  ],
+  "subtopics": [
+    "women"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-19T11:33:58Z",
+  "updatedAt": "2026-12-19T17:10:10Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1781725/pl-da-misoginia-parado-na-camara-impasse-no-governo-resistencia-de-evangelicos-e-acordos-descumpridos",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-19T11:33:58Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "PL da Misoginia parado na Câmara: impasse no governo, resistência de evangélicos e acordos descumpridos",
+      "description": "O projeto que criminaliza a misoginia não será votado em 2026, permanecendo em impasse na Câmara dos Deputados.",
+      "short": "A Câmara não votará o PL que criminaliza a misoginia em 2026, deixando o projeto em impasse.",
+      "reviewedAt": "2026-12-19T17:10:10Z"
+    }
+  }
+}

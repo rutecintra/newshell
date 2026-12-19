@@ -1,0 +1,42 @@
+{
+  "id": "q-20ac87f6ab2dbc12",
+  "status": "published",
+  "sections": [
+    "world"
+  ],
+  "countries": [
+    "INT"
+  ],
+  "topics": [
+    "politics",
+    "education",
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-19T09:46:00Z",
+  "updatedAt": "2026-12-19T17:10:10Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "DW Brasil",
+      "url": "https://www.dw.com/pt-br/ataque-a-feira-de-natal-em-berlim-ameaça-persiste-10-anos-depois/a-80261438?maca=bra-rss-br-all-1030-xml-mrss",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-19T09:46:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Ataque a feira de Natal em Berlim: ameaça persiste 10 anos depois",
+      "description": "Em 2016, Anis Amri atacou a feira de Natal de Berlim, matando 11 pessoas. O caso revelou falhas na segurança alemã e destaca a dificuldade de prevenir a radicalização online.",
+      "short": "A Câmara aprovou o projeto que cria...",
+      "reviewedAt": "2026-12-19T17:10:10Z"
+    }
+  }
+}

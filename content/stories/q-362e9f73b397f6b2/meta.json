@@ -1,0 +1,40 @@
+{
+  "id": "q-362e9f73b397f6b2",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-19T11:02:06Z",
+  "updatedAt": "2026-12-19T17:10:10Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1781717/humorista-renato-albani-conta-que-esposa-fez-cesaria-as-pressas-em-viagem",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-19T11:02:06Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Humorista Renato Albani relata cesária de emergência de esposa em Balneário Camboriú",
+      "description": "Renato Albani compartilhou nas redes sociais que sua esposa precisou de cesária de emergência e que a filha está na UTI neonatal.",
+      "short": "Renato Albani contou que sua esposa teve cesária de emergência em Balneário Camboriú e que a filha está na UTI neonatal.",
+      "reviewedAt": "2026-12-19T17:10:10Z"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "q-ec670a0f1574df23",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-18T23:42:00Z",
+  "updatedAt": "2026-12-19T17:10:10Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-18T23:42:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Ministério da Saúde entrega 3 mil frascos de vacina contra mpox a São Paulo",
+      "description": "O Ministério da Saúde distribuiu 3.000 frascos de vacina contra mpox ao estado de São Paulo, onde há maior número de casos confirmados.",
+      "short": "Ministério da Saúde entregou 3.000 frascos de vacina contra mpox a São Paulo, onde há mais casos confirmados.",
+      "reviewedAt": "2026-12-19T17:10:10Z"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "q-f9b03df02b1d25e7",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [
+    "women"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-19T12:48:28Z",
+  "updatedAt": "2026-12-19T17:10:10Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1781742/mulher-relata-que-foi-chamada-de-puta-e-rapariga-apos-desentendimento-por-causa-de-presentes",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-19T12:48:28Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Mulher relata que foi chamada de ‘puta’ e ‘rapariga’ após desentendimento por causa de presentes",
+      "description": "Vítima de injúria em Limoeiro de Anadia, Alagoas, relata agressão verbal e queda de um homem após recusa de presentes.",
+      "short": "Mulher de Limoeiro de Anadia relatou ser chamada de ‘puta’ e ‘rapariga’ depois de recusar presentes, levando a uma queda e registro de injúria.",
+      "reviewedAt": "2026-12-19T17:10:10Z"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "q-962ca73c319254ac",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-19T11:32:00Z",
+  "updatedAt": "2026-12-19T17:10:10Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aeroportos-do-pais-devem-receber-85-milhoes-de-passageiros-ate-51",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-19T11:32:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Aeroportos do país devem receber 8,5 milhões de passageiros até 5/1",
+      "description": "Projeção do Ministério do Turismo indica aumento de 8,5 milhões de passageiros nos aeroportos brasileiros entre 19/12/2026 e 05/01/2027, impulsionando a economia turística.",
+      "short": "Aeroportos brasileiros devem receber 8,5 milhões de passageiros entre 19/12 e 05/01, impulsionando a economia turística.",
+      "reviewedAt": "2026-12-19T17:10:10Z"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "q-846ae22e2bdfa61e",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-19T09:49:32Z",
+  "updatedAt": "2026-12-19T17:10:10Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Gazeta de Alagoas",
+      "url": "https://www.gazetaweb.com/noticias/tecnologia-e-games/attack-on-titan-ganhara-live-action-com-diretor-indicado-ao-oscar-966422",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-19T09:49:32Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Attack on Titan ganhará live‑action com diretor indicado ao Oscar",
+      "description": "A adaptação em live‑action do anime Attack on Titan será dirigida e produzida por J.A. Bayona, com roteiro de Justin Kuritzkes.",
+      "short": "J.A. Bayona, indicado ao Oscar, dirigirá a live‑action de Attack on Titan, com roteiro de Justin Kuritzkes.",
+      "reviewedAt": "2026-12-19T17:10:10Z"
+    }
+  }
+}

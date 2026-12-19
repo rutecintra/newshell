@@ -1,0 +1,40 @@
+{
+  "id": "q-d6d5fcc5b7aa8bc9",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-19T11:54:37Z",
+  "updatedAt": "2026-12-19T17:10:10Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1781736/por-que-a-faca-cega-e-mais-perigosa-que-a-afiada-saiba-como-cuidar-da-lamina-e-evitar-acidentes",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-19T11:54:37Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Faca sem corte é a maior causa de acidentes na cozinha doméstica",
+      "description": "A falta de afiação de facas aumenta o risco de cortes e acidentes domésticos, segundo especialistas em segurança culinária.",
+      "short": "Faca sem corte é a maior causa de acidentes na cozinha doméstica. Use amoladores manuais ou pedras para manter o fio e evitar riscos.",
+      "reviewedAt": "2026-12-19T17:10:10Z"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "q-74b640fb3862deda",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [
+    "women"
+  ],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-19T12:41:13Z",
+  "updatedAt": "2026-12-19T17:10:10Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Alagoas 24 Horas",
+      "url": "https://www.alagoas24horas.com.br/1781739/homem-e-preso-apos-agredir-a-propria-esposa-em-arapiraca",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-19T12:41:13Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Homem é preso após agredir a própria esposa em Arapiraca",
+      "description": "Um homem foi preso na noite de 18/12/2026 em Arapiraca, Alagoas, depois de agredir a esposa e danificar um objeto na residência.",
+      "short": "Homem é preso após agredir a própria esposa em Arapiraca.",
+      "reviewedAt": "2026-12-19T17:10:10Z"
+    }
+  }
+}

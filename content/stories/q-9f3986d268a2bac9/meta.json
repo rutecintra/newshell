@@ -1,0 +1,40 @@
+{
+  "id": "q-9f3986d268a2bac9",
+  "status": "published",
+  "sections": [
+    "alagoas"
+  ],
+  "countries": [
+    "AL"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-19T12:40:17Z",
+  "updatedAt": "2026-12-19T17:10:10Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "g1 Alagoas",
+      "url": "https://g1.globo.com/al/alagoas/noticia/2026/12/19/caixas-de-som-pets-banho-de-lua-o-que-pode-e-o-que-nao-pode-nas-praias-de-maceio.ghtml",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-19T12:40:17Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Regras de convivência nas praias de Maceió: animais, som e motos aquáticas",
+      "description": "A Secretaria Municipal de Segurança Cidadão esclarece que não há normas específicas para animais de estimação, caixas de som e motos aquáticas nas praias de Maceió, mas há regras gerais de segurança e poluição sonora.",
+      "short": "A Secretaria Municipal de Segurança Cidadão esclareceu que não há normas específicas para animais de estimação, caixas de som e motos aquáticas nas praias de Maceió, mas há regras gerais de segurança e poluição sonora.",
+      "reviewedAt": "2026-12-19T17:10:10Z"
+    }
+  }
+}

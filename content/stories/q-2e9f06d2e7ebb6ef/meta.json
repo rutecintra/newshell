@@ -1,0 +1,40 @@
+{
+  "id": "q-2e9f06d2e7ebb6ef",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-19T12:24:00Z",
+  "updatedAt": "2026-12-19T17:10:10Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/receita-recupera-r-30-bilhoes-em-negociacoes-tributarias",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-19T12:24:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Receita recupera R$ 30 bilhões em negociações tributárias",
+      "description": "A Receita Federal concluiu acordos que somam cerca de R$ 30 bilhões em créditos fiscais com o Grupo Americanas e a Raízen, reduzindo processos e fortalecendo a arrecadação.",
+      "short": "A Receita Federal recuperou R$ 30 bilhões em créditos fiscais com o Grupo Americanas e a Raízen, encerrando milhares de processos e fortalecendo a arrecadação.",
+      "reviewedAt": "2026-12-19T17:10:10Z"
+    }
+  }
+}

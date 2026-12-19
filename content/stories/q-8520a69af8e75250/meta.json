@@ -1,0 +1,40 @@
+{
+  "id": "q-8520a69af8e75250",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "social-rights"
+  ],
+  "subtopics": [],
+  "stage": "in-force",
+  "publishedAt": "2026-12-19T11:42:00Z",
+  "updatedAt": "2026-12-19T17:10:10Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/wi-fi-brasil-leva-internet-2845-municipios-e-amplia-acesso-saude",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-19T11:42:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Wi‑Fi Brasil leva internet a 2.845 municípios e amplia acesso à saúde",
+      "description": "O programa Wi‑Fi Brasil instalou 23,8 mil pontos de conexão em 2.845 municípios, incluindo comunidades indígenas, quilombolas e ribeirinhas, ampliando telemedicina e serviços públicos.",
+      "short": "A Câmara aprovou o projeto que cria pontos de conexão à internet gratuitos em 2.845 municípios, ampliando telemedicina e serviços públicos.",
+      "reviewedAt": "2026-12-19T17:10:10Z"
+    }
+  }
+}

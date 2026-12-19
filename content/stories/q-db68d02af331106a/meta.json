@@ -1,0 +1,40 @@
+{
+  "id": "q-db68d02af331106a",
+  "status": "published",
+  "sections": [
+    "brazil"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "topics": [
+    "politics"
+  ],
+  "subtopics": [],
+  "stage": "under-discussion",
+  "publishedAt": "2026-12-19T01:59:00Z",
+  "updatedAt": "2026-12-19T17:10:10Z",
+  "eventAt": null,
+  "dateBasis": "source-publication",
+  "featured": null,
+  "sources": [
+    {
+      "id": "report",
+      "outlet": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares",
+      "language": "pt-br",
+      "kind": "report",
+      "publishedAt": "2026-12-19T01:59:00Z"
+    }
+  ],
+  "visuals": [],
+  "corrections": [],
+  "locales": {
+    "pt-br": {
+      "title": "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares",
+      "description": "O presidente Lula questiona o valor de R$ 68,7 bilhões destinado a emendas no orçamento de 2027, apontando desequilíbrio entre gastos do governo e do Congresso.",
+      "short": "Lula criticou o orçamento de 2027 que prevê R$ 68,7 bilhões em emendas parlamentares, alegando desequilíbrio entre gastos do governo e do Congresso.",
+      "reviewedAt": "2026-12-19T17:10:10Z"
+    }
+  }
+}
